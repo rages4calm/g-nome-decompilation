@@ -1,0 +1,21 @@
+{
+  "schema": "gnome-rea-orphans-integration/1",
+  "generated_by": "tools/build_rea_orphan_integration.py",
+  "source": "analysis/rea-orphans/comparison.json; decompiled-rea-orphans/",
+  "counts": {
+    "orphan_seeds": 685,
+    "orphan_seed_written": 672,
+    "orphan_seed_failed": 13,
+    "named_library_functions": 48,
+    "named_library_orphan_seeds": 39,
+    "named_library_auto_discovered": 9,
+    "named_body_bytes": 4701,
+    "overlap_with_primary": 0
+  },
+  "outputs": {
+    "tree": "decompiled-rea-orphans/",
+    "evidence": "analysis/rea-orphans/",
+    "aggregated_source": "recovered/src/<module>/<module>.rea-orphan-named.pseudocode.c",
+    "signatures": "recovered/include/<module>/orphan-named-functions.txt"
+  }
+}

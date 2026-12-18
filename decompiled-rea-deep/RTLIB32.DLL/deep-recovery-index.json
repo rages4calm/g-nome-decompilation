@@ -1,0 +1,1764 @@
+{
+  "schema": "gnome-rea-deep-index/1",
+  "module": "RTLIB32.DLL",
+  "description": "Curated contributing functions from four REA deep passes; bodies are alternative boundaries and are NOT merged into the 7,552 primary confirmed function count.",
+  "passes": [
+    "ptrtargets",
+    "coderuns",
+    "tailcleanup",
+    "fragments",
+    "blocktails"
+  ],
+  "functions": [
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x1000114a",
+      "name": "switchD_10001143::switchdataD_1000114a",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x1000114a.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x1000114a.c",
+      "body_ranges": [
+        {
+          "start": "0x1000114a",
+          "end": "0x10001165"
+        }
+      ],
+      "body_bytes": 28,
+      "attributed_new_bytes": 16,
+      "attributed_new_segments": [
+        {
+          "start": "0x1000114a",
+          "end": "0x10001159"
+        }
+      ],
+      "signature": "void __fastcall switchD_10001143::switchdataD_1000114a(byte param_1)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x10002ae9",
+      "name": "switchD_10002ae2::switchdataD_10002ae9",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x10002ae9.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x10002ae9.c",
+      "body_ranges": [
+        {
+          "start": "0x10002ae9",
+          "end": "0x10002b31"
+        }
+      ],
+      "body_bytes": 73,
+      "attributed_new_bytes": 40,
+      "attributed_new_segments": [
+        {
+          "start": "0x10002ae9",
+          "end": "0x10002b10"
+        }
+      ],
+      "signature": "void __fastcall switchD_10002ae2::switchdataD_10002ae9(char param_1,char param_2)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x10003e71",
+      "name": "switchD_10003e6a::switchdataD_10003e71",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x10003e71.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x10003e71.c",
+      "body_ranges": [
+        {
+          "start": "0x10003e71",
+          "end": "0x10003edd"
+        },
+        {
+          "start": "0x10003f0f",
+          "end": "0x10003f43"
+        }
+      ],
+      "body_bytes": 162,
+      "attributed_new_bytes": 119,
+      "attributed_new_segments": [
+        {
+          "start": "0x10003e71",
+          "end": "0x10003edd"
+        },
+        {
+          "start": "0x10003f0f",
+          "end": "0x10003f18"
+        }
+      ],
+      "signature": "void __fastcall switchD_10003e6a::switchdataD_10003e71(undefined4 param_1,char *param_2)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x1000979d",
+      "name": "switchD_10009796::switchdataD_1000979d",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x1000979d.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x1000979d.c",
+      "body_ranges": [
+        {
+          "start": "0x1000979d",
+          "end": "0x1000979d"
+        }
+      ],
+      "body_bytes": 1,
+      "attributed_new_bytes": 1,
+      "attributed_new_segments": [
+        {
+          "start": "0x1000979d",
+          "end": "0x1000979d"
+        }
+      ],
+      "signature": "void switchD_10009796::switchdataD_1000979d(void)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x1000ca70",
+      "name": "switchD_1000ca69::switchdataD_1000ca70",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x1000ca70.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x1000ca70.c",
+      "body_ranges": [
+        {
+          "start": "0x1000ca70",
+          "end": "0x1000ca72"
+        }
+      ],
+      "body_bytes": 3,
+      "attributed_new_bytes": 3,
+      "attributed_new_segments": [
+        {
+          "start": "0x1000ca70",
+          "end": "0x1000ca72"
+        }
+      ],
+      "signature": "void switchD_1000ca69::switchdataD_1000ca70(void)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x1000ca90",
+      "name": "switchD_1000ca69::switchdataD_1000ca90",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x1000ca90.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x1000ca90.c",
+      "body_ranges": [
+        {
+          "start": "0x1000ca90",
+          "end": "0x1000caaa"
+        }
+      ],
+      "body_bytes": 27,
+      "attributed_new_bytes": 27,
+      "attributed_new_segments": [
+        {
+          "start": "0x1000ca90",
+          "end": "0x1000caaa"
+        }
+      ],
+      "signature": "undefined4 __fastcall switchD_1000ca69::switchdataD_1000ca90(char *param_1)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x1000edf1",
+      "name": "switchD_1000edea::switchdataD_1000edf1",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x1000edf1.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x1000edf1.c",
+      "body_ranges": [
+        {
+          "start": "0x1000edf1",
+          "end": "0x1000ee0c"
+        }
+      ],
+      "body_bytes": 28,
+      "attributed_new_bytes": 28,
+      "attributed_new_segments": [
+        {
+          "start": "0x1000edf1",
+          "end": "0x1000ee0c"
+        }
+      ],
+      "signature": "undefined4 __fastcall switchD_1000edea::switchdataD_1000edf1(char *param_1,undefined2 param_2)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x1000ee0d",
+      "name": "switchD_1000edea::switchdataD_1000ee0d",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x1000ee0d.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x1000ee0d.c",
+      "body_ranges": [
+        {
+          "start": "0x1000ee0d",
+          "end": "0x1000ee1f"
+        }
+      ],
+      "body_bytes": 19,
+      "attributed_new_bytes": 19,
+      "attributed_new_segments": [
+        {
+          "start": "0x1000ee0d",
+          "end": "0x1000ee1f"
+        }
+      ],
+      "signature": "undefined4 __fastcall switchD_1000edea::switchdataD_1000ee0d(char *param_1)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x1000f28d",
+      "name": "switchD_1000f286::switchdataD_1000f28d",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x1000f28d.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x1000f28d.c",
+      "body_ranges": [
+        {
+          "start": "0x1000f28d",
+          "end": "0x1000f28e"
+        }
+      ],
+      "body_bytes": 2,
+      "attributed_new_bytes": 2,
+      "attributed_new_segments": [
+        {
+          "start": "0x1000f28d",
+          "end": "0x1000f28e"
+        }
+      ],
+      "signature": "void switchD_1000f286::switchdataD_1000f28d(void)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x1000f2a9",
+      "name": "switchD_1000f286::switchdataD_1000f2a9",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x1000f2a9.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x1000f2a9.c",
+      "body_ranges": [
+        {
+          "start": "0x1000f2a9",
+          "end": "0x1000f2bb"
+        }
+      ],
+      "body_bytes": 19,
+      "attributed_new_bytes": 19,
+      "attributed_new_segments": [
+        {
+          "start": "0x1000f2a9",
+          "end": "0x1000f2bb"
+        }
+      ],
+      "signature": "void __fastcall switchD_1000f286::switchdataD_1000f2a9(char *param_1)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x1000f681",
+      "name": "switchD_1000f67a::switchdataD_1000f681",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x1000f681.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x1000f681.c",
+      "body_ranges": [
+        {
+          "start": "0x1000f681",
+          "end": "0x1000f691"
+        }
+      ],
+      "body_bytes": 17,
+      "attributed_new_bytes": 17,
+      "attributed_new_segments": [
+        {
+          "start": "0x1000f681",
+          "end": "0x1000f691"
+        }
+      ],
+      "signature": "void switchD_1000f67a::switchdataD_1000f681(void)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x1000f695",
+      "name": "switchD_1000f67a::switchdataD_1000f695",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x1000f695.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x1000f695.c",
+      "body_ranges": [
+        {
+          "start": "0x1000f695",
+          "end": "0x1000f6e7"
+        }
+      ],
+      "body_bytes": 83,
+      "attributed_new_bytes": 83,
+      "attributed_new_segments": [
+        {
+          "start": "0x1000f695",
+          "end": "0x1000f6e7"
+        }
+      ],
+      "signature": "void switchD_1000f67a::switchdataD_1000f695(void)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x1000f8c2",
+      "name": "switchD_1000f8bb::switchdataD_1000f8c2",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x1000f8c2.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x1000f8c2.c",
+      "body_ranges": [
+        {
+          "start": "0x1000f8c2",
+          "end": "0x1000f8d5"
+        }
+      ],
+      "body_bytes": 20,
+      "attributed_new_bytes": 20,
+      "attributed_new_segments": [
+        {
+          "start": "0x1000f8c2",
+          "end": "0x1000f8d5"
+        }
+      ],
+      "signature": "void __fastcall switchD_1000f8bb::switchdataD_1000f8c2(undefined4 param_1,char param_2)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x1000f8d6",
+      "name": "switchD_1000f8bb::switchdataD_1000f8d6",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x1000f8d6.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x1000f8d6.c",
+      "body_ranges": [
+        {
+          "start": "0x1000f8d6",
+          "end": "0x1000f928"
+        }
+      ],
+      "body_bytes": 83,
+      "attributed_new_bytes": 83,
+      "attributed_new_segments": [
+        {
+          "start": "0x1000f8d6",
+          "end": "0x1000f928"
+        }
+      ],
+      "signature": "void switchD_1000f8bb::switchdataD_1000f8d6(void)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x1000fbd1",
+      "name": "switchD_1000fbca::switchdataD_1000fbd1",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x1000fbd1.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x1000fbd1.c",
+      "body_ranges": [
+        {
+          "start": "0x1000fbd1",
+          "end": "0x1000fbfc"
+        }
+      ],
+      "body_bytes": 44,
+      "attributed_new_bytes": 32,
+      "attributed_new_segments": [
+        {
+          "start": "0x1000fbd1",
+          "end": "0x1000fbf0"
+        }
+      ],
+      "signature": "void __fastcall switchD_1000fbca::switchdataD_1000fbd1(undefined4 param_1,byte param_2)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x10010c65",
+      "name": "switchD_10010c5e::switchdataD_10010c65",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x10010c65.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x10010c65.c",
+      "body_ranges": [
+        {
+          "start": "0x10010c65",
+          "end": "0x10010c69"
+        }
+      ],
+      "body_bytes": 5,
+      "attributed_new_bytes": 5,
+      "attributed_new_segments": [
+        {
+          "start": "0x10010c65",
+          "end": "0x10010c69"
+        }
+      ],
+      "signature": "void switchD_10010c5e::switchdataD_10010c65(void)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x10010c99",
+      "name": "switchD_10010c5e::switchdataD_10010c99",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x10010c99.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x10010c99.c",
+      "body_ranges": [
+        {
+          "start": "0x10010c99",
+          "end": "0x10010cbd"
+        }
+      ],
+      "body_bytes": 37,
+      "attributed_new_bytes": 22,
+      "attributed_new_segments": [
+        {
+          "start": "0x10010c99",
+          "end": "0x10010cae"
+        }
+      ],
+      "signature": "undefined4 __fastcall switchD_10010c5e::switchdataD_10010c99(int *param_1)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x100119a5",
+      "name": "switchD_1001199e::switchdataD_100119a5",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x100119a5.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x100119a5.c",
+      "body_ranges": [
+        {
+          "start": "0x100119a5",
+          "end": "0x100119e0"
+        }
+      ],
+      "body_bytes": 60,
+      "attributed_new_bytes": 60,
+      "attributed_new_segments": [
+        {
+          "start": "0x100119a5",
+          "end": "0x100119e0"
+        }
+      ],
+      "signature": "void __fastcall switchD_1001199e::switchdataD_100119a5(uint *param_1,undefined4 param_2)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x100119e1",
+      "name": "switchD_1001199e::switchdataD_100119e1",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x100119e1.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x100119e1.c",
+      "body_ranges": [
+        {
+          "start": "0x100119e1",
+          "end": "0x100119fe"
+        }
+      ],
+      "body_bytes": 30,
+      "attributed_new_bytes": 22,
+      "attributed_new_segments": [
+        {
+          "start": "0x100119e1",
+          "end": "0x100119f6"
+        }
+      ],
+      "signature": "void __fastcall switchD_1001199e::switchdataD_100119e1(int *param_1)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x10012abb",
+      "name": "switchD_10012ab4::switchdataD_10012abb",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x10012abb.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x10012abb.c",
+      "body_ranges": [
+        {
+          "start": "0x10012abb",
+          "end": "0x10012af2"
+        }
+      ],
+      "body_bytes": 56,
+      "attributed_new_bytes": 56,
+      "attributed_new_segments": [
+        {
+          "start": "0x10012abb",
+          "end": "0x10012af2"
+        }
+      ],
+      "signature": "byte * __fastcall switchD_10012ab4::switchdataD_10012abb(int param_1,char *param_2)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x10012af3",
+      "name": "switchD_10012ab4::switchdataD_10012af3",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x10012af3.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x10012af3.c",
+      "body_ranges": [
+        {
+          "start": "0x10012af3",
+          "end": "0x10012b0b"
+        }
+      ],
+      "body_bytes": 25,
+      "attributed_new_bytes": 22,
+      "attributed_new_segments": [
+        {
+          "start": "0x10012af3",
+          "end": "0x10012b08"
+        }
+      ],
+      "signature": "void switchD_10012ab4::switchdataD_10012af3(void)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x10013482",
+      "name": "switchD_1001347b::switchdataD_10013482",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x10013482.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x10013482.c",
+      "body_ranges": [
+        {
+          "start": "0x10013482",
+          "end": "0x100134ae"
+        }
+      ],
+      "body_bytes": 45,
+      "attributed_new_bytes": 24,
+      "attributed_new_segments": [
+        {
+          "start": "0x10013482",
+          "end": "0x10013499"
+        }
+      ],
+      "signature": "void __fastcall switchD_1001347b::switchdataD_10013482(uint *param_1,int param_2)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x10014533",
+      "name": "switchD_1001452c::switchdataD_10014533",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x10014533.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x10014533.c",
+      "body_ranges": [
+        {
+          "start": "0x10014533",
+          "end": "0x10014544"
+        }
+      ],
+      "body_bytes": 18,
+      "attributed_new_bytes": 18,
+      "attributed_new_segments": [
+        {
+          "start": "0x10014533",
+          "end": "0x10014544"
+        }
+      ],
+      "signature": "void __fastcall switchD_1001452c::switchdataD_10014533(undefined4 param_1,int param_2)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x10019e30",
+      "name": "switchD_10019e29::switchdataD_10019e30",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x10019e30.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x10019e30.c",
+      "body_ranges": [
+        {
+          "start": "0x10019e30",
+          "end": "0x10019e32"
+        }
+      ],
+      "body_bytes": 3,
+      "attributed_new_bytes": 3,
+      "attributed_new_segments": [
+        {
+          "start": "0x10019e30",
+          "end": "0x10019e32"
+        }
+      ],
+      "signature": "void switchD_10019e29::switchdataD_10019e30(void)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x10019e48",
+      "name": "switchD_10019e29::switchdataD_10019e48",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x10019e48.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x10019e48.c",
+      "body_ranges": [
+        {
+          "start": "0x10019e48",
+          "end": "0x10019e9e"
+        }
+      ],
+      "body_bytes": 87,
+      "attributed_new_bytes": 84,
+      "attributed_new_segments": [
+        {
+          "start": "0x10019e48",
+          "end": "0x10019e9b"
+        }
+      ],
+      "signature": "void __fastcall switchD_10019e29::switchdataD_10019e48(char *param_1)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x1001c96b",
+      "name": "switchD_1001c964::switchdataD_1001c96b",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x1001c96b.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x1001c96b.c",
+      "body_ranges": [
+        {
+          "start": "0x1001c96b",
+          "end": "0x1001c97e"
+        }
+      ],
+      "body_bytes": 20,
+      "attributed_new_bytes": 20,
+      "attributed_new_segments": [
+        {
+          "start": "0x1001c96b",
+          "end": "0x1001c97e"
+        }
+      ],
+      "signature": "void __fastcall switchD_1001c964::switchdataD_1001c96b(char *param_1,int param_2)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x1001c97f",
+      "name": "switchD_1001c964::switchdataD_1001c97f",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x1001c97f.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x1001c97f.c",
+      "body_ranges": [
+        {
+          "start": "0x1001c97f",
+          "end": "0x1001c9c6"
+        }
+      ],
+      "body_bytes": 72,
+      "attributed_new_bytes": 8,
+      "attributed_new_segments": [
+        {
+          "start": "0x1001c97f",
+          "end": "0x1001c986"
+        }
+      ],
+      "signature": "void __fastcall switchD_1001c964::switchdataD_1001c97f(char *param_1,char param_2,WPARAM param_3,LPARAM param_4)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x1001edb7",
+      "name": "switchD_1001edb0::switchdataD_1001edb7",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x1001edb7.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x1001edb7.c",
+      "body_ranges": [
+        {
+          "start": "0x1001ea64",
+          "end": "0x1001ed8f"
+        },
+        {
+          "start": "0x1001eda3",
+          "end": "0x1001edba"
+        }
+      ],
+      "body_bytes": 836,
+      "attributed_new_bytes": 4,
+      "attributed_new_segments": [
+        {
+          "start": "0x1001edb7",
+          "end": "0x1001edba"
+        }
+      ],
+      "signature": "void __fastcall switchD_1001edb0::switchdataD_1001edb7(undefined4 param_1,int param_2)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x1001ef07",
+      "name": "FUN_1001ef07",
+      "entity_kind": "function",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x1001ef07.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x1001ef07.c",
+      "body_ranges": [
+        {
+          "start": "0x1001ef07",
+          "end": "0x1001eff3"
+        }
+      ],
+      "body_bytes": 237,
+      "attributed_new_bytes": 230,
+      "attributed_new_segments": [
+        {
+          "start": "0x1001ef07",
+          "end": "0x1001efec"
+        }
+      ],
+      "signature": "void __fastcall FUN_1001ef07(char *param_1,undefined4 param_2)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x1001f0a9",
+      "name": "FUN_1001f0a9",
+      "entity_kind": "function",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x1001f0a9.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x1001f0a9.c",
+      "body_ranges": [
+        {
+          "start": "0x1001f0a9",
+          "end": "0x1001f0bd"
+        }
+      ],
+      "body_bytes": 21,
+      "attributed_new_bytes": 16,
+      "attributed_new_segments": [
+        {
+          "start": "0x1001f0a9",
+          "end": "0x1001f0b8"
+        }
+      ],
+      "signature": "void __fastcall FUN_1001f0a9(undefined4 param_1,int param_2)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x1001fa6e",
+      "name": "switchD_1001fa67::switchdataD_1001fa6e",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x1001fa6e.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x1001fa6e.c",
+      "body_ranges": [
+        {
+          "start": "0x1001fa6e",
+          "end": "0x1001fa7a"
+        }
+      ],
+      "body_bytes": 13,
+      "attributed_new_bytes": 13,
+      "attributed_new_segments": [
+        {
+          "start": "0x1001fa6e",
+          "end": "0x1001fa7a"
+        }
+      ],
+      "signature": "void __fastcall switchD_1001fa67::switchdataD_1001fa6e(undefined4 param_1,int param_2)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x1001fbd2",
+      "name": "switchD_1001fa67::switchdataD_1001fbd2",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x1001fbd2.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x1001fbd2.c",
+      "body_ranges": [
+        {
+          "start": "0x1001fbd2",
+          "end": "0x1001fcfd"
+        }
+      ],
+      "body_bytes": 300,
+      "attributed_new_bytes": 230,
+      "attributed_new_segments": [
+        {
+          "start": "0x1001fbd2",
+          "end": "0x1001fcb7"
+        }
+      ],
+      "signature": "undefined4 __fastcall switchD_1001fa67::switchdataD_1001fbd2(char *param_1,undefined4 param_2)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x10023774",
+      "name": "switchD_1002376d::switchdataD_10023774",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x10023774.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x10023774.c",
+      "body_ranges": [
+        {
+          "start": "0x10023774",
+          "end": "0x100237b9"
+        }
+      ],
+      "body_bytes": 70,
+      "attributed_new_bytes": 24,
+      "attributed_new_segments": [
+        {
+          "start": "0x10023774",
+          "end": "0x1002378b"
+        }
+      ],
+      "signature": "void __fastcall switchD_1002376d::switchdataD_10023774(undefined1 (*param_1) [10],undefined4 param_2)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x100237ba",
+      "name": "switchD_100237b3::switchdataD_100237ba",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x100237ba.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x100237ba.c",
+      "body_ranges": [
+        {
+          "start": "0x100237ba",
+          "end": "0x10023887"
+        }
+      ],
+      "body_bytes": 206,
+      "attributed_new_bytes": 24,
+      "attributed_new_segments": [
+        {
+          "start": "0x100237ba",
+          "end": "0x100237d1"
+        }
+      ],
+      "signature": "void __fastcall switchD_100237b3::switchdataD_100237ba(undefined1 (*param_1) [10])",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x10024b20",
+      "name": "switchD_10024b19::switchdataD_10024b20",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x10024b20.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x10024b20.c",
+      "body_ranges": [
+        {
+          "start": "0x10024b20",
+          "end": "0x10024b45"
+        }
+      ],
+      "body_bytes": 38,
+      "attributed_new_bytes": 16,
+      "attributed_new_segments": [
+        {
+          "start": "0x10024b20",
+          "end": "0x10024b2f"
+        }
+      ],
+      "signature": "undefined4 __thiscall switchD_10024b19::switchdataD_10024b20(byte param_1,int param_2)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x100275c8",
+      "name": "switchD_100275a6::switchdataD_100275c8",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x100275c8.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x100275c8.c",
+      "body_ranges": [
+        {
+          "start": "0x100275c8",
+          "end": "0x100275d6"
+        }
+      ],
+      "body_bytes": 15,
+      "attributed_new_bytes": 15,
+      "attributed_new_segments": [
+        {
+          "start": "0x100275c8",
+          "end": "0x100275d6"
+        }
+      ],
+      "signature": "void __fastcall switchD_100275a6::switchdataD_100275c8(undefined4 param_1,char param_2)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x100275dc",
+      "name": "switchD_100275a6::switchdataD_100275dc",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x100275dc.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x100275dc.c",
+      "body_ranges": [
+        {
+          "start": "0x100275dc",
+          "end": "0x100275ef"
+        }
+      ],
+      "body_bytes": 20,
+      "attributed_new_bytes": 20,
+      "attributed_new_segments": [
+        {
+          "start": "0x100275dc",
+          "end": "0x100275ef"
+        }
+      ],
+      "signature": "void switchD_100275a6::switchdataD_100275dc(void)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x10031509",
+      "name": "switchD_100314e2::switchdataD_10031509",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x10031509.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x10031509.c",
+      "body_ranges": [
+        {
+          "start": "0x10031509",
+          "end": "0x100315f9"
+        }
+      ],
+      "body_bytes": 241,
+      "attributed_new_bytes": 97,
+      "attributed_new_segments": [
+        {
+          "start": "0x10031509",
+          "end": "0x10031569"
+        }
+      ],
+      "signature": "bool switchD_100314e2::switchdataD_10031509(void)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x10035532",
+      "name": "switchD_1003552b::switchdataD_10035532",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x10035532.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x10035532.c",
+      "body_ranges": [
+        {
+          "start": "0x10035532",
+          "end": "0x100355af"
+        }
+      ],
+      "body_bytes": 126,
+      "attributed_new_bytes": 16,
+      "attributed_new_segments": [
+        {
+          "start": "0x10035532",
+          "end": "0x10035541"
+        }
+      ],
+      "signature": "void __fastcall switchD_1003552b::switchdataD_10035532(int param_1,int param_2)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x1003a4e3",
+      "name": "switchD_1003a4dc::switchdataD_1003a4e3",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x1003a4e3.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x1003a4e3.c",
+      "body_ranges": [
+        {
+          "start": "0x1003a4e3",
+          "end": "0x1003a4fe"
+        }
+      ],
+      "body_bytes": 28,
+      "attributed_new_bytes": 28,
+      "attributed_new_segments": [
+        {
+          "start": "0x1003a4e3",
+          "end": "0x1003a4fe"
+        }
+      ],
+      "signature": "void __fastcall switchD_1003a4dc::switchdataD_1003a4e3(char *param_1,int param_2)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x1003a4ff",
+      "name": "switchD_1003a4dc::switchdataD_1003a4ff",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x1003a4ff.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x1003a4ff.c",
+      "body_ranges": [
+        {
+          "start": "0x1003a4ff",
+          "end": "0x1003a526"
+        }
+      ],
+      "body_bytes": 40,
+      "attributed_new_bytes": 23,
+      "attributed_new_segments": [
+        {
+          "start": "0x1003a4ff",
+          "end": "0x1003a515"
+        }
+      ],
+      "signature": "void __fastcall switchD_1003a4dc::switchdataD_1003a4ff(char *param_1)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x1003ab65",
+      "name": "switchD_1003ab5e::switchdataD_1003ab65",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x1003ab65.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x1003ab65.c",
+      "body_ranges": [
+        {
+          "start": "0x1003ab65",
+          "end": "0x1003abcf"
+        }
+      ],
+      "body_bytes": 107,
+      "attributed_new_bytes": 92,
+      "attributed_new_segments": [
+        {
+          "start": "0x1003ab65",
+          "end": "0x1003abc0"
+        }
+      ],
+      "signature": "undefined8 __fastcall switchD_1003ab5e::switchdataD_1003ab65(undefined4 param_1,int param_2)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x10048610",
+      "name": "__forcdecpt",
+      "entity_kind": "named_function",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x10048610.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x10048610.c",
+      "body_ranges": [
+        {
+          "start": "0x10048610",
+          "end": "0x10048674"
+        }
+      ],
+      "body_bytes": 101,
+      "attributed_new_bytes": 101,
+      "attributed_new_segments": [
+        {
+          "start": "0x10048610",
+          "end": "0x10048674"
+        }
+      ],
+      "signature": "void __cdecl __forcdecpt(char *_Buf)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x100486e0",
+      "name": "FUN_100486e0",
+      "entity_kind": "function",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x100486e0.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x100486e0.c",
+      "body_ranges": [
+        {
+          "start": "0x100486e0",
+          "end": "0x100486f6"
+        }
+      ],
+      "body_bytes": 23,
+      "attributed_new_bytes": 23,
+      "attributed_new_segments": [
+        {
+          "start": "0x100486e0",
+          "end": "0x100486f6"
+        }
+      ],
+      "signature": "bool __cdecl FUN_100486e0(double *param_1)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x1004a700",
+      "name": "switchD_1004a259::switchdataD_1004a700",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x1004a700.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x1004a700.c",
+      "body_ranges": [
+        {
+          "start": "0x1004a700",
+          "end": "0x1004a713"
+        }
+      ],
+      "body_bytes": 20,
+      "attributed_new_bytes": 20,
+      "attributed_new_segments": [
+        {
+          "start": "0x1004a700",
+          "end": "0x1004a713"
+        }
+      ],
+      "signature": "void __fastcall switchD_1004a259::switchdataD_1004a700(int param_1,char *param_2)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x1004a714",
+      "name": "switchD_1004a259::switchdataD_1004a714",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x1004a714.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x1004a714.c",
+      "body_ranges": [
+        {
+          "start": "0x1004a714",
+          "end": "0x1004a74f"
+        }
+      ],
+      "body_bytes": 60,
+      "attributed_new_bytes": 60,
+      "attributed_new_segments": [
+        {
+          "start": "0x1004a714",
+          "end": "0x1004a74f"
+        }
+      ],
+      "signature": "void __fastcall switchD_1004a259::switchdataD_1004a714(int param_1,char *param_2)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x1004a750",
+      "name": "switchD_1004a300::switchdataD_1004a750",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x1004a750.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x1004a750.c",
+      "body_ranges": [
+        {
+          "start": "0x1004a750",
+          "end": "0x1004a75f"
+        }
+      ],
+      "body_bytes": 16,
+      "attributed_new_bytes": 16,
+      "attributed_new_segments": [
+        {
+          "start": "0x1004a750",
+          "end": "0x1004a75f"
+        }
+      ],
+      "signature": "void switchD_1004a300::switchdataD_1004a750(void)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "ptrtargets",
+      "address": "0x1004a764",
+      "name": "switchD_1004a300::switchdataD_1004a764",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/ptrtargets__0x1004a764.c",
+      "source_artifact_path": "work/allptr-probe/RTLIB32.DLL/functions/0x1004a764.c",
+      "body_ranges": [
+        {
+          "start": "0x1004a764",
+          "end": "0x1004a79f"
+        }
+      ],
+      "body_bytes": 60,
+      "attributed_new_bytes": 60,
+      "attributed_new_segments": [
+        {
+          "start": "0x1004a764",
+          "end": "0x1004a79f"
+        }
+      ],
+      "signature": "void __fastcall switchD_1004a300::switchdataD_1004a764(int param_1)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "coderuns",
+      "address": "0x10025bd0",
+      "name": "CODE_10025bd0",
+      "entity_kind": "named_function",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/coderuns__0x10025bd0.c",
+      "source_artifact_path": "work/remcode-probe/RTLIB32.DLL/functions/0x10025bd0.c",
+      "body_ranges": [
+        {
+          "start": "0x10025bd0",
+          "end": "0x10025bfb"
+        }
+      ],
+      "body_bytes": 44,
+      "attributed_new_bytes": 44,
+      "attributed_new_segments": [
+        {
+          "start": "0x10025bd0",
+          "end": "0x10025bfb"
+        }
+      ],
+      "signature": "undefined8 CODE_10025bd0(uint param_1,uint param_2,uint param_3,uint param_4)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "coderuns",
+      "address": "0x10025bfc",
+      "name": "CODE_10025bfc",
+      "entity_kind": "named_function",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/coderuns__0x10025bfc.c",
+      "source_artifact_path": "work/remcode-probe/RTLIB32.DLL/functions/0x10025bfc.c",
+      "body_ranges": [
+        {
+          "start": "0x10025bfc",
+          "end": "0x10025c37"
+        }
+      ],
+      "body_bytes": 60,
+      "attributed_new_bytes": 60,
+      "attributed_new_segments": [
+        {
+          "start": "0x10025bfc",
+          "end": "0x10025c37"
+        }
+      ],
+      "signature": "int __fastcall CODE_10025bfc(uint param_1,uint param_2,undefined4 param_3,undefined4 param_4,uint param_5, uint param_6,uint param_7,int param_8)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "coderuns",
+      "address": "0x10025c41",
+      "name": "CODE_10025c41",
+      "entity_kind": "named_function",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/coderuns__0x10025c41.c",
+      "source_artifact_path": "work/remcode-probe/RTLIB32.DLL/functions/0x10025c41.c",
+      "body_ranges": [
+        {
+          "start": "0x10025c41",
+          "end": "0x10025c6a"
+        }
+      ],
+      "body_bytes": 42,
+      "attributed_new_bytes": 42,
+      "attributed_new_segments": [
+        {
+          "start": "0x10025c41",
+          "end": "0x10025c6a"
+        }
+      ],
+      "signature": "undefined8 CODE_10025c41(undefined4 param_1,uint param_2,uint param_3,uint param_4,uint param_5)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "coderuns",
+      "address": "0x10025c6b",
+      "name": "CODE_10025c6b",
+      "entity_kind": "named_function",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/coderuns__0x10025c6b.c",
+      "source_artifact_path": "work/remcode-probe/RTLIB32.DLL/functions/0x10025c6b.c",
+      "body_ranges": [
+        {
+          "start": "0x10025c6b",
+          "end": "0x10025cb4"
+        }
+      ],
+      "body_bytes": 74,
+      "attributed_new_bytes": 74,
+      "attributed_new_segments": [
+        {
+          "start": "0x10025c6b",
+          "end": "0x10025cb4"
+        }
+      ],
+      "signature": "undefined8 __fastcall CODE_10025c6b(uint param_1,uint param_2,undefined4 param_3,uint param_4,uint param_5,uint param_6, int param_7)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "tailcleanup",
+      "address": "0x1000f291",
+      "name": "TAIL_1000f291",
+      "entity_kind": "named_function",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/tailcleanup__0x1000f291.c",
+      "source_artifact_path": "work/cleanup-probe/RTLIB32.DLL/functions/0x1000f291.c",
+      "body_ranges": [
+        {
+          "start": "0x1000f291",
+          "end": "0x1000f2a7"
+        }
+      ],
+      "body_bytes": 23,
+      "attributed_new_bytes": 23,
+      "attributed_new_segments": [
+        {
+          "start": "0x1000f291",
+          "end": "0x1000f2a7"
+        }
+      ],
+      "signature": "void __fastcall TAIL_1000f291(undefined4 param_1,byte param_2)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "tailcleanup",
+      "address": "0x1001ee0b",
+      "name": "TAIL_1001ee0b",
+      "entity_kind": "named_function",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/tailcleanup__0x1001ee0b.c",
+      "source_artifact_path": "work/cleanup-probe/RTLIB32.DLL/functions/0x1001ee0b.c",
+      "body_ranges": [
+        {
+          "start": "0x1001ee0b",
+          "end": "0x1001ee11"
+        },
+        {
+          "start": "0x1001ee13",
+          "end": "0x1001ee21"
+        },
+        {
+          "start": "0x1001ee23",
+          "end": "0x1001ee29"
+        },
+        {
+          "start": "0x1001ee2b",
+          "end": "0x1001ee31"
+        },
+        {
+          "start": "0x1001ee33",
+          "end": "0x1001ee49"
+        },
+        {
+          "start": "0x1001ee4b",
+          "end": "0x1001ee55"
+        }
+      ],
+      "body_bytes": 70,
+      "attributed_new_bytes": 70,
+      "attributed_new_segments": [
+        {
+          "start": "0x1001ee0b",
+          "end": "0x1001ee11"
+        },
+        {
+          "start": "0x1001ee13",
+          "end": "0x1001ee21"
+        },
+        {
+          "start": "0x1001ee23",
+          "end": "0x1001ee29"
+        },
+        {
+          "start": "0x1001ee2b",
+          "end": "0x1001ee31"
+        },
+        {
+          "start": "0x1001ee33",
+          "end": "0x1001ee49"
+        },
+        {
+          "start": "0x1001ee4b",
+          "end": "0x1001ee55"
+        }
+      ],
+      "signature": "void __fastcall TAIL_1001ee0b(undefined4 param_1,uint param_2)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "tailcleanup",
+      "address": "0x1001ee57",
+      "name": "TAIL_1001ee57",
+      "entity_kind": "named_function",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/tailcleanup__0x1001ee57.c",
+      "source_artifact_path": "work/cleanup-probe/RTLIB32.DLL/functions/0x1001ee57.c",
+      "body_ranges": [
+        {
+          "start": "0x1001ee57",
+          "end": "0x1001ee61"
+        },
+        {
+          "start": "0x1001ee63",
+          "end": "0x1001ee71"
+        }
+      ],
+      "body_bytes": 26,
+      "attributed_new_bytes": 26,
+      "attributed_new_segments": [
+        {
+          "start": "0x1001ee57",
+          "end": "0x1001ee61"
+        },
+        {
+          "start": "0x1001ee63",
+          "end": "0x1001ee71"
+        }
+      ],
+      "signature": "void __fastcall TAIL_1001ee57(undefined4 param_1,int param_2)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "tailcleanup",
+      "address": "0x10025494",
+      "name": "TAIL_10025494",
+      "entity_kind": "named_function",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/tailcleanup__0x10025494.c",
+      "source_artifact_path": "work/cleanup-probe/RTLIB32.DLL/functions/0x10025494.c",
+      "body_ranges": [
+        {
+          "start": "0x10025494",
+          "end": "0x10025497"
+        }
+      ],
+      "body_bytes": 4,
+      "attributed_new_bytes": 4,
+      "attributed_new_segments": [
+        {
+          "start": "0x10025494",
+          "end": "0x10025497"
+        }
+      ],
+      "signature": "void TAIL_10025494(void)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "tailcleanup",
+      "address": "0x1004817a",
+      "name": "TAIL_1004817a",
+      "entity_kind": "named_function",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/tailcleanup__0x1004817a.c",
+      "source_artifact_path": "work/cleanup-probe/RTLIB32.DLL/functions/0x1004817a.c",
+      "body_ranges": [
+        {
+          "start": "0x1004817a",
+          "end": "0x10048180"
+        }
+      ],
+      "body_bytes": 7,
+      "attributed_new_bytes": 7,
+      "attributed_new_segments": [
+        {
+          "start": "0x1004817a",
+          "end": "0x10048180"
+        }
+      ],
+      "signature": "void TAIL_1004817a(uint param_1,int param_2)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "tailcleanup",
+      "address": "0x10048181",
+      "name": "TAIL_10048181",
+      "entity_kind": "named_function",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/tailcleanup__0x10048181.c",
+      "source_artifact_path": "work/cleanup-probe/RTLIB32.DLL/functions/0x10048181.c",
+      "body_ranges": [
+        {
+          "start": "0x10048181",
+          "end": "0x10048187"
+        }
+      ],
+      "body_bytes": 7,
+      "attributed_new_bytes": 7,
+      "attributed_new_segments": [
+        {
+          "start": "0x10048181",
+          "end": "0x10048187"
+        }
+      ],
+      "signature": "void TAIL_10048181(uint param_1,int param_2)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "tailcleanup",
+      "address": "0x10048188",
+      "name": "TAIL_10048188",
+      "entity_kind": "named_function",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/tailcleanup__0x10048188.c",
+      "source_artifact_path": "work/cleanup-probe/RTLIB32.DLL/functions/0x10048188.c",
+      "body_ranges": [
+        {
+          "start": "0x10048188",
+          "end": "0x10048191"
+        }
+      ],
+      "body_bytes": 10,
+      "attributed_new_bytes": 10,
+      "attributed_new_segments": [
+        {
+          "start": "0x10048188",
+          "end": "0x10048191"
+        }
+      ],
+      "signature": "void TAIL_10048188(uint param_1,int param_2,uint param_3,int param_4)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "tailcleanup",
+      "address": "0x10048192",
+      "name": "TAIL_10048192",
+      "entity_kind": "named_function",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/tailcleanup__0x10048192.c",
+      "source_artifact_path": "work/cleanup-probe/RTLIB32.DLL/functions/0x10048192.c",
+      "body_ranges": [
+        {
+          "start": "0x10048192",
+          "end": "0x1004819b"
+        }
+      ],
+      "body_bytes": 10,
+      "attributed_new_bytes": 10,
+      "attributed_new_segments": [
+        {
+          "start": "0x10048192",
+          "end": "0x1004819b"
+        }
+      ],
+      "signature": "void __fastcall TAIL_10048192(undefined4 param_1)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "tailcleanup",
+      "address": "0x1004819c",
+      "name": "TAIL_1004819c",
+      "entity_kind": "named_function",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/tailcleanup__0x1004819c.c",
+      "source_artifact_path": "work/cleanup-probe/RTLIB32.DLL/functions/0x1004819c.c",
+      "body_ranges": [
+        {
+          "start": "0x1004819c",
+          "end": "0x100481a2"
+        }
+      ],
+      "body_bytes": 7,
+      "attributed_new_bytes": 7,
+      "attributed_new_segments": [
+        {
+          "start": "0x1004819c",
+          "end": "0x100481a2"
+        }
+      ],
+      "signature": "void TAIL_1004819c(void)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "tailcleanup",
+      "address": "0x100481a3",
+      "name": "TAIL_100481a3",
+      "entity_kind": "named_function",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/tailcleanup__0x100481a3.c",
+      "source_artifact_path": "work/cleanup-probe/RTLIB32.DLL/functions/0x100481a3.c",
+      "body_ranges": [
+        {
+          "start": "0x100481a3",
+          "end": "0x100481a9"
+        }
+      ],
+      "body_bytes": 7,
+      "attributed_new_bytes": 7,
+      "attributed_new_segments": [
+        {
+          "start": "0x100481a3",
+          "end": "0x100481a9"
+        }
+      ],
+      "signature": "void TAIL_100481a3(void)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "tailcleanup",
+      "address": "0x10048c5d",
+      "name": "TAIL_10048c5d",
+      "entity_kind": "named_function",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/tailcleanup__0x10048c5d.c",
+      "source_artifact_path": "work/cleanup-probe/RTLIB32.DLL/functions/0x10048c5d.c",
+      "body_ranges": [
+        {
+          "start": "0x10048c5d",
+          "end": "0x10048c63"
+        }
+      ],
+      "body_bytes": 7,
+      "attributed_new_bytes": 7,
+      "attributed_new_segments": [
+        {
+          "start": "0x10048c5d",
+          "end": "0x10048c63"
+        }
+      ],
+      "signature": "void TAIL_10048c5d(void)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "tailcleanup",
+      "address": "0x10048c6d",
+      "name": "TAIL_10048c6d",
+      "entity_kind": "named_function",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/tailcleanup__0x10048c6d.c",
+      "source_artifact_path": "work/cleanup-probe/RTLIB32.DLL/functions/0x10048c6d.c",
+      "body_ranges": [
+        {
+          "start": "0x10048c6d",
+          "end": "0x10048c71"
+        }
+      ],
+      "body_bytes": 5,
+      "attributed_new_bytes": 5,
+      "attributed_new_segments": [
+        {
+          "start": "0x10048c6d",
+          "end": "0x10048c71"
+        }
+      ],
+      "signature": "float10 TAIL_10048c6d(void)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "pass": "blocktails",
+      "address": "0x1004826c",
+      "name": "TAILBLOCK_1004826c",
+      "entity_kind": "named_function",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/RTLIB32.DLL/functions/blocktails__0x1004826c.c",
+      "source_artifact_path": "work/frag2-probe/RTLIB32.DLL/functions/0x1004826c.c",
+      "body_ranges": [
+        {
+          "start": "0x1004826c",
+          "end": "0x1004828b"
+        }
+      ],
+      "body_bytes": 32,
+      "attributed_new_bytes": 15,
+      "attributed_new_segments": [
+        {
+          "start": "0x1004826c",
+          "end": "0x1004827a"
+        }
+      ],
+      "signature": "float10 __fastcall TAILBLOCK_1004826c(undefined4 param_1)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    }
+  ]
+}

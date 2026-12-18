@@ -1,0 +1,73 @@
+// rea decompile_all
+// name: FUN_1003cedc
+// address: 0x1003cedc
+// body: available
+// range: 0x1003cedc-0x1003d151 inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: ba9641c0145bb4de8e1ab8d18501f40b1f4badd799850aaf5c80a269ebe906c4
+// pseudocode_language: unavailable
+// pseudocode_representation: unavailable
+// pseudocode_source: unavailable
+// limitations: The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.; Ghidra Program checkpoint mode is disabled: closing discards metadata edits; original executable bytes are unchanged. For stock ELF/PE/Mach-O on Linux/macOS, set REA_GHIDRA_CHECKPOINT_DIR to a private absolute directory before starting REA (restart MCP after changing its startup environment).; Cancelling an active Ghidra read request stops only that request when Ghidra answers it within 2000 ms, as a decompilation does (REA_GHIDRA_CANCEL_GRACE_MS, default). Cancelling an active edit (annotate_native_function, define_native_data_types, set_address_name, set_addresses_names), or a read Ghidra does not answer in time, terminates the ephemeral database and discards session annotations; the selected target remains open and the next provider query imports the original artifact again.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Windows Ghidra P0 accepts native x86, x86-64, ARMNT (Thumb-2) and ARM64 PE applications and DLLs, DOS MZ images, and explicitly selected raw 6502 images; managed, hostile, sensitive, and mutable-path targets are unsupported.; The Windows bridge uses authenticated IPv4 loopback because Node path-based IPC does not expose Java AF_UNIX sockets; the endpoint file contains no bearer token.; Windows sessions require the matching packaged Windows x64 native addon, local NTFS/ReFS targets and runtimes, and Windows 10 or later. Native handles enforce path admission, private DACLs, and Job Object ownership automatically.; Ghidra analysis was seeded before auto-analysis from E:\gnome-decomp\work\rea-seeds\RTLIB32.DLL.tsv (sha256 103f49e27a32f6817b81f55088ac2292ce413d85b7ddaab371359c51df93ce5e: 13 function, 0 code, 0 label entries). Seeded functions, code and names are caller assertions, not Ghidra discoveries.; Seed outcome: 13 functions created, 0 already present, 0 failed; 0 code seeds decoded, 0 failed; 0 labels applied, 0 failed; 0 seeds outside initialized memory.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source; .c extension is resume-stable path naming only and does not establish C syntax
+
+
+void FUN_1003cedc(int *param_1,int param_2)
+
+{
+  undefined4 *puVar1;
+  int iVar2;
+  int local_2c;
+  int local_28;
+  int local_18;
+  int local_14;
+  int local_10;
+  int local_c;
+  uint local_8;
+  
+  for (local_8 = 0; local_8 < *(uint *)(DAT_10060428 + 0x184c); local_8 = local_8 + 1) {
+    puVar1 = *(undefined4 **)(*(int *)(DAT_10060428 + 8) + local_8 * 4);
+    if (((((uint)puVar1[0x21] >> 0x13 & 1) != 0) && (param_2 <= (int)puVar1[0x20])) &&
+       (iVar2 = FUN_10042590(&local_18,param_1,puVar1 + 0xb), iVar2 != 0)) {
+      if (puVar1[8] == 0) {
+        if (puVar1[0x1e] == 0) {
+          if (((((uint)puVar1[0x21] >> 0x11 & 1) == 0) ||
+              (iVar2 = FUN_10042590(&local_18,&local_18,(int *)(DAT_10060428 + 0x1890)), iVar2 != 0)
+              ) && ((((uint)puVar1[0x21] >> 4 & 1) == 0 ||
+                    (iVar2 = FUN_10042590(&local_18,&local_18,(int *)(puVar1[7] + 8)), iVar2 != 0)))
+             ) {
+            local_28 = *param_1;
+            local_2c = param_1[1];
+            if (*(int *)(DAT_10060428 + 0x18c8) != 0) {
+              local_28 = *(int *)(DAT_10060428 + 0x1880);
+              local_2c = *(int *)(DAT_10060428 + 0x1884);
+            }
+            local_28 = local_18 - local_28;
+            local_2c = local_14 - local_2c;
+            if ((*(int *)(DAT_10060428 + 0x18c4) == 0) ||
+               (*(undefined4 **)(DAT_10060428 + 0xc) == puVar1)) {
+              FUN_1003ff00((ushort)*(undefined4 *)(DAT_10060428 + 0x1414),(ulonglong *)*puVar1,
+                           local_10 - local_18,local_c - local_14,local_28,local_2c,
+                           local_18 - puVar1[0xb],local_14 - puVar1[0xc],puVar1[0x19],
+                           *(uint *)(DAT_10060428 + 0x18ec));
+            }
+            else {
+              FUN_100441e0((ushort)*(undefined4 *)(DAT_10060428 + 0x1414),(byte *)*puVar1,
+                           local_10 - local_18,local_c - local_14,local_28,local_2c,
+                           local_18 - puVar1[0xb],local_14 - puVar1[0xc],puVar1[0x19]);
+            }
+          }
+        }
+        else {
+          FUN_1003d152(param_1,(int)puVar1);
+        }
+      }
+      else {
+        (*(code *)puVar1[8])(DAT_10060428,puVar1,*(undefined4 *)(puVar1[7] + 0x1c),&local_18);
+      }
+    }
+  }
+  return;
+}
+

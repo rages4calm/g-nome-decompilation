@@ -1,0 +1,10 @@
+# RENDER.R32 - REA orphan-seed pass library-named functions
+# 6 functions outside canonical and the 1,261 confirmed seeds.
+# Format: <address>  <signature>  [REA orphan-named; source; name]
+
+0x1002ae80  void __cdecl __cropzeros(char *_Buf)  [REA orphan-named; orphan_seed; __cropzeros]
+0x1002af00  void __cdecl __fassign(int flag,char *argument,char *number)  [REA orphan-named; orphan_seed; __fassign]
+0x1002b2a0  errno_t __cdecl __cfltcvt(double *arg,char *buffer,size_t sizeInBytes,int format,int precision,int caps)  [REA orphan-named; orphan_seed; __cfltcvt]
+0x1002e9e0  undefined4 __cdecl __d_inttype(undefined4 param_1,undefined4 param_2)  [REA orphan-named; orphan_seed; __d_inttype]
+0x100323f0  int __cdecl __fpclass(double _X)  [REA orphan-named; auto_discovered_after_orphan_seeding; __fpclass]
+0x10032ff0  longlong __allmul(uint param_1,int param_2,uint param_3,int param_4)  [REA orphan-named; orphan_seed; __allmul]

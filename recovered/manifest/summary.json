@@ -1,0 +1,1343 @@
+{
+  "generated_by": "tools/build_reports.py",
+  "modules": 13,
+  "counts": {
+    "selected": 7699,
+    "written": 6291,
+    "failed": 0,
+    "external": 1408,
+    "skipped": 0,
+    "remaining": 0
+  },
+  "status_counts": {
+    "written": 6291,
+    "external": 1408
+  },
+  "export_count": 1217,
+  "export_addresses_matched": 1217,
+  "exports_with_pseudocode": 1217,
+  "defined_functions_with_pseudocode": 6291,
+  "function_inventory_rows": 7699,
+  "pseudocode_text_bytes": 24357983,
+  "written_body_bytes": 1693549,
+  "executable_section_bytes": 2248704,
+  "original_pe_sha256_counts": 13,
+  "gnome_bin_resources": {
+    "record_count": 9440,
+    "script_image_record_count": 4447,
+    "raw_record_count": 4993,
+    "subfile_count": 80,
+    "type_counts": {
+      "0x01": 1240,
+      "0x02": 835,
+      "0x04": 333,
+      "0x07": 647,
+      "0x08": 154,
+      "0x09": 426,
+      "0x0a": 57,
+      "0x0b": 709,
+      "0x0c": 592,
+      "0x0d": 17,
+      "0x0e": 82,
+      "0x0f": 290,
+      "0x10": 66,
+      "0x11": 14,
+      "0x12": 95,
+      "0x13": 2342,
+      "0x14": 913,
+      "0x15": 628
+    },
+    "classification_counts": {
+      "bitmap_descriptor": 290,
+      "bitmap_source_descriptor": 590,
+      "bytecode_fragment_0e": 82,
+      "chunked_stream_controller": 17,
+      "compressed_bitmap": 1240,
+      "compressed_wave": 592,
+      "controller_chunk_table": 17,
+      "controller_data_blob": 17,
+      "empty_zero_length_placeholder": 212,
+      "fade_palette_table": 14,
+      "int32_array_nd": 709,
+      "render_FRME": 332,
+      "render_MODL": 647,
+      "render_MPRT": 154,
+      "render_OB3D": 426,
+      "render_OPRT": 57,
+      "resource_list": 66,
+      "script_bytecode": 2342,
+      "script_fragment_0x12": 95,
+      "sprite_descriptor": 913,
+      "text_item": 628
+    },
+    "checks_passed": 39,
+    "checks_total": 39,
+    "string_count_nonempty": 541,
+    "variable_preset_count": 86,
+    "extern_count": 306
+  },
+  "script_vm": {
+    "overall_status": "PASS",
+    "checks": {
+      "all_2342_scripts_present": true,
+      "all_scripts_decoded_without_error": true,
+      "all_scripts_exact_resource_length": true,
+      "sum_script_bytes_equals_record_sum": true,
+      "all_833366_script_bytes_accounted": true,
+      "no_unknown_or_invalid_opcode": true,
+      "every_instruction_has_known_handler_or_inline_arm": true,
+      "expression_padding_rule_holds": true,
+      "expression_pretty_print_no_warnings": true,
+      "all_branch_targets_are_instruction_boundaries_or_script_end": true,
+      "all_tables_start_with_00dc_marker": true,
+      "all_0x0e_fragments_decode": true,
+      "dispatch_table_matches_dll": true,
+      "script_record_table_non_overlapping": true,
+      "all_observed_builtin_call_sites_named": true
+    },
+    "type_0x13": {
+      "record_type": "0x13",
+      "record_count": 2342,
+      "scripts_decoded": 2342,
+      "decode_failures": [],
+      "total_bytes": 833366,
+      "instruction_count": 29301,
+      "instruction_bytes": 828050,
+      "embedded_table_count": 81,
+      "embedded_table_entries": 443,
+      "embedded_table_bytes": 5316,
+      "covered_bytes": 833366,
+      "uncovered_bytes": 0,
+      "unknown_opcode_count": 0,
+      "ambiguous_opcode_count": 0,
+      "used_opcode_count": 38,
+      "valid_opcode_count": 90,
+      "unused_valid_opcodes": [
+        "0x01",
+        "0x04",
+        "0x0b",
+        "0x0d",
+        "0x11",
+        "0x14",
+        "0x17",
+        "0x1a",
+        "0x1c",
+        "0x1e",
+        "0x23",
+        "0x2b",
+        "0x36",
+        "0x3a",
+        "0x3e",
+        "0x40",
+        "0x42",
+        "0x48",
+        "0x53",
+        "0x59",
+        "0x5c",
+        "0x5e",
+        "0x60",
+        "0x61",
+        "0x63",
+        "0x65",
+        "0x6a",
+        "0x72",
+        "0x78",
+        "0x7a",
+        "0x7c",
+        "0x8a",
+        "0x8f",
+        "0x91",
+        "0x95",
+        "0x99",
+        "0x9a",
+        "0xa3",
+        "0xa7",
+        "0xa9",
+        "0xb3",
+        "0xb7",
+        "0xc6",
+        "0xca",
+        "0xd3",
+        "0xd4",
+        "0xd5",
+        "0xd6",
+        "0xde",
+        "0xe0",
+        "0xe1",
+        "0xe6"
+      ],
+      "scripts_with_tables": 81,
+      "scripts_with_multiple_tables": [
+        339,
+        2523,
+        5943
+      ],
+      "table_entry_count_distribution": {
+        "2": 5,
+        "3": 33,
+        "4": 26,
+        "5": 3,
+        "6": 2,
+        "10": 1,
+        "11": 1,
+        "12": 2,
+        "14": 1,
+        "16": 1,
+        "17": 1,
+        "18": 2,
+        "20": 1,
+        "23": 1,
+        "32": 1
+      },
+      "max_instruction_bytes": 144,
+      "embedded_expression_count": 24866,
+      "embedded_expression_raw_bytes": 607330,
+      "embedded_expression_padded_bytes": 614838,
+      "embedded_expression_short_circuit_guard_count": 942,
+      "embedded_expression_warnings": 0,
+      "embedded_expression_root_kinds": {
+        "assign": 8044,
+        "bin": 2845,
+        "postinc": 476,
+        "imm": 648,
+        "call": 11140,
+        "var": 1037,
+        "postdec": 32,
+        "un": 589,
+        "deref": 55
+      },
+      "reachable_instruction_count": 29174,
+      "unreachable_instruction_count": 127,
+      "reachable_instruction_bytes": 826766,
+      "unreachable_instruction_bytes": 1284,
+      "scripts_with_unreachable_instructions": 78,
+      "unreachable_blocks_note": "Linear decoding accounts for every byte; CFG reachability from offset 0 marks dead/alternate blocks that are never reached through any branch target. Unreachable instructions are still fully decoded instructions, not leftover bytes."
+    },
+    "type_0x0e": {
+      "record_type": "0x0e",
+      "record_count": 82,
+      "fragments_decoded": 82,
+      "decode_failures": [],
+      "total_bytes": 63730,
+      "instruction_count": 1679,
+      "instruction_bytes": 63730,
+      "covered_bytes": 63730,
+      "uncovered_bytes": 0,
+      "embedded_table_count": 0,
+      "embedded_table_bytes": 0,
+      "reachable_instruction_count": 1679,
+      "unreachable_instruction_count": 0,
+      "used_opcodes": [
+        "0x2c",
+        "0xa9",
+        "0xaf",
+        "0xb9",
+        "0xc0",
+        "0xc2"
+      ],
+      "opcode_histogram": {
+        "0x2c": 20,
+        "0xa9": 1011,
+        "0xaf": 48,
+        "0xb9": 21,
+        "0xc0": 538,
+        "0xc2": 41
+      },
+      "note": "These 82 records in the shared script image decode 100% with the same VM decoder; they use only opcodes 0x2c,0xa9,0xaf,0xb9,0xc0,0xc2 and are emitted under decompiled-scripts/fragments_0e.jsonl, asm_0e/, pseudo_c_0e/.",
+      "loader_evidence": "FUN_100114e5 dispatches resource type 0x0e (and 0x12) alongside type 0x13 in RTLIB32.DLL."
+    },
+    "type_0x12": {
+      "record_type": "0x12",
+      "record_count": 95,
+      "total_bytes": 4514,
+      "records_decoded_as_standalone_vm_stream": 0,
+      "status": "NOT A STANDALONE VM BYTECODE STREAM / data-like",
+      "error_class_counts": {
+        "script #N: invalid opcode 0xN at 0xN": 86,
+        "bad encoded size 32 for opcode 0xN at 0xN": 8,
+        "bad encoded size 26 for opcode 0xN at 0xN": 1
+      },
+      "note": "Attempted with the same strict decoder; 0/95 records decode from offset 0. First words resemble u32/u16 tables (e.g. resource #461 starts 02 00 00 00 00 00 04 00 ..., resource #556 starts 15 00 08 00 00 00 02 00). Not forced into instruction output; recorded as unresolved data-like fragments. Type-0x12 sizes total 4,514 bytes."
+    },
+    "external_calls": {
+      "expression_call_sites": 9420,
+      "mapped_extern_calls": 5902,
+      "builtin_calls": 3518,
+      "builtin_distinct_indices": 19,
+      "builtin_named_distinct_indices": 19,
+      "builtin_named_call_sites": 3518,
+      "builtin_unresolved_distinct_indices": 0,
+      "builtin_unresolved_call_sites": 0,
+      "top_called_externs": [
+        {
+          "index": 122,
+          "name": "SetProperty",
+          "plugin": "render",
+          "calls": 1962
+        },
+        {
+          "index": 29,
+          "name": "GetProperty",
+          "plugin": "render",
+          "calls": 1336
+        },
+        {
+          "index": 50,
+          "name": "ListDestroy",
+          "plugin": "render",
+          "calls": 302
+        },
+        {
+          "index": 130,
+          "name": "SetUpdateScript",
+          "plugin": "render",
+          "calls": 126
+        },
+        {
+          "index": 158,
+          "name": "addTrigger",
+          "plugin": "render",
+          "calls": 124
+        },
+        {
+          "index": 154,
+          "name": "addAnimation",
+          "plugin": "render",
+          "calls": 120
+        },
+        {
+          "index": 49,
+          "name": "ListCreate",
+          "plugin": "render",
+          "calls": 106
+        },
+        {
+          "index": 111,
+          "name": "SetModelDimensions",
+          "plugin": "render",
+          "calls": 73
+        },
+        {
+          "index": 52,
+          "name": "ListGetElem",
+          "plugin": "render",
+          "calls": 70
+        },
+        {
+          "index": 171,
+          "name": "insertTask",
+          "plugin": "render",
+          "calls": 69
+        },
+        {
+          "index": 48,
+          "name": "LinkModel",
+          "plugin": "render",
+          "calls": 68
+        },
+        {
+          "index": 164,
+          "name": "getTaskField",
+          "plugin": "render",
+          "calls": 64
+        },
+        {
+          "index": 55,
+          "name": "ListSetElem",
+          "plugin": "render",
+          "calls": 51
+        },
+        {
+          "index": 67,
+          "name": "ObjectDistance",
+          "plugin": "render",
+          "calls": 51
+        },
+        {
+          "index": 74,
+          "name": "ObjectSetState",
+          "plugin": "render",
+          "calls": 50
+        },
+        {
+          "index": 218,
+          "name": "DSPlayWave",
+          "plugin": "render",
+          "calls": 49
+        },
+        {
+          "index": 110,
+          "name": "SetMaxAngularVelocity",
+          "plugin": "render",
+          "calls": 42
+        },
+        {
+          "index": 109,
+          "name": "SetMaxAngularAccel",
+          "plugin": "render",
+          "calls": 40
+        },
+        {
+          "index": 149,
+          "name": "ViewportCrop",
+          "plugin": "render",
+          "calls": 40
+        },
+        {
+          "index": 169,
+          "name": "setCurrentTask",
+          "plugin": "render",
+          "calls": 38
+        }
+      ],
+      "top_called_builtins": [
+        {
+          "index": 82,
+          "mnemonic": "ARRAY_GET",
+          "calls": 1879,
+          "confidence": "high"
+        },
+        {
+          "index": 206,
+          "mnemonic": "SPRITE_SEND_MESSAGE",
+          "calls": 644,
+          "confidence": "high"
+        },
+        {
+          "index": 193,
+          "mnemonic": "ARRAY_SET",
+          "calls": 536,
+          "confidence": "high"
+        },
+        {
+          "index": 68,
+          "mnemonic": "ARRAY_HEADER_FIELD",
+          "calls": 191,
+          "confidence": "high"
+        },
+        {
+          "index": 25,
+          "mnemonic": "COPY_RESOURCE",
+          "calls": 104,
+          "confidence": "high"
+        },
+        {
+          "index": 153,
+          "mnemonic": "RANDOM_RANGE",
+          "calls": 57,
+          "confidence": "high"
+        },
+        {
+          "index": 34,
+          "mnemonic": "DELETE_RESOURCE",
+          "calls": 24,
+          "confidence": "high"
+        },
+        {
+          "index": 225,
+          "mnemonic": "SPRITE_IS_VISIBLE",
+          "calls": 18,
+          "confidence": "high"
+        },
+        {
+          "index": 213,
+          "mnemonic": "STRING_COMPARE",
+          "calls": 15,
+          "confidence": "high"
+        },
+        {
+          "index": 231,
+          "mnemonic": "SPRITE_SET_SYNC",
+          "calls": 14,
+          "confidence": "high"
+        },
+        {
+          "index": 215,
+          "mnemonic": "STRING_LENGTH",
+          "calls": 14,
+          "confidence": "high"
+        },
+        {
+          "index": 141,
+          "mnemonic": "PAUSE_GAME_TIMERS",
+          "calls": 6,
+          "confidence": "high"
+        },
+        {
+          "index": 3,
+          "mnemonic": "ABS",
+          "calls": 5,
+          "confidence": "high"
+        },
+        {
+          "index": 140,
+          "mnemonic": "SPRITE_PAUSE",
+          "calls": 4,
+          "confidence": "high"
+        },
+        {
+          "index": 200,
+          "mnemonic": "SPRITE_SCREEN_SHAKE",
+          "calls": 2,
+          "confidence": "high"
+        },
+        {
+          "index": 226,
+          "mnemonic": "SET_FLAG_94DD",
+          "calls": 2,
+          "confidence": "medium"
+        },
+        {
+          "index": 242,
+          "mnemonic": "RESOURCE_FILE_RESTORE",
+          "calls": 1,
+          "confidence": "medium"
+        },
+        {
+          "index": 232,
+          "mnemonic": "RESOURCE_FILE_COPY_TO_PATH",
+          "calls": 1,
+          "confidence": "medium"
+        },
+        {
+          "index": 11,
+          "mnemonic": "GET_ANGLE",
+          "calls": 1,
+          "confidence": "high"
+        }
+      ]
+    }
+  },
+  "coverage_audit": {
+    "totals": {
+      "modules": 13,
+      "exec_virtual_bytes": 2244259,
+      "exec_raw_bytes": 2248704,
+      "covered_body_bytes": 1693549,
+      "uncovered_exec_bytes": 550710,
+      "gap_count": 4176,
+      "gap_reachable_code_bytes": 403620,
+      "gap_weak_candidate_code_bytes": 0,
+      "gap_orphan_code_bytes": 39468,
+      "gap_int3_padding_bytes": 29551,
+      "gap_pointer_table_bytes": 3303,
+      "gap_zero_bytes": 8654,
+      "gap_nop_bytes": 444,
+      "gap_other_residual_bytes": 65670,
+      "pointer_candidates": 1381,
+      "candidate_total": 1409,
+      "candidate_strong": 935,
+      "candidate_likely": 326,
+      "candidate_weak": 0,
+      "candidate_interior_or_shared": 14,
+      "candidate_eh_funclet_or_local": 125,
+      "candidate_local_dispatch_target": 9,
+      "candidate_data_pointer_table": 0,
+      "candidate_new_function": 1261,
+      "candidate_missed_code_block": 148,
+      "orphan_candidates": 685,
+      "direct_call_insns": 17990,
+      "direct_call_distinct_targets": 4375,
+      "direct_call_unresolved": 0,
+      "body_capstone_undecoded_bytes": 0,
+      "manifest_index_all_consistent": true,
+      "body_coverage_pct": 75.461,
+      "exec_coverage_with_gap_code_pct": 93.446,
+      "gap_classified_consistent": true,
+      "confirmed_missed_functions": 1261,
+      "confirmed_missed_body_bytes": 418985,
+      "confirmed_missed_body_union_bytes": 406903,
+      "confirmed_missed_body_overlap_canonical_bytes": 6304,
+      "confirmed_missed_new_body_bytes": 400599,
+      "confirmed_missed_pseudocode_bytes": 5012987,
+      "confirmed_missed_decompile_failed_functions": 32,
+      "ghidra_extra_candidates_attempted": 1261,
+      "exec_coverage_with_confirmed_missed_pct": 93.311
+    },
+    "confirmed_missed_functions": 1261
+  },
+  "supplemental_decompilation": {
+    "schema": "gnome-supplemental-decompilation/1",
+    "generated_by": "tools/build_supplemental.py",
+    "purpose": "Functions confirmed missed by Ghidra default discovery / REA decompile-all, recovered by the coverage audit; 1,229 decompiled with the same Ghidra 12.2 engine via PyGhidra and 32 large RWDL8* wrappers recovered with a patched Ghidra 12.2 decompiler through an REA seeded pass.",
+    "counts": {
+      "candidates": 1261,
+      "written_with_pseudocode": 1261,
+      "disassembly_only_decompile_failed": 0,
+      "other": 0,
+      "patched_rea_recovered_wrappers": 32,
+      "direct_extra_decompile_failed": 32
+    },
+    "audit_totals": {
+      "confirmed_missed_functions": 1261,
+      "confirmed_missed_body_bytes": 418985,
+      "confirmed_missed_pseudocode_bytes": 5012987,
+      "confirmed_missed_body_union_bytes": 406903,
+      "confirmed_missed_body_overlap_canonical_bytes": 6304,
+      "confirmed_missed_new_body_bytes": 400599,
+      "confirmed_missed_decompile_failed_functions": 32,
+      "exec_coverage_with_confirmed_missed_pct": 93.311
+    },
+    "rea_seeded": {
+      "description": "Second REA-native Ghidra 12.2 pass using REA_GHIDRA_SEED_FILE; see analysis/rea-seeded/README.md",
+      "totals": {
+        "seeds": 1261,
+        "seeds_written": 1229,
+        "seeds_failed": 32,
+        "canonical_written_missing_from_seeded": 24,
+        "seeded_extra_functions": 67,
+        "renamed_seed_functions": 101,
+        "canonical_written": 6291,
+        "seeded_written": 7563,
+        "seeded_failed": 32,
+        "seeded_selected": 9003,
+        "seeded_external": 1408
+      },
+      "output": "decompiled-rea-seeded/",
+      "evidence": "analysis/rea-seeded/"
+    },
+    "modules": [
+      {
+        "module": "G-NOME.EXE",
+        "candidates": 3,
+        "decompiled": 3,
+        "decompile_failed": 0,
+        "pseudocode_bytes": 4303,
+        "body_bytes": 230
+      },
+      {
+        "module": "NETGN.R32",
+        "candidates": 8,
+        "decompiled": 8,
+        "decompile_failed": 0,
+        "pseudocode_bytes": 9975,
+        "body_bytes": 648
+      },
+      {
+        "module": "RENDER.R32",
+        "candidates": 14,
+        "decompiled": 14,
+        "decompile_failed": 0,
+        "pseudocode_bytes": 16128,
+        "body_bytes": 761
+      },
+      {
+        "module": "RTLIB32.DLL",
+        "candidates": 13,
+        "decompiled": 13,
+        "decompile_failed": 0,
+        "pseudocode_bytes": 15320,
+        "body_bytes": 750
+      },
+      {
+        "module": "SMACKER.R32",
+        "candidates": 3,
+        "decompiled": 3,
+        "decompile_failed": 0,
+        "pseudocode_bytes": 4335,
+        "body_bytes": 230
+      }
+    ]
+  },
+  "rea_seeded_pass": {
+    "description": "REA-native Ghidra 12.2 decompile-all pass using REA_GHIDRA_SEED_FILE for the 1,261 coverage-audit missed functions; see analysis/rea-seeded/README.md",
+    "totals": {
+      "seeds": 1261,
+      "seeds_written": 1229,
+      "seeds_failed": 32,
+      "canonical_written_missing_from_seeded": 24,
+      "seeded_extra_functions": 67,
+      "renamed_seed_functions": 101,
+      "canonical_written": 6291,
+      "seeded_written": 7563,
+      "seeded_failed": 32,
+      "seeded_selected": 9003,
+      "seeded_external": 1408
+    },
+    "modules": [
+      {
+        "module": "G-NOME.EXE",
+        "seeds": 3,
+        "seeds_written": 3,
+        "seeds_failed": 0,
+        "canonical_written_missing_from_seeded": 0,
+        "seeded_extra_functions": 0,
+        "renamed_seed_functions": 3,
+        "canonical": {
+          "selected": 131,
+          "written": 81,
+          "failed": 0,
+          "external": 50,
+          "skipped": 0,
+          "remaining": 0
+        },
+        "seeded": {
+          "selected": 134,
+          "written": 84,
+          "failed": 0,
+          "external": 50,
+          "skipped": 0,
+          "remaining": 0
+        }
+      },
+      {
+        "module": "RTLIB32.DLL",
+        "seeds": 13,
+        "seeds_written": 13,
+        "seeds_failed": 0,
+        "canonical_written_missing_from_seeded": 0,
+        "seeded_extra_functions": 2,
+        "renamed_seed_functions": 5,
+        "canonical": {
+          "selected": 1616,
+          "written": 1368,
+          "failed": 0,
+          "external": 248,
+          "skipped": 0,
+          "remaining": 0
+        },
+        "seeded": {
+          "selected": 1631,
+          "written": 1383,
+          "failed": 0,
+          "external": 248,
+          "skipped": 0,
+          "remaining": 0
+        }
+      },
+      {
+        "module": "RENDER.R32",
+        "seeds": 14,
+        "seeds_written": 14,
+        "seeds_failed": 0,
+        "canonical_written_missing_from_seeded": 0,
+        "seeded_extra_functions": 2,
+        "renamed_seed_functions": 6,
+        "canonical": {
+          "selected": 822,
+          "written": 692,
+          "failed": 0,
+          "external": 130,
+          "skipped": 0,
+          "remaining": 0
+        },
+        "seeded": {
+          "selected": 838,
+          "written": 708,
+          "failed": 0,
+          "external": 130,
+          "skipped": 0,
+          "remaining": 0
+        }
+      },
+      {
+        "module": "NETGN.R32",
+        "seeds": 8,
+        "seeds_written": 8,
+        "seeds_failed": 0,
+        "canonical_written_missing_from_seeded": 0,
+        "seeded_extra_functions": 0,
+        "renamed_seed_functions": 5,
+        "canonical": {
+          "selected": 356,
+          "written": 288,
+          "failed": 0,
+          "external": 68,
+          "skipped": 0,
+          "remaining": 0
+        },
+        "seeded": {
+          "selected": 364,
+          "written": 296,
+          "failed": 0,
+          "external": 68,
+          "skipped": 0,
+          "remaining": 0
+        }
+      },
+      {
+        "module": "SMACKER.R32",
+        "seeds": 3,
+        "seeds_written": 3,
+        "seeds_failed": 0,
+        "canonical_written_missing_from_seeded": 0,
+        "seeded_extra_functions": 0,
+        "renamed_seed_functions": 3,
+        "canonical": {
+          "selected": 170,
+          "written": 99,
+          "failed": 0,
+          "external": 71,
+          "skipped": 0,
+          "remaining": 0
+        },
+        "seeded": {
+          "selected": 173,
+          "written": 102,
+          "failed": 0,
+          "external": 71,
+          "skipped": 0,
+          "remaining": 0
+        }
+      }
+    ]
+  },
+  "rea_orphan_seeded_pass": {
+    "description": "Experimental REA_GHIDRA_SEED_FILE pass over the 685 low-confidence orphan prologue-sweep candidates; classifies thunks/switch blocks/plain FUN/library-named functions; 48 named library functions integrated as a separate tier. See analysis/rea-orphans/README.md",
+    "totals": {
+      "orphan_seeds": 685,
+      "canonical_written": 6291,
+      "seed_written": 672,
+      "seed_failed": 13,
+      "extra_functions": 458,
+      "extra_overlap_confirmed_seeded": 4,
+      "extra_truly_new": 454,
+      "canonical_written_absent": 16,
+      "named_library_orphans": 39,
+      "named_library_extra": 9,
+      "named_library_total": 48,
+      "named_library_overlap_primary": 0,
+      "named_body_bytes": 4701,
+      "pass_selected": 8826,
+      "pass_written": 7405,
+      "pass_failed": 13,
+      "pass_external": 1408
+    },
+    "orphan_seed_categories": {
+      "library_named": 39,
+      "plain_FUN": 407,
+      "internal_thunk": 196,
+      "switch_case": 25,
+      "import_thunk": 5
+    },
+    "extra_categories": {
+      "plain_FUN": 362,
+      "switch_case": 62,
+      "internal_thunk": 21,
+      "library_named": 9,
+      "import_thunk": 4
+    },
+    "named_library_functions": [
+      {
+        "module": "G-NOME.EXE",
+        "address": "0x4016b2",
+        "name": "__abnormal_termination",
+        "status": "written",
+        "source": "orphan_seed",
+        "relative_path": "functions/0x4016b2.c",
+        "artifact_path": "decompiled-rea-orphans/G-NOME.EXE/functions/0x4016b2.c",
+        "body_ranges": [
+          {
+            "start": "0x4016b2",
+            "end": "0x4016d4"
+          }
+        ],
+        "overlap_confirmed_seeded": false,
+        "canonical_written": false
+      },
+      {
+        "module": "RTLIB32.DLL",
+        "address": "0x10048680",
+        "name": "__cropzeros",
+        "status": "written",
+        "source": "orphan_seed",
+        "relative_path": "functions/0x10048680.c",
+        "artifact_path": "decompiled-rea-orphans/RTLIB32.DLL/functions/0x10048680.c",
+        "body_ranges": [
+          {
+            "start": "0x10048680",
+            "end": "0x100486d8"
+          }
+        ],
+        "overlap_confirmed_seeded": false,
+        "canonical_written": false
+      },
+      {
+        "module": "RTLIB32.DLL",
+        "address": "0x10048700",
+        "name": "__fassign",
+        "status": "written",
+        "source": "orphan_seed",
+        "relative_path": "functions/0x10048700.c",
+        "artifact_path": "decompiled-rea-orphans/RTLIB32.DLL/functions/0x10048700.c",
+        "body_ranges": [
+          {
+            "start": "0x10048700",
+            "end": "0x1004874b"
+          }
+        ],
+        "overlap_confirmed_seeded": false,
+        "canonical_written": false
+      },
+      {
+        "module": "RTLIB32.DLL",
+        "address": "0x10048aa0",
+        "name": "__cfltcvt",
+        "status": "written",
+        "source": "orphan_seed",
+        "relative_path": "functions/0x10048aa0.c",
+        "artifact_path": "decompiled-rea-orphans/RTLIB32.DLL/functions/0x10048aa0.c",
+        "body_ranges": [
+          {
+            "start": "0x10048aa0",
+            "end": "0x10048b04"
+          }
+        ],
+        "overlap_confirmed_seeded": false,
+        "canonical_written": false
+      },
+      {
+        "module": "RENDER.R32",
+        "address": "0x1002ae80",
+        "name": "__cropzeros",
+        "status": "written",
+        "source": "orphan_seed",
+        "relative_path": "functions/0x1002ae80.c",
+        "artifact_path": "decompiled-rea-orphans/RENDER.R32/functions/0x1002ae80.c",
+        "body_ranges": [
+          {
+            "start": "0x1002ae80",
+            "end": "0x1002aed8"
+          }
+        ],
+        "overlap_confirmed_seeded": false,
+        "canonical_written": false
+      },
+      {
+        "module": "RENDER.R32",
+        "address": "0x1002af00",
+        "name": "__fassign",
+        "status": "written",
+        "source": "orphan_seed",
+        "relative_path": "functions/0x1002af00.c",
+        "artifact_path": "decompiled-rea-orphans/RENDER.R32/functions/0x1002af00.c",
+        "body_ranges": [
+          {
+            "start": "0x1002af00",
+            "end": "0x1002af4b"
+          }
+        ],
+        "overlap_confirmed_seeded": false,
+        "canonical_written": false
+      },
+      {
+        "module": "RENDER.R32",
+        "address": "0x1002b2a0",
+        "name": "__cfltcvt",
+        "status": "written",
+        "source": "orphan_seed",
+        "relative_path": "functions/0x1002b2a0.c",
+        "artifact_path": "decompiled-rea-orphans/RENDER.R32/functions/0x1002b2a0.c",
+        "body_ranges": [
+          {
+            "start": "0x1002b2a0",
+            "end": "0x1002b304"
+          }
+        ],
+        "overlap_confirmed_seeded": false,
+        "canonical_written": false
+      },
+      {
+        "module": "RENDER.R32",
+        "address": "0x1002e9e0",
+        "name": "__d_inttype",
+        "status": "written",
+        "source": "orphan_seed",
+        "relative_path": "functions/0x1002e9e0.c",
+        "artifact_path": "decompiled-rea-orphans/RENDER.R32/functions/0x1002e9e0.c",
+        "body_ranges": [
+          {
+            "start": "0x1002e9e0",
+            "end": "0x1002ea5e"
+          }
+        ],
+        "overlap_confirmed_seeded": false,
+        "canonical_written": false
+      },
+      {
+        "module": "RENDER.R32",
+        "address": "0x10032ff0",
+        "name": "__allmul",
+        "status": "written",
+        "source": "orphan_seed",
+        "relative_path": "functions/0x10032ff0.c",
+        "artifact_path": "decompiled-rea-orphans/RENDER.R32/functions/0x10032ff0.c",
+        "body_ranges": [
+          {
+            "start": "0x10032ff0",
+            "end": "0x10033023"
+          }
+        ],
+        "overlap_confirmed_seeded": false,
+        "canonical_written": false
+      },
+      {
+        "module": "RENDER.R32",
+        "address": "0x100323f0",
+        "name": "__fpclass",
+        "status": "written",
+        "source": "auto_discovered_after_orphan_seeding",
+        "relative_path": "functions/0x100323f0.c",
+        "artifact_path": "decompiled-rea-orphans/RENDER.R32/functions/0x100323f0.c",
+        "body_ranges": [
+          {
+            "start": "0x100323f0",
+            "end": "0x10032491"
+          }
+        ],
+        "overlap_confirmed_seeded": false,
+        "canonical_written": false
+      },
+      {
+        "module": "NETGN.R32",
+        "address": "0x10007fb0",
+        "name": "__cropzeros",
+        "status": "written",
+        "source": "orphan_seed",
+        "relative_path": "functions/0x10007fb0.c",
+        "artifact_path": "decompiled-rea-orphans/NETGN.R32/functions/0x10007fb0.c",
+        "body_ranges": [
+          {
+            "start": "0x10007fb0",
+            "end": "0x10008008"
+          }
+        ],
+        "overlap_confirmed_seeded": false,
+        "canonical_written": false
+      },
+      {
+        "module": "NETGN.R32",
+        "address": "0x10008030",
+        "name": "__fassign",
+        "status": "written",
+        "source": "orphan_seed",
+        "relative_path": "functions/0x10008030.c",
+        "artifact_path": "decompiled-rea-orphans/NETGN.R32/functions/0x10008030.c",
+        "body_ranges": [
+          {
+            "start": "0x10008030",
+            "end": "0x1000807b"
+          }
+        ],
+        "overlap_confirmed_seeded": false,
+        "canonical_written": false
+      },
+      {
+        "module": "NETGN.R32",
+        "address": "0x100083d0",
+        "name": "__cfltcvt",
+        "status": "written",
+        "source": "orphan_seed",
+        "relative_path": "functions/0x100083d0.c",
+        "artifact_path": "decompiled-rea-orphans/NETGN.R32/functions/0x100083d0.c",
+        "body_ranges": [
+          {
+            "start": "0x100083d0",
+            "end": "0x10008434"
+          }
+        ],
+        "overlap_confirmed_seeded": false,
+        "canonical_written": false
+      },
+      {
+        "module": "NETGN.R32",
+        "address": "0x1000f0a0",
+        "name": "__allmul",
+        "status": "written",
+        "source": "orphan_seed",
+        "relative_path": "functions/0x1000f0a0.c",
+        "artifact_path": "decompiled-rea-orphans/NETGN.R32/functions/0x1000f0a0.c",
+        "body_ranges": [
+          {
+            "start": "0x1000f0a0",
+            "end": "0x1000f0d3"
+          }
+        ],
+        "overlap_confirmed_seeded": false,
+        "canonical_written": false
+      }
+    ]
+  },
+  "rea_codeblock_pass": {
+    "description": "REA seeded pass (patched Ghidra 12.2 decompiler) over the 128 remaining code-block candidates; all 128 written; all 1,409 candidate entries then covered. See analysis/rea-codeblocks/README.md",
+    "totals": {
+      "seeds": 128,
+      "seed_written": 128,
+      "seed_failed": 0,
+      "seed_missing": 0,
+      "additional_written": 19,
+      "pass_selected": 5199,
+      "pass_written": 4418,
+      "pass_failed": 0,
+      "pass_external": 781
+    }
+  },
+  "patched_rea_seeded_pass": {
+    "description": "REA seeded pass over the 4 RWDL8* modules using the locally patched Ghidra 12.2 decompiler; 32/32 previous block-collapse failures recovered, 0 failures, all previously successful outputs hash-identical.",
+    "modules": {},
+    "patch": "patches/ghidra_12.2_blockaction_patch.diff"
+  },
+  "rea_deep_recovery": {
+    "description": "Five post-final REA deep-recovery passes using the patched Ghidra 12.2 decompiler: all executable-section/unaliased pointer targets into uncovered bytes (ptrtargets), remaining sequential code runs (coderuns), residual code-run cleanup (tailcleanup), hotpatch-padded helpers and SMACKW32 code chain (fragments), and the six remaining candidate code blocks (blocktails). Only functions contributing previously uncovered executable bytes are curated. See analysis/rea-deep/README.md.",
+    "contributing_functions": 1322,
+    "entity_kinds": {
+      "dispatch_or_case_block": 219,
+      "function": 656,
+      "named_function": 383,
+      "thunk_or_import": 64
+    },
+    "attributed_new_bytes": 58990,
+    "prior_union_exec_bytes": 2143276,
+    "final_union_exec_bytes": 2202266,
+    "union_gain_bytes": 58990,
+    "passes": {
+      "ptrtargets": {
+        "selected": 8648,
+        "written": 7225,
+        "failed": 11,
+        "external": 1412,
+        "seeded_functions": 850,
+        "seed_failed": 10,
+        "contributing_functions": 877,
+        "attributed_new_bytes": 40367,
+        "modules": {
+          "G-NOME.EXE": {
+            "contributing_functions": 3,
+            "attributed_new_bytes": 229
+          },
+          "RTLIB32.DLL": {
+            "contributing_functions": 48,
+            "attributed_new_bytes": 1981
+          },
+          "RENDER.R32": {
+            "contributing_functions": 104,
+            "attributed_new_bytes": 3061
+          },
+          "NETGN.R32": {
+            "contributing_functions": 17,
+            "attributed_new_bytes": 654
+          },
+          "SMACKER.R32": {
+            "contributing_functions": 2,
+            "attributed_new_bytes": 35
+          }
+        }
+      },
+      "coderuns": {
+        "selected": 8290,
+        "written": 6953,
+        "failed": 0,
+        "external": 1337,
+        "seeded_functions": 701,
+        "seed_failed": 0,
+        "contributing_functions": 270,
+        "attributed_new_bytes": 15511,
+        "modules": {
+          "RTLIB32.DLL": {
+            "contributing_functions": 4,
+            "attributed_new_bytes": 220
+          },
+          "RENDER.R32": {
+            "contributing_functions": 35,
+            "attributed_new_bytes": 2083
+          }
+        }
+      },
+      "tailcleanup": {
+        "selected": 7938,
+        "written": 6530,
+        "failed": 0,
+        "external": 1408,
+        "seeded_functions": 151,
+        "seed_failed": 0,
+        "contributing_functions": 161,
+        "attributed_new_bytes": 2875,
+        "modules": {
+          "G-NOME.EXE": {
+            "contributing_functions": 1,
+            "attributed_new_bytes": 9
+          },
+          "RTLIB32.DLL": {
+            "contributing_functions": 12,
+            "attributed_new_bytes": 183
+          },
+          "RENDER.R32": {
+            "contributing_functions": 29,
+            "attributed_new_bytes": 471
+          },
+          "NETGN.R32": {
+            "contributing_functions": 3,
+            "attributed_new_bytes": 183
+          },
+          "SMACKER.R32": {
+            "contributing_functions": 1,
+            "attributed_new_bytes": 4
+          }
+        }
+      },
+      "fragments": {
+        "selected": 3308,
+        "written": 2622,
+        "failed": 0,
+        "external": 686,
+        "seeded_functions": 8,
+        "seed_failed": 0,
+        "contributing_functions": 8,
+        "attributed_new_bytes": 178,
+        "modules": {
+          "RENDER.R32": {
+            "contributing_functions": 1,
+            "attributed_new_bytes": 14
+          },
+          "NETGN.R32": {
+            "contributing_functions": 1,
+            "attributed_new_bytes": 14
+          }
+        }
+      },
+      "blocktails": {
+        "selected": 4928,
+        "written": 4197,
+        "failed": 0,
+        "external": 731,
+        "seeded_functions": 6,
+        "seed_failed": 0,
+        "contributing_functions": 6,
+        "attributed_new_bytes": 59,
+        "modules": {
+          "RTLIB32.DLL": {
+            "contributing_functions": 1,
+            "attributed_new_bytes": 15
+          },
+          "RENDER.R32": {
+            "contributing_functions": 1,
+            "attributed_new_bytes": 15
+          }
+        }
+      }
+    }
+  },
+  "final_coverage": {
+    "description": "Union of written function bodies across canonical, REA-seeded, orphan-seeded, patched-REA-seeded, REA code-block and five curated REA deep-recovery passes, clamped to executable sections (correct range semantics: REA inclusive ends, extra exclusive ends, written-only). See analysis/final-coverage/README.md",
+    "exec_virtual_bytes": 2244259,
+    "union_written_body_bytes_in_exec": 2202266,
+    "union_pct": 98.129,
+    "remaining_bytes": 41993,
+    "remaining_pct": 1.871,
+    "remaining_content": {
+      "int3": 29322,
+      "other": 8831,
+      "zero": 1636,
+      "nop": 392,
+      "pointer_table": 1812
+    },
+    "entry_coverage": {
+      "canonical_written_functions": 6291,
+      "primary_confirmed_written_functions": 7552,
+      "primary_confirmed_asm_only_functions": 0,
+      "primary_confirmed_total": 7552,
+      "candidate_matrix_entries": 1409,
+      "candidate_matrix_entries_inside_written_body": 1409,
+      "candidate_matrix_uncovered": 0,
+      "candidate_matrix_uncovered_entries": [],
+      "orphan_candidates": 685,
+      "orphan_entries_inside_written_body": 672,
+      "orphan_entries_known_data_table_or_string": 13,
+      "orphan_entries_unresolved": 0,
+      "orphan_uncovered_entries": [
+        {
+          "module": "RENDER.R32",
+          "address": "0x1002e76f"
+        },
+        {
+          "module": "RENDER.R32",
+          "address": "0x10031eea"
+        }
+      ],
+      "orphan_candidate_body_bytes": 55297,
+      "orphan_candidate_body_bytes_covered": 53630,
+      "orphan_candidate_body_bytes_uncovered": 1667,
+      "orphan_candidate_body_bytes_uncovered_segments": [
+        {
+          "module": "RENDER.R32",
+          "start": "0x1002e76f",
+          "end": "0x1002e78f"
+        },
+        {
+          "module": "RENDER.R32",
+          "start": "0x10031eea",
+          "end": "0x1003200f"
+        }
+      ],
+      "patched_rea_recovered_wrappers": 32,
+      "codeblock_seeds_written": 128,
+      "codeblock_seeds_total": 128,
+      "deep_recovery_contributing_functions": 1322,
+      "deep_recovery_attributed_new_bytes": 58990,
+      "deep_recovery_entity_kinds": {
+        "dispatch_or_case_block": 219,
+        "function": 656,
+        "named_function": 383,
+        "thunk_or_import": 64
+      }
+    },
+    "failed_seed_data_residual": {
+      "uncovered_bytes": 2410,
+      "segments": [
+        {
+          "module": "RENDER.R32",
+          "address": "0x1002e76f",
+          "start": "0x1002e76f",
+          "end": "0x1002e78f"
+        },
+        {
+          "module": "RENDER.R32",
+          "address": "0x10031eea",
+          "start": "0x10031eea",
+          "end": "0x1003200f"
+        },
+        {
+          "module": "RTLIB32.DLL",
+          "address": "0x10009a69",
+          "start": "0x10009a69",
+          "end": "0x10009b5f"
+        },
+        {
+          "module": "RTLIB32.DLL",
+          "address": "0x10023888",
+          "start": "0x10023888",
+          "end": "0x1002389e"
+        },
+        {
+          "module": "RTLIB32.DLL",
+          "address": "0x100238a0",
+          "start": "0x100238a0",
+          "end": "0x100238f6"
+        },
+        {
+          "module": "RTLIB32.DLL",
+          "address": "0x1003e40f",
+          "start": "0x1003e40f",
+          "end": "0x1003e466"
+        }
+      ],
+      "note": "Failed allptr/orphan seed bodies are executable-section pointer/byte tables or an ASCII string, not functions; see analysis/rea-deep/orphan_data_candidates.json and analysis/rea-deep/failed_seed_body_disasm.txt."
+    }
+  },
+  "integrated_totals": {
+    "canonical_written_functions": 6291,
+    "supplemental_decompiled_functions": 1261,
+    "supplemental_disassembly_only": 0,
+    "total_confirmed_functions": 7552,
+    "total_written_functions": 7552,
+    "patched_rea_recovered_wrappers": 32,
+    "canonical_written_body_bytes": 1693549,
+    "supplemental_new_body_bytes": 400599,
+    "total_decompiled_body_bytes": 2094148,
+    "exec_coverage_with_supplemental_pct": 93.311,
+    "final_union_exec_bytes": 2202266,
+    "final_union_exec_pct": 98.129,
+    "final_remaining_bytes": 41993,
+    "all_confirmed_functions_have_pseudocode": true
+  }
+}

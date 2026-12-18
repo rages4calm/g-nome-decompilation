@@ -1,0 +1,588 @@
+{
+  "schema": "gnome-rea-deep-index/1",
+  "module": "NETGN.R32",
+  "description": "Curated contributing functions from four REA deep passes; bodies are alternative boundaries and are NOT merged into the 7,552 primary confirmed function count.",
+  "passes": [
+    "ptrtargets",
+    "coderuns",
+    "tailcleanup",
+    "fragments",
+    "blocktails"
+  ],
+  "functions": [
+    {
+      "module": "NETGN.R32",
+      "pass": "ptrtargets",
+      "address": "0x10003c16",
+      "name": "switchD_10003c0f::switchdataD_10003c16",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/NETGN.R32/functions/ptrtargets__0x10003c16.c",
+      "source_artifact_path": "work/allptr-probe/NETGN.R32/functions/0x10003c16.c",
+      "body_ranges": [
+        {
+          "start": "0x10003c16",
+          "end": "0x10003c24"
+        }
+      ],
+      "body_bytes": 15,
+      "attributed_new_bytes": 15,
+      "attributed_new_segments": [
+        {
+          "start": "0x10003c16",
+          "end": "0x10003c24"
+        }
+      ],
+      "signature": "undefined4 __fastcall switchD_10003c0f::switchdataD_10003c16(int param_1,undefined4 param_2)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "NETGN.R32",
+      "pass": "ptrtargets",
+      "address": "0x10003c2a",
+      "name": "switchD_10003c0f::switchdataD_10003c2a",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/NETGN.R32/functions/ptrtargets__0x10003c2a.c",
+      "source_artifact_path": "work/allptr-probe/NETGN.R32/functions/0x10003c2a.c",
+      "body_ranges": [
+        {
+          "start": "0x10003c2a",
+          "end": "0x10003c60"
+        }
+      ],
+      "body_bytes": 55,
+      "attributed_new_bytes": 55,
+      "attributed_new_segments": [
+        {
+          "start": "0x10003c2a",
+          "end": "0x10003c60"
+        }
+      ],
+      "signature": "undefined4 switchD_10003c0f::switchdataD_10003c2a(void)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "NETGN.R32",
+      "pass": "ptrtargets",
+      "address": "0x10003fea",
+      "name": "switchD_10003fe3::switchdataD_10003fea",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/NETGN.R32/functions/ptrtargets__0x10003fea.c",
+      "source_artifact_path": "work/allptr-probe/NETGN.R32/functions/0x10003fea.c",
+      "body_ranges": [
+        {
+          "start": "0x10003fea",
+          "end": "0x10003ffd"
+        }
+      ],
+      "body_bytes": 20,
+      "attributed_new_bytes": 20,
+      "attributed_new_segments": [
+        {
+          "start": "0x10003fea",
+          "end": "0x10003ffd"
+        }
+      ],
+      "signature": "void __fastcall switchD_10003fe3::switchdataD_10003fea(int param_1,undefined4 param_2)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "NETGN.R32",
+      "pass": "ptrtargets",
+      "address": "0x10003ffe",
+      "name": "switchD_10003fe3::switchdataD_10003ffe",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/NETGN.R32/functions/ptrtargets__0x10003ffe.c",
+      "source_artifact_path": "work/allptr-probe/NETGN.R32/functions/0x10003ffe.c",
+      "body_ranges": [
+        {
+          "start": "0x10003ffe",
+          "end": "0x10004022"
+        }
+      ],
+      "body_bytes": 37,
+      "attributed_new_bytes": 37,
+      "attributed_new_segments": [
+        {
+          "start": "0x10003ffe",
+          "end": "0x10004022"
+        }
+      ],
+      "signature": "void __fastcall switchD_10003fe3::switchdataD_10003ffe(int param_1)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "NETGN.R32",
+      "pass": "ptrtargets",
+      "address": "0x10005844",
+      "name": "switchD_1000583d::switchdataD_10005844",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/NETGN.R32/functions/ptrtargets__0x10005844.c",
+      "source_artifact_path": "work/allptr-probe/NETGN.R32/functions/0x10005844.c",
+      "body_ranges": [
+        {
+          "start": "0x10005844",
+          "end": "0x100058b8"
+        }
+      ],
+      "body_bytes": 117,
+      "attributed_new_bytes": 104,
+      "attributed_new_segments": [
+        {
+          "start": "0x10005844",
+          "end": "0x100058ab"
+        }
+      ],
+      "signature": "undefined4 __fastcall switchD_1000583d::switchdataD_10005844(char param_1,char param_2)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "NETGN.R32",
+      "pass": "ptrtargets",
+      "address": "0x10007ab0",
+      "name": "switchD_10007aa9::switchdataD_10007ab0",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/NETGN.R32/functions/ptrtargets__0x10007ab0.c",
+      "source_artifact_path": "work/allptr-probe/NETGN.R32/functions/0x10007ab0.c",
+      "body_ranges": [
+        {
+          "start": "0x10007ab0",
+          "end": "0x10007ad5"
+        }
+      ],
+      "body_bytes": 38,
+      "attributed_new_bytes": 16,
+      "attributed_new_segments": [
+        {
+          "start": "0x10007ab0",
+          "end": "0x10007abf"
+        }
+      ],
+      "signature": "undefined4 __fastcall switchD_10007aa9::switchdataD_10007ab0(undefined4 param_1,undefined2 param_2)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "NETGN.R32",
+      "pass": "ptrtargets",
+      "address": "0x10007f40",
+      "name": "__forcdecpt",
+      "entity_kind": "named_function",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/NETGN.R32/functions/ptrtargets__0x10007f40.c",
+      "source_artifact_path": "work/allptr-probe/NETGN.R32/functions/0x10007f40.c",
+      "body_ranges": [
+        {
+          "start": "0x10007f40",
+          "end": "0x10007fa4"
+        }
+      ],
+      "body_bytes": 101,
+      "attributed_new_bytes": 101,
+      "attributed_new_segments": [
+        {
+          "start": "0x10007f40",
+          "end": "0x10007fa4"
+        }
+      ],
+      "signature": "void __cdecl __forcdecpt(char *_Buf)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "NETGN.R32",
+      "pass": "ptrtargets",
+      "address": "0x10008010",
+      "name": "FUN_10008010",
+      "entity_kind": "function",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/NETGN.R32/functions/ptrtargets__0x10008010.c",
+      "source_artifact_path": "work/allptr-probe/NETGN.R32/functions/0x10008010.c",
+      "body_ranges": [
+        {
+          "start": "0x10008010",
+          "end": "0x10008026"
+        }
+      ],
+      "body_bytes": 23,
+      "attributed_new_bytes": 23,
+      "attributed_new_segments": [
+        {
+          "start": "0x10008010",
+          "end": "0x10008026"
+        }
+      ],
+      "signature": "bool __cdecl FUN_10008010(double *param_1)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "NETGN.R32",
+      "pass": "ptrtargets",
+      "address": "0x10009c88",
+      "name": "switchD_10009c66::switchdataD_10009c88",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/NETGN.R32/functions/ptrtargets__0x10009c88.c",
+      "source_artifact_path": "work/allptr-probe/NETGN.R32/functions/0x10009c88.c",
+      "body_ranges": [
+        {
+          "start": "0x10009c88",
+          "end": "0x10009c9b"
+        }
+      ],
+      "body_bytes": 20,
+      "attributed_new_bytes": 20,
+      "attributed_new_segments": [
+        {
+          "start": "0x10009c88",
+          "end": "0x10009c9b"
+        }
+      ],
+      "signature": "void __fastcall switchD_10009c66::switchdataD_10009c88(undefined4 param_1,byte param_2)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "NETGN.R32",
+      "pass": "ptrtargets",
+      "address": "0x10009c9c",
+      "name": "switchD_10009c66::switchdataD_10009c9c",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/NETGN.R32/functions/ptrtargets__0x10009c9c.c",
+      "source_artifact_path": "work/allptr-probe/NETGN.R32/functions/0x10009c9c.c",
+      "body_ranges": [
+        {
+          "start": "0x10009c9c",
+          "end": "0x10009caf"
+        }
+      ],
+      "body_bytes": 20,
+      "attributed_new_bytes": 20,
+      "attributed_new_segments": [
+        {
+          "start": "0x10009c9c",
+          "end": "0x10009caf"
+        }
+      ],
+      "signature": "void switchD_10009c66::switchdataD_10009c9c(void)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "NETGN.R32",
+      "pass": "ptrtargets",
+      "address": "0x1000cc1c",
+      "name": "FUN_1000cc1c",
+      "entity_kind": "function",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/NETGN.R32/functions/ptrtargets__0x1000cc1c.c",
+      "source_artifact_path": "work/allptr-probe/NETGN.R32/functions/0x1000cc1c.c",
+      "body_ranges": [
+        {
+          "start": "0x1000cc1c",
+          "end": "0x1000cc1f"
+        }
+      ],
+      "body_bytes": 4,
+      "attributed_new_bytes": 4,
+      "attributed_new_segments": [
+        {
+          "start": "0x1000cc1c",
+          "end": "0x1000cc1f"
+        }
+      ],
+      "signature": "void FUN_1000cc1c(void)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "NETGN.R32",
+      "pass": "ptrtargets",
+      "address": "0x1000cc4c",
+      "name": "FUN_1000cc4c",
+      "entity_kind": "function",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/NETGN.R32/functions/ptrtargets__0x1000cc4c.c",
+      "source_artifact_path": "work/allptr-probe/NETGN.R32/functions/0x1000cc4c.c",
+      "body_ranges": [
+        {
+          "start": "0x1000cc4c",
+          "end": "0x1000cc5e"
+        }
+      ],
+      "body_bytes": 19,
+      "attributed_new_bytes": 19,
+      "attributed_new_segments": [
+        {
+          "start": "0x1000cc4c",
+          "end": "0x1000cc5e"
+        }
+      ],
+      "signature": "void __fastcall FUN_1000cc4c(char param_1,byte param_2)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "NETGN.R32",
+      "pass": "ptrtargets",
+      "address": "0x1000cc64",
+      "name": "FUN_1000cc64",
+      "entity_kind": "function",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/NETGN.R32/functions/ptrtargets__0x1000cc64.c",
+      "source_artifact_path": "work/allptr-probe/NETGN.R32/functions/0x1000cc64.c",
+      "body_ranges": [
+        {
+          "start": "0x1000cc64",
+          "end": "0x1000cc9f"
+        }
+      ],
+      "body_bytes": 60,
+      "attributed_new_bytes": 60,
+      "attributed_new_segments": [
+        {
+          "start": "0x1000cc64",
+          "end": "0x1000cc9f"
+        }
+      ],
+      "signature": "void __fastcall FUN_1000cc64(char param_1,char param_2)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "NETGN.R32",
+      "pass": "ptrtargets",
+      "address": "0x1000cca0",
+      "name": "FUN_1000cca0",
+      "entity_kind": "function",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/NETGN.R32/functions/ptrtargets__0x1000cca0.c",
+      "source_artifact_path": "work/allptr-probe/NETGN.R32/functions/0x1000cca0.c",
+      "body_ranges": [
+        {
+          "start": "0x1000cca0",
+          "end": "0x1000ccb3"
+        }
+      ],
+      "body_bytes": 20,
+      "attributed_new_bytes": 20,
+      "attributed_new_segments": [
+        {
+          "start": "0x1000cca0",
+          "end": "0x1000ccb3"
+        }
+      ],
+      "signature": "void __fastcall FUN_1000cca0(char param_1,char param_2)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "NETGN.R32",
+      "pass": "ptrtargets",
+      "address": "0x1000ccb4",
+      "name": "FUN_1000ccb4",
+      "entity_kind": "function",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/NETGN.R32/functions/ptrtargets__0x1000ccb4.c",
+      "source_artifact_path": "work/allptr-probe/NETGN.R32/functions/0x1000ccb4.c",
+      "body_ranges": [
+        {
+          "start": "0x1000ccb4",
+          "end": "0x1000ccef"
+        }
+      ],
+      "body_bytes": 60,
+      "attributed_new_bytes": 60,
+      "attributed_new_segments": [
+        {
+          "start": "0x1000ccb4",
+          "end": "0x1000ccef"
+        }
+      ],
+      "signature": "int __fastcall FUN_1000ccb4(int param_1,char *param_2)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "NETGN.R32",
+      "pass": "ptrtargets",
+      "address": "0x1000ccf0",
+      "name": "FUN_1000ccf0",
+      "entity_kind": "function",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/NETGN.R32/functions/ptrtargets__0x1000ccf0.c",
+      "source_artifact_path": "work/allptr-probe/NETGN.R32/functions/0x1000ccf0.c",
+      "body_ranges": [
+        {
+          "start": "0x1000ccf0",
+          "end": "0x1000cd03"
+        }
+      ],
+      "body_bytes": 20,
+      "attributed_new_bytes": 20,
+      "attributed_new_segments": [
+        {
+          "start": "0x1000ccf0",
+          "end": "0x1000cd03"
+        }
+      ],
+      "signature": "void FUN_1000ccf0(void)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "NETGN.R32",
+      "pass": "ptrtargets",
+      "address": "0x1000cd04",
+      "name": "FUN_1000cd04",
+      "entity_kind": "function",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/NETGN.R32/functions/ptrtargets__0x1000cd04.c",
+      "source_artifact_path": "work/allptr-probe/NETGN.R32/functions/0x1000cd04.c",
+      "body_ranges": [
+        {
+          "start": "0x1000cd04",
+          "end": "0x1000cd3f"
+        }
+      ],
+      "body_bytes": 60,
+      "attributed_new_bytes": 60,
+      "attributed_new_segments": [
+        {
+          "start": "0x1000cd04",
+          "end": "0x1000cd3f"
+        }
+      ],
+      "signature": "void __fastcall FUN_1000cd04(int param_1)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "NETGN.R32",
+      "pass": "tailcleanup",
+      "address": "0x10007e94",
+      "name": "TAIL_10007e94",
+      "entity_kind": "named_function",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/NETGN.R32/functions/tailcleanup__0x10007e94.c",
+      "source_artifact_path": "work/cleanup-probe/NETGN.R32/functions/0x10007e94.c",
+      "body_ranges": [
+        {
+          "start": "0x10007e94",
+          "end": "0x10007e97"
+        }
+      ],
+      "body_bytes": 4,
+      "attributed_new_bytes": 4,
+      "attributed_new_segments": [
+        {
+          "start": "0x10007e94",
+          "end": "0x10007e97"
+        }
+      ],
+      "signature": "void TAIL_10007e94(void)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "NETGN.R32",
+      "pass": "tailcleanup",
+      "address": "0x1000f126",
+      "name": "TAIL_1000f126",
+      "entity_kind": "named_function",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/NETGN.R32/functions/tailcleanup__0x1000f126.c",
+      "source_artifact_path": "work/cleanup-probe/NETGN.R32/functions/0x1000f126.c",
+      "body_ranges": [
+        {
+          "start": "0x1000f110",
+          "end": "0x1000f114"
+        },
+        {
+          "start": "0x1000f126",
+          "end": "0x1000f1aa"
+        }
+      ],
+      "body_bytes": 138,
+      "attributed_new_bytes": 138,
+      "attributed_new_segments": [
+        {
+          "start": "0x1000f110",
+          "end": "0x1000f114"
+        },
+        {
+          "start": "0x1000f126",
+          "end": "0x1000f1aa"
+        }
+      ],
+      "signature": "uint * __cdecl TAIL_1000f126(uint *param_1)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "NETGN.R32",
+      "pass": "tailcleanup",
+      "address": "0x1000f1ac",
+      "name": "TAIL_1000f1ac",
+      "entity_kind": "named_function",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/NETGN.R32/functions/tailcleanup__0x1000f1ac.c",
+      "source_artifact_path": "work/cleanup-probe/NETGN.R32/functions/0x1000f1ac.c",
+      "body_ranges": [
+        {
+          "start": "0x1000f1ac",
+          "end": "0x1000f1c6"
+        },
+        {
+          "start": "0x1000f1ce",
+          "end": "0x1000f1db"
+        }
+      ],
+      "body_bytes": 41,
+      "attributed_new_bytes": 41,
+      "attributed_new_segments": [
+        {
+          "start": "0x1000f1ac",
+          "end": "0x1000f1c6"
+        },
+        {
+          "start": "0x1000f1ce",
+          "end": "0x1000f1db"
+        }
+      ],
+      "signature": "uint * TAIL_1000f1ac(void)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "NETGN.R32",
+      "pass": "fragments",
+      "address": "0x1000f120",
+      "name": "FRAG_1000f120",
+      "entity_kind": "named_function",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/NETGN.R32/functions/fragments__0x1000f120.c",
+      "source_artifact_path": "work/frag-probe/NETGN.R32/functions/0x1000f120.c",
+      "body_ranges": [
+        {
+          "start": "0x1000f110",
+          "end": "0x1000f114"
+        },
+        {
+          "start": "0x1000f120",
+          "end": "0x1000f1db"
+        }
+      ],
+      "body_bytes": 193,
+      "attributed_new_bytes": 14,
+      "attributed_new_segments": [
+        {
+          "start": "0x1000f120",
+          "end": "0x1000f125"
+        },
+        {
+          "start": "0x1000f1ab",
+          "end": "0x1000f1ab"
+        },
+        {
+          "start": "0x1000f1c7",
+          "end": "0x1000f1cd"
+        }
+      ],
+      "signature": "uint * __cdecl FRAG_1000f120(uint *param_1,char param_2)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    }
+  ]
+}

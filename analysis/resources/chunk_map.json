@@ -1,0 +1,199 @@
+{
+  "script_image": {
+    "offset": 104117,
+    "size": 1020546,
+    "chunks": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 99998,
+        "size": 99998,
+        "file_offset": 104117,
+        "record_count": 758,
+        "type_counts": {
+          "0x0f": 284,
+          "0x12": 19,
+          "0x13": 285,
+          "0x14": 74,
+          "0x15": 96
+        },
+        "first_index": 0,
+        "last_index": 1669,
+        "records_cover_whole_chunk": true
+      },
+      {
+        "index": 1,
+        "start": 99998,
+        "end": 199698,
+        "size": 99700,
+        "file_offset": 204115,
+        "record_count": 356,
+        "type_counts": {
+          "0x10": 1,
+          "0x13": 345,
+          "0x14": 10
+        },
+        "first_index": 1670,
+        "last_index": 2134,
+        "records_cover_whole_chunk": true
+      },
+      {
+        "index": 2,
+        "start": 199698,
+        "end": 298828,
+        "size": 99130,
+        "file_offset": 303815,
+        "record_count": 256,
+        "type_counts": {
+          "0x10": 1,
+          "0x11": 14,
+          "0x12": 3,
+          "0x13": 223,
+          "0x14": 15
+        },
+        "first_index": 2135,
+        "last_index": 2519,
+        "records_cover_whole_chunk": true
+      },
+      {
+        "index": 3,
+        "start": 298828,
+        "end": 398682,
+        "size": 99854,
+        "file_offset": 402945,
+        "record_count": 292,
+        "type_counts": {
+          "0x13": 227,
+          "0x14": 65
+        },
+        "first_index": 2520,
+        "last_index": 4167,
+        "records_cover_whole_chunk": true
+      },
+      {
+        "index": 4,
+        "start": 398682,
+        "end": 498532,
+        "size": 99850,
+        "file_offset": 502799,
+        "record_count": 279,
+        "type_counts": {
+          "0x13": 272,
+          "0x14": 6,
+          "0x15": 1
+        },
+        "first_index": 4171,
+        "last_index": 5948,
+        "records_cover_whole_chunk": true
+      },
+      {
+        "index": 5,
+        "start": 498532,
+        "end": 598512,
+        "size": 99980,
+        "file_offset": 602649,
+        "record_count": 721,
+        "type_counts": {
+          "0x0d": 4,
+          "0x0e": 12,
+          "0x0f": 6,
+          "0x10": 3,
+          "0x12": 25,
+          "0x13": 149,
+          "0x14": 278,
+          "0x15": 244
+        },
+        "first_index": 5949,
+        "last_index": 6861,
+        "records_cover_whole_chunk": true
+      },
+      {
+        "index": 6,
+        "start": 598512,
+        "end": 698454,
+        "size": 99942,
+        "file_offset": 702629,
+        "record_count": 540,
+        "type_counts": {
+          "0x0d": 13,
+          "0x0e": 25,
+          "0x10": 31,
+          "0x12": 15,
+          "0x13": 140,
+          "0x14": 204,
+          "0x15": 112
+        },
+        "first_index": 6862,
+        "last_index": 7715,
+        "records_cover_whole_chunk": true
+      },
+      {
+        "index": 7,
+        "start": 698454,
+        "end": 798322,
+        "size": 99868,
+        "file_offset": 802571,
+        "record_count": 602,
+        "type_counts": {
+          "0x0e": 39,
+          "0x10": 7,
+          "0x12": 2,
+          "0x13": 185,
+          "0x14": 196,
+          "0x15": 173
+        },
+        "first_index": 7716,
+        "last_index": 8373,
+        "records_cover_whole_chunk": true
+      },
+      {
+        "index": 8,
+        "start": 798322,
+        "end": 897678,
+        "size": 99356,
+        "file_offset": 902439,
+        "record_count": 363,
+        "type_counts": {
+          "0x0e": 6,
+          "0x10": 14,
+          "0x12": 31,
+          "0x13": 245,
+          "0x14": 65,
+          "0x15": 2
+        },
+        "first_index": 8374,
+        "last_index": 9054,
+        "records_cover_whole_chunk": true
+      },
+      {
+        "index": 9,
+        "start": 897678,
+        "end": 997660,
+        "size": 99982,
+        "file_offset": 1001795,
+        "record_count": 227,
+        "type_counts": {
+          "0x10": 9,
+          "0x13": 218
+        },
+        "first_index": 9055,
+        "last_index": 9381,
+        "records_cover_whole_chunk": true
+      },
+      {
+        "index": 10,
+        "start": 997660,
+        "end": 1020546,
+        "size": 22886,
+        "file_offset": 1101777,
+        "record_count": 53,
+        "type_counts": {
+          "0x13": 53
+        },
+        "first_index": 9382,
+        "last_index": 9439,
+        "records_cover_whole_chunk": true
+      }
+    ]
+  }
+}

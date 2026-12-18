@@ -1,0 +1,6 @@
+# G-NOME.EXE - REA code-block candidates (patched Ghidra 12.2 decompiler)
+# 2 EH/local/dispatch/shared code blocks.
+# Format: <address>  <signature>  [REA codeblock; category; confidence; name]
+
+0x4013f6  void BLOCK_4013f6(void)  [REA codeblock; missed_code_block; eh_funclet_or_local; BLOCK_4013f6]
+0x401411  void BLOCK_401411(void)  [REA codeblock; missed_code_block; eh_funclet_or_local; BLOCK_401411]

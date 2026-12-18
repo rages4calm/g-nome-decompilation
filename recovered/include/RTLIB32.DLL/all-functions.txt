@@ -1,0 +1,1372 @@
+# RTLIB32.DLL - all recovered function signatures
+# 1368 written functions; generated from REA/Ghidra pseudocode.
+# Format: <address>  <signature>  [exports: names]
+
+0x10001000  void FUN_10001000(int param_1)
+0x10001039  void FUN_10001039(int param_1)
+0x10001166  void FUN_10001166(void)
+0x10001218  void FUN_10001218(int param_1)
+0x100012ca  void FUN_100012ca(int param_1)
+0x100013c0  byte * FUN_100013c0(uint param_1)
+0x100014d6  void FUN_100014d6(RECT *param_1)
+0x1000165e  void FUN_1000165e(undefined4 *param_1)
+0x1000178a  void FUN_1000178a(uint param_1)
+0x100017e3  void FUN_100017e3(undefined4 param_1)
+0x100018d0  void FUN_100018d0(int param_1,int param_2)
+0x10001951  undefined4 FUN_10001951(int param_1)
+0x10001a21  void FUN_10001a21(int param_1)
+0x10001b2e  void FUN_10001b2e(int param_1)
+0x10001c0b  void __cdecl RtGetScrollBox(int param_1,undefined4 *param_2)  [export: RtGetScrollBox]
+0x10001c38  void __cdecl RtSetBackground(int param_1,undefined4 param_2,int param_3)  [export: RtSetBackground]
+0x10001c94  void __cdecl RtSetComposeBackground(int param_1,int param_2)  [export: RtSetComposeBackground]
+0x10001ce6  void __cdecl RtSetScrollBox(int param_1,int *param_2)  [export: RtSetScrollBox]
+0x10001d74  void __cdecl RtSetTileBackground(undefined4 param_1,int param_2,int param_3)  [export: RtSetTileBackground]
+0x10001da0  undefined4 * FUN_10001da0(int *param_1)
+0x10001e64  uint FUN_10001e64(int *param_1,uint param_2)
+0x10001ef9  void FUN_10001ef9(int *param_1)
+0x10001f44  int FUN_10001f44(int *param_1,uint param_2)
+0x10001f7b  bool FUN_10001f7b(int *param_1,int param_2,int param_3,int param_4)
+0x10002010  void __cdecl FUN_10002010(int param_1,char param_2)
+0x100020d6  void __cdecl FUN_100020d6(LPCSTR param_1)
+0x10002100  LPBITMAPINFO FUN_10002100(uint *param_1)
+0x100021a2  LPBITMAPINFO FUN_100021a2(HBITMAP param_1,HPALETTE param_2)
+0x10002321  HBITMAP FUN_10002321(uint *param_1)
+0x100024ef  HPALETTE FUN_100024ef(void)
+0x100025a9  int FUN_100025a9(int param_1)
+0x1000263b  int FUN_1000263b(int param_1,LPSTR param_2)
+0x10002859  int FUN_10002859(int *param_1,LPSTR param_2)
+0x10002990  void FUN_10002990(undefined4 param_1,undefined4 param_2,undefined4 *param_3)
+0x10002b32  void FUN_10002b32(uint param_1)
+0x10002c10  void FUN_10002c10(uint param_1,int param_2)
+0x10002cdd  void FUN_10002cdd(int param_1,int param_2)
+0x10002db3  void FUN_10002db3(int *param_1)
+0x10002df1  void FUN_10002df1(int *param_1,undefined4 *param_2)
+0x10002e4c  void FUN_10002e4c(int *param_1,int param_2)
+0x10002ea8  void FUN_10002ea8(int param_1,uint *param_2,int param_3,int param_4)
+0x10002f3c  void FUN_10002f3c(uint param_1,uint param_2)
+0x100030ba  void FUN_100030ba(uint param_1,uint param_2,int param_3)
+0x100031ef  void FUN_100031ef(uint param_1,uint param_2,int param_3)
+0x10003330  undefined4 __fastcall FUN_10003330(int param_1,int param_2,uint *param_3)
+0x10003f4b  void __fastcall FUN_10003f4b(undefined4 param_1,undefined4 param_2,int param_3)
+0x10003fad  void __fastcall FUN_10003fad(undefined4 param_1,undefined4 param_2,int param_3,uint param_4)
+0x10009b6c  void FUN_10009b6c(int param_1,int param_2)
+0x10009c25  int FUN_10009c25(int *param_1)
+0x10009d70  void FUN_10009d70(int param_1)
+0x10009eed  void FUN_10009eed(int param_1,byte param_2,undefined4 param_3)
+0x1000a28a  void FUN_1000a28a(undefined4 param_1)
+0x1000a2b1  undefined4 FUN_1000a2b1(undefined4 param_1,undefined4 param_2)
+0x1000a32a  void FUN_1000a32a(int param_1,undefined4 param_2)
+0x1000a473  void FUN_1000a473(undefined4 param_1,undefined4 param_2)
+0x1000a4f5  void FUN_1000a4f5(int param_1)
+0x1000a573  void FUN_1000a573(undefined4 param_1)
+0x1000a5f0  undefined4 FUN_1000a5f0(int param_1)
+0x1000a704  void FUN_1000a704(int param_1)
+0x1000a7ea  void FUN_1000a7ea(undefined1 param_1)
+0x1000a8ab  undefined4 FUN_1000a8ab(int param_1)
+0x1000a977  void FUN_1000a977(uint param_1)
+0x1000abaa  void FUN_1000abaa(undefined4 param_1)
+0x1000abd1  void FUN_1000abd1(void)
+0x1000acb8  void FUN_1000acb8(uint param_1)
+0x1000ad90  void FUN_1000ad90(int *param_1)
+0x1000ae4b  void FUN_1000ae4b(undefined4 param_1)
+0x1000b040  void FUN_1000b040(int param_1,int param_2)
+0x1000b26d  undefined4 __fastcall FUN_1000b26d(undefined4 param_1,uint param_2,int param_3,int param_4)
+0x1000b34c  undefined4 FUN_1000b34c(void)
+0x1000b38c  void FUN_1000b38c(int param_1)
+0x1000b6aa  undefined4 FUN_1000b6aa(int param_1)
+0x1000b8bf  void FUN_1000b8bf(void)
+0x1000b9d8  undefined4 FUN_1000b9d8(int param_1)
+0x1000ba53  undefined4 FUN_1000ba53(int param_1)
+0x1000bc7f  undefined4 FUN_1000bc7f(int param_1)
+0x1000be52  void FUN_1000be52(void)
+0x1000bf15  void FUN_1000bf15(uint param_1)
+0x1000bfd4  bool FUN_1000bfd4(uint param_1)
+0x1000c050  void FUN_1000c050(void)
+0x1000c119  void FUN_1000c119(int param_1)
+0x1000c311  void FUN_1000c311(int param_1)
+0x1000c4d0  void FUN_1000c4d0(short *param_1)
+0x1000c5a7  void FUN_1000c5a7(uint param_1)
+0x1000c62d  void FUN_1000c62d(uint param_1)
+0x1000c6c0  void FUN_1000c6c0(char param_1)
+0x1000c7fd  void FUN_1000c7fd(byte param_1)
+0x1000c918  undefined4 FUN_1000c918(byte param_1,byte param_2)
+0x1000cc2b  void FUN_1000cc2b(int param_1)
+0x1000cd20  void FUN_1000cd20(int param_1,uint param_2,undefined4 param_3)
+0x1000cd69  void FUN_1000cd69(int param_1,uint param_2,undefined1 param_3)
+0x1000cdb2  uint FUN_1000cdb2(int param_1,int param_2,uint param_3,uint param_4)
+0x1000cef4  int FUN_1000cef4(int param_1,int param_2,uint param_3)
+0x1000cff7  uint FUN_1000cff7(uint param_1,uint param_2,int param_3)
+0x1000d069  void FUN_1000d069(int param_1)
+0x1000d1f7  void FUN_1000d1f7(int param_1)
+0x1000d4d5  void FUN_1000d4d5(int param_1,char param_2)
+0x1000d57a  void FUN_1000d57a(byte param_1,undefined1 param_2)
+0x1000d5ce  void FUN_1000d5ce(int param_1,byte param_2)
+0x1000d6bd  undefined4 FUN_1000d6bd(int param_1)
+0x1000d720  void FUN_1000d720(char param_1)
+0x1000d7a9  void FUN_1000d7a9(int param_1,int param_2)
+0x1000d8f0  void FUN_1000d8f0(void)
+0x1000da7c  void FUN_1000da7c(void)
+0x1000db02  void FUN_1000db02(void)
+0x1000dbf7  void FUN_1000dbf7(void)
+0x1000dcf4  void FUN_1000dcf4(void)
+0x1000df54  void __fastcall FUN_1000df54(undefined4 param_1,undefined4 param_2)
+0x1000e0ed  void FUN_1000e0ed(void)
+0x1000e231  void FUN_1000e231(void)
+0x1000e31f  void FUN_1000e31f(void)
+0x1000e398  undefined4 FUN_1000e398(int param_1,int param_2)
+0x1000e440  uint FUN_1000e440(int param_1)
+0x1000e4cc  void FUN_1000e4cc(int param_1,undefined4 param_2,int param_3)
+0x1000e621  void FUN_1000e621(void)
+0x1000e69a  void FUN_1000e69a(void)
+0x1000e7e8  void FUN_1000e7e8(void)
+0x1000e8e1  void FUN_1000e8e1(void)
+0x1000e960  void FUN_1000e960(void)
+0x1000eb80  void FUN_1000eb80(void)
+0x1000ecd8  int FUN_1000ecd8(undefined4 param_1,uint param_2,uint param_3)
+0x1000ee35  undefined4 FUN_1000ee35(uint param_1)
+0x1000eeff  int FUN_1000eeff(uint param_1,ushort *param_2,int param_3)
+0x1000ef54  undefined4 FUN_1000ef54(uint param_1,ushort *param_2)
+0x1000f038  char FUN_1000f038(uint param_1,ushort *param_2)
+0x1000f11f  void FUN_1000f11f(int param_1,uint param_2,uint param_3)
+0x1000f2e1  undefined4 FUN_1000f2e1(uint param_1,int param_2)
+0x1000f326  undefined4 FUN_1000f326(uint param_1,ushort *param_2,int param_3)
+0x1000f356  void FUN_1000f356(int param_1,uint param_2,uint param_3)
+0x1000f47d  void FUN_1000f47d(undefined1 param_1,byte param_2)
+0x1000f4cf  void FUN_1000f4cf(void)
+0x1000f520  undefined4 FUN_1000f520(uint param_1)
+0x1000f724  undefined4 FUN_1000f724(uint param_1)
+0x1000f965  void FUN_1000f965(byte param_1)
+0x1000f9bd  void FUN_1000f9bd(byte param_1,char param_2)
+0x1000faef  void FUN_1000faef(byte param_1,undefined1 param_2,undefined1 param_3)
+0x1000fc00  undefined4 FUN_1000fc00(undefined4 param_1)
+0x1000fc20  void FUN_1000fc20(undefined4 param_1)
+0x1000fc9a  void FUN_1000fc9a(void)
+0x1000fd28  void FUN_1000fd28(undefined4 param_1)
+0x1000fda2  void FUN_1000fda2(undefined4 param_1,undefined4 param_2)
+0x1000fe1f  void FUN_1000fe1f(void)
+0x1000feae  void FUN_1000feae(void)
+0x1000ff2d  void FUN_1000ff2d(void)
+0x100100b4  void FUN_100100b4(HMODULE param_1,undefined4 param_2)
+0x100100ec  void FUN_100100ec(void)
+0x100101c6  uint FUN_100101c6(void)
+0x10010344  undefined4 FUN_10010344(HMODULE param_1,LPCSTR param_2)
+0x100104aa  bool FUN_100104aa(void)
+0x10010696  undefined4 __cdecl RtGetLibraryState(int param_1,LPCSTR param_2)  [export: RtGetLibraryState]
+0x10010740  undefined4 FUN_10010740(uint param_1,int param_2)
+0x10010783  undefined4 FUN_10010783(uint param_1,uint param_2,int param_3,int param_4)
+0x100108a6  uint FUN_100108a6(uint param_1)
+0x100109f1  undefined4 FUN_100109f1(uint param_1)
+0x10010aba  undefined4 FUN_10010aba(int *param_1,undefined4 param_2,int param_3,uint param_4)
+0x10010b82  undefined4 FUN_10010b82(uint param_1,undefined4 param_2)
+0x10010cbe  void FUN_10010cbe(uint param_1)
+0x10010d16  undefined4 FUN_10010d16(uint param_1)
+0x10010db2  undefined4 FUN_10010db2(uint param_1)
+0x10010e60  void FUN_10010e60(uint param_1)
+0x10010efc  void FUN_10010efc(uint param_1)
+0x10010f66  void FUN_10010f66(uint param_1,undefined4 param_2)
+0x10010fe1  undefined4 FUN_10010fe1(uint param_1)
+0x100110e8  void FUN_100110e8(int param_1,int *param_2)
+0x100111d8  void FUN_100111d8(uint param_1)
+0x10011236  undefined4 FUN_10011236(uint param_1)
+0x1001130e  void FUN_1001130e(uint *param_1,uint param_2)
+0x100113a8  undefined4 FUN_100113a8(uint param_1)
+0x100113df  void FUN_100113df(uint param_1)
+0x10011449  void FUN_10011449(uint param_1)
+0x100114e5  undefined4 FUN_100114e5(uint param_1)
+0x10011553  void FUN_10011553(void)
+0x10011733  void FUN_10011733(int param_1)
+0x1001182d  int FUN_1001182d(uint param_1)
+0x1001186a  uint FUN_1001186a(uint param_1,int param_2)
+0x10011a06  void FUN_10011a06(uint param_1)
+0x10011aa9  undefined4 FUN_10011aa9(int *param_1,uint param_2,int param_3)
+0x10011cf8  void FUN_10011cf8(uint param_1)
+0x10011d9b  undefined4 FUN_10011d9b(uint param_1)
+0x10011e08  undefined4 FUN_10011e08(uint param_1)
+0x10011f23  bool FUN_10011f23(uint param_1)
+0x10011fbd  undefined4 FUN_10011fbd(uint param_1)
+0x10012051  bool FUN_10012051(uint param_1)
+0x100120d9  bool FUN_100120d9(uint param_1)
+0x1001218d  undefined4 FUN_1001218d(uint param_1)
+0x10012215  undefined4 FUN_10012215(uint param_1)
+0x1001231a  bool FUN_1001231a(undefined4 *param_1,uint *param_2,uint param_3)
+0x100123f3  undefined4 FUN_100123f3(uint param_1)
+0x10012539  undefined4 FUN_10012539(int param_1)
+0x100125b0  undefined4 FUN_100125b0(int *param_1,uint *param_2,uint param_3)
+0x10012800  bool FUN_10012800(uint param_1)
+0x10012883  undefined4 FUN_10012883(uint param_1)
+0x1001291c  uint FUN_1001291c(uint param_1,int param_2)
+0x10012b18  byte * FUN_10012b18(uint param_1,SIZE_T *param_2)
+0x10012c5b  void FUN_10012c5b(uint param_1)
+0x10012c9d  void FUN_10012c9d(uint param_1)
+0x10012cf0  void FUN_10012cf0(int param_1,int param_2,int param_3,int param_4,int param_5,int param_6, int param_7,int *param_8)
+0x10012f3b  int FUN_10012f3b(int param_1)
+0x10012f7c  void FUN_10012f7c(int param_1)
+0x1001300a  void __fastcall FUN_1001300a(undefined4 param_1,undefined4 param_2,int param_3)
+0x1001310f  void FUN_1001310f(short *param_1)
+0x100131ab  void FUN_100131ab(int param_1)
+0x100133c0  undefined4 FUN_100133c0(undefined4 param_1,undefined4 param_2)
+0x100134b6  undefined4 __cdecl FUN_100134b6(undefined4 param_1)
+0x10013685  void FUN_10013685(undefined4 param_1,char param_2)
+0x10013770  void FUN_10013770(void)
+0x100137f7  undefined4 FUN_100137f7(int param_1)
+0x1001396a  int FUN_1001396a(int param_1)
+0x10013a60  int FUN_10013a60(int param_1)
+0x10013b21  undefined4 * FUN_10013b21(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+0x10013c7c  undefined4 FUN_10013c7c(int param_1)
+0x10013d1e  bool FUN_10013d1e(int param_1)
+0x10013db5  void FUN_10013db5(undefined4 *param_1)
+0x10013e31  undefined4 FUN_10013e31(HLOCAL param_1)
+0x10013f35  void FUN_10013f35(int param_1)
+0x10013fad  undefined4 FUN_10013fad(int param_1)
+0x10014004  undefined4 FUN_10014004(int param_1,undefined4 *param_2)
+0x100141e1  undefined4 FUN_100141e1(int param_1,uint param_2)
+0x10014238  void FUN_10014238(int param_1,int param_2,int param_3)
+0x10014305  int FUN_10014305(int param_1,undefined4 *param_2)
+0x100143f8  void FUN_100143f8(int *param_1,int param_2)
+0x10014435  undefined4 FUN_10014435(int *param_1)
+0x100145ab  int FUN_100145ab(int *param_1,undefined4 *param_2)
+0x100147de  void FUN_100147de(char *param_1,int param_2)
+0x10014863  void FUN_10014863(int param_1,int *param_2)
+0x100148dc  undefined4 FUN_100148dc(int *param_1)
+0x100149ab  bool FUN_100149ab(int *param_1,int *param_2)
+0x100149fc  undefined4 FUN_100149fc(int param_1)
+0x10014b6c  undefined4 FUN_10014b6c(undefined4 *param_1,int param_2)
+0x10014c3f  uint FUN_10014c3f(int param_1,undefined4 *param_2,uint param_3)
+0x10014cf5  void FUN_10014cf5(undefined1 param_1)
+0x10014db5  void FUN_10014db5(int param_1,undefined4 param_2)
+0x10014dda  void FUN_10014dda(int param_1)
+0x10014e00  uint FUN_10014e00(uint param_1,char param_2)
+0x10014e64  void FUN_10014e64(int param_1)
+0x10014e8f  void FUN_10014e8f(int param_1)
+0x10014ec0  void FUN_10014ec0(undefined4 *param_1)
+0x10014f2d  void FUN_10014f2d(undefined4 *param_1)
+0x10014f69  void FUN_10014f69(undefined4 *param_1)
+0x10014fe3  void FUN_10014fe3(uint *param_1,byte param_2)
+0x100150c7  void FUN_100150c7(undefined4 *param_1)
+0x10015131  void FUN_10015131(undefined4 *param_1)
+0x1001518d  void FUN_1001518d(undefined4 *param_1)
+0x100151c9  void FUN_100151c9(undefined4 *param_1)
+0x10015244  void FUN_10015244(int param_1)
+0x100152ca  void FUN_100152ca(undefined4 *param_1)
+0x1001530e  void FUN_1001530e(undefined4 *param_1)
+0x10015380  void FUN_10015380(undefined4 *param_1)
+0x100153cd  void FUN_100153cd(undefined4 *param_1)
+0x10015408  void FUN_10015408(undefined4 *param_1)
+0x10015443  void FUN_10015443(undefined4 *param_1)
+0x100154f0  void FUN_100154f0(undefined4 *param_1)
+0x1001553a  void FUN_1001553a(undefined4 *param_1,undefined4 *param_2)
+0x100155ab  void FUN_100155ab(undefined4 *param_1)
+0x1001560d  undefined4 FUN_1001560d(int param_1)
+0x1001569e  void FUN_1001569e(undefined4 *param_1)
+0x100156f9  void FUN_100156f9(undefined4 *param_1)
+0x10015734  void FUN_10015734(undefined4 *param_1)
+0x1001578e  void FUN_1001578e(undefined4 *param_1)
+0x100157e2  void FUN_100157e2(undefined4 *param_1)
+0x10015826  void FUN_10015826(undefined4 *param_1)
+0x10015888  void FUN_10015888(int param_1)
+0x100158c0  void FUN_100158c0(int param_1)
+0x100158e7  void FUN_100158e7(undefined4 *param_1)
+0x1001593b  void FUN_1001593b(int param_1)
+0x1001599b  void FUN_1001599b(short *param_1)
+0x10015a0e  void FUN_10015a0e(int param_1)
+0x10015a3f  void FUN_10015a3f(undefined4 *param_1)
+0x10015ab1  void FUN_10015ab1(int param_1)
+0x10015ae2  void FUN_10015ae2(undefined4 *param_1)
+0x10015b3c  void FUN_10015b3c(undefined4 *param_1)
+0x10015b8d  void FUN_10015b8d(int param_1)
+0x10015be0  void FUN_10015be0(undefined4 *param_1)
+0x10015c3a  int FUN_10015c3a(undefined4 *param_1)
+0x10015ce6  void FUN_10015ce6(undefined4 *param_1)
+0x10015d95  void FUN_10015d95(undefined4 *param_1)
+0x10015de2  int FUN_10015de2(undefined4 *param_1)
+0x10015e8e  void FUN_10015e8e(undefined4 *param_1)
+0x10015ef7  void FUN_10015ef7(int param_1)
+0x10015f3f  void FUN_10015f3f(undefined4 *param_1)
+0x10015fa1  void FUN_10015fa1(undefined4 *param_1)
+0x10015fdd  void FUN_10015fdd(undefined4 *param_1)
+0x10016021  void FUN_10016021(undefined4 *param_1)
+0x10016093  void FUN_10016093(undefined4 *param_1)
+0x10016119  void FUN_10016119(undefined4 *param_1)
+0x1001617b  void FUN_1001617b(undefined4 *param_1)
+0x100161cf  void FUN_100161cf(int param_1)
+0x10016245  void FUN_10016245(undefined4 *param_1)
+0x10016289  void FUN_10016289(int param_1)
+0x100162b4  void FUN_100162b4(int param_1)
+0x100162e6  void FUN_100162e6(undefined4 *param_1)
+0x10016348  void FUN_10016348(int param_1)
+0x100163a4  void FUN_100163a4(undefined4 *param_1)
+0x10016441  void FUN_10016441(undefined4 *param_1)
+0x10016485  void FUN_10016485(undefined4 *param_1)
+0x10016500  undefined4 * FUN_10016500(HBITMAP param_1,char param_2,byte param_3,byte param_4)
+0x1001666c  void FUN_1001666c(int param_1,size_t param_2,int param_3)
+0x10016718  bool FUN_10016718(int param_1,int param_2,int param_3,byte param_4)
+0x10016794  void FUN_10016794(int param_1,int param_2,byte param_3)
+0x1001687c  void FUN_1001687c(int param_1)
+0x1001691d  undefined4 FUN_1001691d(int param_1,char *param_2,UINT param_3)
+0x100169bf  undefined4 * FUN_100169bf(HICON param_1,int param_2,int param_3)
+0x10016a65  HBITMAP FUN_10016a65(HICON param_1,HDC param_2,int param_3,int param_4)
+0x10016b8d  HICON FUN_10016b8d(char *param_1,UINT param_2)
+0x10016c36  uint FUN_10016c36(undefined3 param_1)
+0x10016cc2  int FUN_10016cc2(undefined4 param_1)
+0x10016d12  int FUN_10016d12(undefined3 param_1)
+0x10016d82  uint FUN_10016d82(uint param_1)
+0x10016e60  int FUN_10016e60(undefined4 param_1,int param_2)
+0x10016ea9  int FUN_10016ea9(uint param_1,int param_2)
+0x10016f80  HDC FUN_10016f80(short param_1)
+0x1001710a  int FUN_1001710a(HDC param_1,uint param_2)
+0x100171de  int FUN_100171de(HDC param_1,int param_2)
+0x10017403  undefined4 * FUN_10017403(int param_1)
+0x10017500  void FUN_10017500(int param_1)
+0x10017543  void FUN_10017543(int param_1)
+0x100175ab  undefined4 FUN_100175ab(int param_1)
+0x100175cb  void FUN_100175cb(int param_1)
+0x10017611  void FUN_10017611(undefined4 *param_1)
+0x10017749  void FUN_10017749(int param_1)
+0x100178eb  void FUN_100178eb(int param_1)
+0x10017a0f  void FUN_10017a0f(int param_1)
+0x10017bb6  void FUN_10017bb6(int param_1)
+0x10017cbf  void FUN_10017cbf(int param_1)
+0x10017e6e  int FUN_10017e6e(int param_1,undefined4 *param_2)
+0x10017f36  uint FUN_10017f36(byte param_1,uint param_2,uint param_3)
+0x10018078  undefined4 FUN_10018078(int param_1)
+0x100180d0  undefined4 __fastcall FUN_100180d0(int param_1,int param_2,int param_3)
+0x1001810f  void FUN_1001810f(int param_1)
+0x100181b4  void FUN_100181b4(int param_1)
+0x10018212  void FUN_10018212(int param_1)
+0x1001826e  void FUN_1001826e(byte param_1)
+0x100182a1  void FUN_100182a1(int param_1)
+0x100182f5  undefined4 FUN_100182f5(uint param_1,int *param_2)
+0x10018370  void FUN_10018370(int param_1)
+0x10018443  int FUN_10018443(int param_1)
+0x10018535  void FUN_10018535(int param_1)
+0x1001866a  undefined4 FUN_1001866a(int param_1)
+0x100186e8  void FUN_100186e8(int param_1)
+0x100188b4  int FUN_100188b4(LPCSTR param_1)
+0x10018949  void FUN_10018949(int param_1)
+0x10018a3c  uint FUN_10018a3c(uint *param_1,uint param_2)
+0x10018b8d  void FUN_10018b8d(int param_1)
+0x10018d85  uint FUN_10018d85(uint param_1,int param_2)
+0x10018e4b  int FUN_10018e4b(int param_1)
+0x10018f65  undefined4 FUN_10018f65(uint param_1,uint param_2,int param_3)
+0x1001906b  void FUN_1001906b(uint param_1)
+0x100190b9  void FUN_100190b9(short *param_1)
+0x1001918d  undefined4 FUN_1001918d(int param_1)
+0x100192f3  undefined4 FUN_100192f3(int param_1)
+0x100193ac  undefined4 __fastcall FUN_100193ac(undefined4 param_1,int param_2,int param_3)
+0x1001945e  void FUN_1001945e(int param_1)
+0x10019522  undefined4 __fastcall FUN_10019522(int param_1,int param_2,int param_3)
+0x10019561  void FUN_10019561(int param_1)
+0x100196b9  void FUN_100196b9(void)
+0x100196fb  void FUN_100196fb(uint param_1,int *param_2)
+0x10019770  void FUN_10019770(int param_1)
+0x100197fb  void FUN_100197fb(short *param_1)
+0x10019950  void FUN_10019950(LPCSTR param_1,LPCSTR param_2,uint param_3,int param_4)
+0x100199fc  void FUN_100199fc(char *param_1,char *param_2)
+0x10019b0e  void FUN_10019b0e(LPSTR param_1,char param_2)
+0x10019bc7  void FUN_10019bc7(LPCSTR param_1,LPCSTR param_2,uint param_3,int param_4)
+0x10019c77  void FUN_10019c77(LPCSTR param_1,LPCSTR param_2,uint param_3,int param_4)
+0x10019d68  void FUN_10019d68(char *param_1,char *param_2)
+0x10019eb3  void FUN_10019eb3(LPSTR param_1,char param_2)
+0x10019f6b  void FUN_10019f6b(LPCSTR param_1,LPCSTR param_2,uint param_3,int param_4)
+0x1001a007  void FUN_1001a007(void)
+0x1001a0dd  int FUN_1001a0dd(HMMIO param_1,HMMIO param_2)
+0x1001a1c6  void FUN_1001a1c6(uint *param_1,uint *param_2)
+0x1001a24e  void FUN_1001a24e(LPCSTR param_1,LPCSTR param_2,LPBYTE param_3,int param_4)
+0x1001a351  void FUN_1001a351(LPCSTR param_1,LPCSTR param_2,int *param_3,int param_4)
+0x1001a409  int FUN_1001a409(undefined4 param_1)
+0x1001a496  undefined4 FUN_1001a496(byte param_1)
+0x1001a500  void FUN_1001a500(LPCSTR param_1,LPCSTR param_2,BYTE *param_3,int param_4)
+0x1001a64a  void FUN_1001a64a(LPCSTR param_1,LPCSTR param_2,uint param_3,int param_4,int param_5)
+0x1001a755  uint FUN_1001a755(int param_1)
+0x1001a7e0  undefined4 FUN_1001a7e0(byte param_1)
+0x1001a850  undefined1 __cdecl RtBackgroundProcess(int param_1,undefined1 param_2)  [export: RtBackgroundProcess]
+0x1001a88d  undefined4 __cdecl RtFileExistsOnCD(undefined4 param_1,LPCSTR param_2)  [export: RtFileExistsOnCD]
+0x1001a930  void __cdecl RtCopy(undefined4 param_1,uint param_2)  [export: RtCopy]
+0x1001a951  void __cdecl RtCursor(undefined4 param_1,byte param_2)  [export: RtCursor]
+0x1001a974  void __cdecl RtDeviceBitmapToDibData(undefined4 param_1,HBITMAP param_2,char param_3,byte param_4,byte param_5)  [export: RtDeviceBitmapToDibData]
+0x1001a9a1  void __cdecl RtDelete(undefined4 param_1,uint param_2)  [export: RtDelete]
+0x1001a9c2  uint __cdecl RtDynamicResource(int param_1,char param_2,undefined4 param_3)  [export: RtDynamicResource]
+0x1001aa1f  undefined1 __cdecl RtEnableDirectDraw(int param_1,int param_2)  [export: RtEnableDirectDraw]
+0x1001aa6f  void __cdecl RtFadeIn(undefined4 param_1,uint param_2)  [export: RtFadeIn]
+0x1001aa90  void __cdecl RtFadeOut(undefined4 param_1,uint param_2)  [export: RtFadeOut]
+0x1001aab1  undefined4 __cdecl RtGetDC(int param_1)  [export: RtGetDC]
+0x1001aad4  undefined4 __cdecl RtGetHAL(int param_1)  [export: RtGetHAL]
+0x1001aaf7  undefined4 __cdecl RtGetHResfile(int param_1)  [export: RtGetHResfile]
+0x1001ab1a  undefined4 __cdecl RtGetHRL(int param_1)  [export: RtGetHRL]
+0x1001ab3d  undefined4 __cdecl RtGetHSL(int param_1)  [export: RtGetHSL]
+0x1001ab60  undefined * __cdecl RtGetHiliteTable(undefined4 param_1)  [export: RtGetHiliteTable]
+0x1001ab7d  int __cdecl RtGetModulePath(undefined4 param_1,LPSTR param_2,int param_3)  [export: RtGetModulePath]
+0x1001abfd  void __cdecl RtGetResource(undefined4 param_1,uint param_2)  [export: RtGetResource]
+0x1001ac1e  undefined4 __cdecl RtGetSceneName(int param_1)  [export: RtGetSceneName]
+0x1001ac41  undefined * __cdecl RtGetShadowTable(undefined4 param_1)  [export: RtGetShadowTable]
+0x1001ac5e  void __cdecl RtGetString(undefined4 param_1,uint param_2)  [export: RtGetString]
+0x1001ac7f  undefined4 __cdecl RtGetVar(int param_1,int param_2)  [export: RtGetVar]
+0x1001aca7  int __cdecl RtGetVarPtr(int param_1)  [export: RtGetVarPtr]
+0x1001acc9  void __cdecl RtGetVars(int param_1,int param_2,int param_3,void *param_4)  [export: RtGetVars]
+0x1001ad06  void __cdecl RtGetVariableString(undefined4 param_1,uint param_2)  [export: RtGetVariableString]
+0x1001ad27  void __cdecl RtGetWaveDeviceFormat(undefined4 param_1,undefined4 *param_2)  [export: RtGetWaveDeviceFormat]
+0x1001ad4c  undefined4 __cdecl RtGetWindow(int param_1)  [export: RtGetWindow]
+0x1001ad6f  undefined1 __cdecl RtIsDirectDraw(int param_1)  [export: RtIsDirectDraw]
+0x1001ad96  undefined1 __cdecl RtIsMMX(int param_1)  [export: RtIsMMX]
+0x1001adbd  void __cdecl RtLevel(int param_1,uint param_2,int param_3)  [export: RtLevel]
+0x1001ae18  uint __cdecl RtLoad(int param_1,uint param_2)  [export: RtLoad]
+0x1001ae58  void __cdecl RtMapPoint(int param_1,int *param_2)  [export: RtMapPoint]
+0x1001ae9b  void __cdecl RtPost(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)  [export: RtPost]
+0x1001aec4  void __cdecl RtRun(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)  [export: RtRun]
+0x1001af10  undefined4 __cdecl RtRunMsg(int param_1,int param_2)  [export: RtRunMsg]
+0x1001af52  void __cdecl RtSetPos(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)  [export: RtSetPos]
+0x1001af95  void __cdecl RtSetRenderCopyProc(int param_1,undefined4 param_2)  [export: RtSetRenderCopyProc]
+0x1001afbc  void __cdecl RtSetRenderFreeProc(int param_1,undefined4 param_2)  [export: RtSetRenderFreeProc]
+0x1001afe3  void __cdecl RtSetRenderLoadProc(int param_1,undefined4 param_2)  [export: RtSetRenderLoadProc]
+0x1001b00a  undefined4 __cdecl RtSetScreenRes(int param_1,int param_2,int param_3,int param_4)  [export: RtSetScreenRes]
+0x1001b1b1  void __cdecl RtSetString(int param_1,uint param_2,LPCSTR param_3)  [export: RtSetString]
+0x1001b247  void __cdecl RtSetSync(int param_1,int param_2)  [export: RtSetSync]
+0x1001b274  bool __cdecl RtSetText(undefined4 param_1,uint param_2,LPCSTR param_3)  [export: RtSetText]
+0x1001b2de  void __cdecl RtSetVar(int param_1,int param_2,undefined4 param_3)  [export: RtSetVar]
+0x1001b309  void __cdecl RtSetVars(int param_1,int param_2,int param_3,void *param_4)  [export: RtSetVars]
+0x1001b346  void __cdecl RtSrand(undefined4 param_1,ulong param_2)  [export: RtSrand]
+0x1001b362  void __cdecl RtUnload(int param_1,uint param_2)  [export: RtUnload]
+0x1001b3a0  undefined4 FUN_1001b3a0(void)
+0x1001b3fa  undefined4 __cdecl RtFree(undefined4 *param_1)  [export: RtFree]
+0x1001b439  undefined4 FUN_1001b439(undefined4 *param_1)
+0x1001b484  undefined4 * __cdecl RtInit(undefined4 param_1,int param_2)  [export: RtInit]
+0x1001b782  undefined4 * FUN_1001b782(void)
+0x1001b7d8  void FUN_1001b7d8(LPARAM param_1)
+0x1001b8c6  undefined4 FUN_1001b8c6(int param_1)
+0x1001baf2  undefined4 FUN_1001baf2(void)
+0x1001bc18  int __cdecl RtStartup(HMODULE param_1,int param_2,LPCSTR param_3)  [export: RtStartup]
+0x1001bd03  bool FUN_1001bd03(void)
+0x1001bdbd  bool FUN_1001bdbd(void)
+0x1001be35  bool FUN_1001be35(void)
+0x1001bea6  bool FUN_1001bea6(void)
+0x1001bf33  void FUN_1001bf33(LPCSTR param_1,char *param_2)
+0x1001c05b  char * FUN_1001c05b(char *param_1)
+0x1001c130  void __cdecl RtService(int param_1)  [export: RtService]
+0x1001c230  int __cdecl RtGetBrowseEvents(int param_1,undefined4 *param_2)  [export: RtGetBrowseEvents]
+0x1001c267  undefined4 __cdecl RtGetClickRects(int param_1,undefined4 *param_2)  [export: RtGetClickRects]
+0x1001c2a4  uint __cdecl RtGetCopyId(int param_1,uint param_2)  [export: RtGetCopyId]
+0x1001c308  int __cdecl RtGetErrFile(int param_1,undefined4 *param_2)  [export: RtGetErrFile]
+0x1001c344  undefined4 __cdecl RtGetNumResources(int param_1)  [export: RtGetNumResources]
+0x1001c367  undefined4 __cdecl RtGetResNames(int param_1)  [export: RtGetResNames]
+0x1001c38a  undefined4 __cdecl RtGetResOffsets(int param_1)  [export: RtGetResOffsets]
+0x1001c3ad  void __cdecl RtGetResType(int param_1,uint param_2)  [export: RtGetResType]
+0x1001c3da  int __cdecl RtGetSignonPath(int param_1)  [export: RtGetSignonPath]
+0x1001c3fc  int __cdecl RtGetTitleString(int param_1)  [export: RtGetTitleString]
+0x1001c41e  void __cdecl RtGetTrackInfo(int param_1,undefined4 *param_2)  [export: RtGetTrackInfo]
+0x1001c468  int __cdecl RtGetViewportOrg(int param_1)  [export: RtGetViewportOrg]
+0x1001c48a  undefined1 __cdecl RtIsPaused(int param_1)  [export: RtIsPaused]
+0x1001c4b1  undefined1 __cdecl RtIsRunning(int param_1)  [export: RtIsRunning]
+0x1001c4d8  undefined1 __cdecl RtIsTrackingRect(int param_1)  [export: RtIsTrackingRect]
+0x1001c4ff  void __cdecl RtMessage(undefined4 param_1,HWND param_2,UINT param_3,int param_4)  [export: RtMessage]
+0x1001c528  void __cdecl RtProcessRunMsgs(int param_1)  [export: RtProcessRunMsgs]
+0x1001c557  void __cdecl RtSceneIn(undefined4 param_1,uint *param_2,int param_3)  [export: RtSceneIn]
+0x1001c57c  void __cdecl RtSceneOut(undefined4 param_1)  [export: RtSceneOut]
+0x1001c599  void __cdecl RtSceneRestart(int param_1)  [export: RtSceneRestart]
+0x1001c61c  void __cdecl RtSetBkgIndex(int param_1,undefined4 param_2)  [export: RtSetBkgIndex]
+0x1001c643  void __cdecl RtSetCursorId(int param_1,undefined4 param_2)  [export: RtSetCursorId]
+0x1001c66a  void __cdecl RtSetDebug(int param_1,undefined1 param_2)  [export: RtSetDebug]
+0x1001c691  void __cdecl RtSetInteractive(int param_1,undefined1 param_2)  [export: RtSetInteractive]
+0x1001c6b8  void __cdecl RtSetPlayer(int param_1,undefined1 param_2)  [export: RtSetPlayer]
+0x1001c6df  void __cdecl RtSetScriptProc(int param_1,undefined4 param_2)  [export: RtSetScriptProc]
+0x1001c706  void __cdecl RtSetWindowBox(int param_1,undefined1 param_2)  [export: RtSetWindowBox]
+0x1001c730  LRESULT FUN_1001c730(HWND param_1,UINT param_2,WPARAM param_3,int param_4)
+0x1001c9c7  void FUN_1001c9c7(void)
+0x1001c9fc  undefined4 FUN_1001c9fc(int param_1)
+0x1001ca73  undefined4 FUN_1001ca73(void)
+0x1001caf0  undefined4 FUN_1001caf0(int param_1,undefined4 param_2)
+0x1001cb33  void FUN_1001cb33(void)
+0x1001cc43  void FUN_1001cc43(void)
+0x1001cd8f  void FUN_1001cd8f(uint *param_1)
+0x1001d0b0  void FUN_1001d0b0(void)
+0x1001d0d4  undefined4 FUN_1001d0d4(uint *param_1,int param_2)
+0x1001d57e  void FUN_1001d57e(void)
+0x1001d73a  uint FUN_1001d73a(uint *param_1)
+0x1001da09  undefined4 FUN_1001da09(uint *param_1)
+0x1001dd15  undefined4 FUN_1001dd15(uint *param_1,int param_2)
+0x1001df53  int FUN_1001df53(uint *param_1)
+0x1001e099  void FUN_1001e099(void)
+0x1001e614  void FUN_1001e614(void)
+0x1001e9b0  int FUN_1001e9b0(uint param_1)
+0x1001ea4b  int FUN_1001ea4b(undefined2 *param_1)
+0x1001effb  void __fastcall FUN_1001effb(undefined4 param_1,int param_2,ushort *param_3,undefined4 param_4)
+0x1001f0c5  void FUN_1001f0c5(int param_1)
+0x1001f12d  int FUN_1001f12d(int param_1)
+0x1001f1f7  undefined4 __fastcall FUN_1001f1f7(undefined4 param_1,int param_2,ushort *param_3,int *param_4)
+0x1001fcfe  int FUN_1001fcfe(uint param_1)
+0x1001fdc6  int FUN_1001fdc6(uint param_1)
+0x1001fe44  undefined4 FUN_1001fe44(uint param_1,int param_2)
+0x1001ff50  uint FUN_1001ff50(HWND param_1,int param_2)
+0x1002001e  bool FUN_1002001e(HWND param_1,undefined4 param_2)
+0x100200fc  undefined4 FUN_100200fc(void)
+0x1002024b  undefined4 FUN_1002024b(void)
+0x100202fb  bool FUN_100202fb(void)
+0x1002034e  undefined4 FUN_1002034e(CHAR *param_1,LPCSTR param_2,undefined4 param_3)
+0x1002049c  uint FUN_1002049c(undefined4 param_1)
+0x10020551  LRESULT FUN_10020551(HWND param_1,UINT param_2,WPARAM param_3,LPARAM param_4)
+0x100205e0  undefined4 FUN_100205e0(int param_1,int param_2)
+0x1002065b  uint * FUN_1002065b(undefined4 *param_1,uint param_2)
+0x1002070a  void FUN_1002070a(int param_1)
+0x100207d0  HFONT FUN_100207d0(LPCSTR param_1,int param_2)
+0x10020940  undefined4 FUN_10020940(HGDIOBJ param_1)
+0x10020a3e  undefined4 FUN_10020a3e(int *param_1)
+0x10020aba  void FUN_10020aba(int param_1,int param_2)
+0x10020b1a  bool FUN_10020b1a(uint *param_1)
+0x10020b9e  void FUN_10020b9e(int param_1,int param_2)
+0x10020c60  undefined4 * FUN_10020c60(int param_1)
+0x10020d8f  HBITMAP FUN_10020d8f(int param_1,HDC param_2)
+0x10020fc3  void FUN_10020fc3(int param_1,LPCVOID param_2,int param_3)
+0x1002104e  bool FUN_1002104e(int param_1)
+0x10021102  void FUN_10021102(int param_1)
+0x10021160  undefined4 FUN_10021160(undefined4 *param_1)
+0x10021216  void FUN_10021216(undefined4 param_1,int param_2)
+0x10021256  undefined4 FUN_10021256(undefined4 *param_1)
+0x100212ec  void FUN_100212ec(int param_1)
+0x10021310  undefined4 FUN_10021310(uint *param_1,int param_2)
+0x100213f5  undefined4 FUN_100213f5(uint param_1)
+0x10021413  void FUN_10021413(uint param_1)
+0x10021512  undefined4 FUN_10021512(int param_1,int param_2)
+0x10021587  undefined4 FUN_10021587(void)
+0x100215a1  undefined4 FUN_100215a1(int param_1,uint param_2)
+0x100216e9  void FUN_100216e9(int param_1)
+0x10021780  void FUN_10021780(int param_1)
+0x100217ff  int FUN_100217ff(int param_1)
+0x10021894  void FUN_10021894(int param_1,int param_2)
+0x1002192f  void FUN_1002192f(int param_1)
+0x100219bc  void FUN_100219bc(int param_1,undefined4 param_2,int param_3,undefined1 param_4)
+0x10021ad3  void FUN_10021ad3(int param_1,int param_2,undefined4 param_3,undefined1 param_4)
+0x10021bf6  void FUN_10021bf6(void)
+0x10021c54  void FUN_10021c54(void)
+0x10021d60  void FUN_10021d60(void)
+0x10021e7b  void FUN_10021e7b(undefined1 param_1)
+0x10021f70  void FUN_10021f70(uint param_1)
+0x10022014  void FUN_10022014(uint param_1)
+0x1002208b  undefined4 FUN_1002208b(uint param_1,uint param_2,uint param_3,int param_4)
+0x1002217c  undefined4 FUN_1002217c(uint param_1,uint param_2,int param_3)
+0x1002230d  void FUN_1002230d(uint param_1,int param_2)
+0x10022451  void FUN_10022451(uint param_1,int param_2)
+0x1002250a  undefined4 FUN_1002250a(uint param_1,int param_2)
+0x10022690  void FUN_10022690(void)
+0x100226c8  void FUN_100226c8(undefined4 param_1)
+0x10022731  int FUN_10022731(LPSTR param_1,uint param_2)
+0x100227ee  int FUN_100227ee(uint param_1)
+0x100228a2  int FUN_100228a2(uint param_1)
+0x10022937  void FUN_10022937(HWND param_1,UINT param_2,int param_3)
+0x10022a0a  undefined4 FUN_10022a0a(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+0x10022aa1  void FUN_10022aa1(void)
+0x10022b5c  void FUN_10022b5c(UINT param_1)
+0x10022b9e  undefined4 FUN_10022b9e(UINT param_1,int param_2)
+0x10022d62  void FUN_10022d62(void)
+0x10022d83  undefined4 FUN_10022d83(void)
+0x10022f27  void FUN_10022f27(int param_1)
+0x10022f80  void FUN_10022f80(HDC param_1)
+0x100230e7  ATOM FUN_100230e7(int param_1)
+0x10023198  LRESULT FUN_10023198(HWND param_1,UINT param_2,HWND param_3,undefined4 *param_4)
+0x1002399d  void FUN_1002399d(HWND param_1,int param_2)
+0x10023c1a  void FUN_10023c1a(void)
+0x10023ebe  void FUN_10023ebe(void)
+0x10023f41  void FUN_10023f41(void)
+0x10023fcd  void FUN_10023fcd(void)
+0x1002406a  void FUN_1002406a(void)
+0x10024099  void FUN_10024099(HWND param_1,WPARAM param_2,LPARAM param_3)
+0x10024149  void FUN_10024149(void)
+0x100241c0  void FUN_100241c0(undefined4 param_1,undefined4 param_2)
+0x100242b7  void FUN_100242b7(int *param_1)
+0x10024330  void FUN_10024330(int param_1)
+0x1002448d  void FUN_1002448d(uint *param_1,int param_2)
+0x10024502  void FUN_10024502(uint *param_1)
+0x10024616  void FUN_10024616(uint *param_1,int param_2)
+0x10024747  void FUN_10024747(void)
+0x1002476e  void FUN_1002476e(int param_1,int param_2)
+0x1002481d  undefined4 FUN_1002481d(HWND param_1)
+0x100248e6  LRESULT FUN_100248e6(HWND param_1,UINT param_2,WPARAM param_3,LPARAM param_4)
+0x10024a50  void * __cdecl FID_conflict__memcpy(void *_Dst,void *_Src,size_t _Size)
+0x10024ba0  long __cdecl _atol(char *_Str)
+0x10024c50  int __cdecl _atoi(char *_Str)
+0x10024c60  uint * __cdecl FUN_10024c60(uint *param_1,char *param_2)
+0x10024ce0  void __cdecl FUN_10024ce0(ulong param_1)
+0x10024cf0  int __cdecl _rand(void)
+0x10024d20  char * __cdecl _strrchr(char *_Str,int _Ch)
+0x10024d60  uint * __cdecl FUN_10024d60(uint *param_1,char param_2)
+0x10024e20  int __cdecl _tolower(int _C)
+0x10024e90  uint __cdecl __tolower_lk(uint param_1)
+0x10024f80  char * __cdecl __itoa(int _Value,char *_Dest,int _Radix)
+0x10024fc0  void __cdecl xtoa(uint param_1,char *param_2,uint param_3,int param_4)
+0x10025020  int __cdecl _sscanf(char *_Src,char *_Format,...)
+0x10025070  char * __cdecl __getdcwd(int _Drive,char *_DstBuf,int _SizeInBytes)
+0x100250b0  char * __cdecl __getdcwd_lk(uint param_1,char *param_2,size_t param_3)
+0x100251f0  int __cdecl __validdrive(uint param_1)
+0x10025240  undefined4 __CRT_INIT_12(undefined4 param_1,int param_2)
+0x100253a0  int entry(undefined4 param_1,int param_2,undefined4 param_3)
+0x10025460  void __cdecl __amsg_exit(int param_1)
+0x100254a0  int __cdecl __isctype(int _C,int _Type)
+0x10025540  longlong __allmul(uint param_1,int param_2,uint param_3,int param_4)
+0x10025580  int __cdecl __mtinit(void)
+0x100255e0  void __cdecl __mtterm(void)
+0x10025610  void __cdecl __initptd(_ptiddata _Ptd,pthreadlocinfo _Locale)
+0x10025630  _ptiddata __cdecl __getptd(void)
+0x100256a0  void __cdecl __freeptd(_ptiddata _Ptd)
+0x10025760  int __cdecl __mtinitlocks(void)
+0x10025790  void __cdecl __mtdeletelocks(void)
+0x10025800  void __cdecl __lock(int _File)
+0x10025870  void __cdecl FUN_10025870(int param_1)
+0x10025890  void __cdecl FID_conflict___lock_file(FILE *_File)
+0x100258d0  void __cdecl FID_conflict___lock_file2(int _Index,void *_File)
+0x10025900  void __cdecl FID_conflict___lock_file(FILE *_File)
+0x10025940  void __cdecl FID_conflict___lock_file2(int _Index,void *_File)
+0x10025970  int __cdecl ___crtLCMapStringA(_locale_t _Plocinfo,LPCWSTR _LocaleName,DWORD _DwMapFlag,LPCSTR _LpSrcStr, int _CchSrc,LPSTR _LpDestStr,int _CchDest,int _Code_page,BOOL _BError)
+0x10025ba0  size_t __cdecl _strncnt(char *_String,size_t _Cnt)
+0x10025cc0  int __cdecl __input(FILE *param_1,byte *param_2,undefined4 *param_3)
+0x10026960  uint __cdecl __hextodec(uint param_1)
+0x100269a0  uint __cdecl __inc(FILE *param_1)
+0x100269d0  void __cdecl __un_inc(int param_1,FILE *param_2)
+0x100269f0  uint __cdecl __whiteout(int *param_1,FILE *param_2)
+0x10026a20  void __cdecl __dosmaperr(ulong param_1)
+0x10026aa0  int * FUN_10026aa0(void)
+0x10026ab0  ulong * FUN_10026ab0(void)
+0x10026ac0  void * __cdecl _malloc(size_t _Size)
+0x10026ae0  void * __cdecl __nh_malloc(size_t _Size,int _NhFlag)
+0x10026b30  void * __cdecl __heap_alloc(size_t _Size)
+0x10026b90  int __cdecl __cinit(int param_1)
+0x10026bc0  void __cdecl __exit(int _Code)
+0x10026be0  void __cdecl __cexit(void)
+0x10026bf0  void __cdecl doexit(UINT param_1,int param_2,int param_3)
+0x10026cb0  void __cdecl FID_conflict___lockexit(void)
+0x10026cc0  void __cdecl FID_conflict___lockexit(void)
+0x10026cd0  void __cdecl __initterm(undefined4 *param_1,undefined4 *param_2)
+0x10026cf0  int __cdecl __heap_init(void)
+0x10026d30  void __cdecl __heap_term(void)
+0x10026d70  int __cdecl __ioinit(void)
+0x10026f50  void __cdecl __ioterm(void)
+0x10026fb0  int __cdecl __setenvp(void)
+0x100270a0  int __cdecl __setargv(void)
+0x10027140  void __cdecl parse_cmdline(byte *param_1,undefined4 *param_2,byte *param_3,int *param_4,int *param_5)
+0x10027310  int __cdecl __setmbcp(int _CodePage)
+0x10027540  int __cdecl getSystemCP(int param_1)
+0x10027590  undefined4 __cdecl _CPtoLCID(undefined4 param_1)
+0x100275f0  void __cdecl setSBCS(void)
+0x10027620  void ___initmbctable(void)
+0x10027630  LPVOID __cdecl ___crtGetEnvironmentStringsA(void)
+0x100277c0  void __cdecl FUN_100277c0(undefined4 param_1)
+0x100277d0  void __cdecl __FF_MSGBANNER(void)
+0x10027810  void __cdecl __NMSG_WRITE(int param_1)
+0x10027a10  BOOL __cdecl ___crtGetStringTypeW(DWORD param_1,LPCWSTR param_2,int param_3,LPWORD param_4,UINT param_5,LCID param_6)
+0x10027bd0  BOOL __cdecl ___crtGetStringTypeA(_locale_t _Plocinfo,DWORD _DWInfoType,LPCSTR _LpSrcStr,int _CchSrc,LPWORD _LpCharType, int _Code_page,BOOL _BError)
+0x10027d00  void * __cdecl _calloc(size_t _Count,size_t _Size)
+0x10027db0  void __cdecl _free(void *_Memory)
+0x10027ed0  uint __cdecl __get_lc_time(LCTYPE param_1)
+0x10028250  void __cdecl FUN_10028250(undefined4 *param_1)
+0x10028490  uint __cdecl storeTimeFmt(int param_1,int param_2)
+0x10028590  int __cdecl ___init_numeric(threadlocinfo *_LocInfo)
+0x100287b0  void __cdecl fix_grouping(char *param_1)
+0x100288f0  uint __cdecl FUN_100288f0(int param_1)
+0x10028a40  void __cdecl FUN_10028a40(char *param_1)
+0x10028a90  void __cdecl FUN_10028a90(int param_1)
+0x10028b00  int __cdecl ___init_ctype(threadlocinfo *_LocInfo)
+0x10028dc0  char * __cdecl _strncpy(char *_Dest,char *_Source,size_t _Count)
+0x10028ec0  size_t __cdecl _strcspn(char *_Str,char *_Control)
+0x10028f00  int __cdecl _strncmp(char *_Str1,char *_Str2,size_t _MaxCount)
+0x10028f40  char * __cdecl _strpbrk(char *_Str,char *_Control)
+0x10029070  int __cdecl _mbtowc(wchar_t *_DstCh,char *_SrcCh,size_t _SrcSizeInBytes)
+0x100290d0  uint __cdecl __mbtowc_lk(LPWSTR param_1,byte *param_2,uint param_3)
+0x100291e0  int __cdecl _isspace(int _C)
+0x10029210  int __cdecl __filbuf(FILE *_File)
+0x10029310  int __cdecl FID_conflict__ungetc(int _Ch,FILE *_File)
+0x100293a0  int __cdecl __callnewh(size_t _Size)
+0x100293e0  undefined ** ___sbh_new_region(void)
+0x10029550  void __cdecl ___sbh_release_region(undefined **param_1)
+0x100295b0  void __cdecl ___sbh_decommit_pages(int param_1)
+0x10029690  int __cdecl ___sbh_find_block(undefined *param_1,undefined4 *param_2,uint *param_3)
+0x100296f0  void __cdecl ___sbh_free_block(int param_1,int param_2,char *param_3)
+0x10029740  undefined * __cdecl ___sbh_alloc_block(uint param_1)
+0x100299c0  int __cdecl ___sbh_alloc_block_from_page(int *param_1,uint param_2,uint param_3)
+0x10029b40  int __cdecl ___crtMessageBoxA(LPCSTR _LpText,LPCSTR _LpCaption,UINT _UType)
+0x10029be0  int __cdecl ___getlocaleinfo(_locale_t _Locale,int _Lc_type,LPCWSTR _LocaleName,LCTYPE _FieldType,void *_Address )
+0x10029da0  int __cdecl ___crtGetLocaleInfoW(LCID param_1,LCTYPE param_2,LPWSTR param_3,int param_4,UINT param_5)
+0x10029ed0  int __cdecl ___crtGetLocaleInfoA(_locale_t _Plocinfo,LPCWSTR _LocaleName,LCTYPE _LCType,LPSTR _LpLCData,int _CchData)
+0x1002a010  int __cdecl __strcmpi(char *_Str1,char *_Str2)
+0x1002a0e0  int __cdecl __fcloseall(void)
+0x1002a180  int __cdecl __fflush_lk(FILE *param_1)
+0x1002a1c0  int __cdecl __flush(FILE *_File)
+0x1002a240  int __cdecl flsall(int param_1)
+0x1002a310  void __cdecl __fptrap(void)
+0x1002a320  int __cdecl __read(int _FileHandle,void *_DstBuf,uint _MaxCharCount)
+0x1002a3a0  int __cdecl __read_lk(uint param_1,char *param_2,DWORD param_3)
+0x1002a5d0  void __cdecl __getbuf(FILE *_File)
+0x1002a620  int __cdecl _fclose(FILE *_File)
+0x1002a660  int __cdecl __fclose_lk(FILE *param_1)
+0x1002a6c0  int __cdecl __commit(int _FileHandle)
+0x1002a770  int __cdecl __write(int _FileHandle,void *_Buf,uint _MaxCharCount)
+0x1002a7f0  int __cdecl __write_lk(uint param_1,char *param_2,uint param_3)
+0x1002a9f0  int __cdecl __free_osfhnd(int param_1)
+0x1002aa90  intptr_t __cdecl __get_osfhandle(int _FileHandle)
+0x1002aae0  int __cdecl __lock_fhandle(int _Filehandle)
+0x1002ab50  void __cdecl __unlock_fhandle(int _Filehandle)
+0x1002ab80  DWORD __cdecl __lseek_lk(uint param_1,LONG param_2,DWORD param_3)
+0x1002ac10  int __cdecl __close(int _FileHandle)
+0x1002ac80  undefined4 __cdecl __close_lk(uint param_1)
+0x1002ad10  void __cdecl __freebuf(FILE *_File)
+0x1002ad50  void __cdecl FUN_1002ad50(char *param_1)
+0x1002ad80  size_t __cdecl _strlen(char *_Str)
+0x1002ae00  char * __cdecl FID_conflict___mbscpy(char *_Dest,char *_Source)
+0x1002aef0  BOOL ClosePrinter(HANDLE hPrinter)
+0x1002aef6  LONG DocumentPropertiesA(HWND hWnd,HANDLE hPrinter,LPSTR pDeviceName,PDEVMODEA pDevModeOutput, PDEVMODEA pDevModeInput,DWORD fMode)
+0x1002aefc  BOOL OpenPrinterA(LPSTR pPrinterName,LPHANDLE phPrinter,LPPRINTER_DEFAULTSA pDefault)
+0x1002af04  void CopyHugeBytes(undefined4 *param_1,undefined4 *param_2,uint param_3)  [export: CopyHugeBytes]
+0x1002af30  void CopyHugeStr(char *param_1,char *param_2)  [export: CopyHugeStr]
+0x1002af4c  int HugeStrLen(char *param_1)  [export: HugeStrLen]
+0x1002af65  void ExternalCall(undefined *param_1,undefined4 param_2,undefined4 *param_3,int param_4)  [export: ExternalCall]
+0x1002afb8  undefined4 LinearSearch(byte *param_1,byte *param_2,int param_3,int param_4)  [export: LinearSearch]
+0x1002b062  uint BinarySearch(char *param_1,int param_2,int param_3,int param_4)  [export: BinarySearch]
+0x1002b0e7  void SetHugeBytes(undefined4 *param_1,undefined1 param_2,uint param_3)  [export: SetHugeBytes]
+0x1002b112  void MapBytes(byte *param_1,int param_2,int param_3)  [export: MapBytes]
+0x1002b140  uint Cosine(int param_1)  [export: Cosine]
+0x1002b1e4  int __fastcall GetAngle(undefined4 param_1)  [export: GetAngle]
+0x1002b232  undefined4 GetQuadrant(int param_1)  [export: GetQuadrant]
+0x1002b28b  int NormalizeAngle(int param_1)  [export: NormalizeAngle]
+0x1002b2bf  uint Sine(int param_1)  [export: Sine]
+0x1002b35e  int Tangent(int param_1)  [export: Tangent]
+0x1002b3d4  void __thiscall Collide(void *this,int param_1,int param_2,undefined4 param_3,undefined4 param_4,int *param_5, int *param_6,int *param_7,int *param_8)  [export: Collide]
+0x1002b582  longlong __fastcall Distance(undefined4 param_1)  [export: Distance]
+0x1002b5d3  longlong __fastcall SquareRoot(undefined4 param_1)  [export: SquareRoot]
+0x1002b5fb  void ReflectAngle(int param_1,int param_2)  [export: ReflectAngle]
+0x1002b620  void FUN_1002b620(void)
+0x1002b630  void __cdecl _E1(void)
+0x1002b640  void FUN_1002b640(void)
+0x1002b650  undefined4 FUN_1002b650(void)
+0x1002b66f  LPVOID CopyString(LPCSTR param_1)  [export: CopyString]
+0x1002b6c1  undefined4 winfree(LPCVOID param_1)  [export: winfree]
+0x1002b72a  LPVOID winmalloc(SIZE_T param_1,int param_2)  [export: winmalloc]
+0x1002b7af  undefined4 * winptrcpy(undefined4 *param_1)  [export: winptrcpy]
+0x1002b832  LPVOID winrealloc(LPCVOID param_1,SIZE_T param_2,int param_3)  [export: winrealloc]
+0x1002b8eb  undefined4 FUN_1002b8eb(void)
+0x1002b8ff  undefined4 MemMgrPreAllocate(void)  [export: MemMgrPreAllocate]
+0x1002b913  undefined4 MemMgrSize(void)  [export: MemMgrSize]
+0x1002b928  undefined4 MemSetNotify(void)  [export: MemSetNotify]
+0x1002b940  void DebugMessage(void)  [export: DebugMessage]
+0x1002b952  void __cdecl DebugStr(LPCSTR param_1,char param_2)  [export: DebugStr]
+0x1002ba00  void FileExist(LPSTR param_1)  [export: FileExist]
+0x1002ba23  int FUN_1002ba23(int param_1)
+0x1002baa3  void GetPathAndFile(LPCSTR param_1,uint *param_2,LPSTR param_3)  [export: GetPathAndFile]
+0x1002bb59  void MakeFullPath(uint *param_1,uint *param_2,uint *param_3)  [export: MakeFullPath]
+0x1002bc75  void MakeModulePath(HMODULE param_1,LPSTR param_2,uint *param_3)  [export: MakeModulePath]
+0x1002bcd1  uint * SkipPath(uint *param_1)  [export: SkipPath]
+0x1002bd30  undefined8 __fastcall GetIntersect(undefined4 param_1,undefined4 param_2,int *param_3,int param_4,int param_5,int param_6, int param_7,int param_8,int param_9,int param_10,int param_11)  [export: GetIntersect]
+0x1002bff0  undefined1 GetProcessorType(void)  [export: GetProcessorType]
+0x1002c005  undefined4 IsMMX(void)  [export: IsMMX]
+0x1002c01a  void UtilsExitDebug(void)  [export: UtilsExitDebug]
+0x1002c02a  void UtilsInitDebug(undefined4 param_1)  [export: UtilsInitDebug]
+0x1002c044  void UtilsExitLibrary(void)  [export: UtilsExitLibrary]
+0x1002c059  undefined4 UtilsInitLibrary(void)  [export: UtilsInitLibrary]
+0x1002c0eb  int FUN_1002c0eb(void)
+0x1002c15a  void FUN_1002c15a(LPCSTR param_1,INT param_2)
+0x1002c190  bool FUN_1002c190(void)
+0x1002c1b0  void FUN_1002c1b0(int param_1)
+0x1002c1d8  void FUN_1002c1d8(void)
+0x1002c1fb  void FUN_1002c1fb(LPCSTR param_1,undefined4 param_2)
+0x1002c233  void FUN_1002c233(LPCSTR param_1,LPCSTR param_2)
+0x1002c25d  void FUN_1002c25d(void)
+0x1002c280  void FUN_1002c280(void)
+0x1002c2a3  void AudioActivate(int param_1,int param_2)  [export: AudioActivate]
+0x1002c351  void AudioExitLibrary(undefined4 *param_1)  [export: AudioExitLibrary]
+0x1002c383  undefined4 FUN_1002c383(undefined4 *param_1)
+0x1002c3ce  undefined4 * AudioInitLibrary(undefined4 param_1,undefined4 param_2)  [export: AudioInitLibrary]
+0x1002c446  undefined4 * FUN_1002c446(void)
+0x1002c49d  void FUN_1002c49d(void)
+0x1002c4da  void FUN_1002c4da(void)
+0x1002c5bc  void FUN_1002c5bc(LPCSTR param_1,INT param_2)
+0x1002c5e6  void AudioMute(int param_1,short param_2)  [export: AudioMute]
+0x1002c694  void AudioPause(int param_1,int param_2)  [export: AudioPause]
+0x1002c714  void AudioPauseMidi(int param_1,int param_2)  [export: AudioPauseMidi]
+0x1002c791  uint AudioResampleWave(int param_1,int param_2,uint param_3,undefined4 *param_4,undefined4 *param_5)  [export: AudioResampleWave]
+0x1002c81b  void AudioResetLibrary(int param_1)  [export: AudioResetLibrary]
+0x1002c850  void FUN_1002c850(undefined4 param_1)
+0x1002c89f  void FUN_1002c89f(int param_1)
+0x1002c8fc  void FUN_1002c8fc(int param_1)
+0x1002c944  void AudioBreakMidiLoops(undefined4 param_1,int param_2)  [export: AudioBreakMidiLoops]
+0x1002c981  int FUN_1002c981(int param_1)
+0x1002c9dd  undefined4 AudioPlayMidi(undefined4 param_1,int param_2,short *param_3)  [export: AudioPlayMidi]
+0x1002ca4c  undefined4 FUN_1002ca4c(int *param_1,short *param_2)
+0x1002cb33  void AudioSetMidi(int param_1,int param_2,char *param_3)  [export: AudioSetMidi]
+0x1002cc7c  void AudioStopMidi(int param_1,int param_2)  [export: AudioStopMidi]
+0x1002cce0  void FUN_1002cce0(int param_1)
+0x1002cd5e  void FUN_1002cd5e(undefined1 param_1)
+0x1002cdad  void FUN_1002cdad(int param_1)
+0x1002ce42  void FUN_1002ce42(int param_1,int param_2)
+0x1002cebf  void FUN_1002cebf(int *param_1)
+0x1002cf38  void FUN_1002cf38(int param_1,int *param_2)
+0x1002cff2  void FUN_1002cff2(int param_1,int param_2,byte param_3,char param_4)
+0x1002d0f6  void AudioBreakWaveLoops(undefined4 param_1,int param_2)  [export: AudioBreakWaveLoops]
+0x1002d144  int FUN_1002d144(int param_1)
+0x1002d19d  void AudioClearNotifications(int param_1)  [export: AudioClearNotifications]
+0x1002d208  undefined4 AudioGetWaveSoundInfo(undefined4 param_1,int param_2,undefined4 *param_3)  [export: AudioGetWaveSoundInfo]
+0x1002d2f3  uint AudioGetWaveSoundTime(undefined4 param_1,int param_2)  [export: AudioGetWaveSoundTime]
+0x1002d336  uint FUN_1002d336(int param_1)
+0x1002d379  undefined4 AudioPlayWave(undefined4 param_1,int param_2,int *param_3)  [export: AudioPlayWave]
+0x1002d3fb  undefined4 FUN_1002d3fb(int *param_1,int *param_2)
+0x1002d71f  void FUN_1002d71f(int param_1,int param_2,byte param_3)
+0x1002d79e  undefined4 FUN_1002d79e(int param_1)
+0x1002d808  undefined4 FUN_1002d808(int param_1,int param_2)
+0x1002d8c9  void FUN_1002d8c9(void)
+0x1002d9d2  undefined4 AudioSetWaveSoundVolume(undefined4 param_1,int param_2,undefined1 param_3)  [export: AudioSetWaveSoundVolume]
+0x1002da4d  void AudioStopWave(undefined4 param_1,int param_2,int *param_3)  [export: AudioStopWave]
+0x1002dac0  undefined4 FUN_1002dac0(void)
+0x1002db43  undefined4 FUN_1002db43(void)
+0x1002dc8c  void FUN_1002dc8c(int param_1)
+0x1002dda9  void FUN_1002dda9(void)
+0x1002ddf3  undefined4 FUN_1002ddf3(undefined4 *param_1)
+0x1002de25  undefined4 FUN_1002de25(undefined4 *param_1)
+0x1002e0f4  undefined4 FUN_1002e0f4(void)
+0x1002e254  bool FUN_1002e254(undefined4 *param_1)
+0x1002e381  uint FUN_1002e381(undefined4 *param_1)
+0x1002e4c2  short FUN_1002e4c2(int param_1,ushort param_2)
+0x1002e585  void FUN_1002e585(int param_1)
+0x1002e5d8  void FUN_1002e5d8(undefined4 param_1)
+0x1002e64c  void FUN_1002e64c(void)
+0x1002e73f  void AudioCloseWave(undefined4 param_1)  [export: AudioCloseWave]
+0x1002e75e  undefined4 FUN_1002e75e(undefined4 param_1,undefined4 *param_2)
+0x1002e7b2  undefined4 AudioGetWaveDeviceInfo(int param_1,undefined4 *param_2)  [export: AudioGetWaveDeviceInfo]
+0x1002e83f  undefined4 AudioGetWaveVolume(int param_1)  [export: AudioGetWaveVolume]
+0x1002e8bd  void AudioOpenWave(undefined4 param_1,undefined4 *param_2)  [export: AudioOpenWave]
+0x1002e8e0  void AudioSetWaveFormats(int param_1,undefined2 param_2)  [export: AudioSetWaveFormats]
+0x1002e908  void AudioSetWaveVolume(int param_1,undefined4 param_2)  [export: AudioSetWaveVolume]
+0x1002e970  void FUN_1002e970(void)
+0x1002e9d4  void FUN_1002e9d4(int *param_1)
+0x1002ea0c  undefined4 FUN_1002ea0c(int *param_1)
+0x1002eb2c  undefined4 FUN_1002eb2c(int param_1)
+0x1002eb71  void FUN_1002eb71(void)
+0x1002eba6  int * AudioCreateMidi(undefined4 param_1,int *param_2,uint *param_3)  [export: AudioCreateMidi]
+0x1002ec3e  HLOCAL FUN_1002ec3e(void)
+0x1002ece7  undefined4 FUN_1002ece7(int *param_1,int *param_2,uint *param_3)
+0x1002edaf  undefined4 AudioDestroyMidi(undefined4 param_1,int *param_2)  [export: AudioDestroyMidi]
+0x1002ede0  void FUN_1002ede0(void)
+0x1002ee3e  void FUN_1002ee3e(int *param_1)
+0x1002ee7a  undefined4 FUN_1002ee7a(int *param_1)
+0x1002efa7  void FUN_1002efa7(int param_1)
+0x1002efe2  void FUN_1002efe2(void)
+0x1002f033  int * AudioCreateWave(undefined4 param_1,int *param_2,int *param_3)  [export: AudioCreateWave]
+0x1002f0cb  HLOCAL FUN_1002f0cb(void)
+0x1002f168  undefined4 FUN_1002f168(int *param_1,int *param_2,int *param_3)
+0x1002f3e3  undefined4 AudioDestroyWave(undefined4 param_1,int *param_2)  [export: AudioDestroyWave]
+0x1002f420  int * FUN_1002f420(undefined4 param_1,LPSTR param_2)
+0x1002f53e  int * FUN_1002f53e(LPSTR param_1)
+0x1002f5a1  undefined4 FUN_1002f5a1(int *param_1)
+0x1002f603  void FUN_1002f603(int *param_1)
+0x1002f61e  uint FUN_1002f61e(undefined4 *param_1,HPSTR param_2,uint param_3)
+0x1002f67c  bool FUN_1002f67c(undefined4 *param_1)
+0x1002f6dc  LONG FUN_1002f6dc(HMMIO param_1)
+0x1002f726  int * AudioCreateWaveFileSound(undefined4 param_1,LPSTR param_2,byte param_3)  [export: AudioCreateWaveFileSound]
+0x1002f7e9  undefined4 FUN_1002f7e9(undefined4 *param_1,DWORD *param_2)
+0x1002f89c  undefined4 FUN_1002f89c(HMMIO param_1,short *param_2)
+0x1002f924  DWORD FUN_1002f924(HMMIO param_1)
+0x1002f964  undefined4 FUN_1002f964(undefined4 *param_1)
+0x1002f9d8  HPSTR FUN_1002f9d8(LPSTR param_1,short *param_2)
+0x1002fa4c  HPSTR FUN_1002fa4c(HMMIO param_1,int param_2,short *param_3)
+0x1002fba8  bool FUN_1002fba8(HMMIO param_1,undefined2 *param_2,int param_3)
+0x1002fcec  undefined4 FUN_1002fcec(LPSTR param_1,char *param_2,short *param_3,uint param_4,int param_5)
+0x1002fed4  undefined4 FUN_1002fed4(undefined4 param_1,short *param_2,uint param_3,int param_4)
+0x1002ff39  bool FUN_1002ff39(HMMIO param_1,char *param_2,LONG param_3)
+0x1002ff80  void FUN_1002ff80(void)
+0x1002ffd3  undefined4 FUN_1002ffd3(void)
+0x1003003b  bool FUN_1003003b(UINT param_1,DWORD_PTR param_2,DWORD_PTR param_3)
+0x10030081  void FUN_10030081(void)
+0x10030116  void FUN_10030116(void)
+0x10030156  DWORD FUN_10030156(void)
+0x10030190  undefined4 FUN_10030190(DWORD param_1)
+0x100301d3  bool FUN_100301d3(void)
+0x10030213  undefined4 AudioGetCDPosition(undefined4 param_1)  [export: AudioGetCDPosition]
+0x10030258  undefined4 FUN_10030258(void)
+0x100302c3  uint AudioGetCDTracks(undefined4 param_1)  [export: AudioGetCDTracks]
+0x10030321  undefined4 FUN_10030321(void)
+0x1003044e  void AudioGetCDVolume(undefined4 param_1)  [export: AudioGetCDVolume]
+0x1003046d  int AudioGetCDTrackLengths(undefined4 param_1,byte param_2,byte param_3,int *param_4)  [export: AudioGetCDTrackLengths]
+0x10030522  int FUN_10030522(byte param_1)
+0x10030589  bool AudioIsCDPlaying(undefined4 param_1)  [export: AudioIsCDPlaying]
+0x100305bc  undefined4 AudioPlayCD(undefined4 param_1,uint param_2,uint param_3)  [export: AudioPlayCD]
+0x10030609  undefined4 FUN_10030609(uint param_1,uint param_2)
+0x1003074e  void FUN_1003074e(void)
+0x10030806  void FUN_10030806(void)
+0x1003087c  bool AudioPlayCDTrack(undefined4 param_1,byte param_2)  [export: AudioPlayCDTrack]
+0x100308db  undefined4 FUN_100308db(byte param_1,byte param_2)
+0x100309da  bool AudioSetCDVolume(undefined4 param_1,DWORD param_2)  [export: AudioSetCDVolume]
+0x10030a1f  bool AudioStopCD(undefined4 param_1)  [export: AudioStopCD]
+0x10030a60  undefined4 FUN_10030a60(void)
+0x10030ad9  void FUN_10030ad9(undefined4 param_1)
+0x10030b3c  void FUN_10030b3c(void)
+0x10030b8f  undefined4 FUN_10030b8f(void)
+0x10030c46  undefined4 FUN_10030c46(void)
+0x10030d31  void FUN_10030d31(int param_1)
+0x10030d9b  void FUN_10030d9b(void)
+0x10030dfe  void FUN_10030dfe(byte param_1)
+0x10030e32  undefined4 AudioGetMidiVolume(int param_1)  [export: AudioGetMidiVolume]
+0x10030e9f  undefined4 AudioOpenMidiDevice(int param_1,undefined4 *param_2)  [export: AudioOpenMidiDevice]
+0x10030ee2  void AudioSetMidiVolume(int param_1,undefined4 param_2)  [export: AudioSetMidiVolume]
+0x10030f40  LPCVOID AudioPrepareMidiData(undefined4 param_1,undefined4 param_2,int *param_3)  [export: AudioPrepareMidiData]
+0x10031012  undefined4 FUN_10031012(void)
+0x10031102  bool FUN_10031102(void)
+0x1003125e  int FUN_1003125e(void)
+0x1003132c  int FUN_1003132c(int param_1)
+0x100313fc  uint FUN_100313fc(void)
+0x10031474  bool FUN_10031474(int param_1,byte param_2)
+0x100315fa  undefined4 FUN_100315fa(int param_1,undefined4 param_2)
+0x100316eb  int FUN_100316eb(uint param_1)
+0x10031777  undefined4 FUN_10031777(int param_1)
+0x10031834  undefined4 FUN_10031834(int param_1,uint param_2)
+0x10031927  undefined4 FUN_10031927(void)
+0x10031970  void AudioService(int param_1)  [export: AudioService]
+0x10031b4b  void FUN_10031b4b(void)
+0x10031bac  void FUN_10031bac(void)
+0x10031c4e  void FUN_10031c4e(void)
+0x10031cf3  undefined4 FUN_10031cf3(void)
+0x10031dfc  void FUN_10031dfc(void)
+0x10031e72  uint FUN_10031e72(void)
+0x10031f75  ushort FUN_10031f75(void)
+0x1003208e  void FUN_1003208e(int param_1)
+0x10032130  void FUN_10032130(int *param_1)
+0x10032283  undefined4 FUN_10032283(int param_1)
+0x100322e2  void FUN_100322e2(void)
+0x10032334  void AudioTimerProc(void)  [export: AudioTimerProc]
+0x10032390  void FUN_10032390(void)
+0x100323ed  void FUN_100323ed(void)
+0x10032473  void FUN_10032473(void)
+0x100324ca  void FUN_100324ca(void)
+0x10032580  void FUN_10032580(void)
+0x10032624  void FUN_10032624(char *param_1,int param_2,int param_3)
+0x100326d8  void FUN_100326d8(int param_1,undefined4 *param_2,uint param_3,undefined4 *param_4,uint param_5, uint *param_6)
+0x100327d0  void FUN_100327d0(int *param_1,uint param_2)
+0x100329b9  undefined4 FUN_100329b9(int param_1,int param_2)
+0x10032a3f  undefined4 FUN_10032a3f(undefined4 param_1,uint param_2)
+0x10032ab4  undefined4 FUN_10032ab4(int param_1)
+0x10032b56  uint FUN_10032b56(int param_1,uint param_2)
+0x10032c2c  void FUN_10032c2c(int *param_1)
+0x10032cf0  undefined4 FUN_10032cf0(int param_1)
+0x10032d23  undefined4 FUN_10032d23(int *param_1)
+0x10032ee0  uint FUN_10032ee0(uint param_1,short param_2,short param_3,uint param_4)
+0x10032f31  uint FUN_10032f31(uint param_1,short param_2,uint param_3)
+0x10032f90  int FUN_10032f90(int *param_1,byte *param_2,uint param_3,int param_4)
+0x100330f6  int FUN_100330f6(int *param_1,short *param_2,uint param_3,int param_4)
+0x10033270  void FUN_10033270(undefined1 *param_1,undefined1 *param_2,uint param_3,int param_4,int *param_5)
+0x100332bc  void FUN_100332bc(short *param_1,byte *param_2,uint param_3,int param_4,int *param_5)
+0x10033316  void FUN_10033316(char *param_1,undefined2 *param_2,uint param_3,uint param_4,int *param_5)
+0x1003336f  void FUN_1003336f(undefined2 *param_1,undefined2 *param_2,uint param_3,uint param_4,int *param_5)
+0x100333c6  void FUN_100333c6(undefined1 *param_1,undefined1 *param_2,int param_3,uint param_4,int *param_5)
+0x1003340f  void FUN_1003340f(short *param_1,char *param_2,uint param_3,uint param_4,int *param_5)
+0x10033465  void FUN_10033465(char *param_1,undefined2 *param_2,int param_3,uint param_4,int *param_5)
+0x100334b7  void FUN_100334b7(undefined2 *param_1,undefined2 *param_2,uint param_3,uint param_4,int *param_5)
+0x1003350a  void FUN_1003350a(short *param_1,byte *param_2,uint param_3,int param_4,int *param_5)
+0x1003355e  void FUN_1003355e(char *param_1,undefined2 *param_2,int param_3,uint param_4,int *param_5)
+0x100335b0  int * CompressBitmapInit(void)  [export: CompressBitmapInit]
+0x10033672  int CompressBitmapData(undefined4 *param_1,uint param_2,byte *param_3,undefined *param_4, undefined4 param_5)  [export: CompressBitmapData]
+0x10033ae0  undefined4 CompressBitmapWriteEOD(int param_1,undefined *param_2,undefined4 param_3)  [export: CompressBitmapWriteEOD]
+0x10033b1c  void CompressBitmapExit(int *param_1)  [export: CompressBitmapExit]
+0x10033b60  undefined4 CompressWaveData(int *param_1,short *param_2,uint param_3)  [export: CompressWaveData]
+0x10033c0f  void CompressWaveExit(HLOCAL param_1)  [export: CompressWaveExit]
+0x10033c34  undefined4 FUN_10033c34(HLOCAL param_1)
+0x10033c6b  HLOCAL CompressWaveInit(short param_1,uint param_2,undefined *param_3,undefined4 param_4,int param_5 )  [export: CompressWaveInit]
+0x10033d01  HLOCAL FUN_10033d01(short param_1)
+0x10033d90  void DecompressBitmapInit(void)  [export: DecompressBitmapInit]
+0x10033da5  bool DecompressBitmapData(int param_1,ushort *param_2,undefined4 *param_3,uint param_4)  [export: DecompressBitmapData]
+0x10033f67  undefined4 DecompressBitmapExit(int *param_1)  [export: DecompressBitmapExit]
+0x10033f90  int DecompressWaveData(int *param_1,undefined2 *param_2,uint param_3)  [export: DecompressWaveData]
+0x100340be  void DecompressWaveExit(HLOCAL param_1)  [export: DecompressWaveExit]
+0x100340e3  undefined4 FUN_100340e3(HLOCAL param_1)
+0x1003411a  HLOCAL DecompressWaveInit(short param_1,uint param_2,undefined *param_3,undefined4 param_4, undefined4 *param_5)  [export: DecompressWaveInit]
+0x100341ce  HLOCAL FUN_100341ce(short param_1,uint param_2)
+0x10034269  undefined4 DecompressWaveReset(undefined4 *param_1)  [export: DecompressWaveReset]
+0x100342f0  int ima2pcm(int *param_1,undefined2 *param_2,byte *param_3,int param_4,int param_5)  [export: ima2pcm]
+0x100345c0  void FUN_100345c0(undefined4 *param_1,ushort param_2)
+0x100346aa  undefined2 * FUN_100346aa(void)
+0x1003476d  void FUN_1003476d(int param_1)
+0x100347c0  uint FUN_100347c0(uint *param_1,uint param_2,byte *param_3,int param_4)
+0x10034ab0  uint __cdecl FUN_10034ab0(int param_1,uint param_2,int param_3,int *param_4)
+0x10034b0b  undefined4 __cdecl FUN_10034b0b(char *param_1,int param_2)
+0x10034b73  int __cdecl FUN_10034b73(char *param_1,int param_2,int param_3,int *param_4)
+0x10034c1e  uint __cdecl FUN_10034c1e(char *param_1,int param_2,int param_3,int *param_4)
+0x10034cc8  undefined4 __cdecl FUN_10034cc8(undefined1 param_1,int param_2,int param_3,int *param_4)
+0x10034dc7  undefined4 __cdecl FUN_10034dc7(int param_1,uint param_2,int param_3,int *param_4)
+0x10034f35  int __cdecl FUN_10034f35(char *param_1,int param_2,int param_3)
+0x10034fe0  uint FUN_10034fe0(int *param_1,byte *param_2,short *param_3,uint param_4,int param_5)
+0x100353a0  void FUN_100353a0(int param_1,ushort param_2)
+0x100355b0  int * FUN_100355b0(void)
+0x10035671  void FUN_10035671(int *param_1)
+0x100356c0  uint __fastcall FUN_100356c0(undefined4 param_1)
+0x1003588a  uint FUN_1003588a(undefined4 param_1,int param_2,ushort *param_3,int param_4,int param_5)
+0x100358e0  void SpriteAnimate(uint *param_1)  [export: SpriteAnimate]
+0x10035a48  void FUN_10035a48(void)
+0x10035a7f  undefined4 SpriteGetBounds(int param_1,LPRECT param_2)  [export: SpriteGetBounds]
+0x10035b10  bool SpriteGetPosition(int param_1,undefined4 *param_2)  [export: SpriteGetPosition]
+0x10035b4f  void SpriteOffset(undefined4 param_1,int *param_2,int param_3,int param_4)  [export: SpriteOffset]
+0x10035c02  void SpriteSetMotion(int param_1,int param_2)  [export: SpriteSetMotion]
+0x10035c44  void SpriteSetPosition(undefined4 param_1,int *param_2,int param_3,int param_4,int param_5)  [export: SpriteSetPosition]
+0x10035c75  void SpriteSetServiceProc(int param_1,undefined4 param_2,undefined4 param_3)  [export: SpriteSetServiceProc]
+0x10035caa  void SpriteSetSpeed(int param_1,int param_2)  [export: SpriteSetSpeed]
+0x10035cf0  undefined4 SpriteAppendBitmap(undefined4 param_1,int *param_2,int param_3)  [export: SpriteAppendBitmap]
+0x10035e86  undefined4 FUN_10035e86(int *param_1)
+0x10035f66  undefined4 SpriteAppendBitmaps(undefined4 param_1,int *param_2,int param_3,uint param_4)  [export: SpriteAppendBitmaps]
+0x10036138  undefined4 * SpriteCopy(int *param_1,undefined4 *param_2)  [export: SpriteCopy]
+0x10036267  HLOCAL FUN_10036267(int param_1)
+0x10036410  HLOCAL FUN_10036410(HLOCAL param_1)
+0x100364a8  int * SpriteCreate(int *param_1,int param_2,int param_3)  [export: SpriteCreate]
+0x100365c2  undefined4 SpriteDestroy(int *param_1,HLOCAL param_2,int param_3,int param_4)  [export: SpriteDestroy]
+0x100366d6  void FUN_100366d6(int param_1)
+0x100367ab  void FUN_100367ab(HLOCAL param_1)
+0x10036864  void SpriteDestroyAll(undefined4 *param_1,int param_2)  [export: SpriteDestroyAll]
+0x10036930  undefined4 FUN_10036930(undefined4 param_1)
+0x1003697d  undefined4 FUN_1003697d(int param_1)
+0x100369e9  uint FUN_100369e9(int param_1)
+0x10036a4a  void FUN_10036a4a(int *param_1)
+0x10036be7  bool FUN_10036be7(int param_1)
+0x10036cc1  int FUN_10036cc1(int param_1,uint param_2,uint param_3,uint param_4)
+0x10036e10  void FUN_10036e10(int *param_1,uint param_2,int param_3)
+0x10036f00  void FUN_10036f00(int *param_1)
+0x10036fe3  void SpriteBreakLoops(int param_1,uint param_2)  [export: SpriteBreakLoops]
+0x10037014  void SpriteCallBack(int param_1,int param_2)  [export: SpriteCallBack]
+0x10037054  void SpriteCopyRect(int param_1,byte *param_2,int *param_3)  [export: SpriteCopyRect]
+0x1003712f  void SpriteClearUpdate(int param_1)  [export: SpriteClearUpdate]
+0x1003714e  undefined4 SpriteCurvePoint(int param_1,uint param_2,int param_3,int param_4,int param_5,int param_6, int param_7,int param_8,int *param_9)  [export: SpriteCurvePoint]
+0x1003719c  void SpriteEnable(int param_1,uint param_2)  [export: SpriteEnable]
+0x100371ce  undefined4 SpriteGetExtraId(int param_1)  [export: SpriteGetExtraId]
+0x100371e9  undefined4 SpriteGetId(int param_1)  [export: SpriteGetId]
+0x10037201  void SpriteGetInfo(int *param_1,int *param_2)  [export: SpriteGetInfo]
+0x10037362  undefined4 SpriteGetNumCels(int param_1)  [export: SpriteGetNumCels]
+0x1003737a  bool SpriteIsValid(int param_1)  [export: SpriteIsValid]
+0x100373a9  uint SpriteIsVisible(int param_1)  [export: SpriteIsVisible]
+0x100373ca  bool SpriteLinePoint(uint param_1,uint param_2,int param_3,int param_4,int param_5,int param_6, int *param_7)  [export: SpriteLinePoint]
+0x10037413  void SpritePause(int param_1,int param_2,int param_3)  [export: SpritePause]
+0x1003749d  void FUN_1003749d(int param_1,byte param_2)
+0x10037531  undefined8 __fastcall SpriteIsPicked(undefined4 param_1,undefined4 param_2,undefined4 param_3,int *param_4,int param_5, int param_6)  [export: SpriteIsPicked]
+0x100376e3  int * __fastcall SpritePicked(undefined4 param_1,uint param_2,int param_3,int param_4,int param_5)  [export: SpritePicked]
+0x10037911  undefined4 SpriteReplaceCellRange(undefined4 param_1,int param_2,int *param_3,int param_4,int param_5,uint param_6)  [export: SpriteReplaceCellRange]
+0x10037986  undefined4 FUN_10037986(int param_1,int *param_2,uint param_3,uint param_4)
+0x10037a4f  void SpriteSetDebugProc(int param_1,undefined4 param_2)  [export: SpriteSetDebugProc]
+0x10037a75  void SpriteSetDisplayProc(int param_1,undefined4 param_2,undefined4 param_3)  [export: SpriteSetDisplayProc]
+0x10037a9c  void SpriteSetExternalDraw(int param_1,uint param_2)  [export: SpriteSetExternalDraw]
+0x10037ad0  void SpriteSetExtraId(int param_1,undefined4 param_2)  [export: SpriteSetExtraId]
+0x10037aee  void SpriteSetId(int param_1,undefined4 param_2)  [export: SpriteSetId]
+0x10037b09  void SpriteSetLevel(int *param_1,int param_2,int param_3)  [export: SpriteSetLevel]
+0x10037ce6  undefined4 SpriteSetPaintHook(int param_1,undefined4 param_2,undefined4 param_3,undefined4 *param_4)  [export: SpriteSetPaintHook]
+0x10037d46  void SpriteSetPickMode(int param_1,uint param_2,undefined4 param_3)  [export: SpriteSetPickMode]
+0x10037d81  bool SpriteSetSendMsg(int param_1,int param_2)  [export: SpriteSetSendMsg]
+0x10037df3  void FUN_10037df3(int param_1,int *param_2)
+0x10037eb5  void SpriteSetVarTable(int param_1,undefined4 param_2)  [export: SpriteSetVarTable]
+0x10037ede  void SpriteSetPriority(int param_1,uint param_2)  [export: SpriteSetPriority]
+0x10037f41  void SpriteSetTopMost(int param_1,int *param_2)  [export: SpriteSetTopMost]
+0x10038074  undefined4 SpriteSwapOrder(int param_1,int param_2,int param_3,int param_4,int param_5)  [export: SpriteSwapOrder]
+0x10038193  void SpriteSetSync(int param_1,int param_2)  [export: SpriteSetSync]
+0x10038204  void SpriteTransfer(undefined4 *param_1,undefined4 *param_2)  [export: SpriteTransfer]
+0x10038355  void SpriteScreenShake(int param_1,int param_2,int param_3)  [export: SpriteScreenShake]
+0x10038590  void FUN_10038590(void)
+0x10038607  undefined4 SpriteChangePalette(int param_1,uint param_2,UINT param_3,undefined4 *param_4,int param_5, int param_6)  [export: SpriteChangePalette]
+0x1003870e  void FUN_1003870e(uint param_1,uint param_2)
+0x100387a5  void SpriteGetPalette(int param_1,void *param_2,int param_3,int param_4)  [export: SpriteGetPalette]
+0x100387e4  bool SpriteGetRgbPalette(int param_1,void *param_2,int param_3,int param_4)  [export: SpriteGetRgbPalette]
+0x10038848  undefined4 SpriteFadePalette(int param_1,uint param_2,uint param_3,UINT param_4,UINT param_5)  [export: SpriteFadePalette]
+0x10038902  bool SpriteRealizePalette(int param_1)  [export: SpriteRealizePalette]
+0x1003897b  HPALETTE SpriteSelectPalette(int param_1,HDC param_2)  [export: SpriteSelectPalette]
+0x100389c6  bool SpriteSetPalette(int param_1,void *param_2)  [export: SpriteSetPalette]
+0x10038a9c  bool FUN_10038a9c(void)
+0x10038bb0  void FUN_10038bb0(undefined4 *param_1,int param_2)
+0x10038cd0  void FUN_10038cd0(int param_1,int *param_2)
+0x10038da0  void FUN_10038da0(int *param_1)
+0x10038ec4  void SpriteCompToBackground(int param_1,undefined4 *param_2,int param_3)  [export: SpriteCompToBackground]
+0x10038f3d  undefined4 * FUN_10038f3d(int param_1)
+0x10039022  void SpritePaint(int param_1,int *param_2,int param_3)  [export: SpritePaint]
+0x1003913d  void SpritePaintRect(int param_1,int *param_2,int param_3)  [export: SpritePaintRect]
+0x100391da  void SpriteRefreshRect(int param_1,int *param_2)  [export: SpriteRefreshRect]
+0x1003926e  undefined4 SpriteSetBackground(int param_1,uint param_2,undefined4 *param_3)  [export: SpriteSetBackground]
+0x100393af  void FUN_100393af(void)
+0x10039592  void SpriteSetBkgTransparent(int param_1,undefined4 param_2)  [export: SpriteSetBkgTransparent]
+0x100395bb  void SpriteSetClipBox(int param_1,undefined4 *param_2)  [export: SpriteSetClipBox]
+0x10039683  void SpriteSetStretch(int param_1,undefined4 param_2)  [export: SpriteSetStretch]
+0x100396ac  bool SpriteSetZoom(int param_1,int param_2,int param_3,int param_4)  [export: SpriteSetZoom]
+0x100397c0  undefined4 SpriteSetTileBackground(int param_1,int param_2,undefined4 *param_3)  [export: SpriteSetTileBackground]
+0x100398c0  void FUN_100398c0(int param_1,int param_2,int param_3,int *param_4)
+0x10039a65  void FUN_10039a65(undefined4 *param_1,undefined4 *param_2,int param_3,uint param_4,int param_5)
+0x10039aaf  void FUN_10039aaf(void *param_1,void *param_2,int param_3,size_t param_4,int param_5)
+0x10039afc  undefined4 * SpriteDibCreate(int param_1,int param_2,int param_3)  [export: SpriteDibCreate]
+0x10039bb2  void SpriteDibCopy(int param_1,byte *param_2,uint param_3,uint param_4,undefined4 param_5, undefined4 param_6,int param_7,undefined4 param_8)  [export: SpriteDibCopy]
+0x10039beb  void SpriteDibDiff(undefined1 param_1,char *param_2,uint param_3,int param_4)  [export: SpriteDibDiff]
+0x10039c24  void SpriteDibFree(LPCVOID param_1)  [export: SpriteDibFree]
+0x10039c3f  void SpriteDibGetBox(int param_1,int *param_2)  [export: SpriteDibGetBox]
+0x10039cbc  void SpriteDibMerge(ushort param_1,ulonglong *param_2,uint param_3,int param_4,undefined4 param_5, undefined4 param_6,int param_7,undefined4 param_8)  [export: SpriteDibMerge]
+0x10039d01  void SpriteDibSet(int param_1,int param_2,int param_3,uint param_4,uint param_5,undefined1 param_6)  [export: SpriteDibSet]
+0x10039d30  void FUN_10039d30(int param_1)
+0x10039e0b  int FUN_10039e0b(ushort *param_1)
+0x10039e82  void FUN_10039e82(int param_1)
+0x10039f4c  void FUN_10039f4c(void)
+0x1003a042  undefined4 FUN_1003a042(int param_1)
+0x1003a527  ushort * FUN_1003a527(int param_1)
+0x1003a613  uint FUN_1003a613(int *param_1)
+0x1003abd0  void FUN_1003abd0(int *param_1)
+0x1003adda  void FUN_1003adda(int *param_1,int param_2)
+0x1003ae96  undefined4 FUN_1003ae96(int param_1,uint param_2)
+0x1003b02a  void SpriteEmptyQueue(undefined4 param_1,int param_2)  [export: SpriteEmptyQueue]
+0x1003b0e8  void SpriteSetMessageProc(int param_1,undefined4 param_2)  [export: SpriteSetMessageProc]
+0x1003b10e  undefined4 SpriteSetQueue(undefined4 param_1,int param_2,void *param_3,SIZE_T param_4)  [export: SpriteSetQueue]
+0x1003b1d0  undefined4 FUN_1003b1d0(int param_1,int param_2)
+0x1003b3db  undefined4 FUN_1003b3db(void)
+0x1003b58d  undefined4 FUN_1003b58d(void)
+0x1003b623  UINT FUN_1003b623(void)
+0x1003b6da  int FUN_1003b6da(int param_1,int param_2)
+0x1003b77b  void SpriteExitLibrary(undefined4 *param_1)  [export: SpriteExitLibrary]
+0x1003b80c  undefined4 FUN_1003b80c(undefined4 *param_1)
+0x1003b857  undefined4 * SpriteInitLibrary(undefined4 param_1,int param_2,uint param_3)  [export: SpriteInitLibrary]
+0x1003bb47  undefined4 * FUN_1003bb47(void)
+0x1003bb93  void SpriteResetLibrary(int param_1)  [export: SpriteResetLibrary]
+0x1003bd65  void FUN_1003bd65(int param_1)
+0x1003be91  undefined4 SpriteSetComposeFlags(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)  [export: SpriteSetComposeFlags]
+0x1003bf40  void FUN_1003bf40(int param_1,undefined4 *param_2)
+0x1003bf7d  void SpriteGetScrollPos(int param_1,undefined4 *param_2)  [export: SpriteGetScrollPos]
+0x1003bfb8  void SpriteSetScrollable(int param_1,int param_2,int param_3)  [export: SpriteSetScrollable]
+0x1003c08a  void FUN_1003c08a(int param_1,int param_2,int param_3)
+0x1003c1a6  void FUN_1003c1a6(int param_1,undefined4 *param_2)
+0x1003c32a  void SpriteSetScrollPos(int param_1,int param_2,int param_3)  [export: SpriteSetScrollPos]
+0x1003c43e  uint FUN_1003c43e(int *param_1,uint *param_2)
+0x1003c60c  void SpriteScroll(int param_1,uint param_2,int param_3,int param_4)  [export: SpriteScroll]
+0x1003c79a  void FUN_1003c79a(int param_1,undefined4 param_2,int param_3,undefined4 param_4,int param_5)
+0x1003c7f9  void FUN_1003c7f9(int param_1,int param_2,undefined4 param_3,int param_4,int param_5)
+0x1003c860  undefined4 FUN_1003c860(int *param_1)
+0x1003c9b1  void FUN_1003c9b1(int *param_1)
+0x1003cad2  void FUN_1003cad2(int param_1)
+0x1003cb0c  void FUN_1003cb0c(int param_1,int param_2)
+0x1003cbe7  undefined4 FUN_1003cbe7(int *param_1,int param_2)
+0x1003cd49  void FUN_1003cd49(uint param_1,uint param_2)
+0x1003cedc  void FUN_1003cedc(int *param_1,int param_2)
+0x1003d152  void FUN_1003d152(int *param_1,int param_2)
+0x1003d413  void FUN_1003d413(int param_1)
+0x1003d667  undefined4 FUN_1003d667(int param_1,int param_2)
+0x1003d772  void FUN_1003d772(int *param_1,int param_2,int param_3,int param_4,int param_5)
+0x1003d956  void FUN_1003d956(int param_1,int param_2,int param_3)
+0x1003d992  void SpriteHide(undefined4 param_1,int param_2,int param_3)  [export: SpriteHide]
+0x1003da10  void SpriteReplaceBitmap(undefined4 param_1,int *param_2,int param_3,int param_4)  [export: SpriteReplaceBitmap]
+0x1003db7b  void SpriteShow(undefined4 param_1,int *param_2,uint param_3,int param_4)  [export: SpriteShow]
+0x1003dc83  void SpriteShowOpaque(undefined4 param_1,int *param_2)  [export: SpriteShowOpaque]
+0x1003dd10  undefined4 SpriteHitDetect(int *param_1,int *param_2,int param_3,int param_4,int param_5)  [export: SpriteHitDetect]
+0x1003de5e  void FUN_1003de5e(undefined4 *param_1,undefined4 *param_2)
+0x1003ded2  undefined4 FUN_1003ded2(int param_1,int param_2)
+0x1003dfd9  undefined4 FUN_1003dfd9(undefined4 *param_1,int param_2)
+0x1003e0ab  undefined4 SpriteHitDetectRect(int *param_1,int *param_2,int *param_3)  [export: SpriteHitDetectRect]
+0x1003e1b0  void SpritePostMessage(undefined4 param_1,int *param_2,uint param_3,undefined4 *param_4)  [export: SpritePostMessage]
+0x1003e1dd  undefined4 FUN_1003e1dd(int *param_1,undefined4 *param_2,uint param_3,int param_4)
+0x1003e476  undefined4 FUN_1003e476(int *param_1,undefined4 *param_2,int param_3)
+0x1003e547  undefined2 * FUN_1003e547(int param_1,int param_2,int param_3)
+0x1003e606  void FUN_1003e606(int param_1)
+0x1003e647  undefined4 FUN_1003e647(int *param_1,undefined4 *param_2,int param_3,int param_4)
+0x1003e74d  undefined4 FUN_1003e74d(int param_1,int param_2)
+0x1003e78d  undefined4 FUN_1003e78d(undefined4 *param_1,int param_2)
+0x1003e7f8  undefined4 FUN_1003e7f8(int *param_1,undefined4 *param_2,int param_3)
+0x1003e98b  undefined4 FUN_1003e98b(int param_1,undefined4 *param_2,int param_3,int param_4)
+0x1003ea2f  undefined4 FUN_1003ea2f(int *param_1,int *param_2,int param_3)
+0x1003ebcb  undefined4 FUN_1003ebcb(int param_1,int param_2)
+0x1003ec3c  undefined4 FUN_1003ec3c(int *param_1,undefined4 *param_2,int param_3)
+0x1003edba  undefined4 FUN_1003edba(int *param_1,undefined4 *param_2,int param_3,int param_4)
+0x1003eec5  undefined4 FUN_1003eec5(int param_1,undefined4 *param_2,uint param_3,int param_4)
+0x1003ef93  undefined4 FUN_1003ef93(int param_1,undefined4 *param_2,int param_3)
+0x1003f00a  undefined4 FUN_1003f00a(int *param_1,int *param_2,int param_3,int param_4)
+0x1003f0ff  undefined4 FUN_1003f0ff(int param_1,int *param_2,int param_3)
+0x1003f1b4  undefined4 FUN_1003f1b4(int param_1,uint *param_2,int param_3)
+0x1003f25a  undefined4 FUN_1003f25a(int *param_1,uint *param_2,int param_3)
+0x1003f2de  undefined4 FUN_1003f2de(int param_1,int *param_2,int param_3)
+0x1003f391  undefined4 FUN_1003f391(int param_1,int *param_2,uint param_3,int param_4)
+0x1003f478  void FUN_1003f478(int *param_1,int param_2)
+0x1003f4b3  undefined4 FUN_1003f4b3(int *param_1,uint *param_2,int param_3,int param_4)
+0x1003f54f  undefined2 * FUN_1003f54f(int param_1,int param_2,int param_3)
+0x1003f672  void SpriteSendMessage(undefined4 param_1,int *param_2,uint param_3,undefined4 *param_4)  [export: SpriteSendMessage]
+0x1003f6a0  undefined4 FUN_1003f6a0(int *param_1)
+0x1003f869  bool FUN_1003f869(int param_1)
+0x1003f94d  void SpriteSetMovieProc(int param_1,undefined4 param_2)  [export: SpriteSetMovieProc]
+0x1003f980  void FUN_1003f980(int param_1,undefined4 param_2,uint param_3,int param_4)
+0x1003fa93  void FUN_1003fa93(int param_1,int param_2)
+0x1003fb8f  void FUN_1003fb8f(int *param_1)
+0x1003fc59  void FUN_1003fc59(int *param_1,undefined4 *param_2)
+0x1003fcb4  void FUN_1003fcb4(int *param_1,int param_2)
+0x1003fd10  void FUN_1003fd10(int param_1,int *param_2,int param_3,int param_4)
+0x1003fd8e  void FUN_1003fd8e(int param_1,int param_2,uint param_3,int param_4)
+0x1003fe32  void FUN_1003fe32(uint param_1,int param_2)
+0x1003ff00  void FUN_1003ff00(ushort param_1,ulonglong *param_2,uint param_3,int param_4,undefined4 param_5, undefined4 param_6,int param_7,undefined4 param_8,uint param_9,uint param_10)
+0x10040ecb  void FUN_10040ecb(ushort param_1,byte *param_2,uint param_3,int param_4,undefined4 param_5, undefined4 param_6,int param_7,undefined4 param_8,uint param_9,int param_10)
+0x10042170  undefined4 FUN_10042170(int param_1)
+0x1004222d  undefined4 FUN_1004222d(void)
+0x10042290  undefined4 FUN_10042290(undefined4 *param_1,undefined4 *param_2,undefined4 *param_3)
+0x100423b4  undefined4 FUN_100423b4(int param_1,int param_2,int param_3)
+0x10042590  undefined4 FUN_10042590(int *param_1,int *param_2,int *param_3)
+0x100425ee  undefined4 FUN_100425ee(int *param_1,int *param_2,int *param_3)
+0x10042640  void FUN_10042640(int param_1)
+0x10042800  bool FUN_10042800(int *param_1)
+0x10042d10  void FUN_10042d10(int param_1,byte *param_2,uint param_3,uint param_4,undefined4 param_5, undefined4 param_6,int param_7,undefined4 param_8,uint param_9)
+0x10042f50  void FUN_10042f50(int param_1,uint param_2,int param_3,int param_4,int param_5,int param_6, int param_7,int param_8,int *param_9)
+0x10042ff0  void FUN_10042ff0(uint param_1,uint param_2,int param_3,int param_4,int param_5,int param_6, int *param_7)
+0x10043050  undefined8 __fastcall FUN_10043050(undefined4 param_1,undefined4 param_2,int param_3,int param_4,uint param_5,uint param_6 )
+0x10043100  void FUN_10043100(undefined1 *param_1,byte *param_2,byte param_3,uint param_4,short param_5)
+0x10043160  undefined4 * FUN_10043160(int param_1)
+0x100433bc  void FUN_100433bc(int *param_1)
+0x10043472  void FUN_10043472(void)
+0x100436f1  void FUN_100436f1(undefined4 *param_1,int param_2,int param_3,int param_4,undefined4 param_5, uint param_6,int param_7,int param_8)
+0x10043836  void FUN_10043836(void)
+0x10043a50  void FUN_10043a50(undefined1 param_1,char *param_2,uint param_3,int param_4)
+0x10043b30  void FUN_10043b30(int param_1,int param_2,int param_3,uint param_4,uint param_5,undefined1 param_6)
+0x10043bf0  bool FUN_10043bf0(int *param_1)
+0x10043d6e  bool FUN_10043d6e(int *param_1)
+0x10043e0a  undefined4 FUN_10043e0a(int *param_1)
+0x10043fb0  bool FUN_10043fb0(int *param_1)
+0x1004412e  bool FUN_1004412e(int *param_1)
+0x100441e0  void FUN_100441e0(ushort param_1,byte *param_2,uint param_3,int param_4,undefined4 param_5, undefined4 param_6,int param_7,undefined4 param_8,uint param_9)
+0x10044640  undefined2 FUN_10044640(void)
+0x1004467e  void FUN_1004467e(void)
+0x100446c5  void FUN_100446c5(void)
+0x10044721  undefined4 FUN_10044721(byte *param_1,byte *param_2,int param_3,int param_4,int param_5,int param_6,int param_7 ,int param_8,uint param_9,uint param_10)
+0x10044a90  undefined8 FUN_10044a90(void)
+0x10044b3a  void FUN_10044b3a(void)
+0x10044bd0  byte * FUN_10044bd0(int param_1,byte *param_2,SIZE_T *param_3)
+0x10044cc1  void FUN_10044cc1(int param_1,UINT param_2)
+0x10044cfb  void FUN_10044cfb(HMMIO param_1)
+0x10044d1b  int FUN_10044d1b(int param_1,uint param_2)
+0x10044d64  undefined4 ResCloseFile(int *param_1)  [export: ResCloseFile]
+0x10044f16  void FUN_10044f16(int param_1)
+0x10044fa4  uint ResCopyResource(int param_1,uint param_2)  [export: ResCopyResource]
+0x10045132  void FUN_10045132(undefined4 *param_1)
+0x10045190  uint ResDynamicResource(int param_1,char param_2,undefined4 param_3)  [export: ResDynamicResource]
+0x10045221  undefined4 ResDeleteResource(int param_1,uint param_2)  [export: ResDeleteResource]
+0x100452c2  void ResExpandBitmapDib(int param_1,byte *param_2)  [export: ResExpandBitmapDib]
+0x100452e3  void ResExpandBitmapRec(int param_1,int *param_2,undefined4 param_3)  [export: ResExpandBitmapRec]
+0x10045367  int ResExtractFile(undefined4 *param_1,uint param_2,HMMIO param_3)  [export: ResExtractFile]
+0x10045568  undefined4 FUN_10045568(int param_1,HMMIO param_2,HMMIO param_3,SIZE_T param_4,SIZE_T param_5)
+0x10045637  bool FUN_10045637(HMMIO param_1,HPSTR param_2,LONG param_3)
+0x10045670  bool FUN_10045670(HMMIO param_1,LONG param_2)
+0x100456a7  size_t ResGetTitle(int param_1,void *param_2,size_t param_3)  [export: ResGetTitle]
+0x10045701  HPSTR ResLoadKeyResource(undefined4 *param_1,uint param_2,SIZE_T *param_3)  [export: ResLoadKeyResource]
+0x100457d4  void ResLoadNameTable(undefined4 *param_1,SIZE_T *param_2)  [export: ResLoadNameTable]
+0x100457f5  uint ResLoadPalette(undefined4 *param_1,HPSTR param_2)  [export: ResLoadPalette]
+0x10045893  byte * ResLoadResource(int param_1,uint param_2,SIZE_T *param_3)  [export: ResLoadResource]
+0x10045ade  byte * FUN_10045ade(int param_1,HMMIO param_2,int param_3,SIZE_T *param_4)
+0x10045c44  undefined4 FUN_10045c44(int param_1,HMMIO param_2,HPSTR param_3,int param_4)
+0x10045d57  int * ResOpenFile(LPCSTR param_1,uint param_2)  [export: ResOpenFile]
+0x10045eae  undefined4 FUN_10045eae(undefined4 *param_1)
+0x10045f26  undefined4 FUN_10045f26(undefined4 *param_1)
+0x100460a0  undefined4 FUN_100460a0(undefined4 *param_1)
+0x10046112  undefined4 FUN_10046112(undefined4 *param_1)
+0x10046209  bool FUN_10046209(undefined4 *param_1)
+0x10046267  undefined4 FUN_10046267(undefined4 *param_1)
+0x100462df  void FUN_100462df(LPCSTR param_1,uint param_2)
+0x1004636d  undefined4 FUN_1004636d(int param_1,LPCSTR param_2)
+0x100464c2  bool FUN_100464c2(HMMIO param_1,char *param_2)
+0x100465e3  int FUN_100465e3(int param_1,uint param_2,HPSTR param_3,int param_4,int param_5)
+0x100466d0  undefined4 ResCountResources(int param_1,int *param_2)  [export: ResCountResources]
+0x1004670c  undefined4 ResCountStrings(int param_1)  [export: ResCountStrings]
+0x10046727  undefined4 ResCountVariables(int param_1)  [export: ResCountVariables]
+0x10046742  undefined4 ResEnumEntries(int param_1,undefined *param_2,undefined4 param_3)  [export: ResEnumEntries]
+0x100467d0  undefined4 ResEnumResources(int param_1,undefined *param_2)  [export: ResEnumResources]
+0x10046861  undefined4 ResEnumVariables(int param_1,undefined *param_2)  [export: ResEnumVariables]
+0x10046903  undefined1 ResGetBuildType(int param_1)  [export: ResGetBuildType]
+0x10046941  int ResGetConstStr(int param_1,uint param_2)  [export: ResGetConstStr]
+0x10046992  undefined4 FUN_10046992(int param_1)
+0x100469be  undefined4 ResGetIndex(int param_1,LPCSTR param_2)  [export: ResGetIndex]
+0x10046aaa  undefined4 ResGetMaxFadeColors(int param_1)  [export: ResGetMaxFadeColors]
+0x10046ad6  undefined4 ResGetMaxTransColors(int param_1)  [export: ResGetMaxTransColors]
+0x10046b02  undefined4 FUN_10046b02(int param_1,uint param_2)
+0x10046b47  undefined4 ResGetSize(int param_1,uint param_2)  [export: ResGetSize]
+0x10046b8c  undefined1 ResGetType(int param_1,uint param_2)  [export: ResGetType]
+0x10046bd4  void ResSetNotify(int param_1,undefined4 param_2)  [export: ResSetNotify]
+0x10046bf2  undefined4 ResSetCallBack(int param_1,undefined4 param_2,undefined4 param_3)  [export: ResSetCallBack]
+0x10046c40  bool FUN_10046c40(undefined4 *param_1)
+0x10046d18  bool FUN_10046d18(HMMIO param_1,char *param_2,LONG param_3)
+0x10046d51  int * ResCreateFile(LPSTR param_1)  [export: ResCreateFile]
+0x10046e1e  void ResGetHeader(int param_1,undefined4 *param_2)  [export: ResGetHeader]
+0x10046e43  void ResWriteHeader(undefined4 *param_1,undefined4 *param_2)  [export: ResWriteHeader]
+0x10046e7a  void ResSetBuildType(int param_1,undefined1 param_2)  [export: ResSetBuildType]
+0x10046ea5  void ResSetEntryId(int param_1,undefined4 param_2)  [export: ResSetEntryId]
+0x10046ed0  void ResSetStringCount(int param_1,undefined4 param_2)  [export: ResSetStringCount]
+0x10046efb  void ResSetTitle(int param_1,LPCSTR param_2,LPCSTR param_3)  [export: ResSetTitle]
+0x10046fb6  void ResSetVariableCount(int param_1,undefined4 param_2)  [export: ResSetVariableCount]
+0x10046fe1  undefined4 ResWriteIndexBufs(undefined4 *param_1,undefined4 *param_2,uint param_3,undefined4 param_4)  [export: ResWriteIndexBufs]
+0x100470b7  undefined4 ResWriteKeyResource(undefined4 *param_1,uint param_2,char *param_3,int param_4)  [export: ResWriteKeyResource]
+0x1004716a  void ResWritePalette(undefined4 *param_1,char *param_2,int param_3,undefined4 param_4, undefined4 param_5)  [export: ResWritePalette]
+0x100471aa  void ResWriteScriptBuf(undefined4 *param_1,char *param_2,int param_3,undefined4 *param_4, uint param_5)  [export: ResWriteScriptBuf]
+0x10047220  void FUN_10047220(HLOCAL param_1)
+0x1004723c  LONG FUN_1004723c(undefined4 *param_1,HPSTR param_2,LONG param_3)
+0x100472a6  undefined4 FUN_100472a6(int param_1)
+0x100472ca  int * ResCreateMidiEvent(int param_1,undefined4 param_2,uint param_3)  [export: ResCreateMidiEvent]
+0x10047340  undefined4 * FUN_10047340(int param_1,uint param_2,HPSTR param_3,LONG param_4)
+0x10047429  undefined4 FUN_10047429(HLOCAL param_1)
+0x10047451  undefined4 ResCreateWaveEvent(int param_1,undefined4 param_2,uint param_3,undefined *param_4)  [export: ResCreateWaveEvent]
+0x100474d0  void ResExitLibrary(void)  [export: ResExitLibrary]
+0x100474e2  undefined4 * ResInitLibrary(HMODULE param_1)  [export: ResInitLibrary]
+0x10047540  void FUN_10047540(void)
+0x10047611  void FUN_10047611(LPCSTR param_1,int param_2)
+0x1004765b  void FUN_1004765b(int param_1,int param_2)
+0x10047702  void FUN_10047702(int param_1,undefined4 param_2,uint *param_3)
+0x1004776f  void FUN_1004776f(int param_1,int param_2)
+0x100478b0  bool FUN_100478b0(int param_1,HMMIO param_2,HMMIO param_3)
+0x100479d0  void FUN_100479d0(int param_1,int param_2)
+0x10047ad0  undefined4 FUN_10047ad0(int param_1,undefined *param_2,undefined4 *param_3,uint param_4)
+0x10047bf1  undefined4 FUN_10047bf1(int param_1,undefined *param_2,uint *param_3,undefined4 *param_4,int param_5)
+0x10047d3c  int FUN_10047d3c(undefined4 param_1,uint *param_2,uint *param_3,int param_4)
+0x10047dee  byte * FUN_10047dee(int param_1,undefined4 *param_2,int param_3,SIZE_T *param_4)
+0x10047f0f  void FUN_10047f0f(int param_1,int param_2,uint param_3)
+0x100480d0  void FUN_100480d0(byte *param_1,byte *param_2)
+0x10048140  longlong __ftol(void)
+0x100481aa  void __fastcall FUN_100481aa(undefined4 param_1)
+0x100481c0  void __cdecl __fpmath(int param_1)
+0x100481f0  void FUN_100481f0(void)
+0x1004823a  void __fastcall FUN_1004823a(undefined4 param_1)
+0x1004828c  undefined1 [10] FUN_1004828c(void)
+0x100482bc  undefined1 [10] FUN_100482bc(void)
+0x10048300  void __fastcall __cintrindisp2(undefined4 param_1,int param_2)
+0x1004833e  void __fastcall __cintrindisp1(undefined4 param_1,int param_2)
+0x1004837b  void __cdecl __ctrandisp2(uint param_1,int param_2,uint param_3,int param_4)
+0x100483c3  void FUN_100483c3(void)
+0x100483ca  void FUN_100483ca(void)
+0x100484fb  void __cdecl __ctrandisp1(uint param_1,int param_2)
+0x1004852e  float10 __cdecl __fload(uint param_1,int param_2)
+0x10048570  void __setdefaultprecision(void)
+0x10048590  undefined1 __ms_p5_test_fdiv(void)
+0x100485e0  void __ms_p5_mp_test_fdiv(void)
+0x10048750  errno_t __cdecl __cftoe(double *_Value,char *_Buf,size_t _SizeInBytes,int _Dec,int _Caps)
+0x100487d0  undefined1 * __cdecl __cftoe2(undefined1 *param_1,int param_2,int param_3,int *param_4,char param_5)
+0x100488c0  errno_t __cdecl __cftof(double *_Value,char *_Buf,size_t _SizeInBytes,int _Dec)
+0x10048930  char * __cdecl __cftof2(char *param_1,uint param_2,int *param_3,char param_4)
+0x100489f0  void __cdecl __cftog(double *param_1,char *param_2,size_t param_3,int param_4)
+0x10048b10  void __cdecl __shift(char *param_1,int param_2)
+0x10048b60  void __fastcall __trandisp1(undefined4 param_1,int param_2)
+0x10048bc7  void __fastcall __trandisp2(undefined4 param_1,int param_2)
+0x10048d06  undefined1 [10] FUN_10048d06(void)
+0x10048d23  void FUN_10048d23(void)
+0x10048d30  void __cdecl __87except(int param_1,int *param_2,ushort *param_3)
+0x10048e50  uint __cdecl __control87(uint _NewValue,uint _Mask)
+0x10048e90  uint __cdecl __controlfp(uint _NewValue,uint _Mask)
+0x10048eb0  uint __cdecl __abstract_cw(ushort param_1)
+0x10048f60  void __hw_cw(void)
+0x10048ff0  undefined4 __cdecl __ZeroTail(int param_1,int param_2)
+0x10049060  void __cdecl __IncMan(int param_1,int param_2)
+0x100490d0  undefined4 __cdecl __RoundMan(int param_1,int param_2)
+0x10049180  void __cdecl __CopyMan(undefined4 *param_1,undefined4 *param_2)
+0x100491a0  void __cdecl __FillZeroMan(undefined4 *param_1)
+0x100491b0  undefined4 __cdecl __IsZeroMan(int *param_1)
+0x100491d0  void __cdecl __ShrMan(uint *param_1,int param_2)
+0x10049280  undefined4 __cdecl __ld12cvt(ushort *param_1,uint *param_2,int *param_3)
+0x10049450  INTRNCVT_STATUS __cdecl FID_conflict___ld12tod(_LDBL12 *_Ifp,_CRT_DOUBLE *_D)
+0x10049470  INTRNCVT_STATUS __cdecl FID_conflict___ld12tod(_LDBL12 *_Ifp,_CRT_DOUBLE *_D)
+0x10049490  int __cdecl FID_conflict___atodbl(_CRT_FLOAT *_Result,char *_Str)
+0x100494d0  int __cdecl FID_conflict___atodbl(_CRT_FLOAT *_Result,char *_Str)
+0x10049510  errno_t __cdecl __fptostr(char *_Buf,size_t _SizeInBytes,int _Digits,STRFLT _PtFlt)
+0x100495a0  STRFLT __cdecl __fltout2(_CRT_DOUBLE _Dbl,STRFLT _Flt,char *_ResultStr,size_t _SizeInBytes)
+0x10049630  void __cdecl ___dtold(uint *param_1,uint *param_2)
+0x100496f0  void __cdecl __raise_exc(uint *param_1,uint *param_2,uint param_3,int param_4,uint *param_5,uint *param_6)
+0x10049a60  bool __cdecl __handle_exc(uint param_1,double *param_2,uint param_3)
+0x10049d20  errno_t __cdecl __set_errno(int _Value)
+0x10049d50  undefined4 FUN_10049d50(void)
+0x10049d60  int __statfp(void)
+0x10049d80  int __clrfp(void)
+0x10049da0  int __ctrlfp(void)
+0x10049de0  void FUN_10049de0(void)
+0x10049e40  undefined4 __cdecl ___addl(uint param_1,uint param_2,uint *param_3)
+0x10049e70  void __cdecl ___add_12(uint *param_1,uint *param_2)
+0x10049ee0  void __cdecl ___shl_12(uint *param_1)
+0x10049f20  void __cdecl ___shr_12(uint *param_1)
+0x10049f60  void __cdecl ___mtold12(char *param_1,int param_2,uint *param_3)
+0x1004a050  uint __cdecl ___strgtold12(_LDBL12 *pld12,char **p_end_ptr,char *str,int mult12,int scale,int decpt, int implicit_E)
+0x1004a7a0  undefined4 __cdecl _I10_OUTPUT(int param_1,uint param_2,ushort param_3,int param_4,byte param_5,short *param_6)
+0x1004ab40  float10 __cdecl __set_exp(undefined4 param_1,undefined4 param_2,short param_3)
+0x1004ab80  float10 __cdecl __decomp(uint param_1,uint param_2,int *param_3)
+0x1004ac70  void __cdecl ___ld12mul(int *param_1,int *param_2)
+0x1004af20  void __cdecl ___multtenpow12(int *param_1,uint param_2,int param_3)
+0x1004af9c  void DirectDrawCreate(void)

@@ -1,0 +1,11 @@
+10048b40  0ac9                     OR OR CL,CL
+10048b42  7512                     JNZ JNZ 0x10048b56
+10048b44  d9fa                     FSQRT FSQRT
+10048b46  c3                       RET RET
+10048b4c  d9e4                     FTST FTST
+10048b4e  9bdfe0                   FSTSW FSTSW AX
+10048b51  9b                       WAIT WAIT
+10048b52  9e                       SAHF SAHF
+10048b53  75eb                     JNZ JNZ 0x10048b40
+10048b55  c3                       RET RET
+10048b56  e9ad010000               JMP JMP 0x10048d08

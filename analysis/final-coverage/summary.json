@@ -1,0 +1,327 @@
+{
+  "schema": "gnome-final-coverage/2",
+  "generated_by": "tools/audit_final_coverage.py",
+  "range_semantics": "REA body ends inclusive; decompiled-extra body ends exclusive; written-only; exec sections half-open.",
+  "exec_virtual_bytes": 2244259,
+  "union_written_body_bytes_in_exec": 2202266,
+  "union_pct": 98.129,
+  "remaining_bytes": 41993,
+  "remaining_pct": 1.871,
+  "union_raw_bytes_all_sections": 2202266,
+  "union_bytes_outside_exec": 0,
+  "remaining_content": {
+    "int3": 29322,
+    "other": 8831,
+    "zero": 1636,
+    "nop": 392,
+    "pointer_table": 1812
+  },
+  "remaining_content_pct_of_exec": {
+    "int3": 1.307,
+    "other": 0.393,
+    "zero": 0.073,
+    "nop": 0.017,
+    "pointer_table": 0.081
+  },
+  "failed_seed_data_residual": {
+    "uncovered_bytes": 2410,
+    "segments": [
+      {
+        "module": "RENDER.R32",
+        "address": "0x1002e76f",
+        "start": "0x1002e76f",
+        "end": "0x1002e78f"
+      },
+      {
+        "module": "RENDER.R32",
+        "address": "0x10031eea",
+        "start": "0x10031eea",
+        "end": "0x1003200f"
+      },
+      {
+        "module": "RTLIB32.DLL",
+        "address": "0x10009a69",
+        "start": "0x10009a69",
+        "end": "0x10009b5f"
+      },
+      {
+        "module": "RTLIB32.DLL",
+        "address": "0x10023888",
+        "start": "0x10023888",
+        "end": "0x1002389e"
+      },
+      {
+        "module": "RTLIB32.DLL",
+        "address": "0x100238a0",
+        "start": "0x100238a0",
+        "end": "0x100238f6"
+      },
+      {
+        "module": "RTLIB32.DLL",
+        "address": "0x1003e40f",
+        "start": "0x1003e40f",
+        "end": "0x1003e466"
+      }
+    ],
+    "note": "Failed allptr/orphan seed bodies are executable-section pointer/byte tables or an ASCII string, not functions; see analysis/rea-deep/orphan_data_candidates.json and analysis/rea-deep/failed_seed_body_disasm.txt."
+  },
+  "entry_coverage": {
+    "canonical_written_functions": 6291,
+    "primary_confirmed_written_functions": 7552,
+    "primary_confirmed_asm_only_functions": 0,
+    "primary_confirmed_total": 7552,
+    "candidate_matrix_entries": 1409,
+    "candidate_matrix_entries_inside_written_body": 1409,
+    "candidate_matrix_uncovered": 0,
+    "candidate_matrix_uncovered_entries": [],
+    "orphan_candidates": 685,
+    "orphan_entries_inside_written_body": 672,
+    "orphan_entries_known_data_table_or_string": 13,
+    "orphan_entries_unresolved": 0,
+    "orphan_uncovered_entries": [
+      {
+        "module": "RENDER.R32",
+        "address": "0x1002e76f"
+      },
+      {
+        "module": "RENDER.R32",
+        "address": "0x10031eea"
+      }
+    ],
+    "orphan_candidate_body_bytes": 55297,
+    "orphan_candidate_body_bytes_covered": 53630,
+    "orphan_candidate_body_bytes_uncovered": 1667,
+    "orphan_candidate_body_bytes_uncovered_segments": [
+      {
+        "module": "RENDER.R32",
+        "start": "0x1002e76f",
+        "end": "0x1002e78f"
+      },
+      {
+        "module": "RENDER.R32",
+        "start": "0x10031eea",
+        "end": "0x1003200f"
+      }
+    ],
+    "patched_rea_recovered_wrappers": 32,
+    "codeblock_seeds_written": 128,
+    "codeblock_seeds_total": 128,
+    "deep_recovery_contributing_functions": 1322,
+    "deep_recovery_attributed_new_bytes": 58990,
+    "deep_recovery_entity_kinds": {
+      "dispatch_or_case_block": 219,
+      "function": 656,
+      "named_function": 383,
+      "thunk_or_import": 64
+    }
+  },
+  "deep_recovery": {
+    "final_union_exec_bytes": 2202266,
+    "prior_union_exec_bytes": 2143276,
+    "union_gain_bytes": 58990,
+    "passes": {
+      "ptrtargets": {
+        "selected": 8648,
+        "written": 7225,
+        "failed": 11,
+        "external": 1412,
+        "seeded_functions": 850,
+        "seed_failed": 10,
+        "contributing_functions": 877,
+        "attributed_new_bytes": 40367,
+        "modules": {
+          "G-NOME.EXE": {
+            "contributing_functions": 3,
+            "attributed_new_bytes": 229
+          },
+          "RTLIB32.DLL": {
+            "contributing_functions": 48,
+            "attributed_new_bytes": 1981
+          },
+          "RENDER.R32": {
+            "contributing_functions": 104,
+            "attributed_new_bytes": 3061
+          },
+          "NETGN.R32": {
+            "contributing_functions": 17,
+            "attributed_new_bytes": 654
+          },
+          "SMACKER.R32": {
+            "contributing_functions": 2,
+            "attributed_new_bytes": 35
+          }
+        }
+      },
+      "coderuns": {
+        "selected": 8290,
+        "written": 6953,
+        "failed": 0,
+        "external": 1337,
+        "seeded_functions": 701,
+        "seed_failed": 0,
+        "contributing_functions": 270,
+        "attributed_new_bytes": 15511,
+        "modules": {
+          "RTLIB32.DLL": {
+            "contributing_functions": 4,
+            "attributed_new_bytes": 220
+          },
+          "RENDER.R32": {
+            "contributing_functions": 35,
+            "attributed_new_bytes": 2083
+          }
+        }
+      },
+      "tailcleanup": {
+        "selected": 7938,
+        "written": 6530,
+        "failed": 0,
+        "external": 1408,
+        "seeded_functions": 151,
+        "seed_failed": 0,
+        "contributing_functions": 161,
+        "attributed_new_bytes": 2875,
+        "modules": {
+          "G-NOME.EXE": {
+            "contributing_functions": 1,
+            "attributed_new_bytes": 9
+          },
+          "RTLIB32.DLL": {
+            "contributing_functions": 12,
+            "attributed_new_bytes": 183
+          },
+          "RENDER.R32": {
+            "contributing_functions": 29,
+            "attributed_new_bytes": 471
+          },
+          "NETGN.R32": {
+            "contributing_functions": 3,
+            "attributed_new_bytes": 183
+          },
+          "SMACKER.R32": {
+            "contributing_functions": 1,
+            "attributed_new_bytes": 4
+          }
+        }
+      },
+      "fragments": {
+        "selected": 3308,
+        "written": 2622,
+        "failed": 0,
+        "external": 686,
+        "seeded_functions": 8,
+        "seed_failed": 0,
+        "contributing_functions": 8,
+        "attributed_new_bytes": 178,
+        "modules": {
+          "RENDER.R32": {
+            "contributing_functions": 1,
+            "attributed_new_bytes": 14
+          },
+          "NETGN.R32": {
+            "contributing_functions": 1,
+            "attributed_new_bytes": 14
+          }
+        }
+      },
+      "blocktails": {
+        "selected": 4928,
+        "written": 4197,
+        "failed": 0,
+        "external": 731,
+        "seeded_functions": 6,
+        "seed_failed": 0,
+        "contributing_functions": 6,
+        "attributed_new_bytes": 59,
+        "modules": {
+          "RTLIB32.DLL": {
+            "contributing_functions": 1,
+            "attributed_new_bytes": 15
+          },
+          "RENDER.R32": {
+            "contributing_functions": 1,
+            "attributed_new_bytes": 15
+          }
+        }
+      }
+    }
+  },
+  "patched_pass": {},
+  "modules": [
+    {
+      "module": "G-NOME.EXE",
+      "exec_bytes": 11594,
+      "union_bytes_in_exec": 11059,
+      "union_pct": 95.386,
+      "remaining_bytes": 535,
+      "raw_union_bytes": 11059,
+      "union_bytes_outside_exec": 0,
+      "remaining_content": {
+        "int3": 518,
+        "other": 17
+      }
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "exec_bytes": 303010,
+      "union_bytes_in_exec": 298254,
+      "union_pct": 98.43,
+      "remaining_bytes": 4756,
+      "raw_union_bytes": 298254,
+      "union_bytes_outside_exec": 0,
+      "remaining_content": {
+        "int3": 2319,
+        "other": 2160,
+        "zero": 197,
+        "nop": 8,
+        "pointer_table": 72
+      }
+    },
+    {
+      "module": "RENDER.R32",
+      "exec_bytes": 207318,
+      "union_bytes_in_exec": 205110,
+      "union_pct": 98.935,
+      "remaining_bytes": 2208,
+      "raw_union_bytes": 205110,
+      "union_bytes_outside_exec": 0,
+      "remaining_content": {
+        "int3": 1652,
+        "other": 300,
+        "zero": 53,
+        "pointer_table": 192,
+        "nop": 11
+      }
+    },
+    {
+      "module": "NETGN.R32",
+      "exec_bytes": 58210,
+      "union_bytes_in_exec": 56339,
+      "union_pct": 96.786,
+      "remaining_bytes": 1871,
+      "raw_union_bytes": 56339,
+      "union_bytes_outside_exec": 0,
+      "remaining_content": {
+        "other": 406,
+        "zero": 98,
+        "int3": 1320,
+        "nop": 3,
+        "pointer_table": 44
+      }
+    },
+    {
+      "module": "SMACKER.R32",
+      "exec_bytes": 13874,
+      "union_bytes_in_exec": 13309,
+      "union_pct": 95.928,
+      "remaining_bytes": 565,
+      "raw_union_bytes": 13309,
+      "union_bytes_outside_exec": 0,
+      "remaining_content": {
+        "int3": 551,
+        "other": 10,
+        "zero": 4
+      }
+    }
+  ]
+}

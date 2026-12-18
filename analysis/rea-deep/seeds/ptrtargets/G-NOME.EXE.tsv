@@ -1,0 +1,4 @@
+# all uncovered pointer targets (exec-section pointers + all 4-byte windows; probe)
+0x402404	function	PTR_402404
+0x40209c	function	PTR_40209c
+0x402088	function	PTR_402088

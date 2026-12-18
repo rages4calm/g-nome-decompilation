@@ -1,0 +1,41 @@
+{"module":"G-NOME.EXE","address":"0x402860","name":"FUN_00402860","signature":"void FUN_00402860(void)","pseudocode_file":"decompiled-extra/G-NOME.EXE/functions/0x402860.c"}
+{"module":"G-NOME.EXE","address":"0x402930","name":"FUN_00402930","signature":"int FUN_00402930(void)","pseudocode_file":"decompiled-extra/G-NOME.EXE/functions/0x402930.c"}
+{"module":"G-NOME.EXE","address":"0x403490","name":"FUN_00403490","signature":"void FUN_00403490(void)","pseudocode_file":"decompiled-extra/G-NOME.EXE/functions/0x403490.c"}
+{"module":"NETGN.R32","address":"0x10007b80","name":"FUN_10007b80","signature":"void FUN_10007b80(void)","pseudocode_file":"decompiled-extra/NETGN.R32/functions/0x10007b80.c"}
+{"module":"NETGN.R32","address":"0x1000afa0","name":"FUN_1000afa0","signature":"void FUN_1000afa0(void)","pseudocode_file":"decompiled-extra/NETGN.R32/functions/0x1000afa0.c"}
+{"module":"NETGN.R32","address":"0x1000b070","name":"FUN_1000b070","signature":"int FUN_1000b070(void)","pseudocode_file":"decompiled-extra/NETGN.R32/functions/0x1000b070.c"}
+{"module":"NETGN.R32","address":"0x1000c170","name":"FUN_1000c170","signature":"undefined4 FUN_1000c170(void)","pseudocode_file":"decompiled-extra/NETGN.R32/functions/0x1000c170.c"}
+{"module":"NETGN.R32","address":"0x1000d460","name":"FUN_1000d460","signature":"void FUN_1000d460(void)","pseudocode_file":"decompiled-extra/NETGN.R32/functions/0x1000d460.c"}
+{"module":"NETGN.R32","address":"0x1000d580","name":"FUN_1000d580","signature":"undefined4 FUN_1000d580(void)","pseudocode_file":"decompiled-extra/NETGN.R32/functions/0x1000d580.c"}
+{"module":"NETGN.R32","address":"0x1000df60","name":"FUN_1000df60","signature":"undefined4 FUN_1000df60(void)","pseudocode_file":"decompiled-extra/NETGN.R32/functions/0x1000df60.c"}
+{"module":"NETGN.R32","address":"0x1000e510","name":"FUN_1000e510","signature":"undefined4 FUN_1000e510(void)","pseudocode_file":"decompiled-extra/NETGN.R32/functions/0x1000e510.c"}
+{"module":"RENDER.R32","address":"0x1002a590","name":"FUN_1002a590","signature":"void FUN_1002a590(void)","pseudocode_file":"decompiled-extra/RENDER.R32/functions/0x1002a590.c"}
+{"module":"RENDER.R32","address":"0x1002b522","name":"FUN_1002b522","signature":"float10 __fastcall FUN_1002b522(char param_1)","pseudocode_file":"decompiled-extra/RENDER.R32/functions/0x1002b522.c"}
+{"module":"RENDER.R32","address":"0x1002b585","name":"FUN_1002b585","signature":"float10 __fastcall FUN_1002b585(undefined4 param_1)","pseudocode_file":"decompiled-extra/RENDER.R32/functions/0x1002b585.c"}
+{"module":"RENDER.R32","address":"0x1002b5a2","name":"FUN_1002b5a2","signature":"void FUN_1002b5a2(void)","pseudocode_file":"decompiled-extra/RENDER.R32/functions/0x1002b5a2.c"}
+{"module":"RENDER.R32","address":"0x1002b837","name":"FUN_1002b837","signature":"unkbyte10 __fastcall FUN_1002b837(char param_1)","pseudocode_file":"decompiled-extra/RENDER.R32/functions/0x1002b837.c"}
+{"module":"RENDER.R32","address":"0x1002b83c","name":"FUN_1002b83c","signature":"float10 __fastcall FUN_1002b83c(char param_1)","pseudocode_file":"decompiled-extra/RENDER.R32/functions/0x1002b83c.c"}
+{"module":"RENDER.R32","address":"0x1002ba60","name":"FUN_1002ba60","signature":"undefined4 FUN_1002ba60(void)","pseudocode_file":"decompiled-extra/RENDER.R32/functions/0x1002ba60.c"}
+{"module":"RENDER.R32","address":"0x1002db10","name":"FUN_1002db10","signature":"void FUN_1002db10(void)","pseudocode_file":"decompiled-extra/RENDER.R32/functions/0x1002db10.c"}
+{"module":"RENDER.R32","address":"0x1002f7f0","name":"FUN_1002f7f0","signature":"undefined4 FUN_1002f7f0(void)","pseudocode_file":"decompiled-extra/RENDER.R32/functions/0x1002f7f0.c"}
+{"module":"RENDER.R32","address":"0x100301d0","name":"FUN_100301d0","signature":"undefined4 FUN_100301d0(void)","pseudocode_file":"decompiled-extra/RENDER.R32/functions/0x100301d0.c"}
+{"module":"RENDER.R32","address":"0x10030780","name":"FUN_10030780","signature":"undefined4 FUN_10030780(void)","pseudocode_file":"decompiled-extra/RENDER.R32/functions/0x10030780.c"}
+{"module":"RENDER.R32","address":"0x10030a20","name":"FUN_10030a20","signature":"void FUN_10030a20(void)","pseudocode_file":"decompiled-extra/RENDER.R32/functions/0x10030a20.c"}
+{"module":"RENDER.R32","address":"0x10030af0","name":"FUN_10030af0","signature":"int FUN_10030af0(void)","pseudocode_file":"decompiled-extra/RENDER.R32/functions/0x10030af0.c"}
+{"module":"RENDER.R32","address":"0x10032af0","name":"FUN_10032af0","signature":"void FUN_10032af0(void)","pseudocode_file":"decompiled-extra/RENDER.R32/functions/0x10032af0.c"}
+{"module":"RTLIB32.DLL","address":"0x10025750","name":"FUN_10025750","signature":"undefined4 FUN_10025750(void)","pseudocode_file":"decompiled-extra/RTLIB32.DLL/functions/0x10025750.c"}
+{"module":"RTLIB32.DLL","address":"0x10027e20","name":"FUN_10027e20","signature":"undefined4 FUN_10027e20(void)","pseudocode_file":"decompiled-extra/RTLIB32.DLL/functions/0x10027e20.c"}
+{"module":"RTLIB32.DLL","address":"0x10028800","name":"FUN_10028800","signature":"undefined4 FUN_10028800(void)","pseudocode_file":"decompiled-extra/RTLIB32.DLL/functions/0x10028800.c"}
+{"module":"RTLIB32.DLL","address":"0x10028db0","name":"FUN_10028db0","signature":"undefined4 FUN_10028db0(void)","pseudocode_file":"decompiled-extra/RTLIB32.DLL/functions/0x10028db0.c"}
+{"module":"RTLIB32.DLL","address":"0x10028f80","name":"FUN_10028f80","signature":"void FUN_10028f80(void)","pseudocode_file":"decompiled-extra/RTLIB32.DLL/functions/0x10028f80.c"}
+{"module":"RTLIB32.DLL","address":"0x10029050","name":"FUN_10029050","signature":"int FUN_10029050(void)","pseudocode_file":"decompiled-extra/RTLIB32.DLL/functions/0x10029050.c"}
+{"module":"RTLIB32.DLL","address":"0x1002a230","name":"FUN_1002a230","signature":"void FUN_1002a230(void)","pseudocode_file":"decompiled-extra/RTLIB32.DLL/functions/0x1002a230.c"}
+{"module":"RTLIB32.DLL","address":"0x100481e0","name":"FUN_100481e0","signature":"void FUN_100481e0(void)","pseudocode_file":"decompiled-extra/RTLIB32.DLL/functions/0x100481e0.c"}
+{"module":"RTLIB32.DLL","address":"0x10048262","name":"FUN_10048262","signature":"float10 __fastcall FUN_10048262(char param_1)","pseudocode_file":"decompiled-extra/RTLIB32.DLL/functions/0x10048262.c"}
+{"module":"RTLIB32.DLL","address":"0x100482c5","name":"FUN_100482c5","signature":"float10 __fastcall FUN_100482c5(undefined4 param_1)","pseudocode_file":"decompiled-extra/RTLIB32.DLL/functions/0x100482c5.c"}
+{"module":"RTLIB32.DLL","address":"0x100482e2","name":"FUN_100482e2","signature":"void FUN_100482e2(void)","pseudocode_file":"decompiled-extra/RTLIB32.DLL/functions/0x100482e2.c"}
+{"module":"RTLIB32.DLL","address":"0x10048b47","name":"FUN_10048b47","signature":"unkbyte10 __fastcall FUN_10048b47(char param_1)","pseudocode_file":"decompiled-extra/RTLIB32.DLL/functions/0x10048b47.c"}
+{"module":"RTLIB32.DLL","address":"0x10048b4c","name":"FUN_10048b4c","signature":"float10 __fastcall FUN_10048b4c(char param_1)","pseudocode_file":"decompiled-extra/RTLIB32.DLL/functions/0x10048b4c.c"}
+{"module":"SMACKER.R32","address":"0x10003b10","name":"FUN_10003b10","signature":"void FUN_10003b10(void)","pseudocode_file":"decompiled-extra/SMACKER.R32/functions/0x10003b10.c"}
+{"module":"SMACKER.R32","address":"0x10003be0","name":"FUN_10003be0","signature":"int FUN_10003be0(void)","pseudocode_file":"decompiled-extra/SMACKER.R32/functions/0x10003be0.c"}
+{"module":"SMACKER.R32","address":"0x10003d90","name":"FUN_10003d90","signature":"void FUN_10003d90(void)","pseudocode_file":"decompiled-extra/SMACKER.R32/functions/0x10003d90.c"}

@@ -1,0 +1,98 @@
+[
+ {
+  "module": "G-NOME.EXE",
+  "address": "0x402860",
+  "candidate": {
+   "address": "0x402860",
+   "confidence": "strong",
+   "pointer_count": 1,
+   "origin": "pointer",
+   "code_bytes": 199,
+   "first_insn": "cmp dword ptr [0x4074b0], 0"
+  },
+  "status": "decompiled_new_function",
+  "confirmed_missed": true,
+  "confirmed_missed_via": "decompiled_new_function",
+  "ghidra_existed_before": false,
+  "ghidra_name": "FUN_00402860",
+  "ghidra_entry": "0x402860",
+  "ghidra_body_ranges": [
+   {
+    "start": "0x402860",
+    "end": "0x402927"
+   }
+  ],
+  "ghidra_body_bytes": 199,
+  "decompile_completed": true,
+  "decompile_error": "",
+  "pseudocode_file": "decompiled-extra/G-NOME.EXE/functions/0x402860.c",
+  "pseudocode_bytes": 1819,
+  "pseudocode_chars": 1819,
+  "disassembly_file": "decompiled-extra/G-NOME.EXE/disassembly/0x402860.asm.txt",
+  "disassembly_insn_count": 57
+ },
+ {
+  "module": "G-NOME.EXE",
+  "address": "0x402930",
+  "candidate": {
+   "address": "0x402930",
+   "confidence": "strong",
+   "pointer_count": 1,
+   "origin": "pointer",
+   "code_bytes": 20,
+   "first_insn": "call 0x403490"
+  },
+  "status": "decompiled_new_function",
+  "confirmed_missed": true,
+  "confirmed_missed_via": "decompiled_new_function",
+  "ghidra_existed_before": false,
+  "ghidra_name": "FUN_00402930",
+  "ghidra_entry": "0x402930",
+  "ghidra_body_ranges": [
+   {
+    "start": "0x402930",
+    "end": "0x402944"
+   }
+  ],
+  "ghidra_body_bytes": 20,
+  "decompile_completed": true,
+  "decompile_error": "",
+  "pseudocode_file": "decompiled-extra/G-NOME.EXE/functions/0x402930.c",
+  "pseudocode_bytes": 1657,
+  "pseudocode_chars": 1657,
+  "disassembly_file": "decompiled-extra/G-NOME.EXE/disassembly/0x402930.asm.txt",
+  "disassembly_insn_count": 5
+ },
+ {
+  "module": "G-NOME.EXE",
+  "address": "0x403490",
+  "candidate": {
+   "address": "0x403490",
+   "confidence": "strong",
+   "pointer_count": 0,
+   "origin": "direct_call",
+   "code_bytes": 11,
+   "first_insn": "push 1"
+  },
+  "status": "decompiled_new_function",
+  "confirmed_missed": true,
+  "confirmed_missed_via": "decompiled_new_function",
+  "ghidra_existed_before": false,
+  "ghidra_name": "FUN_00403490",
+  "ghidra_entry": "0x403490",
+  "ghidra_body_ranges": [
+   {
+    "start": "0x403490",
+    "end": "0x40349b"
+   }
+  ],
+  "ghidra_body_bytes": 11,
+  "decompile_completed": true,
+  "decompile_error": "",
+  "pseudocode_file": "decompiled-extra/G-NOME.EXE/functions/0x403490.c",
+  "pseudocode_bytes": 827,
+  "pseudocode_chars": 827,
+  "disassembly_file": "decompiled-extra/G-NOME.EXE/disassembly/0x403490.asm.txt",
+  "disassembly_insn_count": 4
+ }
+]

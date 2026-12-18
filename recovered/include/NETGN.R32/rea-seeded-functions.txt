@@ -1,0 +1,12 @@
+# NETGN.R32 - REA-seeded Ghidra pass functions outside the canonical unseeded inventory
+# 8 written functions: 8 confirmed seeds + 0 additional.
+# Format: <address>  <signature>  [REA-seeded; seed|additional; name]
+
+0x10007b80  void FUN_10007b80(void)  [REA-seeded; seed; FUN_10007b80]
+0x1000afa0  void ___initstdio(void)  [REA-seeded; seed; ___initstdio]
+0x1000b070  void ___endstdio(void)  [REA-seeded; seed; ___endstdio]
+0x1000c170  undefined4 FUN_1000c170(void)  [REA-seeded; seed; FUN_1000c170]
+0x1000d460  int __cdecl __flushall(void)  [REA-seeded; seed; __flushall]
+0x1000d580  int __cdecl ___init_time(threadlocinfo *_LocInfo)  [REA-seeded; seed; ___init_time]
+0x1000df60  int __cdecl ___init_monetary(threadlocinfo *_LocInfo)  [REA-seeded; seed; ___init_monetary]
+0x1000e510  undefined4 FUN_1000e510(void)  [REA-seeded; seed; FUN_1000e510]

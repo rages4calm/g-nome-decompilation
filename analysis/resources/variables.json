@@ -1,0 +1,727 @@
+{
+  "schema": "gnome-rt-variables-v1",
+  "key": 3,
+  "table_offset": 94824,
+  "table_size": 688,
+  "entry_size": 8,
+  "entry_count": 86,
+  "entry_layout": [
+    {
+      "field": "variable_id",
+      "type": "u32",
+      "offset": 0
+    },
+    {
+      "field": "initial_value",
+      "type": "i32",
+      "offset": 4
+    }
+  ],
+  "stats": {
+    "count": 86,
+    "key3_bytes": 688,
+    "unique_ids": 86,
+    "min_id": 977,
+    "max_id": 2515,
+    "min_initial_value": -2,
+    "max_initial_value": 14000,
+    "ids_ascending_by_file_order": true
+  },
+  "runtime_resolution": {
+    "RtGetVar": "0x1001ac7f: return *(u32 *)(ctx + 0x3e2f + index*4); index is 0-based",
+    "RtGetVarPtr": "0x1001aca7: returns ctx + 0x3e2f",
+    "RtGetVars": "0x1001acc9: memcpy(dst, ctx+0x3e2f+index*4, count*4)",
+    "FUN_10014e00": "0x10014e00: indirect variable read; index < 0x13fe reads ctx+0x3e2f+index*4, else redirects through ctx+0x35cf",
+    "notes": "key3 is loaded by FUN_100460a0 to ResFile+0x28c with count ResFile+0x45c = 0x2b0>>3 = 86; ResEnumVariables(ResFile 0x46861) is its only direct RTLIB consumer found. The header variable_count (667) is ResCountVariables's mutable default and is unrelated to the 86 pairs; whether the game copies these presets into ctx+0x3e2f before running scripts is inferred, not directly shown in RTLIB."
+  },
+  "variables": [
+    {
+      "order": 0,
+      "variable_id": 977,
+      "variable_id_hex": "0x3d1",
+      "initial_value": 1,
+      "initial_value_u32": 1,
+      "initial_value_hex": "0x1"
+    },
+    {
+      "order": 1,
+      "variable_id": 1203,
+      "variable_id_hex": "0x4b3",
+      "initial_value": -1,
+      "initial_value_u32": 4294967295,
+      "initial_value_hex": "0xffffffff"
+    },
+    {
+      "order": 2,
+      "variable_id": 1212,
+      "variable_id_hex": "0x4bc",
+      "initial_value": -1,
+      "initial_value_u32": 4294967295,
+      "initial_value_hex": "0xffffffff"
+    },
+    {
+      "order": 3,
+      "variable_id": 1219,
+      "variable_id_hex": "0x4c3",
+      "initial_value": -2,
+      "initial_value_u32": 4294967294,
+      "initial_value_hex": "0xfffffffe"
+    },
+    {
+      "order": 4,
+      "variable_id": 1222,
+      "variable_id_hex": "0x4c6",
+      "initial_value": 1,
+      "initial_value_u32": 1,
+      "initial_value_hex": "0x1"
+    },
+    {
+      "order": 5,
+      "variable_id": 1223,
+      "variable_id_hex": "0x4c7",
+      "initial_value": 2,
+      "initial_value_u32": 2,
+      "initial_value_hex": "0x2"
+    },
+    {
+      "order": 6,
+      "variable_id": 1224,
+      "variable_id_hex": "0x4c8",
+      "initial_value": 3,
+      "initial_value_u32": 3,
+      "initial_value_hex": "0x3"
+    },
+    {
+      "order": 7,
+      "variable_id": 1225,
+      "variable_id_hex": "0x4c9",
+      "initial_value": 98,
+      "initial_value_u32": 98,
+      "initial_value_hex": "0x62"
+    },
+    {
+      "order": 8,
+      "variable_id": 1226,
+      "variable_id_hex": "0x4ca",
+      "initial_value": 3929,
+      "initial_value_u32": 3929,
+      "initial_value_hex": "0xf59"
+    },
+    {
+      "order": 9,
+      "variable_id": 1227,
+      "variable_id_hex": "0x4cb",
+      "initial_value": 2234,
+      "initial_value_u32": 2234,
+      "initial_value_hex": "0x8ba"
+    },
+    {
+      "order": 10,
+      "variable_id": 1228,
+      "variable_id_hex": "0x4cc",
+      "initial_value": 15,
+      "initial_value_u32": 15,
+      "initial_value_hex": "0xf"
+    },
+    {
+      "order": 11,
+      "variable_id": 1229,
+      "variable_id_hex": "0x4cd",
+      "initial_value": 128,
+      "initial_value_u32": 128,
+      "initial_value_hex": "0x80"
+    },
+    {
+      "order": 12,
+      "variable_id": 1230,
+      "variable_id_hex": "0x4ce",
+      "initial_value": 1000,
+      "initial_value_u32": 1000,
+      "initial_value_hex": "0x3e8"
+    },
+    {
+      "order": 13,
+      "variable_id": 1231,
+      "variable_id_hex": "0x4cf",
+      "initial_value": 2000,
+      "initial_value_u32": 2000,
+      "initial_value_hex": "0x7d0"
+    },
+    {
+      "order": 14,
+      "variable_id": 1232,
+      "variable_id_hex": "0x4d0",
+      "initial_value": 1200,
+      "initial_value_u32": 1200,
+      "initial_value_hex": "0x4b0"
+    },
+    {
+      "order": 15,
+      "variable_id": 1240,
+      "variable_id_hex": "0x4d8",
+      "initial_value": 440,
+      "initial_value_u32": 440,
+      "initial_value_hex": "0x1b8"
+    },
+    {
+      "order": 16,
+      "variable_id": 1241,
+      "variable_id_hex": "0x4d9",
+      "initial_value": 441,
+      "initial_value_u32": 441,
+      "initial_value_hex": "0x1b9"
+    },
+    {
+      "order": 17,
+      "variable_id": 1242,
+      "variable_id_hex": "0x4da",
+      "initial_value": 442,
+      "initial_value_u32": 442,
+      "initial_value_hex": "0x1ba"
+    },
+    {
+      "order": 18,
+      "variable_id": 1243,
+      "variable_id_hex": "0x4db",
+      "initial_value": 443,
+      "initial_value_u32": 443,
+      "initial_value_hex": "0x1bb"
+    },
+    {
+      "order": 19,
+      "variable_id": 1244,
+      "variable_id_hex": "0x4dc",
+      "initial_value": -1,
+      "initial_value_u32": 4294967295,
+      "initial_value_hex": "0xffffffff"
+    },
+    {
+      "order": 20,
+      "variable_id": 1263,
+      "variable_id_hex": "0x4ef",
+      "initial_value": -1,
+      "initial_value_u32": 4294967295,
+      "initial_value_hex": "0xffffffff"
+    },
+    {
+      "order": 21,
+      "variable_id": 1264,
+      "variable_id_hex": "0x4f0",
+      "initial_value": 100,
+      "initial_value_u32": 100,
+      "initial_value_hex": "0x64"
+    },
+    {
+      "order": 22,
+      "variable_id": 1266,
+      "variable_id_hex": "0x4f2",
+      "initial_value": 1,
+      "initial_value_u32": 1,
+      "initial_value_hex": "0x1"
+    },
+    {
+      "order": 23,
+      "variable_id": 1276,
+      "variable_id_hex": "0x4fc",
+      "initial_value": 1,
+      "initial_value_u32": 1,
+      "initial_value_hex": "0x1"
+    },
+    {
+      "order": 24,
+      "variable_id": 1810,
+      "variable_id_hex": "0x712",
+      "initial_value": -1,
+      "initial_value_u32": 4294967295,
+      "initial_value_hex": "0xffffffff"
+    },
+    {
+      "order": 25,
+      "variable_id": 1833,
+      "variable_id_hex": "0x729",
+      "initial_value": 14000,
+      "initial_value_u32": 14000,
+      "initial_value_hex": "0x36b0"
+    },
+    {
+      "order": 26,
+      "variable_id": 1835,
+      "variable_id_hex": "0x72b",
+      "initial_value": 14000,
+      "initial_value_u32": 14000,
+      "initial_value_hex": "0x36b0"
+    },
+    {
+      "order": 27,
+      "variable_id": 1846,
+      "variable_id_hex": "0x736",
+      "initial_value": 235,
+      "initial_value_u32": 235,
+      "initial_value_hex": "0xeb"
+    },
+    {
+      "order": 28,
+      "variable_id": 1853,
+      "variable_id_hex": "0x73d",
+      "initial_value": 5000,
+      "initial_value_u32": 5000,
+      "initial_value_hex": "0x1388"
+    },
+    {
+      "order": 29,
+      "variable_id": 1854,
+      "variable_id_hex": "0x73e",
+      "initial_value": 11,
+      "initial_value_u32": 11,
+      "initial_value_hex": "0xb"
+    },
+    {
+      "order": 30,
+      "variable_id": 1855,
+      "variable_id_hex": "0x73f",
+      "initial_value": 11,
+      "initial_value_u32": 11,
+      "initial_value_hex": "0xb"
+    },
+    {
+      "order": 31,
+      "variable_id": 1857,
+      "variable_id_hex": "0x741",
+      "initial_value": 1,
+      "initial_value_u32": 1,
+      "initial_value_hex": "0x1"
+    },
+    {
+      "order": 32,
+      "variable_id": 1858,
+      "variable_id_hex": "0x742",
+      "initial_value": 1,
+      "initial_value_u32": 1,
+      "initial_value_hex": "0x1"
+    },
+    {
+      "order": 33,
+      "variable_id": 1980,
+      "variable_id_hex": "0x7bc",
+      "initial_value": -1,
+      "initial_value_u32": 4294967295,
+      "initial_value_hex": "0xffffffff"
+    },
+    {
+      "order": 34,
+      "variable_id": 1981,
+      "variable_id_hex": "0x7bd",
+      "initial_value": 4228,
+      "initial_value_u32": 4228,
+      "initial_value_hex": "0x1084"
+    },
+    {
+      "order": 35,
+      "variable_id": 1985,
+      "variable_id_hex": "0x7c1",
+      "initial_value": 1,
+      "initial_value_u32": 1,
+      "initial_value_hex": "0x1"
+    },
+    {
+      "order": 36,
+      "variable_id": 2039,
+      "variable_id_hex": "0x7f7",
+      "initial_value": 4,
+      "initial_value_u32": 4,
+      "initial_value_hex": "0x4"
+    },
+    {
+      "order": 37,
+      "variable_id": 2040,
+      "variable_id_hex": "0x7f8",
+      "initial_value": 4,
+      "initial_value_u32": 4,
+      "initial_value_hex": "0x4"
+    },
+    {
+      "order": 38,
+      "variable_id": 2041,
+      "variable_id_hex": "0x7f9",
+      "initial_value": 4,
+      "initial_value_u32": 4,
+      "initial_value_hex": "0x4"
+    },
+    {
+      "order": 39,
+      "variable_id": 2042,
+      "variable_id_hex": "0x7fa",
+      "initial_value": 4,
+      "initial_value_u32": 4,
+      "initial_value_hex": "0x4"
+    },
+    {
+      "order": 40,
+      "variable_id": 2043,
+      "variable_id_hex": "0x7fb",
+      "initial_value": 4,
+      "initial_value_u32": 4,
+      "initial_value_hex": "0x4"
+    },
+    {
+      "order": 41,
+      "variable_id": 2044,
+      "variable_id_hex": "0x7fc",
+      "initial_value": 4,
+      "initial_value_u32": 4,
+      "initial_value_hex": "0x4"
+    },
+    {
+      "order": 42,
+      "variable_id": 2045,
+      "variable_id_hex": "0x7fd",
+      "initial_value": 4,
+      "initial_value_u32": 4,
+      "initial_value_hex": "0x4"
+    },
+    {
+      "order": 43,
+      "variable_id": 2046,
+      "variable_id_hex": "0x7fe",
+      "initial_value": 4,
+      "initial_value_u32": 4,
+      "initial_value_hex": "0x4"
+    },
+    {
+      "order": 44,
+      "variable_id": 2118,
+      "variable_id_hex": "0x846",
+      "initial_value": 80,
+      "initial_value_u32": 80,
+      "initial_value_hex": "0x50"
+    },
+    {
+      "order": 45,
+      "variable_id": 2119,
+      "variable_id_hex": "0x847",
+      "initial_value": 1,
+      "initial_value_u32": 1,
+      "initial_value_hex": "0x1"
+    },
+    {
+      "order": 46,
+      "variable_id": 2179,
+      "variable_id_hex": "0x883",
+      "initial_value": -1,
+      "initial_value_u32": 4294967295,
+      "initial_value_hex": "0xffffffff"
+    },
+    {
+      "order": 47,
+      "variable_id": 2350,
+      "variable_id_hex": "0x92e",
+      "initial_value": 5,
+      "initial_value_u32": 5,
+      "initial_value_hex": "0x5"
+    },
+    {
+      "order": 48,
+      "variable_id": 2351,
+      "variable_id_hex": "0x92f",
+      "initial_value": 5,
+      "initial_value_u32": 5,
+      "initial_value_hex": "0x5"
+    },
+    {
+      "order": 49,
+      "variable_id": 2353,
+      "variable_id_hex": "0x931",
+      "initial_value": 1,
+      "initial_value_u32": 1,
+      "initial_value_hex": "0x1"
+    },
+    {
+      "order": 50,
+      "variable_id": 2428,
+      "variable_id_hex": "0x97c",
+      "initial_value": 1,
+      "initial_value_u32": 1,
+      "initial_value_hex": "0x1"
+    },
+    {
+      "order": 51,
+      "variable_id": 2431,
+      "variable_id_hex": "0x97f",
+      "initial_value": 1,
+      "initial_value_u32": 1,
+      "initial_value_hex": "0x1"
+    },
+    {
+      "order": 52,
+      "variable_id": 2432,
+      "variable_id_hex": "0x980",
+      "initial_value": 5,
+      "initial_value_u32": 5,
+      "initial_value_hex": "0x5"
+    },
+    {
+      "order": 53,
+      "variable_id": 2433,
+      "variable_id_hex": "0x981",
+      "initial_value": 1,
+      "initial_value_u32": 1,
+      "initial_value_hex": "0x1"
+    },
+    {
+      "order": 54,
+      "variable_id": 2437,
+      "variable_id_hex": "0x985",
+      "initial_value": 1,
+      "initial_value_u32": 1,
+      "initial_value_hex": "0x1"
+    },
+    {
+      "order": 55,
+      "variable_id": 2440,
+      "variable_id_hex": "0x988",
+      "initial_value": 1,
+      "initial_value_u32": 1,
+      "initial_value_hex": "0x1"
+    },
+    {
+      "order": 56,
+      "variable_id": 2443,
+      "variable_id_hex": "0x98b",
+      "initial_value": 1,
+      "initial_value_u32": 1,
+      "initial_value_hex": "0x1"
+    },
+    {
+      "order": 57,
+      "variable_id": 2450,
+      "variable_id_hex": "0x992",
+      "initial_value": 1,
+      "initial_value_u32": 1,
+      "initial_value_hex": "0x1"
+    },
+    {
+      "order": 58,
+      "variable_id": 2461,
+      "variable_id_hex": "0x99d",
+      "initial_value": 1,
+      "initial_value_u32": 1,
+      "initial_value_hex": "0x1"
+    },
+    {
+      "order": 59,
+      "variable_id": 2464,
+      "variable_id_hex": "0x9a0",
+      "initial_value": 1,
+      "initial_value_u32": 1,
+      "initial_value_hex": "0x1"
+    },
+    {
+      "order": 60,
+      "variable_id": 2465,
+      "variable_id_hex": "0x9a1",
+      "initial_value": 1,
+      "initial_value_u32": 1,
+      "initial_value_hex": "0x1"
+    },
+    {
+      "order": 61,
+      "variable_id": 2466,
+      "variable_id_hex": "0x9a2",
+      "initial_value": 1,
+      "initial_value_u32": 1,
+      "initial_value_hex": "0x1"
+    },
+    {
+      "order": 62,
+      "variable_id": 2470,
+      "variable_id_hex": "0x9a6",
+      "initial_value": 1,
+      "initial_value_u32": 1,
+      "initial_value_hex": "0x1"
+    },
+    {
+      "order": 63,
+      "variable_id": 2471,
+      "variable_id_hex": "0x9a7",
+      "initial_value": 10,
+      "initial_value_u32": 10,
+      "initial_value_hex": "0xa"
+    },
+    {
+      "order": 64,
+      "variable_id": 2473,
+      "variable_id_hex": "0x9a9",
+      "initial_value": 1,
+      "initial_value_u32": 1,
+      "initial_value_hex": "0x1"
+    },
+    {
+      "order": 65,
+      "variable_id": 2478,
+      "variable_id_hex": "0x9ae",
+      "initial_value": 1,
+      "initial_value_u32": 1,
+      "initial_value_hex": "0x1"
+    },
+    {
+      "order": 66,
+      "variable_id": 2479,
+      "variable_id_hex": "0x9af",
+      "initial_value": 1,
+      "initial_value_u32": 1,
+      "initial_value_hex": "0x1"
+    },
+    {
+      "order": 67,
+      "variable_id": 2480,
+      "variable_id_hex": "0x9b0",
+      "initial_value": 1,
+      "initial_value_u32": 1,
+      "initial_value_hex": "0x1"
+    },
+    {
+      "order": 68,
+      "variable_id": 2483,
+      "variable_id_hex": "0x9b3",
+      "initial_value": 1,
+      "initial_value_u32": 1,
+      "initial_value_hex": "0x1"
+    },
+    {
+      "order": 69,
+      "variable_id": 2484,
+      "variable_id_hex": "0x9b4",
+      "initial_value": 1,
+      "initial_value_u32": 1,
+      "initial_value_hex": "0x1"
+    },
+    {
+      "order": 70,
+      "variable_id": 2486,
+      "variable_id_hex": "0x9b6",
+      "initial_value": 1,
+      "initial_value_u32": 1,
+      "initial_value_hex": "0x1"
+    },
+    {
+      "order": 71,
+      "variable_id": 2487,
+      "variable_id_hex": "0x9b7",
+      "initial_value": 8,
+      "initial_value_u32": 8,
+      "initial_value_hex": "0x8"
+    },
+    {
+      "order": 72,
+      "variable_id": 2488,
+      "variable_id_hex": "0x9b8",
+      "initial_value": 10,
+      "initial_value_u32": 10,
+      "initial_value_hex": "0xa"
+    },
+    {
+      "order": 73,
+      "variable_id": 2489,
+      "variable_id_hex": "0x9b9",
+      "initial_value": 1,
+      "initial_value_u32": 1,
+      "initial_value_hex": "0x1"
+    },
+    {
+      "order": 74,
+      "variable_id": 2493,
+      "variable_id_hex": "0x9bd",
+      "initial_value": 1,
+      "initial_value_u32": 1,
+      "initial_value_hex": "0x1"
+    },
+    {
+      "order": 75,
+      "variable_id": 2494,
+      "variable_id_hex": "0x9be",
+      "initial_value": 1,
+      "initial_value_u32": 1,
+      "initial_value_hex": "0x1"
+    },
+    {
+      "order": 76,
+      "variable_id": 2497,
+      "variable_id_hex": "0x9c1",
+      "initial_value": 1,
+      "initial_value_u32": 1,
+      "initial_value_hex": "0x1"
+    },
+    {
+      "order": 77,
+      "variable_id": 2499,
+      "variable_id_hex": "0x9c3",
+      "initial_value": 1,
+      "initial_value_u32": 1,
+      "initial_value_hex": "0x1"
+    },
+    {
+      "order": 78,
+      "variable_id": 2502,
+      "variable_id_hex": "0x9c6",
+      "initial_value": 1,
+      "initial_value_u32": 1,
+      "initial_value_hex": "0x1"
+    },
+    {
+      "order": 79,
+      "variable_id": 2504,
+      "variable_id_hex": "0x9c8",
+      "initial_value": 1,
+      "initial_value_u32": 1,
+      "initial_value_hex": "0x1"
+    },
+    {
+      "order": 80,
+      "variable_id": 2507,
+      "variable_id_hex": "0x9cb",
+      "initial_value": 1,
+      "initial_value_u32": 1,
+      "initial_value_hex": "0x1"
+    },
+    {
+      "order": 81,
+      "variable_id": 2508,
+      "variable_id_hex": "0x9cc",
+      "initial_value": 1,
+      "initial_value_u32": 1,
+      "initial_value_hex": "0x1"
+    },
+    {
+      "order": 82,
+      "variable_id": 2509,
+      "variable_id_hex": "0x9cd",
+      "initial_value": 1,
+      "initial_value_u32": 1,
+      "initial_value_hex": "0x1"
+    },
+    {
+      "order": 83,
+      "variable_id": 2511,
+      "variable_id_hex": "0x9cf",
+      "initial_value": 1,
+      "initial_value_u32": 1,
+      "initial_value_hex": "0x1"
+    },
+    {
+      "order": 84,
+      "variable_id": 2514,
+      "variable_id_hex": "0x9d2",
+      "initial_value": -1,
+      "initial_value_u32": 4294967295,
+      "initial_value_hex": "0xffffffff"
+    },
+    {
+      "order": 85,
+      "variable_id": 2515,
+      "variable_id_hex": "0x9d3",
+      "initial_value": 1,
+      "initial_value_u32": 1,
+      "initial_value_hex": "0x1"
+    }
+  ]
+}

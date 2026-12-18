@@ -1,0 +1,19 @@
+# RTLIB32.DLL - REA-seeded Ghidra pass functions outside the canonical unseeded inventory
+# 15 written functions: 13 confirmed seeds + 2 additional.
+# Format: <address>  <signature>  [REA-seeded; seed|additional; name]
+
+0x10025750  undefined4 FUN_10025750(void)  [REA-seeded; seed; FUN_10025750]
+0x10027e20  int __cdecl ___init_time(threadlocinfo *_LocInfo)  [REA-seeded; seed; ___init_time]
+0x10028800  int __cdecl ___init_monetary(threadlocinfo *_LocInfo)  [REA-seeded; seed; ___init_monetary]
+0x10028db0  undefined4 FUN_10028db0(void)  [REA-seeded; seed; FUN_10028db0]
+0x10028f80  void ___initstdio(void)  [REA-seeded; seed; ___initstdio]
+0x10029050  void ___endstdio(void)  [REA-seeded; seed; ___endstdio]
+0x1002a230  int __cdecl __flushall(void)  [REA-seeded; seed; __flushall]
+0x100481e0  void FUN_100481e0(void)  [REA-seeded; seed; FUN_100481e0]
+0x10048262  float10 __fastcall FUN_10048262(char param_1)  [REA-seeded; seed; FUN_10048262]
+0x100482c5  float10 __fastcall FUN_100482c5(undefined4 param_1)  [REA-seeded; seed; FUN_100482c5]
+0x100482e2  void FUN_100482e2(void)  [REA-seeded; seed; FUN_100482e2]
+0x10048b47  void __fastcall FUN_10048b47(char param_1)  [REA-seeded; seed; FUN_10048b47]
+0x10048b4c  undefined1 [10] __fastcall FUN_10048b4c(char param_1)  [REA-seeded; seed; FUN_10048b4c]
+0x10048c66  float10 FUN_10048c66(void)  [REA-seeded; additional; FUN_10048c66]
+0x10048d08  undefined1 [10] FUN_10048d08(void)  [REA-seeded; additional; FUN_10048d08]

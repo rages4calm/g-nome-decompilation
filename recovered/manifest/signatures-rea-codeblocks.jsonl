@@ -1,0 +1,14 @@
+{"module":"G-NOME.EXE","address":"0x401411","name":"BLOCK_401411","signature":"void BLOCK_401411(void)","artifact_path":"decompiled-rea-codeblocks/G-NOME.EXE/functions/0x401411.c"}
+{"module":"G-NOME.EXE","address":"0x4013f6","name":"BLOCK_4013f6","signature":"void BLOCK_4013f6(void)","artifact_path":"decompiled-rea-codeblocks/G-NOME.EXE/functions/0x4013f6.c"}
+{"module":"RTLIB32.DLL","address":"0x10048cc7","name":"BLOCK_10048cc7","signature":"float10 BLOCK_10048cc7(void)","artifact_path":"decompiled-rea-codeblocks/RTLIB32.DLL/functions/0x10048cc7.c"}
+{"module":"RTLIB32.DLL","address":"0x10048c9f","name":"BLOCK_10048c9f","signature":"float10 BLOCK_10048c9f(void)","artifact_path":"decompiled-rea-codeblocks/RTLIB32.DLL/functions/0x10048c9f.c"}
+{"module":"RTLIB32.DLL","address":"0x10048c9d","name":"BLOCK_10048c9d","signature":"float10 BLOCK_10048c9d(void)","artifact_path":"decompiled-rea-codeblocks/RTLIB32.DLL/functions/0x10048c9d.c"}
+{"module":"RTLIB32.DLL","address":"0x10048c72","name":"BLOCK_10048c72","signature":"float10 BLOCK_10048c72(void)","artifact_path":"decompiled-rea-codeblocks/RTLIB32.DLL/functions/0x10048c72.c"}
+{"module":"RTLIB32.DLL","address":"0x10048259","name":"BLOCK_10048259","signature":"void BLOCK_10048259(void)","artifact_path":"decompiled-rea-codeblocks/RTLIB32.DLL/functions/0x10048259.c"}
+{"module":"RTLIB32.DLL","address":"0x10048250","name":"BLOCK_10048250","signature":"void BLOCK_10048250(void)","artifact_path":"decompiled-rea-codeblocks/RTLIB32.DLL/functions/0x10048250.c"}
+{"module":"RENDER.R32","address":"0x1002e607","name":"BLOCK_1002e607","signature":"float10 BLOCK_1002e607(void)","artifact_path":"decompiled-rea-codeblocks/RENDER.R32/functions/0x1002e607.c"}
+{"module":"RENDER.R32","address":"0x1002e5df","name":"BLOCK_1002e5df","signature":"float10 BLOCK_1002e5df(void)","artifact_path":"decompiled-rea-codeblocks/RENDER.R32/functions/0x1002e5df.c"}
+{"module":"RENDER.R32","address":"0x1002e5dd","name":"BLOCK_1002e5dd","signature":"float10 BLOCK_1002e5dd(void)","artifact_path":"decompiled-rea-codeblocks/RENDER.R32/functions/0x1002e5dd.c"}
+{"module":"RENDER.R32","address":"0x1002e5b2","name":"BLOCK_1002e5b2","signature":"float10 BLOCK_1002e5b2(void)","artifact_path":"decompiled-rea-codeblocks/RENDER.R32/functions/0x1002e5b2.c"}
+{"module":"RENDER.R32","address":"0x1002b519","name":"BLOCK_1002b519","signature":"void BLOCK_1002b519(void)","artifact_path":"decompiled-rea-codeblocks/RENDER.R32/functions/0x1002b519.c"}
+{"module":"RENDER.R32","address":"0x1002b510","name":"BLOCK_1002b510","signature":"void BLOCK_1002b510(void)","artifact_path":"decompiled-rea-codeblocks/RENDER.R32/functions/0x1002b510.c"}

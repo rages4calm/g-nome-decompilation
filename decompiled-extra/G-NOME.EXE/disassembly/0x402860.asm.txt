@@ -1,0 +1,57 @@
+00402860  833db074400000           CMP CMP dword ptr [0x004074b0],0x0
+00402867  56                       PUSH PUSH ESI
+00402868  750c                     JNZ JNZ 0x00402876
+0040286a  c705b074400000020000     MOV MOV dword ptr [0x004074b0],0x200
+00402874  eb13                     JMP JMP 0x00402889
+00402876  833db074400014           CMP CMP dword ptr [0x004074b0],0x14
+0040287d  7d0a                     JGE JGE 0x00402889
+0040287f  c705b074400014000000     MOV MOV dword ptr [0x004074b0],0x14
+00402889  6a04                     PUSH PUSH 0x4
+0040288b  a1b0744000               MOV MOV EAX,[0x004074b0]
+00402890  50                       PUSH PUSH EAX
+00402891  e8ba000000               CALL CALL 0x00402950
+00402896  83c408                   ADD ADD ESP,0x8
+00402899  a3a0644000               MOV MOV [0x004064a0],EAX
+0040289e  85c0                     TEST TEST EAX,EAX
+004028a0  7529                     JNZ JNZ 0x004028cb
+004028a2  c705b074400014000000     MOV MOV dword ptr [0x004074b0],0x14
+004028ac  6a04                     PUSH PUSH 0x4
+004028ae  6a14                     PUSH PUSH 0x14
+004028b0  e89b000000               CALL CALL 0x00402950
+004028b5  83c408                   ADD ADD ESP,0x8
+004028b8  a3a0644000               MOV MOV [0x004064a0],EAX
+004028bd  85c0                     TEST TEST EAX,EAX
+004028bf  750a                     JNZ JNZ 0x004028cb
+004028c1  6a1a                     PUSH PUSH 0x1a
+004028c3  e878ebffff               CALL CALL 0x00401440
+004028c8  83c404                   ADD ADD ESP,0x4
+004028cb  b9d8544000               MOV MOV ECX,0x4054d8
+004028d0  33c0                     XOR XOR EAX,EAX
+004028d2  8b15a0644000             MOV MOV EDX,dword ptr [0x004064a0]
+004028d8  83c004                   ADD ADD EAX,0x4
+004028db  894c02fc                 MOV MOV dword ptr [EDX + EAX*0x1 + -0x4],ECX
+004028df  83c120                   ADD ADD ECX,0x20
+004028e2  83f850                   CMP CMP EAX,0x50
+004028e5  7ceb                     JL JL 0x004028d2
+004028e7  33d2                     XOR XOR EDX,EDX
+004028e9  bee8544000               MOV MOV ESI,0x4054e8
+004028ee  8bc2                     MOV MOV EAX,EDX
+004028f0  8bca                     MOV MOV ECX,EDX
+004028f2  83e0e7                   AND AND EAX,0xffffffe7
+004028f5  83e11f                   AND AND ECX,0x1f
+004028f8  c1f803                   SAR SAR EAX,0x3
+004028fb  c1e102                   SHL SHL ECX,0x2
+004028fe  8b80c0744000             MOV MOV EAX,dword ptr [EAX + 0x4074c0]
+00402904  8d0cc9                   LEA LEA ECX,[ECX + ECX*0x8]
+00402907  8b0408                   MOV MOV EAX,dword ptr [EAX + ECX*0x1]
+0040290a  83f8ff                   CMP CMP EAX,-0x1
+0040290d  7404                     JZ JZ 0x00402913
+0040290f  85c0                     TEST TEST EAX,EAX
+00402911  7506                     JNZ JNZ 0x00402919
+00402913  c706ffffffff             MOV MOV dword ptr [ESI],0xffffffff
+00402919  83c620                   ADD ADD ESI,0x20
+0040291c  42                       INC INC EDX
+0040291d  81fe48554000             CMP CMP ESI,0x405548
+00402923  72c9                     JC JC 0x004028ee
+00402925  5e                       POP POP ESI
+00402926  c3                       RET RET

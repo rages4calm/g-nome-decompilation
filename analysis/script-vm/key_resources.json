@@ -1,0 +1,526 @@
+{
+ "header": {
+  "magic_hex": "37 4c a8 01 33 32 08 47",
+  "chunk_count": 11,
+  "chunk_cumulative_sizes": [
+   0,
+   99998,
+   199698,
+   298828,
+   398682,
+   498532,
+   598512,
+   698454,
+   798322,
+   897678,
+   997660,
+   1020546
+  ],
+  "chunk_cumulative_sizes_hex": [
+   "0x0",
+   "0x1869e",
+   "0x30c12",
+   "0x48f4c",
+   "0x6155a",
+   "0x79b64",
+   "0x921f0",
+   "0xaa856",
+   "0xc2e72",
+   "0xdb28e",
+   "0xf391c",
+   "0xf9282"
+  ],
+  "key_resource_table_offset": 312,
+  "resource_index_offset": 424,
+  "resource_record_count": 9440,
+  "resource_record_size": 10,
+  "script_image_file_offset": 104117,
+  "script_image_size": 1020546,
+  "anonymous_header_fields_0x120_0x130": {
+   "0x11c": 11,
+   "0x120": 236,
+   "0x124": 0,
+   "0x128": 5500,
+   "0x12c": 39,
+   "0x130": 667,
+   "0x134": 3573547009
+  }
+ },
+ "key_resources": [
+  {
+   "id": 0,
+   "offset": 424,
+   "size": 94400,
+   "offset_hex": "0x1a8",
+   "size_hex": "0x170c0",
+   "description": "resource index (9440 x 10-byte records)"
+  },
+  {
+   "id": 1,
+   "offset": 0,
+   "size": 0,
+   "offset_hex": "0x0",
+   "size_hex": "0x0",
+   "description": ""
+  },
+  {
+   "id": 2,
+   "offset": 0,
+   "size": 0,
+   "offset_hex": "0x0",
+   "size_hex": "0x0",
+   "description": ""
+  },
+  {
+   "id": 3,
+   "offset": 94824,
+   "size": 688,
+   "offset_hex": "0x17268",
+   "size_hex": "0x2b0",
+   "description": "global variable initial values (86 pairs {u32 index,i32 value})",
+   "globals_init_count": 86,
+   "globals_init": [
+    {
+     "index": 977,
+     "initial_value": 1
+    },
+    {
+     "index": 1203,
+     "initial_value": -1
+    },
+    {
+     "index": 1212,
+     "initial_value": -1
+    },
+    {
+     "index": 1219,
+     "initial_value": -2
+    },
+    {
+     "index": 1222,
+     "initial_value": 1
+    },
+    {
+     "index": 1223,
+     "initial_value": 2
+    },
+    {
+     "index": 1224,
+     "initial_value": 3
+    },
+    {
+     "index": 1225,
+     "initial_value": 98
+    },
+    {
+     "index": 1226,
+     "initial_value": 3929
+    },
+    {
+     "index": 1227,
+     "initial_value": 2234
+    },
+    {
+     "index": 1228,
+     "initial_value": 15
+    },
+    {
+     "index": 1229,
+     "initial_value": 128
+    },
+    {
+     "index": 1230,
+     "initial_value": 1000
+    },
+    {
+     "index": 1231,
+     "initial_value": 2000
+    },
+    {
+     "index": 1232,
+     "initial_value": 1200
+    },
+    {
+     "index": 1240,
+     "initial_value": 440
+    },
+    {
+     "index": 1241,
+     "initial_value": 441
+    },
+    {
+     "index": 1242,
+     "initial_value": 442
+    },
+    {
+     "index": 1243,
+     "initial_value": 443
+    },
+    {
+     "index": 1244,
+     "initial_value": -1
+    },
+    {
+     "index": 1263,
+     "initial_value": -1
+    },
+    {
+     "index": 1264,
+     "initial_value": 100
+    },
+    {
+     "index": 1266,
+     "initial_value": 1
+    },
+    {
+     "index": 1276,
+     "initial_value": 1
+    },
+    {
+     "index": 1810,
+     "initial_value": -1
+    },
+    {
+     "index": 1833,
+     "initial_value": 14000
+    },
+    {
+     "index": 1835,
+     "initial_value": 14000
+    },
+    {
+     "index": 1846,
+     "initial_value": 235
+    },
+    {
+     "index": 1853,
+     "initial_value": 5000
+    },
+    {
+     "index": 1854,
+     "initial_value": 11
+    },
+    {
+     "index": 1855,
+     "initial_value": 11
+    },
+    {
+     "index": 1857,
+     "initial_value": 1
+    },
+    {
+     "index": 1858,
+     "initial_value": 1
+    },
+    {
+     "index": 1980,
+     "initial_value": -1
+    },
+    {
+     "index": 1981,
+     "initial_value": 4228
+    },
+    {
+     "index": 1985,
+     "initial_value": 1
+    },
+    {
+     "index": 2039,
+     "initial_value": 4
+    },
+    {
+     "index": 2040,
+     "initial_value": 4
+    },
+    {
+     "index": 2041,
+     "initial_value": 4
+    },
+    {
+     "index": 2042,
+     "initial_value": 4
+    },
+    {
+     "index": 2043,
+     "initial_value": 4
+    },
+    {
+     "index": 2044,
+     "initial_value": 4
+    },
+    {
+     "index": 2045,
+     "initial_value": 4
+    },
+    {
+     "index": 2046,
+     "initial_value": 4
+    },
+    {
+     "index": 2118,
+     "initial_value": 80
+    },
+    {
+     "index": 2119,
+     "initial_value": 1
+    },
+    {
+     "index": 2179,
+     "initial_value": -1
+    },
+    {
+     "index": 2350,
+     "initial_value": 5
+    },
+    {
+     "index": 2351,
+     "initial_value": 5
+    },
+    {
+     "index": 2353,
+     "initial_value": 1
+    },
+    {
+     "index": 2428,
+     "initial_value": 1
+    },
+    {
+     "index": 2431,
+     "initial_value": 1
+    },
+    {
+     "index": 2432,
+     "initial_value": 5
+    },
+    {
+     "index": 2433,
+     "initial_value": 1
+    },
+    {
+     "index": 2437,
+     "initial_value": 1
+    },
+    {
+     "index": 2440,
+     "initial_value": 1
+    },
+    {
+     "index": 2443,
+     "initial_value": 1
+    },
+    {
+     "index": 2450,
+     "initial_value": 1
+    },
+    {
+     "index": 2461,
+     "initial_value": 1
+    },
+    {
+     "index": 2464,
+     "initial_value": 1
+    },
+    {
+     "index": 2465,
+     "initial_value": 1
+    },
+    {
+     "index": 2466,
+     "initial_value": 1
+    },
+    {
+     "index": 2470,
+     "initial_value": 1
+    },
+    {
+     "index": 2471,
+     "initial_value": 10
+    },
+    {
+     "index": 2473,
+     "initial_value": 1
+    },
+    {
+     "index": 2478,
+     "initial_value": 1
+    },
+    {
+     "index": 2479,
+     "initial_value": 1
+    },
+    {
+     "index": 2480,
+     "initial_value": 1
+    },
+    {
+     "index": 2483,
+     "initial_value": 1
+    },
+    {
+     "index": 2484,
+     "initial_value": 1
+    },
+    {
+     "index": 2486,
+     "initial_value": 1
+    },
+    {
+     "index": 2487,
+     "initial_value": 8
+    },
+    {
+     "index": 2488,
+     "initial_value": 10
+    },
+    {
+     "index": 2489,
+     "initial_value": 1
+    },
+    {
+     "index": 2493,
+     "initial_value": 1
+    },
+    {
+     "index": 2494,
+     "initial_value": 1
+    },
+    {
+     "index": 2497,
+     "initial_value": 1
+    },
+    {
+     "index": 2499,
+     "initial_value": 1
+    },
+    {
+     "index": 2502,
+     "initial_value": 1
+    },
+    {
+     "index": 2504,
+     "initial_value": 1
+    },
+    {
+     "index": 2507,
+     "initial_value": 1
+    },
+    {
+     "index": 2508,
+     "initial_value": 1
+    },
+    {
+     "index": 2509,
+     "initial_value": 1
+    },
+    {
+     "index": 2511,
+     "initial_value": 1
+    },
+    {
+     "index": 2514,
+     "initial_value": -1
+    },
+    {
+     "index": 2515,
+     "initial_value": 1
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "offset": 95512,
+   "size": 8605,
+   "offset_hex": "0x17518",
+   "size_hex": "0x219d",
+   "description": "constant string pool (ResGetConstStr byte offsets)"
+  },
+  {
+   "id": 5,
+   "offset": 104117,
+   "size": 1020546,
+   "offset_hex": "0x196b5",
+   "size_hex": "0xf9282",
+   "description": "script image (type-0x13 bytecode + type-0x0e / type-0x12 fragments)"
+  },
+  {
+   "id": 6,
+   "offset": 1124663,
+   "size": 944,
+   "offset_hex": "0x112937",
+   "size_hex": "0x3b0",
+   "description": "236-entry RGBX fade palette (ResLoadPalette; ResGetMaxFadeColors=236)",
+   "entry_count": 236,
+   "record_format": "236 x RGBX palette entries (u32 each, 0x00RRGGBB layout assumed)",
+   "evidence": "ResLoadPalette loads key 6; ResGetMaxFadeColors returns 236",
+   "sample_entries_hex": [
+    "0x00412100",
+    "0x00898b8d",
+    "0x00474a00",
+    "0x004a2116",
+    "0x00939a9f",
+    "0x00380d09",
+    "0x0099fd98",
+    "0x00515ed1"
+   ]
+  },
+  {
+   "id": 7,
+   "offset": 0,
+   "size": 0,
+   "offset_hex": "0x0",
+   "size_hex": "0x0",
+   "description": ""
+  },
+  {
+   "id": 8,
+   "offset": 0,
+   "size": 0,
+   "offset_hex": "0x0",
+   "size_hex": "0x0",
+   "description": ""
+  },
+  {
+   "id": 9,
+   "offset": 0,
+   "size": 0,
+   "offset_hex": "0x0",
+   "size_hex": "0x0",
+   "description": ""
+  },
+  {
+   "id": 10,
+   "offset": 1125607,
+   "size": 21,
+   "offset_hex": "0x112ce7",
+   "size_hex": "0x15",
+   "description": "plugin names (NUL-separated: render, netgn, smacker)",
+   "preview": "render\\0netgn\\0smacker\\0"
+  },
+  {
+   "id": 11,
+   "offset": 1125628,
+   "size": 4495,
+   "offset_hex": "0x112cfc",
+   "size_hex": "0x118f",
+   "description": "extern function names (306 NUL-terminated names)",
+   "preview": "AddGround\\0AddObject\\0AddStars\\0AllocLights\\0AllocObjects\\0AmputateCl"
+  },
+  {
+   "id": 12,
+   "offset": 1130123,
+   "size": 1224,
+   "offset_hex": "0x113e8b",
+   "size_hex": "0x4c8",
+   "description": "extern plugin ids (306 u32 indexes into key 10)",
+   "preview": "\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0"
+  },
+  {
+   "id": 13,
+   "offset": 0,
+   "size": 0,
+   "offset_hex": "0x0",
+   "size_hex": "0x0",
+   "description": ""
+  }
+ ]
+}

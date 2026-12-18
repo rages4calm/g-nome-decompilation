@@ -1,0 +1,2722 @@
+{
+ "key_resource": 4,
+ "file_offset": 95512,
+ "size": 8605,
+ "string_id_encoding": "0x8000 | byte_offset_in_key4; 0 => NULL; ids without 0x8000 are runtime-table indexes (unresolved statically)",
+ "resolved_constant_string_count": 541,
+ "strings": [
+  {
+   "string_id": "0x8000",
+   "offset": 0,
+   "text": "domintro.smk"
+  },
+  {
+   "string_id": "0x800d",
+   "offset": 13,
+   "text": "g-nome.smk"
+  },
+  {
+   "string_id": "0x8018",
+   "offset": 24,
+   "text": "dream.smk"
+  },
+  {
+   "string_id": "0x8022",
+   "offset": 34,
+   "text": "credits.smk"
+  },
+  {
+   "string_id": "0x802e",
+   "offset": 46,
+   "text": "wilkins.smk"
+  },
+  {
+   "string_id": "0x803a",
+   "offset": 58,
+   "text": "news.smk"
+  },
+  {
+   "string_id": "0x8044",
+   "offset": 68,
+   "text": "System"
+  },
+  {
+   "string_id": "0x804b",
+   "offset": 75,
+   "text": "Frame Rate:"
+  },
+  {
+   "string_id": "0x8057",
+   "offset": 87,
+   "text": "Render time:"
+  },
+  {
+   "string_id": "0x8064",
+   "offset": 100,
+   "text": "Total time:"
+  },
+  {
+   "string_id": "0x8070",
+   "offset": 112,
+   "text": "Update time:"
+  },
+  {
+   "string_id": "0x807d",
+   "offset": 125,
+   "text": "0"
+  },
+  {
+   "string_id": "0x807f",
+   "offset": 127,
+   "text": "1"
+  },
+  {
+   "string_id": "0x8081",
+   "offset": 129,
+   "text": "2"
+  },
+  {
+   "string_id": "0x8083",
+   "offset": 131,
+   "text": "3"
+  },
+  {
+   "string_id": "0x8085",
+   "offset": 133,
+   "text": "4"
+  },
+  {
+   "string_id": "0x8087",
+   "offset": 135,
+   "text": "5"
+  },
+  {
+   "string_id": "0x8089",
+   "offset": 137,
+   "text": "6"
+  },
+  {
+   "string_id": "0x808b",
+   "offset": 139,
+   "text": "7"
+  },
+  {
+   "string_id": "0x808d",
+   "offset": 141,
+   "text": "8"
+  },
+  {
+   "string_id": "0x808f",
+   "offset": 143,
+   "text": "9"
+  },
+  {
+   "string_id": "0x8091",
+   "offset": 145,
+   "text": "100"
+  },
+  {
+   "string_id": "0x8095",
+   "offset": 149,
+   "text": "%im"
+  },
+  {
+   "string_id": "0x8099",
+   "offset": 153,
+   "text": "Arial"
+  },
+  {
+   "string_id": "0x809f",
+   "offset": 159,
+   "text": "0000"
+  },
+  {
+   "string_id": "0x80a4",
+   "offset": 164,
+   "text": "%d%d%d%d"
+  },
+  {
+   "string_id": "0x80ad",
+   "offset": 173,
+   "text": "                "
+  },
+  {
+   "string_id": "0x80be",
+   "offset": 190,
+   "text": "Unknown"
+  },
+  {
+   "string_id": "0x80c6",
+   "offset": 198,
+   "text": "Team %d AI"
+  },
+  {
+   "string_id": "0x80d1",
+   "offset": 209,
+   "text": "Union AI"
+  },
+  {
+   "string_id": "0x80da",
+   "offset": 218,
+   "text": "Darken AI"
+  },
+  {
+   "string_id": "0x80e4",
+   "offset": 228,
+   "text": "Merc AI"
+  },
+  {
+   "string_id": "0x80ec",
+   "offset": 236,
+   "text": "Scorp AI"
+  },
+  {
+   "string_id": "0x80f5",
+   "offset": 245,
+   "text": "Thane"
+  },
+  {
+   "string_id": "0x80fb",
+   "offset": 251,
+   "text": "Kylie"
+  },
+  {
+   "string_id": "0x8101",
+   "offset": 257,
+   "text": "Sheridan"
+  },
+  {
+   "string_id": "0x810a",
+   "offset": 266,
+   "text": "Wilkins"
+  },
+  {
+   "string_id": "0x8112",
+   "offset": 274,
+   "text": "   "
+  },
+  {
+   "string_id": "0x8116",
+   "offset": 278,
+   "text": "Name"
+  },
+  {
+   "string_id": "0x811b",
+   "offset": 283,
+   "text": "%i"
+  },
+  {
+   "string_id": "0x811e",
+   "offset": 286,
+   "text": "????"
+  },
+  {
+   "string_id": "0x8123",
+   "offset": 291,
+   "text": "FIL-30"
+  },
+  {
+   "string_id": "0x812a",
+   "offset": 298,
+   "text": "FLECH"
+  },
+  {
+   "string_id": "0x8130",
+   "offset": 304,
+   "text": "P2MEC"
+  },
+  {
+   "string_id": "0x8136",
+   "offset": 310,
+   "text": "SAG/5T"
+  },
+  {
+   "string_id": "0x813d",
+   "offset": 317,
+   "text": "3cROCK"
+  },
+  {
+   "string_id": "0x8144",
+   "offset": 324,
+   "text": "ECMp"
+  },
+  {
+   "string_id": "0x8149",
+   "offset": 329,
+   "text": "3cREAP"
+  },
+  {
+   "string_id": "0x8150",
+   "offset": 336,
+   "text": "HSSO"
+  },
+  {
+   "string_id": "0x8155",
+   "offset": 341,
+   "text": "SREM"
+  },
+  {
+   "string_id": "0x815a",
+   "offset": 346,
+   "text": "PRIF44"
+  },
+  {
+   "string_id": "0x8161",
+   "offset": 353,
+   "text": "GAUS30"
+  },
+  {
+   "string_id": "0x8168",
+   "offset": 360,
+   "text": "GAUS20"
+  },
+  {
+   "string_id": "0x816f",
+   "offset": 367,
+   "text": "VISOM"
+  },
+  {
+   "string_id": "0x8175",
+   "offset": 373,
+   "text": "GASHR"
+  },
+  {
+   "string_id": "0x817b",
+   "offset": 379,
+   "text": "EGGR"
+  },
+  {
+   "string_id": "0x8180",
+   "offset": 384,
+   "text": "GRAY7"
+  },
+  {
+   "string_id": "0x8186",
+   "offset": 390,
+   "text": "PUG"
+  },
+  {
+   "string_id": "0x818a",
+   "offset": 394,
+   "text": "CHUM"
+  },
+  {
+   "string_id": "0x818f",
+   "offset": 399,
+   "text": "DASY"
+  },
+  {
+   "string_id": "0x8194",
+   "offset": 404,
+   "text": "AIM-9"
+  },
+  {
+   "string_id": "0x819a",
+   "offset": 410,
+   "text": "HOMP11"
+  },
+  {
+   "string_id": "0x81a1",
+   "offset": 417,
+   "text": "RUPP"
+  },
+  {
+   "string_id": "0x81a6",
+   "offset": 422,
+   "text": "CETI"
+  },
+  {
+   "string_id": "0x81ab",
+   "offset": 427,
+   "text": "RAID"
+  },
+  {
+   "string_id": "0x81b0",
+   "offset": 432,
+   "text": "zWASP"
+  },
+  {
+   "string_id": "0x81b6",
+   "offset": 438,
+   "text": "UNKPA"
+  },
+  {
+   "string_id": "0x81bc",
+   "offset": 444,
+   "text": "LRIP"
+  },
+  {
+   "string_id": "0x81c1",
+   "offset": 449,
+   "text": "POPPR"
+  },
+  {
+   "string_id": "0x81c7",
+   "offset": 455,
+   "text": "ARC-M"
+  },
+  {
+   "string_id": "0x81cd",
+   "offset": 461,
+   "text": "WaRT"
+  },
+  {
+   "string_id": "0x81d2",
+   "offset": 466,
+   "text": "TAR-12"
+  },
+  {
+   "string_id": "0x81d9",
+   "offset": 473,
+   "text": "LaserSite"
+  },
+  {
+   "string_id": "0x81e3",
+   "offset": 483,
+   "text": "Keyboard"
+  },
+  {
+   "string_id": "0x81ec",
+   "offset": 492,
+   "text": "G-Nome"
+  },
+  {
+   "string_id": "0x81f3",
+   "offset": 499,
+   "text": "GKEY%d.map"
+  },
+  {
+   "string_id": "0x81fe",
+   "offset": 510,
+   "text": "DIRECTDRAW"
+  },
+  {
+   "string_id": "0x8209",
+   "offset": 521,
+   "text": "Jay Lee, Lead Artist"
+  },
+  {
+   "string_id": "0x821e",
+   "offset": 542,
+   "text": "Dan Borth, Artist"
+  },
+  {
+   "string_id": "0x8230",
+   "offset": 560,
+   "text": "Jay Hosfelt, Artist"
+  },
+  {
+   "string_id": "0x8244",
+   "offset": 580,
+   "text": "Tim Higgins, Artist"
+  },
+  {
+   "string_id": "0x8258",
+   "offset": 600,
+   "text": "Bill Daly, Artist"
+  },
+  {
+   "string_id": "0x826a",
+   "offset": 618,
+   "text": "Dave Haber, Artist"
+  },
+  {
+   "string_id": "0x827d",
+   "offset": 637,
+   "text": "Eric Smith, Artist"
+  },
+  {
+   "string_id": "0x8290",
+   "offset": 656,
+   "text": "Kurt Heiden, Lead Audio"
+  },
+  {
+   "string_id": "0x82a8",
+   "offset": 680,
+   "text": "Matthew Cox, Artist"
+  },
+  {
+   "string_id": "0x82bc",
+   "offset": 700,
+   "text": "Mike Ton, Artist"
+  },
+  {
+   "string_id": "0x82cd",
+   "offset": 717,
+   "text": "Chris DeSimone, Artist"
+  },
+  {
+   "string_id": "0x82e4",
+   "offset": 740,
+   "text": "Mario Merino, Artist"
+  },
+  {
+   "string_id": "0x82f9",
+   "offset": 761,
+   "text": "Kelly Hoerner, Assoc. Producer"
+  },
+  {
+   "string_id": "0x8318",
+   "offset": 792,
+   "text": "Dennis Gyor, Artist"
+  },
+  {
+   "string_id": "0x832c",
+   "offset": 812,
+   "text": "Mike Napodano, Artist"
+  },
+  {
+   "string_id": "0x8342",
+   "offset": 834,
+   "text": "Randy Avilla, Artist"
+  },
+  {
+   "string_id": "0x8357",
+   "offset": 855,
+   "text": "Russ Cable, Programmer"
+  },
+  {
+   "string_id": "0x836e",
+   "offset": 878,
+   "text": "Alan Josephson, Programmer"
+  },
+  {
+   "string_id": "0x8389",
+   "offset": 905,
+   "text": "Dan Donahue, Programmer"
+  },
+  {
+   "string_id": "0x83a1",
+   "offset": 929,
+   "text": "Bill Fahle, Lead Programmer"
+  },
+  {
+   "string_id": "0x83bd",
+   "offset": 957,
+   "text": "Todd Porter, Co-Producer"
+  },
+  {
+   "string_id": "0x83d6",
+   "offset": 982,
+   "text": "Jeremiah O'Flaherty, Art Director"
+  },
+  {
+   "string_id": "0x83f8",
+   "offset": 1016,
+   "text": "Early G-Nome Experiment"
+  },
+  {
+   "string_id": "0x8410",
+   "offset": 1040,
+   "text": "Range Goes Gory"
+  },
+  {
+   "string_id": "0x8420",
+   "offset": 1056,
+   "text": "Oh No! Less Japan"
+  },
+  {
+   "string_id": "0x8432",
+   "offset": 1074,
+   "text": "Redtop Trod"
+  },
+  {
+   "string_id": "0x843e",
+   "offset": 1086,
+   "text": "Half Libel"
+  },
+  {
+   "string_id": "0x8449",
+   "offset": 1097,
+   "text": "Had A Nude On"
+  },
+  {
+   "string_id": "0x8457",
+   "offset": 1111,
+   "text": "Brass Clue"
+  },
+  {
+   "string_id": "0x8462",
+   "offset": 1122,
+   "text": "Mother Mourn Us"
+  },
+  {
+   "string_id": "0x8472",
+   "offset": 1138,
+   "text": "Chaste Coed"
+  },
+  {
+   "string_id": "0x847e",
+   "offset": 1150,
+   "text": "Rotted Drop"
+  },
+  {
+   "string_id": "0x848a",
+   "offset": 1162,
+   "text": "Horny Elk Leer"
+  },
+  {
+   "string_id": "0x8499",
+   "offset": 1177,
+   "text": "O'Sarge"
+  },
+  {
+   "string_id": "0x84a1",
+   "offset": 1185,
+   "text": "Swiss Throat"
+  },
+  {
+   "string_id": "0x84ae",
+   "offset": 1198,
+   "text": "Dunk It Here"
+  },
+  {
+   "string_id": "0x84bb",
+   "offset": 1211,
+   "text": "A Mere Fart"
+  },
+  {
+   "string_id": "0x84c7",
+   "offset": 1223,
+   "text": "A Scramble On"
+  },
+  {
+   "string_id": "0x84d5",
+   "offset": 1237,
+   "text": "OldEntry"
+  },
+  {
+   "string_id": "0x84de",
+   "offset": 1246,
+   "text": "Joystick"
+  },
+  {
+   "string_id": "0x84e7",
+   "offset": 1255,
+   "text": "Difficulty"
+  },
+  {
+   "string_id": "0x84f2",
+   "offset": 1266,
+   "text": "Sound"
+  },
+  {
+   "string_id": "0x84f8",
+   "offset": 1272,
+   "text": "CDMusic"
+  },
+  {
+   "string_id": "0x8500",
+   "offset": 1280,
+   "text": "Detail"
+  },
+  {
+   "string_id": "0x8507",
+   "offset": 1287,
+   "text": "PdaMNum"
+  },
+  {
+   "string_id": "0x850f",
+   "offset": 1295,
+   "text": "TriviaOff"
+  },
+  {
+   "string_id": "0x8519",
+   "offset": 1305,
+   "text": "ChatOff"
+  },
+  {
+   "string_id": "0x8521",
+   "offset": 1313,
+   "text": "Host connection unrecoverably lost. Game aborted."
+  },
+  {
+   "string_id": "0x8553",
+   "offset": 1363,
+   "text": "Player connection unrecoverably lost. Game aborted."
+  },
+  {
+   "string_id": "0x8587",
+   "offset": 1415,
+   "text": "Courier New"
+  },
+  {
+   "string_id": "0x8593",
+   "offset": 1427,
+   "text": "SAVEGAME_%d"
+  },
+  {
+   "string_id": "0x859f",
+   "offset": 1439,
+   "text": "GNomeGames"
+  },
+  {
+   "string_id": "0x85aa",
+   "offset": 1450,
+   "text": "SGNOME%d.SAV"
+  },
+  {
+   "string_id": "0x85b7",
+   "offset": 1463,
+   "text": "CTRL %s"
+  },
+  {
+   "string_id": "0x85bf",
+   "offset": 1471,
+   "text": "SHFT %s"
+  },
+  {
+   "string_id": "0x85c7",
+   "offset": 1479,
+   "text": "Fire Weapon 1"
+  },
+  {
+   "string_id": "0x85d5",
+   "offset": 1493,
+   "text": "Fire Weapon 2"
+  },
+  {
+   "string_id": "0x85e3",
+   "offset": 1507,
+   "text": "Fire Weapon 3"
+  },
+  {
+   "string_id": "0x85f1",
+   "offset": 1521,
+   "text": "Fire Weapon 4"
+  },
+  {
+   "string_id": "0x85ff",
+   "offset": 1535,
+   "text": "Turn Left"
+  },
+  {
+   "string_id": "0x8609",
+   "offset": 1545,
+   "text": "Turn Right"
+  },
+  {
+   "string_id": "0x8614",
+   "offset": 1556,
+   "text": "Increase Throttle"
+  },
+  {
+   "string_id": "0x8626",
+   "offset": 1574,
+   "text": "Decrease Throttle"
+  },
+  {
+   "string_id": "0x8638",
+   "offset": 1592,
+   "text": "Move Forward"
+  },
+  {
+   "string_id": "0x8645",
+   "offset": 1605,
+   "text": "Move Backward"
+  },
+  {
+   "string_id": "0x8653",
+   "offset": 1619,
+   "text": "Twist Torso Left"
+  },
+  {
+   "string_id": "0x8664",
+   "offset": 1636,
+   "text": "Twist Torso Right"
+  },
+  {
+   "string_id": "0x8676",
+   "offset": 1654,
+   "text": "Pitch Down"
+  },
+  {
+   "string_id": "0x8681",
+   "offset": 1665,
+   "text": "Pitch Up"
+  },
+  {
+   "string_id": "0x868a",
+   "offset": 1674,
+   "text": "Joystick Throttle"
+  },
+  {
+   "string_id": "0x869c",
+   "offset": 1692,
+   "text": "Joystick Pitch"
+  },
+  {
+   "string_id": "0x86ab",
+   "offset": 1707,
+   "text": "Toggle VISOM Cam"
+  },
+  {
+   "string_id": "0x86bc",
+   "offset": 1724,
+   "text": "Stop"
+  },
+  {
+   "string_id": "0x86c1",
+   "offset": 1729,
+   "text": "Center Torso"
+  },
+  {
+   "string_id": "0x86ce",
+   "offset": 1742,
+   "text": "Align Body"
+  },
+  {
+   "string_id": "0x86d9",
+   "offset": 1753,
+   "text": "Auto-Pilot"
+  },
+  {
+   "string_id": "0x86e4",
+   "offset": 1764,
+   "text": "Full Throttle"
+  },
+  {
+   "string_id": "0x86f2",
+   "offset": 1778,
+   "text": "Reverse"
+  },
+  {
+   "string_id": "0x86fa",
+   "offset": 1786,
+   "text": "Comm Channel 1"
+  },
+  {
+   "string_id": "0x8709",
+   "offset": 1801,
+   "text": "Comm Channel 2"
+  },
+  {
+   "string_id": "0x8718",
+   "offset": 1816,
+   "text": "Comm Channel 3"
+  },
+  {
+   "string_id": "0x8727",
+   "offset": 1831,
+   "text": "Comm Channel 4"
+  },
+  {
+   "string_id": "0x8736",
+   "offset": 1846,
+   "text": "Eject"
+  },
+  {
+   "string_id": "0x873c",
+   "offset": 1852,
+   "text": "Eject Passengers"
+  },
+  {
+   "string_id": "0x874d",
+   "offset": 1869,
+   "text": "Hide/Show HUD"
+  },
+  {
+   "string_id": "0x875b",
+   "offset": 1883,
+   "text": "Self Destruct Code"
+  },
+  {
+   "string_id": "0x876e",
+   "offset": 1902,
+   "text": "Abort Self Destruct"
+  },
+  {
+   "string_id": "0x8782",
+   "offset": 1922,
+   "text": "Trailing Camera"
+  },
+  {
+   "string_id": "0x8792",
+   "offset": 1938,
+   "text": "External Camera"
+  },
+  {
+   "string_id": "0x87a2",
+   "offset": 1954,
+   "text": "Pan In"
+  },
+  {
+   "string_id": "0x87a9",
+   "offset": 1961,
+   "text": "Pan Out"
+  },
+  {
+   "string_id": "0x87b1",
+   "offset": 1969,
+   "text": "Pan Clockwise"
+  },
+  {
+   "string_id": "0x87bf",
+   "offset": 1983,
+   "text": "Pan Counterclockwise"
+  },
+  {
+   "string_id": "0x87d4",
+   "offset": 2004,
+   "text": "Pan Up"
+  },
+  {
+   "string_id": "0x87db",
+   "offset": 2011,
+   "text": "Pan Down"
+  },
+  {
+   "string_id": "0x87e4",
+   "offset": 2020,
+   "text": "Abort VISOM Cam"
+  },
+  {
+   "string_id": "0x87f4",
+   "offset": 2036,
+   "text": "Next Target"
+  },
+  {
+   "string_id": "0x8800",
+   "offset": 2048,
+   "text": "Previous Target"
+  },
+  {
+   "string_id": "0x8810",
+   "offset": 2064,
+   "text": "Clear Target"
+  },
+  {
+   "string_id": "0x881d",
+   "offset": 2077,
+   "text": "Inspect Target"
+  },
+  {
+   "string_id": "0x882c",
+   "offset": 2092,
+   "text": "Auto-Tracking"
+  },
+  {
+   "string_id": "0x883a",
+   "offset": 2106,
+   "text": "Select Target"
+  },
+  {
+   "string_id": "0x8848",
+   "offset": 2120,
+   "text": "Closest Enemy"
+  },
+  {
+   "string_id": "0x8856",
+   "offset": 2134,
+   "text": "Next Waypoint"
+  },
+  {
+   "string_id": "0x8864",
+   "offset": 2148,
+   "text": "IFF Digit 1"
+  },
+  {
+   "string_id": "0x8870",
+   "offset": 2160,
+   "text": "IFF Digit 2"
+  },
+  {
+   "string_id": "0x887c",
+   "offset": 2172,
+   "text": "IFF Digit 3"
+  },
+  {
+   "string_id": "0x8888",
+   "offset": 2184,
+   "text": "IFF Digit 4"
+  },
+  {
+   "string_id": "0x8894",
+   "offset": 2196,
+   "text": "Reset IFF"
+  },
+  {
+   "string_id": "0x889e",
+   "offset": 2206,
+   "text": "Kneel"
+  },
+  {
+   "string_id": "0x88a4",
+   "offset": 2212,
+   "text": "Stand"
+  },
+  {
+   "string_id": "0x88aa",
+   "offset": 2218,
+   "text": "Prone"
+  },
+  {
+   "string_id": "0x88b0",
+   "offset": 2224,
+   "text": "Zoom Radar In"
+  },
+  {
+   "string_id": "0x88be",
+   "offset": 2238,
+   "text": "Zoom Radar Out"
+  },
+  {
+   "string_id": "0x88cd",
+   "offset": 2253,
+   "text": "Review Briefing"
+  },
+  {
+   "string_id": "0x88dd",
+   "offset": 2269,
+   "text": "Exit Mission"
+  },
+  {
+   "string_id": "0x88ea",
+   "offset": 2282,
+   "text": "Exit Game"
+  },
+  {
+   "string_id": "0x88f4",
+   "offset": 2292,
+   "text": "Help"
+  },
+  {
+   "string_id": "0x88f9",
+   "offset": 2297,
+   "text": "Custom 1"
+  },
+  {
+   "string_id": "0x8902",
+   "offset": 2306,
+   "text": "Custom 2"
+  },
+  {
+   "string_id": "0x890b",
+   "offset": 2315,
+   "text": "Custom 3"
+  },
+  {
+   "string_id": "0x8914",
+   "offset": 2324,
+   "text": "Custom 4"
+  },
+  {
+   "string_id": "0x891d",
+   "offset": 2333,
+   "text": "G-NOME Flight Sim"
+  },
+  {
+   "string_id": "0x892f",
+   "offset": 2351,
+   "text": "G-NOME Arcade"
+  },
+  {
+   "string_id": "0x893d",
+   "offset": 2365,
+   "text": "MechWarrior2 (tm)"
+  },
+  {
+   "string_id": "0x894f",
+   "offset": 2383,
+   "text": "EarthSiege2 (tm)"
+  },
+  {
+   "string_id": "0x8960",
+   "offset": 2400,
+   "text": "Shattered Steel (tm)"
+  },
+  {
+   "string_id": "0x8975",
+   "offset": 2421,
+   "text": "A"
+  },
+  {
+   "string_id": "0x8977",
+   "offset": 2423,
+   "text": "B"
+  },
+  {
+   "string_id": "0x8979",
+   "offset": 2425,
+   "text": "C"
+  },
+  {
+   "string_id": "0x897b",
+   "offset": 2427,
+   "text": "D"
+  },
+  {
+   "string_id": "0x897d",
+   "offset": 2429,
+   "text": "E"
+  },
+  {
+   "string_id": "0x897f",
+   "offset": 2431,
+   "text": "F"
+  },
+  {
+   "string_id": "0x8981",
+   "offset": 2433,
+   "text": "G"
+  },
+  {
+   "string_id": "0x8983",
+   "offset": 2435,
+   "text": "H"
+  },
+  {
+   "string_id": "0x8985",
+   "offset": 2437,
+   "text": "I"
+  },
+  {
+   "string_id": "0x8987",
+   "offset": 2439,
+   "text": "J"
+  },
+  {
+   "string_id": "0x8989",
+   "offset": 2441,
+   "text": "K"
+  },
+  {
+   "string_id": "0x898b",
+   "offset": 2443,
+   "text": "L"
+  },
+  {
+   "string_id": "0x898d",
+   "offset": 2445,
+   "text": "M"
+  },
+  {
+   "string_id": "0x898f",
+   "offset": 2447,
+   "text": "N"
+  },
+  {
+   "string_id": "0x8991",
+   "offset": 2449,
+   "text": "O"
+  },
+  {
+   "string_id": "0x8993",
+   "offset": 2451,
+   "text": "P"
+  },
+  {
+   "string_id": "0x8995",
+   "offset": 2453,
+   "text": "Q"
+  },
+  {
+   "string_id": "0x8997",
+   "offset": 2455,
+   "text": "R"
+  },
+  {
+   "string_id": "0x8999",
+   "offset": 2457,
+   "text": "S"
+  },
+  {
+   "string_id": "0x899b",
+   "offset": 2459,
+   "text": "T"
+  },
+  {
+   "string_id": "0x899d",
+   "offset": 2461,
+   "text": "U"
+  },
+  {
+   "string_id": "0x899f",
+   "offset": 2463,
+   "text": "V"
+  },
+  {
+   "string_id": "0x89a1",
+   "offset": 2465,
+   "text": "W"
+  },
+  {
+   "string_id": "0x89a3",
+   "offset": 2467,
+   "text": "X"
+  },
+  {
+   "string_id": "0x89a5",
+   "offset": 2469,
+   "text": "Y"
+  },
+  {
+   "string_id": "0x89a7",
+   "offset": 2471,
+   "text": "Z"
+  },
+  {
+   "string_id": "0x89a9",
+   "offset": 2473,
+   "text": "LButton"
+  },
+  {
+   "string_id": "0x89b1",
+   "offset": 2481,
+   "text": "RButton"
+  },
+  {
+   "string_id": "0x89b9",
+   "offset": 2489,
+   "text": "Cancel"
+  },
+  {
+   "string_id": "0x89c0",
+   "offset": 2496,
+   "text": "MButton"
+  },
+  {
+   "string_id": "0x89c8",
+   "offset": 2504,
+   "text": "Back"
+  },
+  {
+   "string_id": "0x89cd",
+   "offset": 2509,
+   "text": "Tab"
+  },
+  {
+   "string_id": "0x89d1",
+   "offset": 2513,
+   "text": "Clear"
+  },
+  {
+   "string_id": "0x89d7",
+   "offset": 2519,
+   "text": "Enter"
+  },
+  {
+   "string_id": "0x89dd",
+   "offset": 2525,
+   "text": "SHFT"
+  },
+  {
+   "string_id": "0x89e2",
+   "offset": 2530,
+   "text": "CTRL"
+  },
+  {
+   "string_id": "0x89e7",
+   "offset": 2535,
+   "text": "Menu"
+  },
+  {
+   "string_id": "0x89ec",
+   "offset": 2540,
+   "text": "Pause"
+  },
+  {
+   "string_id": "0x89f2",
+   "offset": 2546,
+   "text": "Capital"
+  },
+  {
+   "string_id": "0x89fa",
+   "offset": 2554,
+   "text": "Esc"
+  },
+  {
+   "string_id": "0x89fe",
+   "offset": 2558,
+   "text": "Space"
+  },
+  {
+   "string_id": "0x8a04",
+   "offset": 2564,
+   "text": "PgUp"
+  },
+  {
+   "string_id": "0x8a09",
+   "offset": 2569,
+   "text": "PgDn"
+  },
+  {
+   "string_id": "0x8a0e",
+   "offset": 2574,
+   "text": "End"
+  },
+  {
+   "string_id": "0x8a12",
+   "offset": 2578,
+   "text": "Home"
+  },
+  {
+   "string_id": "0x8a17",
+   "offset": 2583,
+   "text": "Left"
+  },
+  {
+   "string_id": "0x8a1c",
+   "offset": 2588,
+   "text": "Up"
+  },
+  {
+   "string_id": "0x8a1f",
+   "offset": 2591,
+   "text": "Right"
+  },
+  {
+   "string_id": "0x8a25",
+   "offset": 2597,
+   "text": "Down"
+  },
+  {
+   "string_id": "0x8a2a",
+   "offset": 2602,
+   "text": "Select"
+  },
+  {
+   "string_id": "0x8a31",
+   "offset": 2609,
+   "text": "Print"
+  },
+  {
+   "string_id": "0x8a37",
+   "offset": 2615,
+   "text": "Execute"
+  },
+  {
+   "string_id": "0x8a3f",
+   "offset": 2623,
+   "text": "Snapshot"
+  },
+  {
+   "string_id": "0x8a48",
+   "offset": 2632,
+   "text": "Insert"
+  },
+  {
+   "string_id": "0x8a4f",
+   "offset": 2639,
+   "text": "Delete"
+  },
+  {
+   "string_id": "0x8a56",
+   "offset": 2646,
+   "text": "LWIN"
+  },
+  {
+   "string_id": "0x8a5b",
+   "offset": 2651,
+   "text": "RWIN"
+  },
+  {
+   "string_id": "0x8a60",
+   "offset": 2656,
+   "text": "APPS"
+  },
+  {
+   "string_id": "0x8a65",
+   "offset": 2661,
+   "text": "Pad 0"
+  },
+  {
+   "string_id": "0x8a6b",
+   "offset": 2667,
+   "text": "Pad 1"
+  },
+  {
+   "string_id": "0x8a71",
+   "offset": 2673,
+   "text": "Pad 2"
+  },
+  {
+   "string_id": "0x8a77",
+   "offset": 2679,
+   "text": "Pad 3"
+  },
+  {
+   "string_id": "0x8a7d",
+   "offset": 2685,
+   "text": "Pad 4"
+  },
+  {
+   "string_id": "0x8a83",
+   "offset": 2691,
+   "text": "Pad 5"
+  },
+  {
+   "string_id": "0x8a89",
+   "offset": 2697,
+   "text": "Pad 6"
+  },
+  {
+   "string_id": "0x8a8f",
+   "offset": 2703,
+   "text": "Pad 7"
+  },
+  {
+   "string_id": "0x8a95",
+   "offset": 2709,
+   "text": "Pad 8"
+  },
+  {
+   "string_id": "0x8a9b",
+   "offset": 2715,
+   "text": "Pad 9"
+  },
+  {
+   "string_id": "0x8aa1",
+   "offset": 2721,
+   "text": "Pad *"
+  },
+  {
+   "string_id": "0x8aa7",
+   "offset": 2727,
+   "text": "Pad +"
+  },
+  {
+   "string_id": "0x8aad",
+   "offset": 2733,
+   "text": "SEP"
+  },
+  {
+   "string_id": "0x8ab1",
+   "offset": 2737,
+   "text": "Pad -"
+  },
+  {
+   "string_id": "0x8ab7",
+   "offset": 2743,
+   "text": "Pad ."
+  },
+  {
+   "string_id": "0x8abd",
+   "offset": 2749,
+   "text": "Pad /"
+  },
+  {
+   "string_id": "0x8ac3",
+   "offset": 2755,
+   "text": "F1"
+  },
+  {
+   "string_id": "0x8ac6",
+   "offset": 2758,
+   "text": "F2"
+  },
+  {
+   "string_id": "0x8ac9",
+   "offset": 2761,
+   "text": "F3"
+  },
+  {
+   "string_id": "0x8acc",
+   "offset": 2764,
+   "text": "F4"
+  },
+  {
+   "string_id": "0x8acf",
+   "offset": 2767,
+   "text": "F5"
+  },
+  {
+   "string_id": "0x8ad2",
+   "offset": 2770,
+   "text": "F6"
+  },
+  {
+   "string_id": "0x8ad5",
+   "offset": 2773,
+   "text": "F7"
+  },
+  {
+   "string_id": "0x8ad8",
+   "offset": 2776,
+   "text": "F8"
+  },
+  {
+   "string_id": "0x8adb",
+   "offset": 2779,
+   "text": "F9"
+  },
+  {
+   "string_id": "0x8ade",
+   "offset": 2782,
+   "text": "F10"
+  },
+  {
+   "string_id": "0x8ae2",
+   "offset": 2786,
+   "text": "F11"
+  },
+  {
+   "string_id": "0x8ae6",
+   "offset": 2790,
+   "text": "F12"
+  },
+  {
+   "string_id": "0x8aea",
+   "offset": 2794,
+   "text": "F13"
+  },
+  {
+   "string_id": "0x8aee",
+   "offset": 2798,
+   "text": "F14"
+  },
+  {
+   "string_id": "0x8af2",
+   "offset": 2802,
+   "text": "F15"
+  },
+  {
+   "string_id": "0x8af6",
+   "offset": 2806,
+   "text": "F16"
+  },
+  {
+   "string_id": "0x8afa",
+   "offset": 2810,
+   "text": "F17"
+  },
+  {
+   "string_id": "0x8afe",
+   "offset": 2814,
+   "text": "F18"
+  },
+  {
+   "string_id": "0x8b02",
+   "offset": 2818,
+   "text": "F19"
+  },
+  {
+   "string_id": "0x8b06",
+   "offset": 2822,
+   "text": "F20"
+  },
+  {
+   "string_id": "0x8b0a",
+   "offset": 2826,
+   "text": "F21"
+  },
+  {
+   "string_id": "0x8b0e",
+   "offset": 2830,
+   "text": "F22"
+  },
+  {
+   "string_id": "0x8b12",
+   "offset": 2834,
+   "text": "F23"
+  },
+  {
+   "string_id": "0x8b16",
+   "offset": 2838,
+   "text": "F24"
+  },
+  {
+   "string_id": "0x8b1a",
+   "offset": 2842,
+   "text": "NumLock"
+  },
+  {
+   "string_id": "0x8b22",
+   "offset": 2850,
+   "text": "Scroll"
+  },
+  {
+   "string_id": "0x8b29",
+   "offset": 2857,
+   "text": "Semi-Colon"
+  },
+  {
+   "string_id": "0x8b34",
+   "offset": 2868,
+   "text": "Equal"
+  },
+  {
+   "string_id": "0x8b3a",
+   "offset": 2874,
+   "text": "Comma"
+  },
+  {
+   "string_id": "0x8b40",
+   "offset": 2880,
+   "text": "Dash"
+  },
+  {
+   "string_id": "0x8b45",
+   "offset": 2885,
+   "text": "Dot"
+  },
+  {
+   "string_id": "0x8b49",
+   "offset": 2889,
+   "text": "Slash"
+  },
+  {
+   "string_id": "0x8b4f",
+   "offset": 2895,
+   "text": "BkQuote"
+  },
+  {
+   "string_id": "0x8b57",
+   "offset": 2903,
+   "text": "LBracket"
+  },
+  {
+   "string_id": "0x8b60",
+   "offset": 2912,
+   "text": "BkSlash"
+  },
+  {
+   "string_id": "0x8b68",
+   "offset": 2920,
+   "text": "RBracket"
+  },
+  {
+   "string_id": "0x8b71",
+   "offset": 2929,
+   "text": "Quote"
+  },
+  {
+   "string_id": "0x8b77",
+   "offset": 2935,
+   "text": "Joy Right"
+  },
+  {
+   "string_id": "0x8b81",
+   "offset": 2945,
+   "text": "Joy Left"
+  },
+  {
+   "string_id": "0x8b8a",
+   "offset": 2954,
+   "text": "Joy Down"
+  },
+  {
+   "string_id": "0x8b93",
+   "offset": 2963,
+   "text": "Joy Up"
+  },
+  {
+   "string_id": "0x8b9a",
+   "offset": 2970,
+   "text": "Throttle Up"
+  },
+  {
+   "string_id": "0x8ba6",
+   "offset": 2982,
+   "text": "Throttle Down"
+  },
+  {
+   "string_id": "0x8bb4",
+   "offset": 2996,
+   "text": "Rudder Right"
+  },
+  {
+   "string_id": "0x8bc1",
+   "offset": 3009,
+   "text": "Rudder Left"
+  },
+  {
+   "string_id": "0x8bcd",
+   "offset": 3021,
+   "text": "Axis5 Up"
+  },
+  {
+   "string_id": "0x8bd6",
+   "offset": 3030,
+   "text": "Axis5 Down"
+  },
+  {
+   "string_id": "0x8be1",
+   "offset": 3041,
+   "text": "Axis6 Up"
+  },
+  {
+   "string_id": "0x8bea",
+   "offset": 3050,
+   "text": "Axis6 Down"
+  },
+  {
+   "string_id": "0x8bf5",
+   "offset": 3061,
+   "text": "Hat Up"
+  },
+  {
+   "string_id": "0x8bfc",
+   "offset": 3068,
+   "text": "Hat Down"
+  },
+  {
+   "string_id": "0x8c05",
+   "offset": 3077,
+   "text": "Hat Left"
+  },
+  {
+   "string_id": "0x8c0e",
+   "offset": 3086,
+   "text": "Hat Right"
+  },
+  {
+   "string_id": "0x8c18",
+   "offset": 3096,
+   "text": "Joy Btn 1"
+  },
+  {
+   "string_id": "0x8c22",
+   "offset": 3106,
+   "text": "Joy Btn 2"
+  },
+  {
+   "string_id": "0x8c2c",
+   "offset": 3116,
+   "text": "Joy Btn 3"
+  },
+  {
+   "string_id": "0x8c36",
+   "offset": 3126,
+   "text": "Joy Btn 4"
+  },
+  {
+   "string_id": "0x8c40",
+   "offset": 3136,
+   "text": "Joy Btn 5"
+  },
+  {
+   "string_id": "0x8c4a",
+   "offset": 3146,
+   "text": "Joy Btn 6"
+  },
+  {
+   "string_id": "0x8c54",
+   "offset": 3156,
+   "text": "Joy Btn 7"
+  },
+  {
+   "string_id": "0x8c5e",
+   "offset": 3166,
+   "text": "Joy Btn 8"
+  },
+  {
+   "string_id": "0x8c68",
+   "offset": 3176,
+   "text": "Left Click"
+  },
+  {
+   "string_id": "0x8c73",
+   "offset": 3187,
+   "text": "Right Click"
+  },
+  {
+   "string_id": "0x8c7f",
+   "offset": 3199,
+   "text": "Mid Click"
+  },
+  {
+   "string_id": "0x8c89",
+   "offset": 3209,
+   "text": "Mouse Left"
+  },
+  {
+   "string_id": "0x8c94",
+   "offset": 3220,
+   "text": "Mouse Right"
+  },
+  {
+   "string_id": "0x8ca0",
+   "offset": 3232,
+   "text": "Mouse Up"
+  },
+  {
+   "string_id": "0x8ca9",
+   "offset": 3241,
+   "text": "Mouse Down"
+  },
+  {
+   "string_id": "0x8cb4",
+   "offset": 3252,
+   "text": "Head for waypoint one"
+  },
+  {
+   "string_id": "0x8cca",
+   "offset": 3274,
+   "text": "Primary: Destroy Merc raiding party"
+  },
+  {
+   "string_id": "0x8cee",
+   "offset": 3310,
+   "text": "Commandeer Darken vehicle"
+  },
+  {
+   "string_id": "0x8d08",
+   "offset": 3336,
+   "text": "Primary: Lower bridge and cross River Angada"
+  },
+  {
+   "string_id": "0x8d35",
+   "offset": 3381,
+   "text": "Avoid sweep turret. Eject if surrounded."
+  },
+  {
+   "string_id": "0x8d5e",
+   "offset": 3422,
+   "text": "Primary: Enter Darken HQ at Chansk"
+  },
+  {
+   "string_id": "0x8d81",
+   "offset": 3457,
+   "text": "Obtain IFF code from motor pool"
+  },
+  {
+   "string_id": "0x8da1",
+   "offset": 3489,
+   "text": "Commandeer Union HAWC"
+  },
+  {
+   "string_id": "0x8db7",
+   "offset": 3511,
+   "text": "Join Darken convoy to Chansk"
+  },
+  {
+   "string_id": "0x8dd4",
+   "offset": 3540,
+   "text": "Primary: Enter and Disable LATLON array"
+  },
+  {
+   "string_id": "0x8dfc",
+   "offset": 3580,
+   "text": "Defeat facility defenses"
+  },
+  {
+   "string_id": "0x8e15",
+   "offset": 3605,
+   "text": "Destroy Shield Generator"
+  },
+  {
+   "string_id": "0x8e2e",
+   "offset": 3630,
+   "text": "Destroy LATLON/Evacuate Area"
+  },
+  {
+   "string_id": "0x8e4b",
+   "offset": 3659,
+   "text": "Primary: Cross bridge at Chambers Pass. Contact Kylie."
+  },
+  {
+   "string_id": "0x8e82",
+   "offset": 3714,
+   "text": "Defeat Meson Tower"
+  },
+  {
+   "string_id": "0x8e95",
+   "offset": 3733,
+   "text": "Defeat Security forces"
+  },
+  {
+   "string_id": "0x8eac",
+   "offset": 3756,
+   "text": "Set IFF to 0024"
+  },
+  {
+   "string_id": "0x8ebc",
+   "offset": 3772,
+   "text": "Primary: Rendezvous with Union HAWCs"
+  },
+  {
+   "string_id": "0x8ee1",
+   "offset": 3809,
+   "text": "Obtain transportation"
+  },
+  {
+   "string_id": "0x8ef7",
+   "offset": 3831,
+   "text": "Primary: Cross Spang River, destroy LATLON"
+  },
+  {
+   "string_id": "0x8f22",
+   "offset": 3874,
+   "text": "Use unoccupied Meson Tower"
+  },
+  {
+   "string_id": "0x8f3d",
+   "offset": 3901,
+   "text": "Destroy LATLON array"
+  },
+  {
+   "string_id": "0x8f52",
+   "offset": 3922,
+   "text": "Primary: Meet Thane at end of Flascen Gorge"
+  },
+  {
+   "string_id": "0x8f7e",
+   "offset": 3966,
+   "text": "Avoid or destroy Merc raiding parties"
+  },
+  {
+   "string_id": "0x8fa4",
+   "offset": 4004,
+   "text": "Primary: Help Thane Steal Merc Patrol HAWC"
+  },
+  {
+   "string_id": "0x8fcf",
+   "offset": 4047,
+   "text": "Lure Merc HAWC into Thane's EGGER range"
+  },
+  {
+   "string_id": "0x8ff7",
+   "offset": 4087,
+   "text": "Signal Thane to attack"
+  },
+  {
+   "string_id": "0x900e",
+   "offset": 4110,
+   "text": "Primary: Rendezvous at base of Mesa Caracon"
+  },
+  {
+   "string_id": "0x903a",
+   "offset": 4154,
+   "text": "Destroy base defenses"
+  },
+  {
+   "string_id": "0x9050",
+   "offset": 4176,
+   "text": "Defeat or utilize popup turret cluster"
+  },
+  {
+   "string_id": "0x9077",
+   "offset": 4215,
+   "text": "Draw sentry vehicles away from elevator"
+  },
+  {
+   "string_id": "0x909f",
+   "offset": 4255,
+   "text": "Rendezvous at elevator on Thane's signal"
+  },
+  {
+   "string_id": "0x90c8",
+   "offset": 4296,
+   "text": "Primary: Defend Citadel buildings"
+  },
+  {
+   "string_id": "0x90ea",
+   "offset": 4330,
+   "text": "Defeat Merc Assault force"
+  },
+  {
+   "string_id": "0x9104",
+   "offset": 4356,
+   "text": "Primary: Pass through Ur-Binshar crossing"
+  },
+  {
+   "string_id": "0x912e",
+   "offset": 4398,
+   "text": "Secure Scorp IFF code, commandeer Scorp HAWC"
+  },
+  {
+   "string_id": "0x915b",
+   "offset": 4443,
+   "text": "Join recon force to cross border"
+  },
+  {
+   "string_id": "0x917c",
+   "offset": 4476,
+   "text": "Primary: Destroy Scorp communications"
+  },
+  {
+   "string_id": "0x91a2",
+   "offset": 4514,
+   "text": "Kylie/Sheridan to attack rocket tower"
+  },
+  {
+   "string_id": "0x91c8",
+   "offset": 4552,
+   "text": "Thane to wait for signal at generator"
+  },
+  {
+   "string_id": "0x91ee",
+   "offset": 4590,
+   "text": "Destroy or disable Meson Tower, signal Thane"
+  },
+  {
+   "string_id": "0x921b",
+   "offset": 4635,
+   "text": "Proceed to waypoint 2"
+  },
+  {
+   "string_id": "0x9231",
+   "offset": 4657,
+   "text": "Primary: Instruct wingmen to occupy Scorp Vehicles"
+  },
+  {
+   "string_id": "0x9264",
+   "offset": 4708,
+   "text": "Lure Armored Support Vehicle into the open"
+  },
+  {
+   "string_id": "0x928f",
+   "offset": 4751,
+   "text": "Use Visom Missiles"
+  },
+  {
+   "string_id": "0x92a2",
+   "offset": 4770,
+   "text": "Use Egger to kill Scorp pilot"
+  },
+  {
+   "string_id": "0x92c0",
+   "offset": 4800,
+   "text": "Destroy Union HAWC before entering depot"
+  },
+  {
+   "string_id": "0x92e9",
+   "offset": 4841,
+   "text": "Destroy Scorp Depot of Ur-Ulit"
+  },
+  {
+   "string_id": "0x9308",
+   "offset": 4872,
+   "text": "Primary: Help Sheridan enter Scorp HQ at Ur-Alr'"
+  },
+  {
+   "string_id": "0x9339",
+   "offset": 4921,
+   "text": "Cross Eraskat River, defeat bridge defenses"
+  },
+  {
+   "string_id": "0x9365",
+   "offset": 4965,
+   "text": "Approach Ur-Alr': Waypoint two"
+  },
+  {
+   "string_id": "0x9384",
+   "offset": 4996,
+   "text": "Attack Ur-Alr'"
+  },
+  {
+   "string_id": "0x9393",
+   "offset": 5011,
+   "text": "Primary: Destroy G-Nome laboratory"
+  },
+  {
+   "string_id": "0x93b6",
+   "offset": 5046,
+   "text": "Defeat rocket tower defense"
+  },
+  {
+   "string_id": "0x93d2",
+   "offset": 5074,
+   "text": "Destroy laboratory with ion-strike"
+  },
+  {
+   "string_id": "0x93f5",
+   "offset": 5109,
+   "text": "Primary: Rescue Kylie at Scorp Imperial HQ"
+  },
+  {
+   "string_id": "0x9420",
+   "offset": 5152,
+   "text": "Primary: Defend Ur-Kinsk"
+  },
+  {
+   "string_id": "0x9439",
+   "offset": 5177,
+   "text": "Occupy guard towers"
+  },
+  {
+   "string_id": "0x944d",
+   "offset": 5197,
+   "text": "Command Sant Drones, F5-F8"
+  },
+  {
+   "string_id": "0x9468",
+   "offset": 5224,
+   "text": "Primary: Cross Shalten war zone to waypoint three"
+  },
+  {
+   "string_id": "0x949a",
+   "offset": 5274,
+   "text": "Use Union HAWCs and one airstrike"
+  },
+  {
+   "string_id": "0x94bc",
+   "offset": 5308,
+   "text": "Ammunition supply: Waypoint one"
+  },
+  {
+   "string_id": "0x94dc",
+   "offset": 5340,
+   "text": "Shield Doubler supply: Waypoint two"
+  },
+  {
+   "string_id": "0x9500",
+   "offset": 5376,
+   "text": "Reach edge of war zone: Waypoint three"
+  },
+  {
+   "string_id": "0x9527",
+   "offset": 5415,
+   "text": "Primary: Lower bridge for reinforcements"
+  },
+  {
+   "string_id": "0x9550",
+   "offset": 5456,
+   "text": "Kylie and Thane to reconnoiter laboratory"
+  },
+  {
+   "string_id": "0x957a",
+   "offset": 5498,
+   "text": "Primary: Destroy Recombination laboratory"
+  },
+  {
+   "string_id": "0x95a4",
+   "offset": 5540,
+   "text": "Achieve goal before arrival of transport ship (20 min.)"
+  },
+  {
+   "string_id": "0x95dc",
+   "offset": 5596,
+   "text": "Breach defenses, exchange vehicles with Wilkins"
+  },
+  {
+   "string_id": "0x960c",
+   "offset": 5644,
+   "text": "Paint lab with laser sight for ion-strike"
+  },
+  {
+   "string_id": "0x9636",
+   "offset": 5686,
+   "text": "Primary: Kill Sheridan and G-Nome: Waypoint one"
+  },
+  {
+   "string_id": "0x9666",
+   "offset": 5734,
+   "text": "Proceed to Waypoint 2"
+  },
+  {
+   "string_id": "0x967c",
+   "offset": 5756,
+   "text": "Pre-Briefing"
+  },
+  {
+   "string_id": "0x9689",
+   "offset": 5769,
+   "text": "1-1: Renegade Mercs"
+  },
+  {
+   "string_id": "0x969d",
+   "offset": 5789,
+   "text": "1-2: Drawbridge"
+  },
+  {
+   "string_id": "0x96ad",
+   "offset": 5805,
+   "text": "1-3: Convoy"
+  },
+  {
+   "string_id": "0x96b9",
+   "offset": 5817,
+   "text": "1-4: LATLON"
+  },
+  {
+   "string_id": "0x96c5",
+   "offset": 5829,
+   "text": "1-5: Rescue!"
+  },
+  {
+   "string_id": "0x96d2",
+   "offset": 5842,
+   "text": "2-1: Dropship Rendezvous"
+  },
+  {
+   "string_id": "0x96eb",
+   "offset": 5867,
+   "text": "2-2: River Race"
+  },
+  {
+   "string_id": "0x96fb",
+   "offset": 5883,
+   "text": "2-3: Canyon Maze"
+  },
+  {
+   "string_id": "0x970c",
+   "offset": 5900,
+   "text": "2-4: Egger"
+  },
+  {
+   "string_id": "0x9717",
+   "offset": 5911,
+   "text": "2-5: The Citadel Approach"
+  },
+  {
+   "string_id": "0x9731",
+   "offset": 5937,
+   "text": "2-6: Battle in the Clouds"
+  },
+  {
+   "string_id": "0x974b",
+   "offset": 5963,
+   "text": "3-1: Scorp Crossing"
+  },
+  {
+   "string_id": "0x975f",
+   "offset": 5983,
+   "text": "3-2: CommArray at Ur-Kinsk"
+  },
+  {
+   "string_id": "0x977a",
+   "offset": 6010,
+   "text": "3-3: Raid on Ur-Ulit"
+  },
+  {
+   "string_id": "0x978f",
+   "offset": 6031,
+   "text": "3-4: Ur-Alr"
+  },
+  {
+   "string_id": "0x979b",
+   "offset": 6043,
+   "text": "3-5: Ion-Strike"
+  },
+  {
+   "string_id": "0x97ab",
+   "offset": 6059,
+   "text": "4-1: Captured!"
+  },
+  {
+   "string_id": "0x97ba",
+   "offset": 6074,
+   "text": "4-2: Scorp Defense"
+  },
+  {
+   "string_id": "0x97cd",
+   "offset": 6093,
+   "text": "4-3: War Zone"
+  },
+  {
+   "string_id": "0x97db",
+   "offset": 6107,
+   "text": "4-4: General Delivery"
+  },
+  {
+   "string_id": "0x97f1",
+   "offset": 6129,
+   "text": "4-5: Sheridan's Lair"
+  },
+  {
+   "string_id": "0x9806",
+   "offset": 6150,
+   "text": "4-6: Mano-a-Mano"
+  },
+  {
+   "string_id": "0x9817",
+   "offset": 6167,
+   "text": "[ Click on bulletpoint to review ]"
+  },
+  {
+   "string_id": "0x983a",
+   "offset": 6202,
+   "text": "NetGameName"
+  },
+  {
+   "string_id": "0x9846",
+   "offset": 6214,
+   "text": "GNomeNetwork"
+  },
+  {
+   "string_id": "0x9853",
+   "offset": 6227,
+   "text": "NetPlayerName"
+  },
+  {
+   "string_id": "0x9861",
+   "offset": 6241,
+   "text": "Unlimited"
+  },
+  {
+   "string_id": "0x986b",
+   "offset": 6251,
+   "text": "10"
+  },
+  {
+   "string_id": "0x986e",
+   "offset": 6254,
+   "text": "Hell on Ice"
+  },
+  {
+   "string_id": "0x987a",
+   "offset": 6266,
+   "text": "Desert Fury"
+  },
+  {
+   "string_id": "0x9886",
+   "offset": 6278,
+   "text": "Fields of Fire"
+  },
+  {
+   "string_id": "0x9895",
+   "offset": 6293,
+   "text": "Fog of War"
+  },
+  {
+   "string_id": "0x98a0",
+   "offset": 6304,
+   "text": "Last Defense"
+  },
+  {
+   "string_id": "0x98ad",
+   "offset": 6317,
+   "text": "RedHot Bottleneck"
+  },
+  {
+   "string_id": "0x98bf",
+   "offset": 6335,
+   "text": "King of the Hill"
+  },
+  {
+   "string_id": "0x98d0",
+   "offset": 6352,
+   "text": "Deathmatch. A new meaning to the Dead of Winter. Occupy Headquarters buildings to obtain hand-held weapons."
+  },
+  {
+   "string_id": "0x993c",
+   "offset": 6460,
+   "text": "Deathmatch. It's a hot time in the desert. Occupy Headquarters buildings to resupply GASHRs."
+  },
+  {
+   "string_id": "0x9999",
+   "offset": 6553,
+   "text": "Deathmatch. There's a storm brewing, and it's not just the weather. Occupy Headquarters buildings to resupply GASHRs."
+  },
+  {
+   "string_id": "0x9a0f",
+   "offset": 6671,
+   "text": "Deathmatch. Winter. Fog. No Radar. No Gashers. Close quarters. Just another day on the slopes."
+  },
+  {
+   "string_id": "0x9a6e",
+   "offset": 6766,
+   "text": "Team One: Attack and destroy Team Two's Headquarters. Team Two: Survive for 20 minutes, or defeat Team One's assault."
+  },
+  {
+   "string_id": "0x9ae4",
+   "offset": 6884,
+   "text": "HAWCs that pass in the night...to destroy the other team's Headquarters."
+  },
+  {
+   "string_id": "0x9b2d",
+   "offset": 6957,
+   "text": "You know the rules. First team to occupy the Citadel for 1 minute wins."
+  },
+  {
+   "string_id": "0x9b75",
+   "offset": 7029,
+   "text": "Selected game is not accepting new players."
+  },
+  {
+   "string_id": "0x9ba1",
+   "offset": 7073,
+   "text": " Waiting for reply from Host."
+  },
+  {
+   "string_id": "0x9bbf",
+   "offset": 7103,
+   "text": "You must first select a race."
+  },
+  {
+   "string_id": "0x9bdd",
+   "offset": 7133,
+   "text": "?"
+  },
+  {
+   "string_id": "0x9bdf",
+   "offset": 7135,
+   "text": "WAIT"
+  },
+  {
+   "string_id": "0x9be4",
+   "offset": 7140,
+   "text": "GO"
+  },
+  {
+   "string_id": "0x9be7",
+   "offset": 7143,
+   "text": "Chat Disabled"
+  },
+  {
+   "string_id": "0x9bf5",
+   "offset": 7157,
+   "text": "Host has rejected you from the game."
+  },
+  {
+   "string_id": "0x9c1a",
+   "offset": 7194,
+   "text": "Host has aborted the game."
+  },
+  {
+   "string_id": "0x9c35",
+   "offset": 7221,
+   "text": "Game connection lost."
+  },
+  {
+   "string_id": "0x9c4b",
+   "offset": 7243,
+   "text": "Trivia!"
+  },
+  {
+   "string_id": "0x9c53",
+   "offset": 7251,
+   "text": "Sorry, that mission has already launched."
+  },
+  {
+   "string_id": "0x9c7d",
+   "offset": 7293,
+   "text": "Incompatible G-NOME version: Session host is newer."
+  },
+  {
+   "string_id": "0x9cb1",
+   "offset": 7345,
+   "text": "Incompatible G-NOME version: Session host is older."
+  },
+  {
+   "string_id": "0x9ce5",
+   "offset": 7397,
+   "text": "TRIVIA.IDX"
+  },
+  {
+   "string_id": "0x9cf0",
+   "offset": 7408,
+   "text": "TRIVIA.DAT"
+  },
+  {
+   "string_id": "0x9cfb",
+   "offset": 7419,
+   "text": "You are the new Host."
+  },
+  {
+   "string_id": "0x9d11",
+   "offset": 7441,
+   "text": "Union"
+  },
+  {
+   "string_id": "0x9d17",
+   "offset": 7447,
+   "text": "Scorp"
+  },
+  {
+   "string_id": "0x9d1d",
+   "offset": 7453,
+   "text": "Darken"
+  },
+  {
+   "string_id": "0x9d24",
+   "offset": 7460,
+   "text": "Merc"
+  },
+  {
+   "string_id": "0x9d29",
+   "offset": 7465,
+   "text": "Sentry"
+  },
+  {
+   "string_id": "0x9d30",
+   "offset": 7472,
+   "text": "Tact-Def"
+  },
+  {
+   "string_id": "0x9d39",
+   "offset": 7481,
+   "text": "Cruiser"
+  },
+  {
+   "string_id": "0x9d41",
+   "offset": 7489,
+   "text": "Assault"
+  },
+  {
+   "string_id": "0x9d49",
+   "offset": 7497,
+   "text": "Treaded"
+  },
+  {
+   "string_id": "0x9d51",
+   "offset": 7505,
+   "text": "Hover"
+  },
+  {
+   "string_id": "0x9d57",
+   "offset": 7511,
+   "text": "ALL"
+  },
+  {
+   "string_id": "0x9d5b",
+   "offset": 7515,
+   "text": "TEAM"
+  },
+  {
+   "string_id": "0x9d60",
+   "offset": 7520,
+   "text": "T%d"
+  },
+  {
+   "string_id": "0x9d64",
+   "offset": 7524,
+   "text": "%d"
+  },
+  {
+   "string_id": "0x9d67",
+   "offset": 7527,
+   "text": "%s killed %s"
+  },
+  {
+   "string_id": "0x9d74",
+   "offset": 7540,
+   "text": "%s left the game."
+  },
+  {
+   "string_id": "0x9d86",
+   "offset": 7558,
+   "text": "UNKNOWN SOLDIER"
+  },
+  {
+   "string_id": "0x9d96",
+   "offset": 7574,
+   "text": "model %d, %d is %d tall"
+  },
+  {
+   "string_id": "0x9dae",
+   "offset": 7598,
+   "text": "LABTEXT.DAT"
+  },
+  {
+   "string_id": "0x9dba",
+   "offset": 7610,
+   "text": "Height %d, Width %d, Depth %d"
+  },
+  {
+   "string_id": "0x9dd8",
+   "offset": 7640,
+   "text": "No current game-in-progress to save."
+  },
+  {
+   "string_id": "0x9dfd",
+   "offset": 7677,
+   "text": "ALL Players Must Be GO To Launch"
+  },
+  {
+   "string_id": "0x9e1e",
+   "offset": 7710,
+   "text": "Start a Game"
+  },
+  {
+   "string_id": "0x9e2b",
+   "offset": 7723,
+   "text": "Start a Multi-Player Game"
+  },
+  {
+   "string_id": "0x9e45",
+   "offset": 7749,
+   "text": "View HAWCs and Installations"
+  },
+  {
+   "string_id": "0x9e62",
+   "offset": 7778,
+   "text": "Change Game Options"
+  },
+  {
+   "string_id": "0x9e76",
+   "offset": 7798,
+   "text": "Start a New Game"
+  },
+  {
+   "string_id": "0x9e87",
+   "offset": 7815,
+   "text": "Load a Saved Game"
+  },
+  {
+   "string_id": "0x9e99",
+   "offset": 7833,
+   "text": "Save the Current Game"
+  },
+  {
+   "string_id": "0x9eaf",
+   "offset": 7855,
+   "text": "Begin at the Beginning"
+  },
+  {
+   "string_id": "0x9ec6",
+   "offset": 7878,
+   "text": "Play Training Missions"
+  },
+  {
+   "string_id": "0x9edd",
+   "offset": 7901,
+   "text": "Select a Mission to Play"
+  },
+  {
+   "string_id": "0x9ef6",
+   "offset": 7926,
+   "text": "Host a New Multi-Player Game"
+  },
+  {
+   "string_id": "0x9f13",
+   "offset": 7955,
+   "text": "Join an Existing Game"
+  },
+  {
+   "string_id": "0x9f29",
+   "offset": 7977,
+   "text": "Review Vehicles"
+  },
+  {
+   "string_id": "0x9f39",
+   "offset": 7993,
+   "text": "Review Structures"
+  },
+  {
+   "string_id": "0x9f4b",
+   "offset": 8011,
+   "text": "Review Personnel"
+  },
+  {
+   "string_id": "0x9f5c",
+   "offset": 8028,
+   "text": "Review Weapons"
+  },
+  {
+   "string_id": "0x9f6b",
+   "offset": 8043,
+   "text": "Of the Darken"
+  },
+  {
+   "string_id": "0x9f79",
+   "offset": 8057,
+   "text": "Of Humans"
+  },
+  {
+   "string_id": "0x9f83",
+   "offset": 8067,
+   "text": "Of the Merc"
+  },
+  {
+   "string_id": "0x9f8f",
+   "offset": 8079,
+   "text": "Of the Scorp"
+  },
+  {
+   "string_id": "0x9f9c",
+   "offset": 8092,
+   "text": "Configure Input Devices"
+  },
+  {
+   "string_id": "0x9fb4",
+   "offset": 8116,
+   "text": "Adjust Difficulty"
+  },
+  {
+   "string_id": "0x9fc6",
+   "offset": 8134,
+   "text": "Adjust Sound Parameters"
+  },
+  {
+   "string_id": "0x9fde",
+   "offset": 8158,
+   "text": "Adjust Graphic Parameters"
+  },
+  {
+   "string_id": "0x9ff8",
+   "offset": 8184,
+   "text": "Change Keyboard Mapping"
+  },
+  {
+   "string_id": "0xa010",
+   "offset": 8208,
+   "text": "Configure Mouse"
+  },
+  {
+   "string_id": "0xa020",
+   "offset": 8224,
+   "text": "Configure Joystick"
+  },
+  {
+   "string_id": "0xa033",
+   "offset": 8243,
+   "text": "Select Network Protocol"
+  },
+  {
+   "string_id": "0xa04b",
+   "offset": 8267,
+   "text": "Exit G-Nome"
+  },
+  {
+   "string_id": "0xa057",
+   "offset": 8279,
+   "text": "Launch All Network Players"
+  },
+  {
+   "string_id": "0xa072",
+   "offset": 8306,
+   "text": "Reject Player from Game"
+  },
+  {
+   "string_id": "0xa08a",
+   "offset": 8330,
+   "text": "Abort Game for All Players"
+  },
+  {
+   "string_id": "0xa0a5",
+   "offset": 8357,
+   "text": "View Network Mission Settings"
+  },
+  {
+   "string_id": "0xa0c3",
+   "offset": 8387,
+   "text": "Launch the Current Mission"
+  },
+  {
+   "string_id": "0xa0de",
+   "offset": 8414,
+   "text": "View G-Nome Credits"
+  },
+  {
+   "string_id": "0xa0f2",
+   "offset": 8434,
+   "text": "Continue to Next Mission"
+  },
+  {
+   "string_id": "0xa10b",
+   "offset": 8459,
+   "text": "Network Options Complete"
+  },
+  {
+   "string_id": "0xa124",
+   "offset": 8484,
+   "text": "Network Play not available in this version"
+  },
+  {
+   "string_id": "0xa14f",
+   "offset": 8527,
+   "text": "Host must launch the game"
+  },
+  {
+   "string_id": "0xa169",
+   "offset": 8553,
+   "text": "Host must reject players"
+  },
+  {
+   "string_id": "0xa182",
+   "offset": 8578,
+   "text": "Leave Current Network Game"
+  }
+ ],
+ "observed_string_id_fields": {
+  "message_string_id": 64,
+  "dest_string_id": 64,
+  "format_string_id": 150,
+  "key_string_id": 35,
+  "section_string_id": 35
+ },
+ "observed_total_string_id_fields": 348
+}

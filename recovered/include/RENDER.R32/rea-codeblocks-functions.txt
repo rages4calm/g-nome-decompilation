@@ -1,0 +1,10 @@
+# RENDER.R32 - REA code-block candidates (patched Ghidra 12.2 decompiler)
+# 6 EH/local/dispatch/shared code blocks.
+# Format: <address>  <signature>  [REA codeblock; category; confidence; name]
+
+0x1002b510  void BLOCK_1002b510(void)  [REA codeblock; missed_code_block; local_dispatch_target; BLOCK_1002b510]
+0x1002b519  void BLOCK_1002b519(void)  [REA codeblock; missed_code_block; local_dispatch_target; BLOCK_1002b519]
+0x1002e5b2  float10 BLOCK_1002e5b2(void)  [REA codeblock; missed_code_block; eh_funclet_or_local; BLOCK_1002e5b2]
+0x1002e5dd  float10 BLOCK_1002e5dd(void)  [REA codeblock; missed_code_block; eh_funclet_or_local; BLOCK_1002e5dd]
+0x1002e5df  float10 BLOCK_1002e5df(void)  [REA codeblock; missed_code_block; interior_or_shared; BLOCK_1002e5df]
+0x1002e607  float10 BLOCK_1002e607(void)  [REA codeblock; missed_code_block; eh_funclet_or_local; BLOCK_1002e607]

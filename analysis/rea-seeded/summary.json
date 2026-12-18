@@ -1,0 +1,114 @@
+{
+  "modules": {
+    "G-NOME.EXE": {
+      "module": "G-NOME.EXE",
+      "seeds": 3,
+      "seed_file": "work/rea-seeds/G-NOME.EXE.tsv",
+      "target": "extracted/G-NOME/G-NOME.EXE",
+      "exit_code": 0,
+      "elapsed_seconds": 14.7,
+      "evidence": "analysis/rea-seeded/G-NOME.EXE.decompile-all.json",
+      "output": "decompiled-rea-seeded/G-NOME.EXE",
+      "counts": {
+        "selected": 134,
+        "excluded": 0,
+        "requested": 134,
+        "written": 84,
+        "failed": 0,
+        "external": 50,
+        "skipped": 0,
+        "remaining": 0
+      },
+      "seed_outcome": "Ghidra (ghidra 12.2) list_procedures: Seed outcome: 3 functions created, 0 already present, 0 failed; 0 code seeds decoded, 0 failed; 0 labels applied, 0 failed; 0 seeds outside initialized memory.",
+      "analysis_profile_digest": "1b42b4df1aff205c434bc507b67e69e80a5a93446ecc1ac7b0e313e5ba9679e3"
+    },
+    "RTLIB32.DLL": {
+      "module": "RTLIB32.DLL",
+      "seeds": 13,
+      "seed_file": "work/rea-seeds/RTLIB32.DLL.tsv",
+      "target": "extracted/G-NOME/RTLIB32.DLL",
+      "exit_code": 0,
+      "elapsed_seconds": 41.7,
+      "evidence": "analysis/rea-seeded/RTLIB32.DLL.decompile-all.json",
+      "output": "decompiled-rea-seeded/RTLIB32.DLL",
+      "counts": {
+        "selected": 1631,
+        "excluded": 0,
+        "requested": 1631,
+        "written": 1383,
+        "failed": 0,
+        "external": 248,
+        "skipped": 0,
+        "remaining": 0
+      },
+      "seed_outcome": "Ghidra (ghidra 12.2) list_procedures: Seed outcome: 13 functions created, 0 already present, 0 failed; 0 code seeds decoded, 0 failed; 0 labels applied, 0 failed; 0 seeds outside initialized memory.",
+      "analysis_profile_digest": "ba9641c0145bb4de8e1ab8d18501f40b1f4badd799850aaf5c80a269ebe906c4"
+    },
+    "RENDER.R32": {
+      "module": "RENDER.R32",
+      "seeds": 14,
+      "seed_file": "work/rea-seeds/RENDER.R32.tsv",
+      "target": "extracted/G-NOME/RENDER.R32",
+      "exit_code": 0,
+      "elapsed_seconds": 41.4,
+      "evidence": "analysis/rea-seeded/RENDER.R32.decompile-all.json",
+      "output": "decompiled-rea-seeded/RENDER.R32",
+      "counts": {
+        "selected": 838,
+        "excluded": 0,
+        "requested": 838,
+        "written": 708,
+        "failed": 0,
+        "external": 130,
+        "skipped": 0,
+        "remaining": 0
+      },
+      "seed_outcome": "Ghidra (ghidra 12.2) list_procedures: Seed outcome: 14 functions created, 0 already present, 0 failed; 0 code seeds decoded, 0 failed; 0 labels applied, 0 failed; 0 seeds outside initialized memory.",
+      "analysis_profile_digest": "715128e866b28e573ea17fdc36a98c519d54cff6843dcc11dca6e7db87342d42"
+    },
+    "NETGN.R32": {
+      "module": "NETGN.R32",
+      "seeds": 8,
+      "seed_file": "work/rea-seeds/NETGN.R32.tsv",
+      "target": "extracted/G-NOME/NETGN.R32",
+      "exit_code": 0,
+      "elapsed_seconds": 20.1,
+      "evidence": "analysis/rea-seeded/NETGN.R32.decompile-all.json",
+      "output": "decompiled-rea-seeded/NETGN.R32",
+      "counts": {
+        "selected": 364,
+        "excluded": 0,
+        "requested": 364,
+        "written": 296,
+        "failed": 0,
+        "external": 68,
+        "skipped": 0,
+        "remaining": 0
+      },
+      "seed_outcome": "Ghidra (ghidra 12.2) list_procedures: Seed outcome: 8 functions created, 0 already present, 0 failed; 0 code seeds decoded, 0 failed; 0 labels applied, 0 failed; 0 seeds outside initialized memory.",
+      "analysis_profile_digest": "5177e2c65e92aa1741a5ee5af6e05fda5c90b1aef0968dedf1d7cfc794877a4a"
+    },
+    "SMACKER.R32": {
+      "module": "SMACKER.R32",
+      "seeds": 3,
+      "seed_file": "work/rea-seeds/SMACKER.R32.tsv",
+      "target": "extracted/G-NOME/SMACKER.R32",
+      "exit_code": 0,
+      "elapsed_seconds": 15.0,
+      "evidence": "analysis/rea-seeded/SMACKER.R32.decompile-all.json",
+      "output": "decompiled-rea-seeded/SMACKER.R32",
+      "counts": {
+        "selected": 173,
+        "excluded": 0,
+        "requested": 173,
+        "written": 102,
+        "failed": 0,
+        "external": 71,
+        "skipped": 0,
+        "remaining": 0
+      },
+      "seed_outcome": "Ghidra (ghidra 12.2) list_procedures: Seed outcome: 3 functions created, 0 already present, 0 failed; 0 code seeds decoded, 0 failed; 0 labels applied, 0 failed; 0 seeds outside initialized memory.",
+      "analysis_profile_digest": "e1e607e357a981c5bb9398448b5036e9998e77f97fcc2f8b319eb9b4e4cef39c"
+    }
+  }
+}

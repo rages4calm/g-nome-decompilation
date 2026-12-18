@@ -1,0 +1,18 @@
+# all uncovered pointer targets (exec-section pointers + all 4-byte windows; probe)
+0x1000cd04	function	PTR_1000cd04
+0x1000ccf0	function	PTR_1000ccf0
+0x1000ccb4	function	PTR_1000ccb4
+0x1000cca0	function	PTR_1000cca0
+0x1000cc64	function	PTR_1000cc64
+0x1000cc4c	function	PTR_1000cc4c
+0x1000cc1c	function	PTR_1000cc1c
+0x10009c9c	function	PTR_10009c9c
+0x10009c88	function	PTR_10009c88
+0x10008010	function	PTR_10008010
+0x10007f40	function	PTR_10007f40
+0x10007ab0	function	PTR_10007ab0
+0x10005844	function	PTR_10005844
+0x10003ffe	function	PTR_10003ffe
+0x10003fea	function	PTR_10003fea
+0x10003c2a	function	PTR_10003c2a
+0x10003c16	function	PTR_10003c16

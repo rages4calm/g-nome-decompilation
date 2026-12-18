@@ -1,0 +1,2 @@
+1002ba60  33c0                     XOR XOR EAX,EAX
+1002ba62  c3                       RET RET

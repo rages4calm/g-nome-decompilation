@@ -1,0 +1,4 @@
+# REA_GHIDRA_SEED_FILE orphan candidates for G-NOME.EXE; low-confidence prologue sweep, seed names are placeholders
+0x4016b2	function	FUN_4016b2
+0x401628	function	FUN_401628
+0x4010a0	function	FUN_4010a0

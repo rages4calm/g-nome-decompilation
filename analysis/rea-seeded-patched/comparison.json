@@ -1,0 +1,13 @@
+{
+  "totals": {
+    "selected": 2276,
+    "written": 1964,
+    "failed": 0,
+    "external": 312
+  },
+  "recovered_total": 32,
+  "common_hash_changed": 0,
+  "modules": [],
+  "patch_sha256": "e601254d4b465bb2e6ef1c515f9c34e0e80292ca6d9e17ae1badf5ff11a1e72e",
+  "patched_binary_sha256": "0d97a240491449a6fbaa65bcd93217e5eaadf7188524597e9319cc03677f10d3"
+}

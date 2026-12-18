@@ -1,0 +1,292 @@
+# NETGN.R32 - all recovered function signatures
+# 288 written functions; generated from REA/Ghidra pseudocode.
+# Format: <address>  <signature>  [exports: names]
+
+0x10001000  void __cdecl FUN_10001000(int param_1)
+0x10001090  undefined4 __cdecl FUN_10001090(undefined4 param_1,char *param_2,int param_3,char *param_4,int param_5)
+0x1000118d  void FUN_1000118d(void)
+0x100011de  uint __cdecl FUN_100011de(char *param_1,char *param_2)
+0x10001426  void FUN_10001426(void)
+0x10001493  int __cdecl FUN_10001493(int param_1)
+0x100015b8  int __cdecl FUN_100015b8(int param_1)
+0x10001682  undefined4 FUN_10001682(undefined4 *param_1,char *param_2)
+0x1000178c  undefined4 FUN_1000178c(undefined4 param_1,char *param_2,undefined4 param_3,undefined4 param_4,int *param_5)
+0x1000180c  undefined4 FUN_1000180c(undefined4 *param_1,byte *param_2,undefined4 param_3,undefined4 param_4,int *param_5)
+0x10001942  undefined4 FUN_10001942(char *param_1,undefined4 *param_2)
+0x100019cb  undefined4 FUN_100019cb(int param_1,undefined4 param_2,undefined4 param_3,int *param_4)
+0x10001aeb  undefined4 FUN_10001aeb(int param_1,undefined4 param_2,int param_3,undefined4 param_4,int *param_5)
+0x10001d11  int __cdecl FUN_10001d11(int param_1)
+0x10001d86  undefined4 __cdecl FUN_10001d86(int param_1)
+0x10001dc3  undefined4 __cdecl FUN_10001dc3(undefined4 *param_1,uint param_2,uint param_3)
+0x10001e96  undefined4 __cdecl FUN_10001e96(undefined4 *param_1,uint param_2,uint param_3,undefined4 param_4)
+0x10001f64  undefined4 __cdecl FUN_10001f64(undefined4 param_1)
+0x10002092  undefined4 __cdecl FUN_10002092(undefined4 param_1)
+0x100021bf  void FUN_100021bf(void)
+0x100021f8  void __cdecl FUN_100021f8(undefined4 param_1,undefined4 param_2)
+0x10002214  uint DPIsValidVersion(void)  [export: DPIsValidVersion]
+0x100022ed  bool DPCheckForConnect(void)  [export: DPCheckForConnect]
+0x10002359  int __cdecl DPEnumProviders(undefined4 param_1,undefined4 param_2,undefined4 param_3)  [export: DPEnumProviders]
+0x10002458  int __cdecl DPInit(undefined4 param_1,undefined4 param_2,int param_3,undefined4 param_4)  [export: DPInit]
+0x1000265b  bool __cdecl DPInitINetAddress(undefined4 param_1,undefined4 param_2,undefined4 param_3)  [export: DPInitINetAddress]
+0x100027e7  bool __cdecl DPInitPhoneAddress(undefined4 param_1,undefined4 param_2,undefined4 param_3)  [export: DPInitPhoneAddress]
+0x100028ea  bool __cdecl DPInitSerialAddress(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4, undefined4 param_5,undefined4 param_6,undefined4 param_7)  [export: DPInitSerialAddress]
+0x100029cb  void DPDeInit(void)  [export: DPDeInit]
+0x10002ac2  undefined4 __cdecl DPEnumSessions(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)  [export: DPEnumSessions]
+0x10002bb4  undefined4 DPEnableNewPlayers(void)  [export: DPEnableNewPlayers]
+0x10002be6  undefined4 __cdecl DPEnumInSession(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4, undefined4 param_5)  [export: DPEnumInSession]
+0x10002cc7  undefined4 __cdecl DPJoinSession(undefined4 param_1,int param_2,undefined4 param_3)  [export: DPJoinSession]
+0x10002e79  undefined4 __cdecl DPCreateSession(undefined4 param_1,undefined4 param_2,undefined4 param_3)  [export: DPCreateSession]
+0x10003052  bool DPClose(void)  [export: DPClose]
+0x100030f9  int __cdecl DPEnumPlayers(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)  [export: DPEnumPlayers]
+0x10003269  int __cdecl DPCreatePlayer(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)  [export: DPCreatePlayer]
+0x10003400  bool __cdecl FUN_10003400(undefined4 param_1,int param_2)
+0x1000351a  undefined4 DPDestroyPlayer(void)  [export: DPDestroyPlayer]
+0x100035cb  int DPGetNumPlayers(void)  [export: DPGetNumPlayers]
+0x10003636  undefined4 __cdecl DPGetPlayerInfo(undefined4 param_1,int param_2,int *param_3,undefined4 param_4)  [export: DPGetPlayerInfo]
+0x100036de  undefined4 DPGetMaxBufLen(void)  [export: DPGetMaxBufLen]
+0x10003700  void FUN_10003700(void)
+0x1000372b  undefined4 __cdecl FUN_1000372b(undefined4 param_1,int param_2,undefined4 param_3)
+0x100037c2  undefined4 DPPlayerIsHost(void)  [export: DPPlayerIsHost]
+0x100037da  undefined4 FUN_100037da(void)
+0x100037fc  undefined4 __cdecl FUN_100037fc(undefined4 param_1,int param_2)
+0x10003840  int FUN_10003840(void)
+0x10003865  void __cdecl FUN_10003865(undefined4 param_1,undefined4 *param_2,uint param_3)
+0x100038b1  void __cdecl FUN_100038b1(undefined4 param_1,undefined4 param_2,uint param_3)
+0x1000392f  bool __cdecl DPSendMsg(undefined4 param_1,undefined4 param_2,uint param_3,int param_4,undefined4 *param_5, uint param_6)  [export: DPSendMsg]
+0x10003a06  undefined4 __cdecl FUN_10003a06(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+0x10003cd4  undefined4 FUN_10003cd4(void)
+0x10003d1f  undefined4 __cdecl DPReceiveMsg(undefined4 param_1,undefined4 *param_2,int *param_3,uint *param_4,undefined4 *param_5, uint *param_6,int param_7)  [export: DPReceiveMsg]
+0x100043cc  void __cdecl DPBufToStr(undefined4 param_1,undefined4 param_2,undefined4 *param_3,uint param_4)  [export: DPBufToStr]
+0x1000441e  void __cdecl DPStrToBuf(undefined4 param_1,undefined4 *param_2,undefined4 param_3,uint param_4)  [export: DPStrToBuf]
+0x10004470  void FUN_10004470(void)
+0x10004501  uint FUN_10004501(void)
+0x100045c0  undefined4 __cdecl FUN_100045c0(undefined4 *param_1,uint param_2,undefined4 param_3)
+0x10004853  void __cdecl FUN_10004853(int param_1,int param_2)
+0x10004a94  undefined4 __cdecl FUN_10004a94(short param_1,int param_2)
+0x10004b8d  void FUN_10004b8d(void)
+0x10004e70  longlong __cdecl FUN_10004e70(int param_1,undefined4 param_2)
+0x10004f21  undefined4 FUN_10004f21(void)
+0x10004f36  longlong __cdecl FUN_10004f36(int param_1,undefined4 param_2)
+0x1000504a  bool __cdecl FUN_1000504a(int param_1,undefined4 param_2,int param_3,int param_4,int param_5,int param_6, undefined4 param_7,int param_8)
+0x1000520e  bool __cdecl FUN_1000520e(int param_1,undefined4 param_2,int param_3,int param_4,int param_5,int param_6, undefined4 param_7,int param_8)
+0x100053da  bool __cdecl FUN_100053da(int param_1,undefined4 param_2,int param_3,int param_4,int param_5,int param_6, undefined4 param_7,int param_8)
+0x100054f2  undefined4 FUN_100054f2(void)
+0x1000550e  undefined4 FUN_1000550e(void)
+0x10005520  undefined4 __cdecl FUN_10005520(undefined4 *param_1,int param_2,undefined4 param_3)
+0x10005571  bool __cdecl FUN_10005571(int param_1)
+0x100055a7  undefined4 FUN_100055a7(void)
+0x100055bf  undefined4 __cdecl FUN_100055bf(int param_1,undefined4 param_2,int param_3)
+0x1000562f  uint __cdecl FUN_1000562f(char *param_1,undefined4 param_2,int param_3,int param_4,int param_5,int param_6, undefined4 param_7)
+0x100058b9  uint __cdecl NetDPListen(undefined4 param_1,int *param_2)  [export: NetDPListen]
+0x10005b27  void __cdecl NetDPSendCreDO(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4, undefined2 param_5,undefined1 param_6,int param_7,int param_8)  [export: NetDPSendCreDO]
+0x10005cd6  void FUN_10005cd6(void)
+0x10005ce6  bool __cdecl NetDPSendSteal(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4,int param_5)  [export: NetDPSendSteal]
+0x10005e20  bool __cdecl NetDPSendEject(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)  [export: NetDPSendEject]
+0x10005f26  undefined4 __cdecl NetDPSendStole(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4,int param_5)  [export: NetDPSendStole]
+0x10006036  undefined4 __cdecl NetDPSendHitched(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4, int param_5,int param_6)  [export: NetDPSendHitched]
+0x1000613a  undefined4 __cdecl NetDPSendIFF(undefined4 param_1,undefined4 param_2,int param_3,int param_4)  [export: NetDPSendIFF]
+0x100061e5  void __cdecl NetDPSendDamage(undefined4 param_1,undefined4 param_2,undefined1 param_3,undefined2 param_4, undefined2 param_5,undefined4 param_6,int param_7,int param_8,int param_9, int param_10)  [export: NetDPSendDamage]
+0x100062ea  void __cdecl NetDPSendUpdNDO(undefined4 param_1,undefined4 param_2,int param_3,int param_4,int param_5, int param_6,int param_7)  [export: NetDPSendUpdNDO]
+0x10006789  void __cdecl NetDPSendUpdDO(undefined4 param_1,undefined4 param_2)  [export: NetDPSendUpdDO]
+0x10006839  undefined4 __cdecl NetDPDelta(undefined4 param_1,undefined4 param_2,int param_3,int param_4,int param_5,int param_6, int param_7)  [export: NetDPDelta]
+0x10006e0a  void __cdecl NetDPSendDestObj(undefined4 param_1,undefined4 param_2,int param_3,int param_4,undefined4 param_5, undefined4 param_6,int param_7)  [export: NetDPSendDestObj]
+0x10006ee8  void __cdecl NetDPSendPleaseKill(undefined4 param_1,undefined4 param_2,int param_3,int param_4,undefined4 param_5 ,int param_6)  [export: NetDPSendPleaseKill]
+0x10006fc7  bool __cdecl NetDPSendMsg(undefined4 param_1,undefined4 param_2,undefined4 param_3,uint *param_4, undefined4 param_5)  [export: NetDPSendMsg]
+0x10007038  uint __cdecl NetDPGetMsg(undefined4 param_1,uint *param_2,uint *param_3)  [export: NetDPGetMsg]
+0x10007088  undefined1 NetDPGetLocalID(void)  [export: NetDPGetLocalID]
+0x100070b6  undefined1 NetDPGetIndx(void)  [export: NetDPGetIndx]
+0x100070e4  undefined2 NetDPGetType(void)  [export: NetDPGetType]
+0x10007113  undefined4 NetDPGetSeed(void)  [export: NetDPGetSeed]
+0x1000713d  void __cdecl NetDPProcessMessage(undefined4 param_1,undefined4 param_2,int param_3,int param_4,int param_5, int param_6,undefined4 param_7)  [export: NetDPProcessMessage]
+0x1000717c  undefined1 NetDPGetTarget(void)  [export: NetDPGetTarget]
+0x10007262  undefined1 NetDPGetInstance(void)  [export: NetDPGetInstance]
+0x10007286  undefined1 NetDPGetTag(void)  [export: NetDPGetTag]
+0x100072b4  int NetDPGetArmor(void)  [export: NetDPGetArmor]
+0x100072df  void __cdecl DPGetIndex(undefined4 param_1,int param_2)  [export: DPGetIndex]
+0x10007305  int NetDPGetHealth(void)  [export: NetDPGetHealth]
+0x10007330  undefined4 NetDPGetParent(void)  [export: NetDPGetParent]
+0x1000735a  undefined4 NetDPGetKiller(void)  [export: NetDPGetKiller]
+0x10007384  void __cdecl NetDPGetShields(undefined4 param_1,undefined4 param_2,int param_3)  [export: NetDPGetShields]
+0x10007400  bool __cdecl NetDPLostConnect(undefined4 param_1,int param_2,uint param_3)  [export: NetDPLostConnect]
+0x10007470  FARPROC __cdecl FUN_10007470(HMODULE param_1,LPCSTR param_2)
+0x100074d2  HMODULE FUN_100074d2(void)
+0x10007516  undefined4 FUN_10007516(void)
+0x10007580  undefined4 * FUN_10007580(undefined4 param_1,undefined4 param_2)
+0x100075f0  undefined4 * FUN_100075f0(void)
+0x1000763c  void FUN_1000763c(void)
+0x10007656  int __cdecl RtLibInit(undefined4 param_1)  [export: RtLibInit]
+0x10007696  void __cdecl RtLibFree(undefined4 *param_1)  [export: RtLibFree]
+0x10007832  undefined4 FUN_10007832(undefined4 *param_1)
+0x1000786e  undefined4 FUN_1000786e(void)
+0x10007885  undefined4 FUN_10007885(void)
+0x1000789c  void winfree(void)
+0x100078a2  void winmalloc(void)
+0x100078a8  void winrealloc(void)
+0x100078ae  void RtRunMsg(void)
+0x100078b4  void RtGetString(void)
+0x100078ba  void RtGetResource(void)
+0x100078c0  void RtLoad(void)
+0x100078c6  void RtGetWindow(void)
+0x100078cc  void RtGetDC(void)
+0x100078e0  char * __cdecl _strncpy(char *_Dest,char *_Source,size_t _Count)
+0x100079e0  void * __cdecl FID_conflict__memcpy(void *_Dst,void *_Src,size_t _Size)
+0x10007b30  longlong __ftol(void)
+0x10007b60  void __cdecl __fpmath(int param_1)
+0x10007b90  void FUN_10007b90(void)
+0x10007bd0  int __cdecl _sprintf(char *_Dest,char *_Format,...)
+0x10007c40  undefined4 __CRT_INIT_12(undefined4 param_1,int param_2)
+0x10007da0  int entry(undefined4 param_1,int param_2,undefined4 param_3)
+0x10007e60  void __cdecl __amsg_exit(int param_1)
+0x10007ea0  void __setdefaultprecision(void)
+0x10007ec0  undefined1 __ms_p5_test_fdiv(void)
+0x10007f10  void __ms_p5_mp_test_fdiv(void)
+0x10008080  errno_t __cdecl __cftoe(double *_Value,char *_Buf,size_t _SizeInBytes,int _Dec,int _Caps)
+0x10008100  undefined1 * __cdecl __cftoe2(undefined1 *param_1,int param_2,int param_3,int *param_4,char param_5)
+0x100081f0  errno_t __cdecl __cftof(double *_Value,char *_Buf,size_t _SizeInBytes,int _Dec)
+0x10008260  char * __cdecl __cftof2(char *param_1,uint param_2,int *param_3,char param_4)
+0x10008320  void __cdecl __cftog(double *param_1,char *param_2,size_t param_3,int param_4)
+0x10008440  void __cdecl __shift(char *param_1,int param_2)
+0x10008470  int __cdecl __flsbuf(int _Ch,FILE *_File)
+0x100085c0  int __cdecl __output(FILE *param_1,byte *param_2,undefined4 *param_3)
+0x10008f70  void __cdecl write_char(int param_1,FILE *param_2,int *param_3)
+0x10008fc0  void __cdecl write_multi_char(int param_1,int param_2,FILE *param_3,int *param_4)
+0x10009000  void __cdecl write_string(char *param_1,int param_2,FILE *param_3,int *param_4)
+0x10009040  undefined4 __cdecl get_int_arg(int *param_1)
+0x10009050  undefined8 __cdecl get_int64_arg(int *param_1)
+0x10009070  undefined2 __cdecl get_short_arg(undefined4 *param_1)
+0x10009080  int __cdecl __cinit(int param_1)
+0x100090b0  void __cdecl __exit(int _Code)
+0x100090d0  void __cdecl __cexit(void)
+0x100090e0  void __cdecl doexit(UINT param_1,int param_2,int param_3)
+0x100091a0  void __cdecl FID_conflict___lockexit(void)
+0x100091b0  void __cdecl FID_conflict___lockexit(void)
+0x100091c0  void __cdecl __initterm(undefined4 *param_1,undefined4 *param_2)
+0x100091e0  int __cdecl __mtinit(void)
+0x10009240  void __cdecl __mtterm(void)
+0x10009270  void __cdecl __initptd(_ptiddata _Ptd,pthreadlocinfo _Locale)
+0x10009290  _ptiddata __cdecl __getptd(void)
+0x10009300  void __cdecl __freeptd(_ptiddata _Ptd)
+0x100093b0  int __cdecl __heap_init(void)
+0x100093f0  void __cdecl __heap_term(void)
+0x10009430  int __cdecl __ioinit(void)
+0x10009610  void __cdecl __ioterm(void)
+0x10009670  int __cdecl __setenvp(void)
+0x10009760  int __cdecl __setargv(void)
+0x10009800  void __cdecl parse_cmdline(byte *param_1,undefined4 *param_2,byte *param_3,int *param_4,int *param_5)
+0x100099d0  int __cdecl __setmbcp(int _CodePage)
+0x10009c00  int __cdecl getSystemCP(int param_1)
+0x10009c50  undefined4 __cdecl _CPtoLCID(undefined4 param_1)
+0x10009cb0  void __cdecl setSBCS(void)
+0x10009ce0  void ___initmbctable(void)
+0x10009cf0  LPVOID __cdecl ___crtGetEnvironmentStringsA(void)
+0x10009e80  void __cdecl FUN_10009e80(undefined4 param_1)
+0x10009e90  undefined4 FUN_10009e90(void)
+0x10009ea0  void __cdecl __FF_MSGBANNER(void)
+0x10009ee0  void __cdecl __NMSG_WRITE(int param_1)
+0x1000a0e0  uint __cdecl __control87(uint _NewValue,uint _Mask)
+0x1000a120  uint __cdecl __controlfp(uint _NewValue,uint _Mask)
+0x1000a140  uint __cdecl __abstract_cw(ushort param_1)
+0x1000a1f0  void __hw_cw(void)
+0x1000a280  void __cdecl __fptrap(void)
+0x1000a290  int __cdecl __isctype(int _C,int _Type)
+0x1000a330  int __cdecl _tolower(int _C)
+0x1000a3a0  uint __cdecl __tolower_lk(uint param_1)
+0x1000a490  undefined4 __cdecl __ZeroTail(int param_1,int param_2)
+0x1000a500  void __cdecl __IncMan(int param_1,int param_2)
+0x1000a570  undefined4 __cdecl __RoundMan(int param_1,int param_2)
+0x1000a620  void __cdecl __CopyMan(undefined4 *param_1,undefined4 *param_2)
+0x1000a640  void __cdecl __FillZeroMan(undefined4 *param_1)
+0x1000a650  undefined4 __cdecl __IsZeroMan(int *param_1)
+0x1000a670  void __cdecl __ShrMan(uint *param_1,int param_2)
+0x1000a720  undefined4 __cdecl __ld12cvt(ushort *param_1,uint *param_2,int *param_3)
+0x1000a8f0  INTRNCVT_STATUS __cdecl FID_conflict___ld12tod(_LDBL12 *_Ifp,_CRT_DOUBLE *_D)
+0x1000a910  INTRNCVT_STATUS __cdecl FID_conflict___ld12tod(_LDBL12 *_Ifp,_CRT_DOUBLE *_D)
+0x1000a930  int __cdecl FID_conflict___atodbl(_CRT_FLOAT *_Result,char *_Str)
+0x1000a970  int __cdecl FID_conflict___atodbl(_CRT_FLOAT *_Result,char *_Str)
+0x1000a9b0  errno_t __cdecl __fptostr(char *_Buf,size_t _SizeInBytes,int _Digits,STRFLT _PtFlt)
+0x1000aa40  STRFLT __cdecl __fltout2(_CRT_DOUBLE _Dbl,STRFLT _Flt,char *_ResultStr,size_t _SizeInBytes)
+0x1000aad0  void __cdecl ___dtold(uint *param_1,uint *param_2)
+0x1000ab90  int __cdecl __write(int _FileHandle,void *_Buf,uint _MaxCharCount)
+0x1000ac10  int __cdecl __write_lk(uint param_1,char *param_2,uint param_3)
+0x1000ae10  long __cdecl __lseek(int _FileHandle,long _Offset,int _Origin)
+0x1000ae90  DWORD __cdecl __lseek_lk(uint param_1,LONG param_2,DWORD param_3)
+0x1000af20  void __cdecl __getbuf(FILE *_File)
+0x1000af70  int __cdecl __isatty(int _FileHandle)
+0x1000b090  int __cdecl _wctomb(char *_MbCh,wchar_t _WCh)
+0x1000b0f0  int __cdecl __wctomb_lk(LPSTR param_1,WCHAR param_2)
+0x1000b190  undefined8 __aulldiv(uint param_1,uint param_2,uint param_3,uint param_4)
+0x1000b200  undefined8 __aullrem(uint param_1,uint param_2,uint param_3,uint param_4)
+0x1000b280  int __cdecl __mtinitlocks(void)
+0x1000b2b0  void __cdecl __mtdeletelocks(void)
+0x1000b320  void __cdecl __lock(int _File)
+0x1000b390  void __cdecl FUN_1000b390(int param_1)
+0x1000b3b0  void __cdecl FID_conflict___lock_file(FILE *_File)
+0x1000b3f0  void __cdecl FID_conflict___lock_file2(int _Index,void *_File)
+0x1000b420  void __cdecl FID_conflict___lock_file(FILE *_File)
+0x1000b460  void __cdecl FID_conflict___lock_file2(int _Index,void *_File)
+0x1000b490  void * __cdecl _calloc(size_t _Count,size_t _Size)
+0x1000b540  void __cdecl _free(void *_Memory)
+0x1000b5b0  undefined ** ___sbh_new_region(void)
+0x1000b720  void __cdecl ___sbh_release_region(undefined **param_1)
+0x1000b780  void __cdecl ___sbh_decommit_pages(int param_1)
+0x1000b860  int __cdecl ___sbh_find_block(undefined *param_1,undefined4 *param_2,uint *param_3)
+0x1000b8c0  void __cdecl ___sbh_free_block(int param_1,int param_2,char *param_3)
+0x1000b910  undefined * __cdecl ___sbh_alloc_block(uint param_1)
+0x1000bb90  int __cdecl ___sbh_alloc_block_from_page(int *param_1,uint param_2,uint param_3)
+0x1000bd10  void * __cdecl _malloc(size_t _Size)
+0x1000bd30  void * __cdecl __nh_malloc(size_t _Size,int _NhFlag)
+0x1000bd80  void * __cdecl __heap_alloc(size_t _Size)
+0x1000bde0  int __cdecl ___crtMessageBoxA(LPCSTR _LpText,LPCSTR _LpCaption,UINT _UType)
+0x1000be80  BOOL __cdecl ___crtGetStringTypeW(DWORD param_1,LPCWSTR param_2,int param_3,LPWORD param_4,UINT param_5,LCID param_6)
+0x1000c040  BOOL __cdecl ___crtGetStringTypeA(_locale_t _Plocinfo,DWORD _DWInfoType,LPCSTR _LpSrcStr,int _CchSrc,LPWORD _LpCharType, int _Code_page,BOOL _BError)
+0x1000c180  int __cdecl ___crtLCMapStringA(_locale_t _Plocinfo,LPCWSTR _LocaleName,DWORD _DwMapFlag,LPCSTR _LpSrcStr, int _CchSrc,LPSTR _LpDestStr,int _CchDest,int _Code_page,BOOL _BError)
+0x1000c3b0  size_t __cdecl _strncnt(char *_String,size_t _Cnt)
+0x1000c3e0  undefined4 __cdecl ___addl(uint param_1,uint param_2,uint *param_3)
+0x1000c410  void __cdecl ___add_12(uint *param_1,uint *param_2)
+0x1000c480  void __cdecl ___shl_12(uint *param_1)
+0x1000c4c0  void __cdecl ___shr_12(uint *param_1)
+0x1000c500  void __cdecl ___mtold12(char *param_1,int param_2,uint *param_3)
+0x1000c5f0  uint __cdecl ___strgtold12(_LDBL12 *pld12,char **p_end_ptr,char *str,int mult12,int scale,int decpt, int implicit_E)
+0x1000cd40  undefined4 __cdecl _I10_OUTPUT(int param_1,uint param_2,ushort param_3,int param_4,byte param_5,short *param_6)
+0x1000d0e0  void __cdecl __dosmaperr(ulong param_1)
+0x1000d160  int * FUN_1000d160(void)
+0x1000d170  ulong * FUN_1000d170(void)
+0x1000d180  int __cdecl __free_osfhnd(int param_1)
+0x1000d220  intptr_t __cdecl __get_osfhandle(int _FileHandle)
+0x1000d270  int __cdecl __lock_fhandle(int _Filehandle)
+0x1000d2e0  void __cdecl __unlock_fhandle(int _Filehandle)
+0x1000d310  int __cdecl __fcloseall(void)
+0x1000d3b0  int __cdecl __fflush_lk(FILE *param_1)
+0x1000d3f0  int __cdecl __flush(FILE *_File)
+0x1000d470  int __cdecl flsall(int param_1)
+0x1000d540  int __cdecl __callnewh(size_t _Size)
+0x1000d630  uint __cdecl __get_lc_time(LCTYPE param_1)
+0x1000d9b0  void __cdecl FUN_1000d9b0(undefined4 *param_1)
+0x1000dbf0  uint __cdecl storeTimeFmt(int param_1,int param_2)
+0x1000dcf0  int __cdecl ___init_numeric(threadlocinfo *_LocInfo)
+0x1000df10  void __cdecl fix_grouping(char *param_1)
+0x1000e050  uint __cdecl FUN_1000e050(int param_1)
+0x1000e1a0  void __cdecl FUN_1000e1a0(char *param_1)
+0x1000e1f0  void __cdecl FUN_1000e1f0(int param_1)
+0x1000e260  int __cdecl ___init_ctype(threadlocinfo *_LocInfo)
+0x1000e520  size_t __cdecl _strcspn(char *_Str,char *_Control)
+0x1000e560  int __cdecl _strncmp(char *_Str1,char *_Str2,size_t _MaxCount)
+0x1000e5a0  char * __cdecl _strpbrk(char *_Str,char *_Control)
+0x1000e5e0  void __cdecl ___ld12mul(int *param_1,int *param_2)
+0x1000e890  void __cdecl ___multtenpow12(int *param_1,uint param_2,int param_3)
+0x1000e910  int __cdecl _fclose(FILE *_File)
+0x1000e950  int __cdecl __fclose_lk(FILE *param_1)
+0x1000e9b0  int __cdecl __commit(int _FileHandle)
+0x1000ea60  int __cdecl ___getlocaleinfo(_locale_t _Locale,int _Lc_type,LPCWSTR _LocaleName,LCTYPE _FieldType,void *_Address )
+0x1000ec20  int __cdecl ___crtGetLocaleInfoW(LCID param_1,LCTYPE param_2,LPWSTR param_3,int param_4,UINT param_5)
+0x1000ed50  int __cdecl ___crtGetLocaleInfoA(_locale_t _Plocinfo,LPCWSTR _LocaleName,LCTYPE _LCType,LPSTR _LpLCData,int _CchData)
+0x1000ee90  int __cdecl __strcmpi(char *_Str1,char *_Str2)
+0x1000ef60  int __cdecl __close(int _FileHandle)
+0x1000efd0  undefined4 __cdecl __close_lk(uint param_1)
+0x1000f060  void __cdecl __freebuf(FILE *_File)
+0x1000f0e0  void __cdecl FUN_1000f0e0(char *param_1)
+0x1000f1e0  size_t __cdecl _strlen(char *_Str)
+0x1000f260  char * __cdecl FID_conflict___mbscpy(char *_Dest,char *_Source)
+0x1000f350  void DirectPlayCreate(void)
+0x1000f356  void DirectPlayEnumerateA(void)
+0x1000f35c  void DirectPlayLobbyCreateA(void)

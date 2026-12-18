@@ -1,0 +1,14 @@
+/* G-NOME script resource #5110 (script ordinal 1222)
+ * script-image virtual address (relative): 0x0006F1B4; size 0x106 (262 bytes)
+ * file offset 0x00088869; chunk 4; fileIndex 0
+ * Pseudo-C lifted from RTLIB32 script VM bytecode; not original source.
+ * Variables: g[N] = global variable index N (< 0x13FE); l[N] = local-frame slot
+ * (index 0x13FE+N). Branch labels use script-image virtual addresses.
+ */
+
+    script_2283(l[0], 5097, 5098, 0, 0, 5096, 0, 0, 5100, 5099);
+    script_5112(l[0]);
+    script_425(l[0], GetProperty(l[0], 92));
+    l[1] = script_438(l[0], 0, 13);
+    SetProperty(l[0], 16, l[1]);
+    SetProperty(l[0], 121, 5110);

@@ -1,0 +1,66 @@
+// rea decompile_all
+// name: FUN_10031102
+// address: 0x10031102
+// body: available
+// range: 0x10031102-0x1003125d inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: 84467a72d2937c4bc041971379d78f764be49c1e017cb06c1e0bcb83482bb65b
+// pseudocode_language: unavailable
+// pseudocode_representation: unavailable
+// pseudocode_source: unavailable
+// limitations: The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.; Ghidra Program checkpoint mode is disabled: closing discards metadata edits; original executable bytes are unchanged. For stock ELF/PE/Mach-O on Linux/macOS, set REA_GHIDRA_CHECKPOINT_DIR to a private absolute directory before starting REA (restart MCP after changing its startup environment).; Cancelling an active Ghidra read request stops only that request when Ghidra answers it within 2000 ms, as a decompilation does (REA_GHIDRA_CANCEL_GRACE_MS, default). Cancelling an active edit (annotate_native_function, define_native_data_types, set_address_name, set_addresses_names), or a read Ghidra does not answer in time, terminates the ephemeral database and discards session annotations; the selected target remains open and the next provider query imports the original artifact again.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Windows Ghidra P0 accepts native x86, x86-64, ARMNT (Thumb-2) and ARM64 PE applications and DLLs, DOS MZ images, and explicitly selected raw 6502 images; managed, hostile, sensitive, and mutable-path targets are unsupported.; The Windows bridge uses authenticated IPv4 loopback because Node path-based IPC does not expose Java AF_UNIX sockets; the endpoint file contains no bearer token.; Windows sessions require the matching packaged Windows x64 native addon, local NTFS/ReFS targets and runtimes, and Windows 10 or later. Native handles enforce path admission, private DACLs, and Job Object ownership automatically.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source; .c extension is resume-stable path naming only and does not establish C syntax
+
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+bool FUN_10031102(void)
+
+{
+  ushort uVar1;
+  int iVar2;
+  bool bVar3;
+  undefined1 local_10;
+  undefined1 uStack_f;
+  undefined1 uStack_e;
+  undefined1 uStack_d;
+  undefined4 local_c;
+  
+  if (_DAT_1005e984 < 0xe) {
+    bVar3 = false;
+  }
+  else {
+    iVar2 = DAT_1005e980[2];
+    uVar1 = *(ushort *)(DAT_1005e980 + 3);
+    if (*DAT_1005e980 == 0x6468544d) {
+      uStack_f = (undefined1)((uint)iVar2 >> 8);
+      local_10 = (undefined1)iVar2;
+      if (CONCAT11(local_10,uStack_f) < 2) {
+        uStack_d = (undefined1)((uint)iVar2 >> 0x18);
+        uStack_e = (undefined1)((uint)iVar2 >> 0x10);
+        local_c._1_1_ = (undefined1)(uVar1 >> 8);
+        local_c._0_1_ = (undefined1)uVar1;
+        local_c = (uint)CONCAT11((undefined1)local_c,local_c._1_1_);
+        if ((uVar1 & 0x80) == 0) {
+          DAT_1005e988 = local_c;
+          DAT_1005e980 = (int *)((int)DAT_1005e980 + 0xe);
+          _DAT_1005e984 = _DAT_1005e984 - 0xe;
+          bVar3 = _DAT_1005e984 != 0;
+          DAT_1005e9a8 = (uint)CONCAT11(uStack_e,uStack_d);
+        }
+        else {
+          bVar3 = false;
+        }
+      }
+      else {
+        bVar3 = false;
+      }
+    }
+    else {
+      bVar3 = false;
+    }
+  }
+  return bVar3;
+}
+

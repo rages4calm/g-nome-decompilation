@@ -1,0 +1,83 @@
+{
+  "schema": "gnome-supplemental-decompilation/1",
+  "generated_by": "tools/build_supplemental.py",
+  "purpose": "Functions confirmed missed by Ghidra default discovery / REA decompile-all, recovered by the coverage audit; 1,229 decompiled with the same Ghidra 12.2 engine via PyGhidra and 32 large RWDL8* wrappers recovered with a patched Ghidra 12.2 decompiler through an REA seeded pass.",
+  "counts": {
+    "candidates": 1261,
+    "written_with_pseudocode": 1261,
+    "disassembly_only_decompile_failed": 0,
+    "other": 0,
+    "patched_rea_recovered_wrappers": 32,
+    "direct_extra_decompile_failed": 32
+  },
+  "audit_totals": {
+    "confirmed_missed_functions": 1261,
+    "confirmed_missed_body_bytes": 418985,
+    "confirmed_missed_pseudocode_bytes": 5012987,
+    "confirmed_missed_body_union_bytes": 406903,
+    "confirmed_missed_body_overlap_canonical_bytes": 6304,
+    "confirmed_missed_new_body_bytes": 400599,
+    "confirmed_missed_decompile_failed_functions": 32,
+    "exec_coverage_with_confirmed_missed_pct": 93.311
+  },
+  "rea_seeded": {
+    "description": "Second REA-native Ghidra 12.2 pass using REA_GHIDRA_SEED_FILE; see analysis/rea-seeded/README.md",
+    "totals": {
+      "seeds": 1261,
+      "seeds_written": 1229,
+      "seeds_failed": 32,
+      "canonical_written_missing_from_seeded": 24,
+      "seeded_extra_functions": 67,
+      "renamed_seed_functions": 101,
+      "canonical_written": 6291,
+      "seeded_written": 7563,
+      "seeded_failed": 32,
+      "seeded_selected": 9003,
+      "seeded_external": 1408
+    },
+    "output": "decompiled-rea-seeded/",
+    "evidence": "analysis/rea-seeded/"
+  },
+  "modules": [
+    {
+      "module": "G-NOME.EXE",
+      "candidates": 3,
+      "decompiled": 3,
+      "decompile_failed": 0,
+      "pseudocode_bytes": 4303,
+      "body_bytes": 230
+    },
+    {
+      "module": "NETGN.R32",
+      "candidates": 8,
+      "decompiled": 8,
+      "decompile_failed": 0,
+      "pseudocode_bytes": 9975,
+      "body_bytes": 648
+    },
+    {
+      "module": "RENDER.R32",
+      "candidates": 14,
+      "decompiled": 14,
+      "decompile_failed": 0,
+      "pseudocode_bytes": 16128,
+      "body_bytes": 761
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "candidates": 13,
+      "decompiled": 13,
+      "decompile_failed": 0,
+      "pseudocode_bytes": 15320,
+      "body_bytes": 750
+    },
+    {
+      "module": "SMACKER.R32",
+      "candidates": 3,
+      "decompiled": 3,
+      "decompile_failed": 0,
+      "pseudocode_bytes": 4335,
+      "body_bytes": 230
+    }
+  ]
+}

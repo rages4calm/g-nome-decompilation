@@ -1,0 +1,17 @@
+# RTLIB32.DLL - supplemental functions found by the coverage audit
+# 13 with Ghidra pseudocode; 0 disassembly-only (Ghidra decompile failed).
+# Format: <address>  <signature>  [supplemental; confidence; origin]
+
+0x10025750  undefined4 FUN_10025750(void)  [supplemental; strong; pointer]
+0x10027e20  undefined4 FUN_10027e20(void)  [supplemental; strong; pointer]
+0x10028800  undefined4 FUN_10028800(void)  [supplemental; strong; pointer]
+0x10028db0  undefined4 FUN_10028db0(void)  [supplemental; strong; pointer]
+0x10028f80  void FUN_10028f80(void)  [supplemental; strong; pointer]
+0x10029050  int FUN_10029050(void)  [supplemental; strong; pointer]
+0x1002a230  void FUN_1002a230(void)  [supplemental; strong; direct_call]
+0x100481e0  void FUN_100481e0(void)  [supplemental; strong; pointer]
+0x10048262  float10 __fastcall FUN_10048262(char param_1)  [supplemental; strong; pointer]
+0x100482c5  float10 __fastcall FUN_100482c5(undefined4 param_1)  [supplemental; strong; pointer]
+0x100482e2  void FUN_100482e2(void)  [supplemental; strong; pointer]
+0x10048b47  unkbyte10 __fastcall FUN_10048b47(char param_1)  [supplemental; strong; pointer]
+0x10048b4c  float10 __fastcall FUN_10048b4c(char param_1)  [supplemental; strong; pointer]

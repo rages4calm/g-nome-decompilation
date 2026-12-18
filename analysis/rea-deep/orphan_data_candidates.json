@@ -1,0 +1,24 @@
+{
+  "schema": "gnome-orphan-data-candidates/1",
+  "note": "The 13 orphan-seeded candidates whose REA decompilations failed (or were retried with overlap warnings) are executable-section data tables/strings, not functions. Listed by module and address with the byte-level evidence archived in analysis/rea-deep/failed_seed_body_disasm.txt. Their bodies remain outside written function bodies and are accounted as known data in analysis/final-coverage/summary.json.",
+  "candidates": [
+    {
+      "module": "RENDER.R32",
+      "address": "0x1002e76f",
+      "body": [
+        "0x1002e76f-0x1002e9d7"
+      ],
+      "kind": "executable_pointer_table_plus_padding",
+      "evidence": "starts with 0x90 then dwords 0x1002e696..0x1002e7ee; the real function __powhlp starts at 0x1002e790 and is now written separately"
+    },
+    {
+      "module": "RENDER.R32",
+      "address": "0x10031eea",
+      "body": [
+        "0x10031eea-0x1003200f"
+      ],
+      "kind": "executable_pointer_table_plus_byte_table",
+      "evidence": "mov edi,edi padding then dwords 0x1003192c..0x10031de1; tail is a 0x05/0x01/0x02 byte table"
+    }
+  ]
+}

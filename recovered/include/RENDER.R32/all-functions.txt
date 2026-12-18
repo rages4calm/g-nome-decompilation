@@ -1,0 +1,696 @@
+# RENDER.R32 - all recovered function signatures
+# 692 written functions; generated from REA/Ghidra pseudocode.
+# Format: <address>  <signature>  [exports: names]
+
+0x10001000  void FUN_10001000(undefined4 param_1)
+0x1000124f  undefined4 FUN_1000124f(void)
+0x10001555  void FUN_10001555(void)
+0x1000167c  void FUN_1000167c(undefined4 param_1,int param_2)
+0x100016ea  void FUN_100016ea(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+0x10001724  void FUN_10001724(undefined4 param_1)
+0x10001750  void FUN_10001750(undefined4 param_1,int param_2)
+0x100017d1  void FUN_100017d1(undefined4 *param_1)
+0x1000195f  undefined4 FUN_1000195f(undefined4 *param_1)
+0x1000199b  undefined4 * FUN_1000199b(undefined4 param_1,undefined4 param_2)
+0x10001a1e  undefined4 * FUN_10001a1e(void)
+0x10001a6c  void FUN_10001a6c(void)
+0x10001a86  undefined4 * __cdecl RtLibInit(undefined4 param_1,int param_2)  [export: RtLibInit]
+0x10001ba2  void __cdecl RtLibFree(undefined4 *param_1)  [export: RtLibFree]
+0x10001cc9  undefined4 FUN_10001cc9(void)
+0x10001ce0  undefined4 FUN_10001ce0(void)
+0x10001d00  int FUN_10001d00(void)
+0x10001d30  void FUN_10001d30(undefined4 param_1)
+0x10001d4c  void FUN_10001d4c(undefined4 param_1)
+0x10001d98  void FUN_10001d98(void)
+0x10001e82  void FUN_10001e82(undefined4 param_1)
+0x10001ec2  void __cdecl FUN_10001ec2(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+0x10001f8f  void FUN_10001f8f(undefined4 param_1,int param_2)
+0x10001fe0  void __cdecl AllocLights(undefined4 param_1,int param_2)  [export: AllocLights]
+0x1000204b  int LightAddPoint(void)  [export: LightAddPoint]
+0x100020aa  int FUN_100020aa(void)
+0x10002100  undefined4 FUN_10002100(undefined4 param_1,undefined4 param_2)
+0x10002123  int LightAddDirectional(void)  [export: LightAddDirectional]
+0x10002182  int LightAddConical(void)  [export: LightAddConical]
+0x100021e1  void __cdecl LightAttachToClump(undefined4 param_1,int param_2,undefined4 param_3,int param_4,int param_5, int param_6,int param_7)  [export: LightAttachToClump]
+0x100022d9  void __cdecl FUN_100022d9(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4, undefined4 param_5)
+0x10002331  void __cdecl LightSetBrightness(undefined4 param_1,int param_2,int param_3)  [export: LightSetBrightness]
+0x1000237d  void __cdecl LightSetColor(undefined4 param_1,int param_2,int param_3,int param_4,int param_5)  [export: LightSetColor]
+0x100023f5  void __cdecl LightSetConeAngle(undefined4 param_1,int param_2,int param_3)  [export: LightSetConeAngle]
+0x10002441  void __cdecl LightSetPosition(undefined4 param_1,int param_2,int param_3,int param_4,int param_5)  [export: LightSetPosition]
+0x100024c8  void __cdecl LightSetState(undefined4 param_1,int param_2,int param_3)  [export: LightSetState]
+0x1000253f  void __cdecl LightSetVector(undefined4 param_1,int param_2,int param_3,int param_4,int param_5)  [export: LightSetVector]
+0x100025d0  void FUN_100025d0(void)
+0x100025e5  void FUN_100025e5(void)
+0x10003432  undefined4 FUN_10003432(int param_1,int param_2)
+0x10003988  int FUN_10003988(int param_1,int param_2,undefined4 param_3)
+0x100039cf  void FUN_100039cf(char *param_1,int param_2)
+0x10003c7c  undefined4 FUN_10003c7c(int param_1,int param_2)
+0x10003e81  void FUN_10003e81(uint *param_1,int *param_2)
+0x10003ec6  void FUN_10003ec6(uint *param_1,int *param_2)
+0x10003f0b  void FUN_10003f0b(void)
+0x10003fcb  void FUN_10003fcb(char *param_1)
+0x1000411e  void FUN_1000411e(char *param_1,char *param_2)
+0x1000439d  void FUN_1000439d(void)
+0x100043f0  uint * FUN_100043f0(uint *param_1,int param_2,uint param_3,int param_4)
+0x1000486c  void FUN_1000486c(undefined4 param_1,uint *param_2,int param_3,uint param_4)
+0x100048a7  uint * FUN_100048a7(undefined4 param_1,uint param_2,int param_3,int param_4)
+0x10004a13  undefined4 FUN_10004a13(void)
+0x10004b4d  undefined4 FUN_10004b4d(void)
+0x10004dd0  undefined4 FUN_10004dd0(undefined4 param_1,undefined4 param_2)
+0x10004df3  undefined4 __cdecl FUN_10004df3(undefined4 param_1,undefined4 param_2)
+0x10004e10  void __cdecl FUN_10004e10(int param_1)
+0x10004f3a  void __cdecl FUN_10004f3a(int param_1)
+0x10004fd4  void __cdecl FUN_10004fd4(int param_1,undefined4 param_2)
+0x100050d0  void __cdecl FUN_100050d0(int param_1,float param_2,float param_3,float param_4)
+0x1000533a  void __cdecl FUN_1000533a(int param_1,float param_2,float param_3,float param_4)
+0x10005580  void __cdecl FUN_10005580(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+0x100056bd  int FUN_100056bd(int param_1,float param_2)
+0x10005a93  int FUN_10005a93(int param_1,int param_2)
+0x10005af5  undefined4 FUN_10005af5(undefined4 param_1,int param_2)
+0x10005b20  void __cdecl FUN_10005b20(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+0x10005bd1  void FUN_10005bd1(void)
+0x10005da1  void __cdecl FUN_10005da1(float *param_1,undefined4 param_2,undefined4 param_3)
+0x10005df2  undefined4 * __cdecl FUN_10005df2(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+0x10005f49  void __cdecl FUN_10005f49(undefined4 *param_1)
+0x10005f86  void __cdecl FUN_10005f86(undefined4 *param_1)
+0x10006085  void FUN_10006085(int param_1,int param_2,int param_3)
+0x10006198  void FUN_10006198(void)
+0x1000632f  void __cdecl FUN_1000632f(int param_1,int *param_2)
+0x100063f7  HWND__ * __cdecl GetNextWindow(HWND__ *param_1,uint param_2)
+0x10006415  undefined4 FUN_10006415(undefined4 param_1)
+0x10006446  void FUN_10006446(int param_1,int param_2)
+0x10006a8d  void FUN_10006a8d(int param_1)
+0x10006c76  void FUN_10006c76(undefined4 param_1)
+0x10006d8f  undefined4 * __cdecl FUN_10006d8f(undefined4 param_1,int param_2,int param_3,undefined4 *param_4)
+0x10006ec8  longlong FUN_10006ec8(void)
+0x10006f70  undefined4 FUN_10006f70(undefined4 param_1,int param_2)
+0x10006fc4  undefined4 FUN_10006fc4(undefined4 param_1,undefined4 param_2)
+0x10006fee  undefined4 FUN_10006fee(undefined4 param_1,undefined4 param_2)
+0x10007018  undefined4 FUN_10007018(undefined4 param_1,undefined4 param_2)
+0x10007042  undefined4 FUN_10007042(undefined4 param_1,undefined4 param_2)
+0x1000706c  undefined4 FUN_1000706c(undefined4 param_1,int param_2)
+0x100070c3  void FUN_100070c3(int param_1)
+0x10007142  void AddStars(void)  [export: AddStars]
+0x10007152  undefined4 __cdecl AmputateClump(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)  [export: AmputateClump]
+0x100073fe  int FUN_100073fe(int param_1,int param_2)
+0x10007460  undefined4 FUN_10007460(undefined4 param_1,int param_2)
+0x1000748b  void __cdecl AttachCamera(undefined4 param_1,undefined4 param_2,int param_3,int param_4,int param_5,int param_6)  [export: AttachCamera]
+0x1000772e  undefined4 __cdecl GetClumpDirection(undefined4 param_1,undefined4 param_2,int param_3,undefined4 param_4, undefined4 param_5)  [export: GetClumpDirection]
+0x100077f6  undefined4 __cdecl Init3D(undefined4 param_1,int param_2,int param_3,int param_4,int param_5,undefined4 param_6)  [export: Init3D]
+0x10007ccd  void __cdecl OrientModels(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4,int param_5, int param_6,int param_7,int param_8)  [export: OrientModels]
+0x1000849e  undefined4 FUN_1000849e(undefined4 param_1)
+0x100084b9  undefined4 FUN_100084b9(undefined4 param_1,int param_2)
+0x100084f2  undefined4 FUN_100084f2(undefined4 param_1,int param_2)
+0x1000853e  int __cdecl QueryClumpList(undefined4 param_1,undefined4 param_2,int param_3)  [export: QueryClumpList]
+0x10008640  void __cdecl FUN_10008640(int param_1,float *param_2,float *param_3)
+0x1000871e  void __cdecl FUN_1000871e(int param_1,float *param_2,float *param_3)
+0x100087ab  void __cdecl SetModelDimensions(undefined4 param_1,undefined4 param_2,int param_3,undefined4 param_4,int param_5, int param_6,int param_7)  [export: SetModelDimensions]
+0x100089ca  undefined4 __cdecl DefaultClumpHealths(undefined4 param_1,undefined4 param_2,int param_3)  [export: DefaultClumpHealths]
+0x10008ab1  void __cdecl ObjectSortFlag(undefined4 param_1,undefined4 param_2,int param_3)  [export: ObjectSortFlag]
+0x10008b3a  void __cdecl RenderToBitmap(undefined4 param_1,undefined4 param_2,int param_3,int param_4,undefined4 param_5, int param_6,int param_7,undefined4 param_8,undefined4 param_9,int param_10)  [export: RenderToBitmap]
+0x10009091  void __cdecl ReplaceClump(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)  [export: ReplaceClump]
+0x1000946e  undefined4 __cdecl XZToScreen(undefined4 param_1,int param_2,int *param_3,int *param_4,int param_5,int param_6)  [export: XZToScreen]
+0x10009962  void __cdecl SetAnimatedTexture(undefined4 param_1,undefined4 param_2,int param_3,undefined4 param_4)  [export: SetAnimatedTexture]
+0x10009a20  void __cdecl SetBackgroundColor(undefined4 param_1,int param_2,int param_3,int param_4)  [export: SetBackgroundColor]
+0x10009a8e  void __cdecl SetCamera(undefined4 param_1,int param_2,int param_3,int param_4,int param_5,int param_6,int param_7 )  [export: SetCamera]
+0x10009c68  void __cdecl SetCameraBackdrop(undefined4 param_1,undefined4 param_2,int param_3)  [export: SetCameraBackdrop]
+0x10009e99  void __cdecl SetCameraClipping(undefined4 param_1,int param_2,int param_3)  [export: SetCameraClipping]
+0x10009f15  void __cdecl SetCameraPitch(undefined4 param_1,int param_2)  [export: SetCameraPitch]
+0x10009f73  void __cdecl SetCameraViewwindow(undefined4 param_1,int param_2,int param_3)  [export: SetCameraViewwindow]
+0x10009fed  void __cdecl SetCameraYaw(undefined4 param_1,int param_2)  [export: SetCameraYaw]
+0x1000a04b  void __cdecl SetClumpHints(undefined4 param_1,undefined4 param_2,int param_3,int param_4)  [export: SetClumpHints]
+0x1000a108  void __cdecl SetFogDepthColor(undefined4 param_1,int param_2,int param_3,int param_4,int param_5)  [export: SetFogDepthColor]
+0x1000a1f2  void __cdecl SetPositionInFront(undefined4 param_1,undefined4 param_2,int param_3)  [export: SetPositionInFront]
+0x1000a2c9  void __cdecl SetTextureFrame(undefined4 param_1,undefined4 param_2,int param_3)  [export: SetTextureFrame]
+0x1000a381  void __cdecl SetObjPerspective(undefined4 param_1,undefined4 param_2,int param_3,int param_4)  [export: SetObjPerspective]
+0x1000a439  void __cdecl SetObjDoubleface(undefined4 param_1,undefined4 param_2,int param_3,int param_4)  [export: SetObjDoubleface]
+0x1000a4e5  void __cdecl SetObjOpacity(undefined4 param_1,undefined4 param_2,int param_3,int param_4)  [export: SetObjOpacity]
+0x1000a592  void __cdecl SetModelTexture(undefined4 param_1,undefined4 param_2,int param_3)  [export: SetModelTexture]
+0x1000a64a  bool __cdecl UpdateAnimTex(undefined4 param_1,undefined4 param_2)  [export: UpdateAnimTex]
+0x1000a789  undefined4 __cdecl UpdateAnimTexCycle(undefined4 param_1,undefined4 param_2)  [export: UpdateAnimTexCycle]
+0x1000a8c2  void __cdecl ViewportCrop(undefined4 param_1,int param_2,int param_3,int param_4,int param_5)  [export: ViewportCrop]
+0x1000a9e5  undefined4 __cdecl PickObject(undefined4 param_1,undefined4 param_2,undefined4 param_3)  [export: PickObject]
+0x1000aaa7  undefined4 FUN_1000aaa7(void)
+0x1000aac0  undefined4 animationSetupProps(void)  [export: animationSetupProps]
+0x1000aadc  undefined4 __cdecl createAnimationList(undefined4 param_1,undefined4 param_2,int param_3)  [export: createAnimationList]
+0x1000ab87  void __cdecl removeAnimations(undefined4 param_1,undefined4 param_2)  [export: removeAnimations]
+0x1000ae57  undefined4 __cdecl addAnimation(undefined4 param_1,undefined4 param_2,int param_3,undefined4 param_4,int param_5, int param_6,int param_7,int param_8,undefined4 param_9,undefined4 param_10, undefined4 param_11)  [export: addAnimation]
+0x1000b05a  int __cdecl FUN_1000b05a(undefined4 param_1,undefined4 param_2,int param_3)
+0x1000b0f7  int __cdecl findAnimationType(undefined4 param_1,undefined4 param_2,int param_3)  [export: findAnimationType]
+0x1000b193  void __cdecl setLOD(undefined4 param_1,undefined4 param_2,int param_3)  [export: setLOD]
+0x1000b338  void __cdecl installAnimation(undefined4 param_1,undefined4 param_2,int param_3)  [export: installAnimation]
+0x1000b573  bool __cdecl installAnimationType(undefined4 param_1,undefined4 param_2,int param_3)  [export: installAnimationType]
+0x1000b5c7  int __cdecl getCurrentAnimationType(undefined4 param_1,undefined4 param_2)  [export: getCurrentAnimationType]
+0x1000b65d  undefined4 __cdecl FUN_1000b65d(int param_1,int param_2)
+0x1000b75a  void __cdecl doAnimationUpdate(undefined4 param_1,undefined4 param_2,int param_3)  [export: doAnimationUpdate]
+0x1000b961  undefined4 __cdecl addTrigger(undefined4 param_1,undefined4 param_2,int param_3,undefined4 param_4,int param_5, undefined4 param_6)  [export: addTrigger]
+0x1000ba71  int __cdecl ApproachTargetSpeed(undefined4 param_1,undefined4 param_2,int param_3)  [export: ApproachTargetSpeed]
+0x1000bee1  undefined4 __cdecl FUN_1000bee1(int param_1)
+0x1000bfba  bool __cdecl FUN_1000bfba(int param_1)
+0x1000bff9  bool __cdecl FUN_1000bff9(int param_1)
+0x1000c096  undefined4 __cdecl FUN_1000c096(int param_1)
+0x1000c15d  bool __cdecl FUN_1000c15d(int param_1)
+0x1000c210  bool __cdecl FUN_1000c210(int param_1)
+0x1000c24f  bool __cdecl FUN_1000c24f(int param_1)
+0x1000c28e  undefined4 __cdecl FUN_1000c28e(int param_1)
+0x1000c30e  longlong __fastcall FUN_1000c30e(undefined4 param_1,uint param_2,int param_3)
+0x1000c3b3  longlong __fastcall FUN_1000c3b3(undefined4 param_1,uint param_2,int param_3)
+0x1000c460  void FUN_1000c460(UINT param_1)
+0x1000c631  undefined4 __cdecl CheckActionState(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4,int param_5, uint param_6)  [export: CheckActionState]
+0x1000d184  int __cdecl RangeJoystickAxis(undefined4 param_1,undefined4 param_2,int param_3,int param_4,int param_5, int param_6)  [export: RangeJoystickAxis]
+0x1000d6e7  undefined4 __cdecl MapActionKeys(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4, undefined4 param_5,undefined4 param_6)  [export: MapActionKeys]
+0x1000d80b  undefined4 __cdecl EnableJoystick(undefined4 param_1,int param_2)  [export: EnableJoystick]
+0x1000db64  undefined4 __cdecl CaptureKey(undefined4 param_1,undefined4 param_2)  [export: CaptureKey]
+0x1000db88  undefined4 __cdecl SetPauseScript(undefined4 param_1,undefined4 param_2)  [export: SetPauseScript]
+0x1000dbac  void __cdecl MouseOnOff(undefined4 param_1,int param_2)  [export: MouseOnOff]
+0x1000dc33  void __cdecl FUN_1000dc33(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+0x1000dc7a  LRESULT FUN_1000dc7a(HWND param_1,UINT param_2,WPARAM param_3,uint param_4)
+0x1000e470  undefined4 __cdecl BFDrawText(undefined4 param_1,undefined4 param_2,int param_3,int param_4,uint param_5,byte param_6, undefined4 param_7)  [export: BFDrawText]
+0x1000e95a  undefined4 __cdecl BFDrawTextShadow(undefined4 param_1,undefined4 param_2,int param_3,int param_4,uint param_5, int param_6,byte param_7,undefined4 param_8,uint param_9,uint param_10)  [export: BFDrawTextShadow]
+0x1000f08a  undefined4 __cdecl BFClearRect(undefined4 param_1,undefined4 param_2,int param_3,int param_4,int param_5,int param_6, int param_7)  [export: BFClearRect]
+0x1000f1d9  undefined4 __cdecl BFRepaintRect(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4, undefined4 param_5)  [export: BFRepaintRect]
+0x1000f230  void __cdecl FileClose(undefined4 param_1,HMMIO param_2)  [export: FileClose]
+0x1000f256  void __cdecl FileGetC(undefined4 param_1,HMMIO param_2,int param_3,uint param_4)  [export: FileGetC]
+0x1000f283  uint FUN_1000f283(HMMIO param_1,int param_2,uint param_3,LONG param_4)
+0x1000f324  void __cdecl FileGetL(undefined4 param_1,HMMIO param_2,int param_3,uint param_4)  [export: FileGetL]
+0x1000f351  void __cdecl FileGetS(undefined4 param_1,HMMIO param_2,int param_3,uint param_4)  [export: FileGetS]
+0x1000f37e  LONG __cdecl FileLength(undefined4 param_1,HMMIO param_2)  [export: FileLength]
+0x1000f3d0  HMMIO __cdecl FileOpen(undefined4 param_1,undefined4 param_2,uint param_3)  [export: FileOpen]
+0x1000f549  void __cdecl FilePutC(undefined4 param_1,HMMIO param_2,int param_3,uint param_4)  [export: FilePutC]
+0x1000f576  uint FUN_1000f576(HMMIO param_1,int param_2,uint param_3,int param_4)
+0x1000f666  void __cdecl FilePutL(undefined4 param_1,HMMIO param_2,int param_3,uint param_4)  [export: FilePutL]
+0x1000f693  void __cdecl FilePutS(undefined4 param_1,HMMIO param_2,int param_3,uint param_4)  [export: FilePutS]
+0x1000f6c0  LONG __cdecl FileRead(undefined4 param_1,HMMIO param_2,undefined4 param_3,uint param_4)  [export: FileRead]
+0x1000f731  LONG __cdecl FileWrite(undefined4 param_1,HMMIO param_2,undefined4 param_3,uint param_4)  [export: FileWrite]
+0x1000f7a2  uint __cdecl FileReadLine(undefined4 param_1,HMMIO param_2,undefined4 param_3)  [export: FileReadLine]
+0x1000f86d  LONG __cdecl FileWriteLine(undefined4 param_1,HMMIO param_2,undefined4 param_3)  [export: FileWriteLine]
+0x1000f8ef  void __cdecl FileSeek(undefined4 param_1,HMMIO param_2,LONG param_3,int param_4)  [export: FileSeek]
+0x1000f97c  int __cdecl FileFindFirst(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)  [export: FileFindFirst]
+0x1000fb23  undefined4 __cdecl FileFindNext(undefined4 param_1,undefined4 param_2)  [export: FileFindNext]
+0x1000fbba  void FileFindClose(void)  [export: FileFindClose]
+0x1000fbf5  void FUN_1000fbf5(void)
+0x1000fc6a  undefined4 __cdecl FileSetDataPath(undefined4 param_1,undefined4 param_2)  [export: FileSetDataPath]
+0x1000fd19  undefined4 __cdecl FileSetDataPathRel(undefined4 param_1,undefined4 param_2)  [export: FileSetDataPathRel]
+0x1000fdc3  HMMIO __cdecl FileDataOpen(undefined4 param_1,undefined4 param_2,uint param_3)  [export: FileDataOpen]
+0x1000fe91  BOOL __cdecl FileDirCreate(undefined4 param_1,undefined4 param_2)  [export: FileDirCreate]
+0x1000fee6  BOOL __cdecl FileDirCreateRel(undefined4 param_1,undefined4 param_2)  [export: FileDirCreateRel]
+0x1000ff6d  BOOL __cdecl FileDirRemove(undefined4 param_1,undefined4 param_2)  [export: FileDirRemove]
+0x1000ffc0  BOOL __cdecl FileDirRemoveRel(undefined4 param_1,undefined4 param_2)  [export: FileDirRemoveRel]
+0x10010033  bool __cdecl FileGetTempDir(undefined4 param_1,undefined4 param_2)  [export: FileGetTempDir]
+0x100100f0  bool __cdecl AddObject(undefined4 param_1,undefined4 param_2,int param_3,int param_4,int param_5,int param_6)  [export: AddObject]
+0x100105ec  undefined4 __cdecl AnimateFrame(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)  [export: AnimateFrame]
+0x100106bb  undefined4 __cdecl AnimateModelFrame(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)  [export: AnimateModelFrame]
+0x10010762  void __cdecl AllocObjects(undefined4 param_1,int param_2)  [export: AllocObjects]
+0x100107cc  int __cdecl ClumpToClump(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)  [export: ClumpToClump]
+0x10010d0f  void __cdecl CollisionBounce(undefined4 param_1,undefined4 param_2,undefined4 param_3)  [export: CollisionBounce]
+0x10010dbc  int __cdecl CollisionClump(undefined4 param_1,undefined4 param_2,undefined4 param_3)  [export: CollisionClump]
+0x10011acb  void __cdecl DamageRect(undefined4 param_1,undefined4 param_2)  [export: DamageRect]
+0x10011b21  longlong __cdecl DotProduct(undefined4 param_1,undefined4 param_2,int param_3,undefined4 param_4,int param_5)  [export: DotProduct]
+0x10011cea  longlong __cdecl DotProduct2D(undefined4 param_1,undefined4 param_2,int param_3,undefined4 param_4,int param_5)  [export: DotProduct2D]
+0x10011ec1  int __cdecl UpdateTimeStep(undefined4 param_1,undefined4 param_2,int param_3,int param_4)  [export: UpdateTimeStep]
+0x10012142  void __cdecl ExplodeModel(undefined4 param_1,undefined4 param_2,int param_3,int param_4,undefined4 param_5)  [export: ExplodeModel]
+0x100121d5  void FreeAllTextures(void)  [export: FreeAllTextures]
+0x100121fc  void __cdecl FreeAllObjects(undefined4 param_1,undefined4 param_2)  [export: FreeAllObjects]
+0x10012267  longlong GetCameraPitch(void)  [export: GetCameraPitch]
+0x1001229c  void __cdecl GetCameraPos(undefined4 param_1,undefined4 *param_2,undefined4 *param_3,undefined4 *param_4)  [export: GetCameraPos]
+0x10012316  longlong GetCameraYaw(void)  [export: GetCameraYaw]
+0x1001234b  uint __cdecl GetFrameRate(undefined4 param_1,undefined4 param_2)  [export: GetFrameRate]
+0x100123de  undefined4 __cdecl GetNumClumps(undefined4 param_1,undefined4 param_2)  [export: GetNumClumps]
+0x10012431  undefined4 __cdecl GetNumFrames(undefined4 param_1,undefined4 param_2)  [export: GetNumFrames]
+0x10012484  void __cdecl GetObjectPosition(undefined4 param_1,undefined4 param_2,undefined4 *param_3,undefined4 *param_4, undefined4 *param_5)  [export: GetObjectPosition]
+0x1001252c  longlong __cdecl GetObjectHeading(undefined4 param_1,undefined4 param_2)  [export: GetObjectHeading]
+0x10012654  undefined4 __cdecl FUN_10012654(undefined4 param_1,undefined4 param_2)
+0x100126b1  longlong __cdecl GetRadius(undefined4 param_1,undefined4 param_2)  [export: GetRadius]
+0x1001271e  undefined4 __cdecl GetProperty(undefined4 param_1,undefined4 param_2,int param_3)  [export: GetProperty]
+0x1001278e  undefined4 __cdecl GetTextureNumFrames(undefined4 param_1,undefined4 param_2)  [export: GetTextureNumFrames]
+0x100127ee  undefined4 __cdecl GetUpdateScript(undefined4 param_1,undefined4 param_2)  [export: GetUpdateScript]
+0x1001284e  longlong __cdecl GetVelocityForward(undefined4 param_1,undefined4 param_2)  [export: GetVelocityForward]
+0x100128be  void __cdecl IncrementObjectPitch(undefined4 param_1,undefined4 param_2,int param_3)  [export: IncrementObjectPitch]
+0x1001293e  void __cdecl IncrementObjectRoll(undefined4 param_1,undefined4 param_2,int param_3)  [export: IncrementObjectRoll]
+0x100129be  void __cdecl IncrementObjectYaw(undefined4 param_1,undefined4 param_2,int param_3)  [export: IncrementObjectYaw]
+0x10012a3e  bool __cdecl FUN_10012a3e(float *param_1,float *param_2,float *param_3,float *param_4)
+0x10012af7  undefined4 __cdecl LinkModel(undefined4 param_1,undefined4 param_2,int param_3)  [export: LinkModel]
+0x10012c08  int __cdecl ListCreate(undefined4 param_1,int param_2)  [export: ListCreate]
+0x10012ca3  void __cdecl ListDestroy(undefined4 param_1,int param_2)  [export: ListDestroy]
+0x10012ce6  int __cdecl ListElemPosition(undefined4 param_1,int param_2,int param_3)  [export: ListElemPosition]
+0x10012d66  undefined4 __cdecl ListGetElem(undefined4 param_1,int param_2,int param_3)  [export: ListGetElem]
+0x10012d9a  void __cdecl ListIterate(undefined4 param_1,int param_2,undefined4 param_3)  [export: ListIterate]
+0x10012dfa  undefined4 __cdecl ListLength(undefined4 param_1,int param_2)  [export: ListLength]
+0x10012e29  void __cdecl ListSetElem(undefined4 param_1,int param_2,int param_3,undefined4 param_4)  [export: ListSetElem]
+0x10012e60  undefined4 __cdecl ListAdd(undefined4 param_1,int param_2,int param_3,int param_4)  [export: ListAdd]
+0x10012f0f  undefined4 __cdecl ListRemove(undefined4 param_1,int param_2,undefined4 param_3,int param_4)  [export: ListRemove]
+0x10012fa0  void __cdecl MakeSpriteDraw(undefined4 param_1,undefined4 param_2)  [export: MakeSpriteDraw]
+0x10012ffe  void __cdecl MakeSpriteExtern(undefined4 param_1,undefined4 param_2,undefined4 param_3)  [export: MakeSpriteExtern]
+0x10013054  longlong __cdecl MoveInCircle(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4,int param_5)  [export: MoveInCircle]
+0x10013167  undefined4 MoveToFlock(void)  [export: MoveToFlock]
+0x10013179  longlong __cdecl MoveToFollow(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4,int param_5)  [export: MoveToFollow]
+0x1001328c  longlong __cdecl MoveToParallel(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4,int param_5)  [export: MoveToParallel]
+0x100133c2  longlong __cdecl MoveToPursue(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4,int param_5, int param_6)  [export: MoveToPursue]
+0x10013575  longlong __cdecl MoveToEvade(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4,int param_5)  [export: MoveToEvade]
+0x1001368c  longlong __cdecl MoveToTrueLead(undefined4 param_1,undefined4 param_2,int param_3,undefined4 param_4,int param_5, int param_6)  [export: MoveToTrueLead]
+0x100137d7  undefined4 __cdecl MoveSubClumpToFace(undefined4 param_1,undefined4 param_2,int param_3,undefined4 param_4,int param_5, int param_6,int param_7,int param_8,int param_9,int param_10)  [export: MoveSubClumpToFace]
+0x10013ec6  void __cdecl ObjectPitch(undefined4 param_1,undefined4 param_2,int param_3)  [export: ObjectPitch]
+0x10013f46  void __cdecl ObjectPitchAbsolute(undefined4 param_1,undefined4 param_2,int param_3)  [export: ObjectPitchAbsolute]
+0x10013fc6  undefined4 ObjectDeviate(void)  [export: ObjectDeviate]
+0x10013fd8  longlong __cdecl ObjectDistance(undefined4 param_1,undefined4 param_2,undefined4 param_3)  [export: ObjectDistance]
+0x100140ad  void __cdecl ObjectPlayWave(undefined4 param_1,undefined4 param_2,int param_3,undefined4 param_4, undefined4 param_5,int param_6,int param_7)  [export: ObjectPlayWave]
+0x10014272  void __cdecl ObjectSetScene(undefined4 param_1,undefined4 param_2,int param_3)  [export: ObjectSetScene]
+0x10014335  void __cdecl ObjectSetState(undefined4 param_1,undefined4 param_2,int param_3)  [export: ObjectSetState]
+0x100143af  void __cdecl ObjectYaw(undefined4 param_1,undefined4 param_2,int param_3)  [export: ObjectYaw]
+0x1001442f  void __cdecl ObjectYawAbsolute(undefined4 param_1,undefined4 param_2,int param_3)  [export: ObjectYawAbsolute]
+0x100144af  void __cdecl PointAt(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)  [export: PointAt]
+0x100146b7  void __cdecl PointAtXZ(undefined4 param_1,undefined4 param_2,undefined4 param_3)  [export: PointAtXZ]
+0x10014866  void __cdecl RadarClear(undefined4 param_1,undefined4 param_2)  [export: RadarClear]
+0x10014bb7  uint __cdecl FUN_10014bb7(uint param_1)
+0x10014c8e  void __cdecl RadarDraw(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4,int param_5, int param_6,int param_7,int param_8,int param_9,int param_10,int param_11,int param_12, int param_13)  [export: RadarDraw]
+0x100162fe  void __cdecl RevertPosition(undefined4 param_1,undefined4 param_2)  [export: RevertPosition]
+0x10016374  void __cdecl RotateSubClump(undefined4 param_1,undefined4 param_2,int param_3,int param_4,int param_5,int param_6 )  [export: RotateSubClump]
+0x1001643d  undefined4 __cdecl ScreenToXZ(undefined4 param_1,int param_2,int param_3,int param_4)  [export: ScreenToXZ]
+0x10016538  void __cdecl SetAnimation(undefined4 param_1,undefined4 param_2,int param_3,int param_4)  [export: SetAnimation]
+0x1001662f  void __cdecl SetGravity(undefined4 param_1,undefined4 param_2,int param_3)  [export: SetGravity]
+0x1001669c  void __cdecl SetGroundFlag(undefined4 param_1,undefined4 param_2)  [export: SetGroundFlag]
+0x100166c5  void __cdecl SetLevel(undefined4 param_1,undefined4 param_2,undefined4 param_3)  [export: SetLevel]
+0x1001671e  void __cdecl SetMaxAccel(undefined4 param_1,undefined4 param_2,int param_3)  [export: SetMaxAccel]
+0x1001678e  void __cdecl SetMaxAngularVelocity(undefined4 param_1,undefined4 param_2,int param_3,int param_4,int param_5)  [export: SetMaxAngularVelocity]
+0x10016835  void __cdecl SetMaxAngularAccel(undefined4 param_1,undefined4 param_2,int param_3,int param_4,int param_5)  [export: SetMaxAngularAccel]
+0x100168dc  void __cdecl SetObjectDirection(undefined4 param_1,undefined4 param_2,int param_3,int param_4,int param_5)  [export: SetObjectDirection]
+0x10016a6c  void __cdecl SetObjectDirAbs(undefined4 param_1,undefined4 param_2,int param_3,int param_4,int param_5)  [export: SetObjectDirAbs]
+0x10016b20  void __cdecl SetObjectMotion(undefined4 param_1,undefined4 param_2,int param_3)  [export: SetObjectMotion]
+0x10016b8f  void __cdecl SetObjectFramerate(undefined4 param_1,undefined4 param_2,int param_3)  [export: SetObjectFramerate]
+0x10016c09  void __cdecl SetProperty(undefined4 param_1,undefined4 param_2,int param_3,undefined4 param_4)  [export: SetProperty]
+0x10016c76  void __cdecl SetPosition(undefined4 param_1,undefined4 param_2,int param_3,int param_4,int param_5)  [export: SetPosition]
+0x10016d31  void __cdecl SetRadius(undefined4 param_1,undefined4 param_2,int param_3)  [export: SetRadius]
+0x10016da8  void __cdecl SetScaleFactor(undefined4 param_1,int param_2)  [export: SetScaleFactor]
+0x10016dd9  void __cdecl SetTargetAxis(undefined4 param_1,undefined4 param_2,int param_3,int param_4,int param_5)  [export: SetTargetAxis]
+0x100170de  void __cdecl SetTargetAxisAngle(undefined4 param_1,undefined4 param_2,int param_3,int param_4)  [export: SetTargetAxisAngle]
+0x1001714a  undefined4 __cdecl SetTargetTwist(undefined4 param_1,undefined4 param_2,int param_3,int param_4)  [export: SetTargetTwist]
+0x10017408  longlong __cdecl SetTargetTwistAngle(undefined4 param_1,undefined4 param_2,int param_3,int param_4)  [export: SetTargetTwistAngle]
+0x100174b3  void __cdecl SetUpdateScript(undefined4 param_1,undefined4 param_2,undefined4 param_3)  [export: SetUpdateScript]
+0x10017516  void __cdecl SetVelocityForward(undefined4 param_1,undefined4 param_2,int param_3)  [export: SetVelocityForward]
+0x100175dc  void __cdecl SetVelocityXZ(undefined4 param_1,undefined4 param_2,int param_3)  [export: SetVelocityXZ]
+0x1001766d  longlong __thiscall SphericalToRectangular(void *this)  [export: SphericalToRectangular]
+0x10017766  void __cdecl Srand(undefined4 param_1,ulong param_2)  [export: Srand]
+0x100177a4  longlong __cdecl StepTwist(undefined4 param_1,undefined4 param_2,int param_3,int param_4,int param_5)  [export: StepTwist]
+0x10017b06  void TurnOffTextures(void)  [export: TurnOffTextures]
+0x10017b20  ulonglong __cdecl UpdateFrameCycle(undefined4 param_1,undefined4 param_2,int param_3)  [export: UpdateFrameCycle]
+0x10017d88  ulonglong __cdecl UpdateFrameTerm(undefined4 param_1,undefined4 param_2,int param_3)  [export: UpdateFrameTerm]
+0x10017fbb  bool __cdecl UpdateGroundCheck(undefined4 param_1,undefined4 param_2)  [export: UpdateGroundCheck]
+0x1001804c  void __cdecl UpdateGroundHeight(undefined4 param_1,undefined4 param_2)  [export: UpdateGroundHeight]
+0x100180fe  void __cdecl UpdateOrient(undefined4 param_1,undefined4 param_2,int param_3)  [export: UpdateOrient]
+0x1001817e  void __cdecl UpdatePos(undefined4 param_1,undefined4 param_2,int param_3)  [export: UpdatePos]
+0x1001821f  void __cdecl UpdatePosOrient(undefined4 param_1,undefined4 param_2,int param_3)  [export: UpdatePosOrient]
+0x100182d0  undefined4 __cdecl UpdateCollideCheck(undefined4 param_1,undefined4 param_2,int param_3,int param_4,int param_5)  [export: UpdateCollideCheck]
+0x1001849d  void __cdecl ObjectMoveForwardUp(undefined4 param_1,undefined4 param_2,int param_3,int param_4)  [export: ObjectMoveForwardUp]
+0x10018581  void __cdecl ObjectMoveUp(undefined4 param_1,undefined4 param_2,int param_3)  [export: ObjectMoveUp]
+0x10018600  void __cdecl FUN_10018600(float *param_1,float *param_2)
+0x100186a9  void __cdecl FUN_100186a9(float *param_1,float *param_2,float *param_3,float *param_4,float *param_5)
+0x10018740  undefined4 __cdecl FUN_10018740(float param_1,float param_2,float param_3,float param_4,float param_5,float param_6, float param_7,float param_8,float *param_9,float *param_10)
+0x10018a72  undefined4 __cdecl FUN_10018a72(float param_1,float param_2,float param_3,float param_4,float param_5,float param_6, float param_7,float param_8,float *param_9,float *param_10)
+0x10018f08  void __cdecl FUN_10018f08(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+0x10018f32  float10 __cdecl FUN_10018f32(float *param_1,float *param_2)
+0x10018f95  float10 __cdecl FUN_10018f95(float param_1)
+0x10018fcf  int __cdecl FUN_10018fcf(int param_1)
+0x10018ffb  void __fastcall FUN_10018ffb(undefined4 param_1)
+0x10019040  void __cdecl FUN_10019040(undefined4 *param_1)
+0x10019095  void __fastcall FUN_10019095(undefined4 param_1)
+0x100190e4  void __cdecl FUN_100190e4(float *param_1,float *param_2)
+0x10019133  void __cdecl FUN_10019133(float param_1,float *param_2)
+0x1001916e  undefined4 __cdecl FUN_1001916e(float *param_1,float *param_2,float *param_3,float *param_4)
+0x100193a0  void __cdecl AddGround(undefined4 param_1,undefined4 param_2,int param_3,int param_4,int param_5)  [export: AddGround]
+0x10019491  void RemoveGround(void)  [export: RemoveGround]
+0x100194e6  void __cdecl FUN_100194e6(int param_1)
+0x10019542  undefined4 * __cdecl FUN_10019542(undefined4 *param_1,int param_2)
+0x10019846  void __cdecl FUN_10019846(int param_1)
+0x100198ff  undefined4 * __cdecl FUN_100198ff(int *param_1)
+0x10019d12  undefined4 __cdecl FUN_10019d12(float param_1,float param_2,int *param_3)
+0x10019d9b  undefined4 __cdecl FUN_10019d9b(float param_1,float param_2,int *param_3)
+0x10019e24  int __cdecl FUN_10019e24(float param_1,float param_2,int param_3)
+0x10019eb2  int __cdecl FUN_10019eb2(float param_1,float param_2)
+0x1001a012  float10 __cdecl FUN_1001a012(float param_1,float param_2)
+0x1001a290  void __cdecl FUN_1001a290(int param_1,float param_2)
+0x1001a49a  void __cdecl FUN_1001a49a(int param_1,float param_2,float param_3,float param_4)
+0x1001a51c  void __cdecl FUN_1001a51c(int param_1,undefined4 param_2)
+0x1001a535  void __cdecl FUN_1001a535(int param_1,float param_2)
+0x1001a554  void __cdecl FUN_1001a554(int param_1,float param_2)
+0x1001a578  void __cdecl FUN_1001a578(int param_1,undefined4 param_2)
+0x1001a591  void __cdecl FUN_1001a591(int param_1,float param_2)
+0x1001a5b0  void __cdecl FUN_1001a5b0(int param_1,float param_2)
+0x1001a5d4  void __cdecl FUN_1001a5d4(int param_1,float param_2)
+0x1001a5f8  void __cdecl FUN_1001a5f8(int param_1,float param_2)
+0x1001a61c  void __cdecl FUN_1001a61c(int param_1,float param_2)
+0x1001a640  void __cdecl FUN_1001a640(int param_1,undefined4 param_2)
+0x1001a659  void __cdecl FUN_1001a659(int param_1,float param_2)
+0x1001a678  void __cdecl FUN_1001a678(int param_1,float param_2)
+0x1001a69c  void __cdecl FUN_1001a69c(int param_1,undefined4 *param_2)
+0x1001a6c5  void __cdecl FUN_1001a6c5(int param_1,float param_2)
+0x1001a702  void __cdecl FUN_1001a702(int param_1,float param_2)
+0x1001a754  void __cdecl FUN_1001a754(int param_1,float param_2,float param_3)
+0x1001a7ed  void __cdecl FUN_1001a7ed(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+0x1001a850  void __cdecl FUN_1001a850(undefined4 *param_1)
+0x1001aa50  void __thiscall FUN_1001aa50(void *this,int param_1,int param_2,float param_3)
+0x1001ab5c  float10 __cdecl FUN_1001ab5c(int param_1,int param_2,float param_3)
+0x1001ac50  void __cdecl setTaskProps(undefined4 param_1,undefined4 param_2,undefined4 param_3)  [export: setTaskProps]
+0x1001ac70  undefined4 __cdecl getTaskField(undefined4 param_1,undefined4 param_2,int param_3,int param_4)  [export: getTaskField]
+0x1001ad57  undefined4 __cdecl setTaskField(undefined4 param_1,undefined4 param_2,int param_3,int param_4,undefined4 param_5)  [export: setTaskField]
+0x1001ae52  int __cdecl FUN_1001ae52(undefined4 param_1,int *param_2)
+0x1001aec9  undefined4 __cdecl clearTask(undefined4 param_1,undefined4 param_2,int param_3)  [export: clearTask]
+0x1001afd0  undefined4 __cdecl clearTaskList(undefined4 param_1,undefined4 param_2)  [export: clearTaskList]
+0x1001b0e9  undefined4 __cdecl doNextTask(undefined4 param_1,undefined4 param_2)  [export: doNextTask]
+0x1001b24f  int __cdecl setCurrentTask(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4, undefined4 param_5,undefined4 param_6,undefined4 param_7,undefined4 param_8, undefined4 param_9,int param_10)  [export: setCurrentTask]
+0x1001b426  int __cdecl setNextTask(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4, undefined4 param_5,undefined4 param_6,undefined4 param_7,undefined4 param_8, undefined4 param_9,int param_10)  [export: setNextTask]
+0x1001b625  int __cdecl insertTask(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4, undefined4 param_5,undefined4 param_6,undefined4 param_7,undefined4 param_8, undefined4 param_9,int param_10)  [export: insertTask]
+0x1001b7ec  int __cdecl FUN_1001b7ec(undefined4 param_1,undefined4 param_2,int param_3,undefined4 param_4,undefined4 param_5 ,undefined4 param_6,undefined4 param_7,undefined4 param_8,undefined4 param_9, undefined4 param_10,int param_11)
+0x1001b98c  undefined4 __cdecl TaskSetHighestIndex(undefined4 param_1,undefined4 param_2)  [export: TaskSetHighestIndex]
+0x1001bb74  undefined4 __cdecl completeTask(undefined4 param_1,undefined4 param_2,int param_3)  [export: completeTask]
+0x1001bc47  int __cdecl changeTaskPriority(undefined4 param_1,undefined4 param_2,int param_3,int param_4)  [export: changeTaskPriority]
+0x1001bd54  int __cdecl existsGoal(undefined4 param_1,undefined4 param_2,int param_3,int param_4)  [export: existsGoal]
+0x1001be93  int __cdecl FUN_1001be93(int *param_1)
+0x1001bf13  int __cdecl FUN_1001bf13(int *param_1)
+0x1001bf97  int __cdecl activateGoal(undefined4 param_1,undefined4 param_2,int param_3,int param_4)  [export: activateGoal]
+0x1001c162  int __cdecl equalizeGoalPriorities(undefined4 param_1,undefined4 param_2,int param_3)  [export: equalizeGoalPriorities]
+0x1001c2aa  int __cdecl getHighestPriority(undefined4 param_1,undefined4 param_2)  [export: getHighestPriority]
+0x1001c37e  int __cdecl getLowestPriority(undefined4 param_1,undefined4 param_2)  [export: getLowestPriority]
+0x1001c460  float10 __cdecl FUN_1001c460(float param_1,int param_2,float param_3,float *param_4,float param_5,float param_6)
+0x1001c7df  float10 __thiscall FUN_1001c7df(undefined4 param_1,int param_2,float *param_3)
+0x1001c926  float10 __thiscall FUN_1001c926(undefined4 param_1,int param_2,float *param_3,float param_4)
+0x1001cb46  float10 __cdecl FUN_1001cb46(int param_1,int param_2,float param_3,int param_4,float param_5)
+0x1001cc90  float10 __cdecl FUN_1001cc90(int param_1,int param_2,float param_3,int param_4)
+0x1001cdc1  float10 __cdecl FUN_1001cdc1(int param_1,float *param_2,float param_3,int param_4)
+0x1001cee1  float10 __cdecl FUN_1001cee1(int param_1,float *param_2,float param_3,int param_4)
+0x1001d001  float10 __cdecl FUN_1001d001(int param_1,int param_2,float param_3)
+0x1001d241  float10 __cdecl FUN_1001d241(int param_1,int param_2,float param_3)
+0x1001d440  void __cdecl FUN_1001d440(float *param_1,float param_2,undefined4 param_3,float *param_4,float *param_5)
+0x1001d4b8  float10 __thiscall FUN_1001d4b8(undefined4 param_1,float param_2,float param_3)
+0x1001d51a  undefined4 __cdecl FUN_1001d51a(float *param_1,float *param_2,float param_3,float *param_4,float *param_5,float param_6 )
+0x1001d690  float * __cdecl FUN_1001d690(float *param_1,float *param_2,float param_3)
+0x1001d780  int __cdecl FUN_1001d780(int param_1,int param_2,float *param_3)
+0x1001d8c4  bool __cdecl FUN_1001d8c4(int *param_1,float *param_2)
+0x1001dae3  undefined4 __cdecl FUN_1001dae3(int param_1,int param_2,float *param_3,float param_4)
+0x1001dd36  int __cdecl FUN_1001dd36(int param_1,int param_2,undefined4 param_3,int param_4)
+0x1001e13e  undefined4 __cdecl FUN_1001e13e(int param_1,int param_2,undefined4 param_3)
+0x1001e3b9  int __cdecl FUN_1001e3b9(int param_1,int param_2,float param_3,float param_4,float param_5,float param_6, float *param_7)
+0x1001e608  bool __cdecl FUN_1001e608(int param_1,int param_2,undefined4 param_3,int param_4,float param_5)
+0x1001e95e  undefined4 __cdecl FUN_1001e95e(int param_1,int param_2,int param_3,int param_4)
+0x1001ed30  uint __cdecl FUN_1001ed30(int param_1,undefined4 param_2,short param_3)
+0x1001efbe  int __cdecl FUN_1001efbe(int param_1)
+0x1001f027  int FUN_1001f027(void)
+0x1001f165  int __cdecl FUN_1001f165(int param_1)
+0x1001f1ed  undefined4 __cdecl FUN_1001f1ed(int param_1)
+0x1001f2a3  undefined4 DSInitWavePlay(void)  [export: DSInitWavePlay]
+0x1001f3fe  undefined4 DSDeInitWavePlay(void)  [export: DSDeInitWavePlay]
+0x1001f4ee  int __cdecl DSLoadWave(undefined4 param_1,int param_2)  [export: DSLoadWave]
+0x1001f578  int FUN_1001f578(undefined4 param_1,int *param_2,uint *param_3)
+0x1001fb29  undefined4 DSGetDSObj(void)  [export: DSGetDSObj]
+0x1001fb4e  undefined4 __cdecl DSUnloadWave(undefined4 param_1,int param_2)  [export: DSUnloadWave]
+0x1001fd0c  undefined4 __cdecl DSPlayWave(undefined4 param_1,int param_2,int param_3,undefined4 param_4,undefined4 param_5, undefined4 param_6,int param_7)  [export: DSPlayWave]
+0x10020746  bool __cdecl DSStopWave(undefined4 param_1,int param_2)  [export: DSStopWave]
+0x100209f3  undefined4 __cdecl DSSetFormatPrimary(undefined4 param_1,int param_2,int param_3,int param_4)  [export: DSSetFormatPrimary]
+0x10020b1b  int __cdecl DSGetVolume(undefined4 param_1,int param_2)  [export: DSGetVolume]
+0x10020bbb  bool __cdecl DSSetVolume(undefined4 param_1,int param_2,int param_3)  [export: DSSetVolume]
+0x10020c55  undefined4 __cdecl DSGetPan(undefined4 param_1,int param_2)  [export: DSGetPan]
+0x10020cf0  bool __cdecl DSSetPan(undefined4 param_1,int param_2,undefined4 param_3)  [export: DSSetPan]
+0x10020d85  void __cdecl DSPauseAudio(undefined4 param_1,int param_2)  [export: DSPauseAudio]
+0x10021003  void FUN_10021003(undefined4 param_1)
+0x10022030  void FUN_10022030(void)
+0x1002223c  undefined4 __cdecl AllocHotspots(undefined4 param_1,int param_2)  [export: AllocHotspots]
+0x1002232a  int __cdecl AddHotSpot(undefined4 param_1,undefined4 param_2,int param_3,int param_4,int param_5,int param_6, undefined4 param_7,int param_8,int param_9,int param_10,int param_11,undefined4 param_12, undefined4 param_13,undefined4 param_14,undefined4 param_15,int param_16)  [export: AddHotSpot]
+0x1002325c  uint __cdecl CheckPositionCollision(undefined4 param_1,int param_2,int param_3,int param_4)  [export: CheckPositionCollision]
+0x1002338f  uint __cdecl ObjectPositionCollision(undefined4 param_1,int param_2,undefined4 param_3)  [export: ObjectPositionCollision]
+0x10023795  undefined4 ClearAllHotspots(void)  [export: ClearAllHotspots]
+0x100237b4  undefined4 __cdecl ClearHotSpotFlag(undefined4 param_1,int param_2,uint param_3)  [export: ClearHotSpotFlag]
+0x10023803  undefined4 __cdecl CollideHotSpot(undefined4 param_1,int param_2,undefined4 param_3)  [export: CollideHotSpot]
+0x10023dac  undefined4 __cdecl DeflectObject(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4,int param_5)  [export: DeflectObject]
+0x10023f7f  void __cdecl StopProjectileObject(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)  [export: StopProjectileObject]
+0x1002421e  bool __cdecl DeflectHotspot(undefined4 param_1,undefined4 param_2,int param_3,undefined4 param_4,int param_5, int param_6)  [export: DeflectHotspot]
+0x1002447f  int __cdecl FastmovingHotspotCollide(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)  [export: FastmovingHotspotCollide]
+0x1002485f  undefined4 DestroyAllHotspots(void)  [export: DestroyAllHotspots]
+0x10024939  int __cdecl FUN_10024939(undefined4 param_1,int param_2)
+0x100249a4  int __cdecl FUN_100249a4(undefined4 param_1,int param_2)
+0x10024a0e  undefined4 __cdecl GetHotSpotFlags(undefined4 param_1,int param_2)  [export: GetHotSpotFlags]
+0x10024a53  undefined8 __fastcall GetHotSpotHeight(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)  [export: GetHotSpotHeight]
+0x10024ac0  undefined4 __cdecl GetHotSpotType(undefined4 param_1,int param_2)  [export: GetHotSpotType]
+0x10024b12  undefined4 GetNumHotSpots(void)  [export: GetNumHotSpots]
+0x10024b27  undefined4 __cdecl SetCallbackID(undefined4 param_1,int param_2,undefined4 param_3)  [export: SetCallbackID]
+0x10024b74  undefined4 __cdecl SetCallbackParm(undefined4 param_1,int param_2,int param_3,undefined4 param_4)  [export: SetCallbackParm]
+0x10024c4d  undefined4 __cdecl GetCallbackParm(undefined4 param_1,int param_2,int param_3)  [export: GetCallbackParm]
+0x10024d24  undefined4 __cdecl SetHotSpotFlags(undefined4 param_1,int param_2,undefined4 param_3)  [export: SetHotSpotFlags]
+0x10024d70  undefined4 __cdecl SetHotSpotHeight(undefined4 param_1,int param_2,int param_3)  [export: SetHotSpotHeight]
+0x10024ddb  undefined4 __cdecl SetHotSpotType(undefined4 param_1,int param_2,undefined4 param_3)  [export: SetHotSpotType]
+0x10024e32  undefined4 __cdecl SetHotSpotRadius(undefined4 param_1,int param_2,undefined4 param_3)  [export: SetHotSpotRadius]
+0x10024eaa  undefined4 __cdecl SetHotSpotXYZ(undefined4 param_1,int param_2,int param_3,int param_4,int param_5)  [export: SetHotSpotXYZ]
+0x10024f90  void FUN_10024f90(int param_1,int param_2,int param_3,int param_4,int param_5,int param_6, undefined1 param_7)
+0x10025150  undefined4 FUN_10025150(void)
+0x10025193  bool FUN_10025193(void)
+0x10027f48  undefined4 FUN_10027f48(void)
+0x10028170  void __cdecl Projectile_Update(undefined4 param_1,int param_2,int param_3,int param_4,int *param_5,int param_6, int param_7,undefined4 *param_8)  [export: Projectile_Update]
+0x100286ab  void __cdecl Decrement_Recharge_Timers(undefined4 param_1,undefined4 param_2,int param_3,int param_4)  [export: Decrement_Recharge_Timers]
+0x100289d0  uint __cdecl Process_Sector_Collisions(undefined4 param_1,undefined4 param_2,int *param_3,int *param_4,int param_5,int param_6)  [export: Process_Sector_Collisions]
+0x10028d40  void FUN_10028d40(int param_1,undefined4 param_2)
+0x10028da7  void FUN_10028da7(int param_1,undefined4 param_2,undefined4 param_3)
+0x10028e14  void FUN_10028e14(undefined4 param_1,undefined4 param_2)
+0x10028e78  void __thiscall FUN_10028e78(void *this,int param_1)
+0x10028fb2  void * __cdecl FUN_10028fb2(void *param_1)
+0x10029059  void FUN_10029059(int param_1)
+0x100295c6  int FUN_100295c6(void)
+0x1002961b  void __cdecl FUN_1002961b(int param_1)
+0x10029675  void FUN_10029675(void)
+0x100296b9  void __cdecl Pause3D(undefined4 param_1,int param_2)  [export: Pause3D]
+0x1002970f  void __cdecl SetBackProcess(undefined4 param_1,undefined4 param_2)  [export: SetBackProcess]
+0x10029743  void __cdecl UpdateLOD(undefined4 param_1,undefined4 param_2)  [export: UpdateLOD]
+0x100297b0  void Resume3D(void)  [export: Resume3D]
+0x100297fb  void FullRedraw(void)  [export: FullRedraw]
+0x10029856  void FUN_10029856(void)
+0x10029eb1  bool FUN_10029eb1(void)
+0x10029f5c  void FUN_10029f5c(int param_1)
+0x1002a09f  undefined4 FUN_1002a09f(void)
+0x1002a44e  void winfree(void)
+0x1002a454  void SpriteRealizePalette(void)
+0x1002a45a  void RtGetHSL(void)
+0x1002a460  void RtSetRenderLoadProc(void)
+0x1002a466  void RtSetRenderFreeProc(void)
+0x1002a46c  void RtSetRenderCopyProc(void)
+0x1002a472  void RtGetHResfile(void)
+0x1002a478  void RtGetWindow(void)
+0x1002a47e  void RtGetDC(void)
+0x1002a484  void RtSetScreenRes(void)
+0x1002a48a  void RtUnload(void)
+0x1002a490  void RtGetResType(void)
+0x1002a496  void RtGetNumResources(void)
+0x1002a49c  void winmalloc(void)
+0x1002a4a2  void RtGetResource(void)
+0x1002a4a8  void RtLoad(void)
+0x1002a4ae  void DebugStr(void)
+0x1002a4b4  void ResExpandBitmapRec(void)
+0x1002a4ba  void ResLoadResource(void)
+0x1002a4c0  void ResGetSize(void)
+0x1002a4c6  void RtDynamicResource(void)
+0x1002a4cc  void SpriteSetClipBox(void)
+0x1002a4d2  void SpriteSetComposeFlags(void)
+0x1002a4d8  void SpriteGetInfo(void)
+0x1002a4de  void RtRunMsg(void)
+0x1002a4e4  void RtRun(void)
+0x1002a4ea  void SpriteDibMerge(void)
+0x1002a4f0  void SpriteDibSet(void)
+0x1002a4f6  void RtGetString(void)
+0x1002a4fc  void SpritePaintRect(void)
+0x1002a502  void RtGetVariableString(void)
+0x1002a508  void RtGetModulePath(void)
+0x1002a50e  void SpriteShowOpaque(void)
+0x1002a514  void SpriteSetExternalDraw(void)
+0x1002a51a  void SpriteGetBounds(void)
+0x1002a520  void RtSrand(void)
+0x1002a526  void winrealloc(void)
+0x1002a52c  void RtPost(void)
+0x1002a532  void ResCreateWaveEvent(void)
+0x1002a538  void ima2pcm(void)
+0x1002a53e  void RtFadeIn(void)
+0x1002a544  void RtSetSync(void)
+0x1002a54a  void RtSetComposeBackground(void)
+0x1002a550  void RtBackgroundProcess(void)
+0x1002a556  void SpriteSetBackground(void)
+0x1002a55c  void SpriteSetLevel(void)
+0x1002a570  void __cdecl __fpmath(int param_1)
+0x1002a5a0  void FUN_1002a5a0(void)
+0x1002a5e0  void * __cdecl FID_conflict__memcpy(void *_Dst,void *_Src,size_t _Size)
+0x1002a730  void __cdecl FUN_1002a730(ulong param_1)
+0x1002a740  int __cdecl _rand(void)
+0x1002a770  longlong __ftol(void)
+0x1002a7c7  void __fastcall __cintrindisp1(undefined4 param_1,int param_2)
+0x1002a7cc  void __fastcall FUN_1002a7cc(undefined4 param_1)
+0x1002a7fa  void __fastcall FUN_1002a7fa(undefined4 param_1)
+0x1002a832  void __fastcall FUN_1002a832(undefined4 param_1)
+0x1002a860  int __cdecl _toupper(int _C)
+0x1002a8d0  uint __cdecl __toupper_lk(uint param_1)
+0x1002a9d8  void __fastcall FUN_1002a9d8(undefined4 param_1)
+0x1002a9e2  void FUN_1002a9e2(void)
+0x1002a9f0  double __cdecl _floor(double _X)
+0x1002ab10  undefined4 __CRT_INIT_12(undefined4 param_1,int param_2)
+0x1002ac70  int entry(undefined4 param_1,int param_2,undefined4 param_3)
+0x1002ad30  void __cdecl __amsg_exit(int param_1)
+0x1002ad70  void __setdefaultprecision(void)
+0x1002ad90  undefined1 __ms_p5_test_fdiv(void)
+0x1002ade0  void __ms_p5_mp_test_fdiv(void)
+0x1002af50  errno_t __cdecl __cftoe(double *_Value,char *_Buf,size_t _SizeInBytes,int _Dec,int _Caps)
+0x1002afd0  undefined1 * __cdecl __cftoe2(undefined1 *param_1,int param_2,int param_3,int *param_4,char param_5)
+0x1002b0c0  errno_t __cdecl __cftof(double *_Value,char *_Buf,size_t _SizeInBytes,int _Dec)
+0x1002b130  char * __cdecl __cftof2(char *param_1,uint param_2,int *param_3,char param_4)
+0x1002b1f0  void __cdecl __cftog(double *param_1,char *param_2,size_t param_3,int param_4)
+0x1002b310  void __cdecl __shift(char *param_1,int param_2)
+0x1002b340  int __cdecl __mtinit(void)
+0x1002b3a0  void __cdecl __mtterm(void)
+0x1002b3d0  void __cdecl __initptd(_ptiddata _Ptd,pthreadlocinfo _Locale)
+0x1002b3f0  _ptiddata __cdecl __getptd(void)
+0x1002b460  void __cdecl __freeptd(_ptiddata _Ptd)
+0x1002b54c  undefined1 [10] FUN_1002b54c(void)
+0x1002b57c  undefined1 [10] FUN_1002b57c(void)
+0x1002b5c0  void __fastcall __cintrindisp2(undefined4 param_1,int param_2)
+0x1002b5fe  void __fastcall __cintrindisp1(undefined4 param_1,int param_2)
+0x1002b63b  void __cdecl __ctrandisp2(uint param_1,int param_2,uint param_3,int param_4)
+0x1002b683  void FUN_1002b683(void)
+0x1002b68a  void FUN_1002b68a(void)
+0x1002b7bb  void __cdecl __ctrandisp1(uint param_1,int param_2)
+0x1002b7ee  float10 __cdecl __fload(uint param_1,int param_2)
+0x1002ba70  int __cdecl __mtinitlocks(void)
+0x1002baa0  void __cdecl __mtdeletelocks(void)
+0x1002bb10  void __cdecl __lock(int _File)
+0x1002bb80  void __cdecl FUN_1002bb80(int param_1)
+0x1002bba0  void __cdecl FID_conflict___lock_file(FILE *_File)
+0x1002bbe0  void __cdecl FID_conflict___lock_file2(int _Index,void *_File)
+0x1002bc10  void __cdecl FID_conflict___lock_file(FILE *_File)
+0x1002bc50  void __cdecl FID_conflict___lock_file2(int _Index,void *_File)
+0x1002bc80  int __cdecl ___crtLCMapStringA(_locale_t _Plocinfo,LPCWSTR _LocaleName,DWORD _DwMapFlag,LPCSTR _LpSrcStr, int _CchSrc,LPSTR _LpDestStr,int _CchDest,int _Code_page,BOOL _BError)
+0x1002beb0  size_t __cdecl _strncnt(char *_String,size_t _Cnt)
+0x1002bee0  int __cdecl __isctype(int _C,int _Type)
+0x1002bfb0  float10 __cdecl __handle_qnan1(int param_1,undefined4 param_2,undefined4 param_3)
+0x1002c000  float10 __cdecl __except1(uint param_1,int param_2,uint param_3,undefined4 param_4,uint param_5,undefined4 param_6, uint param_7)
+0x1002c0c0  void __cdecl __raise_exc(uint *param_1,uint *param_2,uint param_3,int param_4,uint *param_5,uint *param_6)
+0x1002c430  bool __cdecl __handle_exc(uint param_1,double *param_2,uint param_3)
+0x1002c6f0  float10 __cdecl __umatherr(int param_1,int param_2)
+0x1002c7a0  errno_t __cdecl __set_errno(int _Value)
+0x1002c7d0  undefined4 __cdecl __get_fname(int param_1)
+0x1002c800  int __cdecl __errcode(uint param_1)
+0x1002c840  int __statfp(void)
+0x1002c860  int __clrfp(void)
+0x1002c880  int __ctrlfp(void)
+0x1002c8c0  void FUN_1002c8c0(void)
+0x1002c920  float10 __cdecl __frnd(double param_1)
+0x1002c940  float10 __cdecl __set_exp(undefined4 param_1,undefined4 param_2,short param_3)
+0x1002c980  undefined4 __cdecl __sptype(int param_1,uint param_2)
+0x1002c9f0  float10 __cdecl __decomp(uint param_1,uint param_2,int *param_3)
+0x1002cae0  int __cdecl __cinit(int param_1)
+0x1002cb10  void __cdecl __exit(int _Code)
+0x1002cb30  void __cdecl __cexit(void)
+0x1002cb40  void __cdecl doexit(UINT param_1,int param_2,int param_3)
+0x1002cc00  void __cdecl FID_conflict___lockexit(void)
+0x1002cc10  void __cdecl FID_conflict___lockexit(void)
+0x1002cc20  void __cdecl __initterm(undefined4 *param_1,undefined4 *param_2)
+0x1002cc40  int __cdecl __heap_init(void)
+0x1002cc80  void __cdecl __heap_term(void)
+0x1002ccc0  int __cdecl __ioinit(void)
+0x1002cea0  void __cdecl __ioterm(void)
+0x1002cf00  int __cdecl __setenvp(void)
+0x1002cff0  int __cdecl __setargv(void)
+0x1002d090  void __cdecl parse_cmdline(byte *param_1,undefined4 *param_2,byte *param_3,int *param_4,int *param_5)
+0x1002d260  int __cdecl __setmbcp(int _CodePage)
+0x1002d490  int __cdecl getSystemCP(int param_1)
+0x1002d4e0  undefined4 __cdecl _CPtoLCID(undefined4 param_1)
+0x1002d540  void __cdecl setSBCS(void)
+0x1002d570  void ___initmbctable(void)
+0x1002d580  LPVOID __cdecl ___crtGetEnvironmentStringsA(void)
+0x1002d710  void __cdecl FUN_1002d710(undefined4 param_1)
+0x1002d720  undefined4 FUN_1002d720(void)
+0x1002d730  void __cdecl __FF_MSGBANNER(void)
+0x1002d770  void __cdecl __NMSG_WRITE(int param_1)
+0x1002d970  uint __cdecl __control87(uint _NewValue,uint _Mask)
+0x1002d9b0  uint __cdecl __controlfp(uint _NewValue,uint _Mask)
+0x1002d9d0  uint __cdecl __abstract_cw(ushort param_1)
+0x1002da80  void __hw_cw(void)
+0x1002db20  int __cdecl _tolower(int _C)
+0x1002db90  uint __cdecl __tolower_lk(uint param_1)
+0x1002dc80  undefined4 __cdecl __ZeroTail(int param_1,int param_2)
+0x1002dcf0  void __cdecl __IncMan(int param_1,int param_2)
+0x1002dd60  undefined4 __cdecl __RoundMan(int param_1,int param_2)
+0x1002de10  void __cdecl __CopyMan(undefined4 *param_1,undefined4 *param_2)
+0x1002de30  void __cdecl __FillZeroMan(undefined4 *param_1)
+0x1002de40  undefined4 __cdecl __IsZeroMan(int *param_1)
+0x1002de60  void __cdecl __ShrMan(uint *param_1,int param_2)
+0x1002df10  undefined4 __cdecl __ld12cvt(ushort *param_1,uint *param_2,int *param_3)
+0x1002e0e0  INTRNCVT_STATUS __cdecl FID_conflict___ld12tod(_LDBL12 *_Ifp,_CRT_DOUBLE *_D)
+0x1002e100  INTRNCVT_STATUS __cdecl FID_conflict___ld12tod(_LDBL12 *_Ifp,_CRT_DOUBLE *_D)
+0x1002e120  int __cdecl FID_conflict___atodbl(_CRT_FLOAT *_Result,char *_Str)
+0x1002e160  int __cdecl FID_conflict___atodbl(_CRT_FLOAT *_Result,char *_Str)
+0x1002e1a0  errno_t __cdecl __fptostr(char *_Buf,size_t _SizeInBytes,int _Digits,STRFLT _PtFlt)
+0x1002e230  STRFLT __cdecl __fltout2(_CRT_DOUBLE _Dbl,STRFLT _Flt,char *_ResultStr,size_t _SizeInBytes)
+0x1002e2c0  void __cdecl ___dtold(uint *param_1,uint *param_2)
+0x1002e380  void * __cdecl _calloc(size_t _Count,size_t _Size)
+0x1002e430  void __cdecl _free(void *_Memory)
+0x1002e4a0  void __fastcall __trandisp1(undefined4 param_1,int param_2)
+0x1002e507  void __fastcall __trandisp2(undefined4 param_1,int param_2)
+0x1002e646  undefined1 [10] FUN_1002e646(void)
+0x1002e663  void FUN_1002e663(void)
+0x1002e670  void __cdecl __87except(int param_1,int *param_2,ushort *param_3)
+0x1002f8a0  uint __cdecl __get_lc_time(LCTYPE param_1)
+0x1002fc20  void __cdecl FUN_1002fc20(undefined4 *param_1)
+0x1002fe60  uint __cdecl storeTimeFmt(int param_1,int param_2)
+0x1002ff60  int __cdecl ___init_numeric(threadlocinfo *_LocInfo)
+0x10030180  void __cdecl fix_grouping(char *param_1)
+0x100302c0  uint __cdecl FUN_100302c0(int param_1)
+0x10030410  void __cdecl FUN_10030410(char *param_1)
+0x10030460  void __cdecl FUN_10030460(int param_1)
+0x100304d0  int __cdecl ___init_ctype(threadlocinfo *_LocInfo)
+0x10030790  char * __cdecl _strncpy(char *_Dest,char *_Source,size_t _Count)
+0x10030890  size_t __cdecl _strcspn(char *_Str,char *_Control)
+0x100308d0  int __cdecl _strncmp(char *_Str1,char *_Str2,size_t _MaxCount)
+0x10030910  char * __cdecl _strpbrk(char *_Str,char *_Control)
+0x10030950  void * __cdecl _malloc(size_t _Size)
+0x10030970  void * __cdecl __nh_malloc(size_t _Size,int _NhFlag)
+0x100309c0  void * __cdecl __heap_alloc(size_t _Size)
+0x10030b10  BOOL __cdecl ___crtGetStringTypeW(DWORD param_1,LPCWSTR param_2,int param_3,LPWORD param_4,UINT param_5,LCID param_6)
+0x10030cd0  BOOL __cdecl ___crtGetStringTypeA(_locale_t _Plocinfo,DWORD _DWInfoType,LPCSTR _LpSrcStr,int _CchSrc,LPWORD _LpCharType, int _Code_page,BOOL _BError)
+0x10030e00  void __cdecl __dosmaperr(ulong param_1)
+0x10030e80  int * FUN_10030e80(void)
+0x10030e90  ulong * FUN_10030e90(void)
+0x10030ea0  undefined4 FUN_10030ea0(void)
+0x10030eb0  undefined ** ___sbh_new_region(void)
+0x10031020  void __cdecl ___sbh_release_region(undefined **param_1)
+0x10031080  void __cdecl ___sbh_decommit_pages(int param_1)
+0x10031160  int __cdecl ___sbh_find_block(undefined *param_1,undefined4 *param_2,uint *param_3)
+0x100311c0  void __cdecl ___sbh_free_block(int param_1,int param_2,char *param_3)
+0x10031210  undefined * __cdecl ___sbh_alloc_block(uint param_1)
+0x10031490  int __cdecl ___sbh_alloc_block_from_page(int *param_1,uint param_2,uint param_3)
+0x10031610  int __cdecl ___crtMessageBoxA(LPCSTR _LpText,LPCSTR _LpCaption,UINT _UType)
+0x100316b0  undefined4 __cdecl ___addl(uint param_1,uint param_2,uint *param_3)
+0x100316e0  void __cdecl ___add_12(uint *param_1,uint *param_2)
+0x10031750  void __cdecl ___shl_12(uint *param_1)
+0x10031790  void __cdecl ___shr_12(uint *param_1)
+0x100317d0  void __cdecl ___mtold12(char *param_1,int param_2,uint *param_3)
+0x100318c0  uint __cdecl ___strgtold12(_LDBL12 *pld12,char **p_end_ptr,char *str,int mult12,int scale,int decpt, int implicit_E)
+0x10032010  undefined4 __cdecl _I10_OUTPUT(int param_1,uint param_2,ushort param_3,int param_4,byte param_5,short *param_6)
+0x100323b0  int __cdecl __callnewh(size_t _Size)
+0x100324a0  int __cdecl ___getlocaleinfo(_locale_t _Locale,int _Lc_type,LPCWSTR _LocaleName,LCTYPE _FieldType,void *_Address )
+0x10032660  int __cdecl ___crtGetLocaleInfoW(LCID param_1,LCTYPE param_2,LPWSTR param_3,int param_4,UINT param_5)
+0x10032790  int __cdecl ___crtGetLocaleInfoA(_locale_t _Plocinfo,LPCWSTR _LocaleName,LCTYPE _LCType,LPSTR _LpLCData,int _CchData)
+0x100328d0  int __cdecl __strcmpi(char *_Str1,char *_Str2)
+0x100329a0  int __cdecl __fcloseall(void)
+0x10032a40  int __cdecl __fflush_lk(FILE *param_1)
+0x10032a80  int __cdecl __flush(FILE *_File)
+0x10032b00  int __cdecl flsall(int param_1)
+0x10032bd0  void __cdecl ___ld12mul(int *param_1,int *param_2)
+0x10032e80  void __cdecl ___multtenpow12(int *param_1,uint param_2,int param_3)
+0x10033030  int __cdecl _fclose(FILE *_File)
+0x10033070  int __cdecl __fclose_lk(FILE *param_1)
+0x100330d0  int __cdecl __commit(int _FileHandle)
+0x10033180  int __cdecl __write(int _FileHandle,void *_Buf,uint _MaxCharCount)
+0x10033200  int __cdecl __write_lk(uint param_1,char *param_2,uint param_3)
+0x10033400  int __cdecl __close(int _FileHandle)
+0x10033470  undefined4 __cdecl __close_lk(uint param_1)
+0x10033500  void __cdecl __freebuf(FILE *_File)
+0x10033540  int __cdecl __free_osfhnd(int param_1)
+0x100335e0  intptr_t __cdecl __get_osfhandle(int _FileHandle)
+0x10033630  int __cdecl __lock_fhandle(int _Filehandle)
+0x100336a0  void __cdecl __unlock_fhandle(int _Filehandle)
+0x100336d0  DWORD __cdecl __lseek_lk(uint param_1,LONG param_2,DWORD param_3)
+0x10033760  void __cdecl FUN_10033760(char *param_1)
+0x10033860  size_t __cdecl _strlen(char *_Str)
+0x100338e0  char * __cdecl FID_conflict___mbscpy(char *_Dest,char *_Source)
+0x100339d0  void DirectSoundCreate(void)

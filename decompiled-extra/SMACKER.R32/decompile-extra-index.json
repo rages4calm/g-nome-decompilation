@@ -1,0 +1,98 @@
+[
+ {
+  "module": "SMACKER.R32",
+  "address": "0x10003b10",
+  "candidate": {
+   "address": "0x10003b10",
+   "confidence": "strong",
+   "pointer_count": 1,
+   "origin": "pointer",
+   "code_bytes": 199,
+   "first_insn": "cmp dword ptr [0x100082f0], 0"
+  },
+  "status": "decompiled_new_function",
+  "confirmed_missed": true,
+  "confirmed_missed_via": "decompiled_new_function",
+  "ghidra_existed_before": false,
+  "ghidra_name": "FUN_10003b10",
+  "ghidra_entry": "0x10003b10",
+  "ghidra_body_ranges": [
+   {
+    "start": "0x10003b10",
+    "end": "0x10003bd7"
+   }
+  ],
+  "ghidra_body_bytes": 199,
+  "decompile_completed": true,
+  "decompile_error": "",
+  "pseudocode_file": "decompiled-extra/SMACKER.R32/functions/0x10003b10.c",
+  "pseudocode_bytes": 1833,
+  "pseudocode_chars": 1833,
+  "disassembly_file": "decompiled-extra/SMACKER.R32/disassembly/0x10003b10.asm.txt",
+  "disassembly_insn_count": 57
+ },
+ {
+  "module": "SMACKER.R32",
+  "address": "0x10003be0",
+  "candidate": {
+   "address": "0x10003be0",
+   "confidence": "strong",
+   "pointer_count": 1,
+   "origin": "pointer",
+   "code_bytes": 20,
+   "first_insn": "call 0x10003d90"
+  },
+  "status": "decompiled_new_function",
+  "confirmed_missed": true,
+  "confirmed_missed_via": "decompiled_new_function",
+  "ghidra_existed_before": false,
+  "ghidra_name": "FUN_10003be0",
+  "ghidra_entry": "0x10003be0",
+  "ghidra_body_ranges": [
+   {
+    "start": "0x10003be0",
+    "end": "0x10003bf4"
+   }
+  ],
+  "ghidra_body_bytes": 20,
+  "decompile_completed": true,
+  "decompile_error": "",
+  "pseudocode_file": "decompiled-extra/SMACKER.R32/functions/0x10003be0.c",
+  "pseudocode_bytes": 1667,
+  "pseudocode_chars": 1667,
+  "disassembly_file": "decompiled-extra/SMACKER.R32/disassembly/0x10003be0.asm.txt",
+  "disassembly_insn_count": 5
+ },
+ {
+  "module": "SMACKER.R32",
+  "address": "0x10003d90",
+  "candidate": {
+   "address": "0x10003d90",
+   "confidence": "strong",
+   "pointer_count": 0,
+   "origin": "direct_call",
+   "code_bytes": 11,
+   "first_insn": "push 1"
+  },
+  "status": "decompiled_new_function",
+  "confirmed_missed": true,
+  "confirmed_missed_via": "decompiled_new_function",
+  "ghidra_existed_before": false,
+  "ghidra_name": "FUN_10003d90",
+  "ghidra_entry": "0x10003d90",
+  "ghidra_body_ranges": [
+   {
+    "start": "0x10003d90",
+    "end": "0x10003d9b"
+   }
+  ],
+  "ghidra_body_bytes": 11,
+  "decompile_completed": true,
+  "decompile_error": "",
+  "pseudocode_file": "decompiled-extra/SMACKER.R32/functions/0x10003d90.c",
+  "pseudocode_bytes": 835,
+  "pseudocode_chars": 835,
+  "disassembly_file": "decompiled-extra/SMACKER.R32/disassembly/0x10003d90.asm.txt",
+  "disassembly_insn_count": 4
+ }
+]

@@ -1,0 +1,7 @@
+# G-NOME.EXE - supplemental functions found by the coverage audit
+# 3 with Ghidra pseudocode; 0 disassembly-only (Ghidra decompile failed).
+# Format: <address>  <signature>  [supplemental; confidence; origin]
+
+0x402860  void FUN_00402860(void)  [supplemental; strong; pointer]
+0x402930  int FUN_00402930(void)  [supplemental; strong; pointer]
+0x403490  void FUN_00403490(void)  [supplemental; strong; direct_call]

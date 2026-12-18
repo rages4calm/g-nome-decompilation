@@ -1,0 +1,5 @@
+# REA_GHIDRA_SEED_FILE for G-NOME.EXE: coverage-audit confirmed missed functions
+# Derived from the independent coverage audit; caller assertions, not Ghidra discoveries.
+0x403490	function	FUN_00403490
+0x402930	function	FUN_00402930
+0x402860	function	FUN_00402860

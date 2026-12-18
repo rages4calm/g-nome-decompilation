@@ -1,0 +1,69 @@
+100301d0  833d5cac031000           CMP CMP dword ptr [0x1003ac5c],0x0
+100301d7  56                       PUSH PUSH ESI
+100301d8  0f848c000000             JZ JZ 0x1003026a
+100301de  6a30                     PUSH PUSH 0x30
+100301e0  6a01                     PUSH PUSH 0x1
+100301e2  e899e1ffff               CALL CALL 0x1002e380
+100301e7  83c408                   ADD ADD ESP,0x8
+100301ea  8bf0                     MOV MOV ESI,EAX
+100301ec  85f6                     TEST TEST ESI,ESI
+100301ee  7507                     JNZ JNZ 0x100301f7
+100301f0  b801000000               MOV MOV EAX,0x1
+100301f5  5e                       POP POP ESI
+100301f6  c3                       RET RET
+100301f7  56                       PUSH PUSH ESI
+100301f8  e8c3000000               CALL CALL 0x100302c0
+100301fd  83c404                   ADD ADD ESP,0x4
+10030200  85c0                     TEST TEST EAX,EAX
+10030202  7419                     JZ JZ 0x1003021d
+10030204  56                       PUSH PUSH ESI
+10030205  e856020000               CALL CALL 0x10030460
+1003020a  83c404                   ADD ADD ESP,0x4
+1003020d  56                       PUSH PUSH ESI
+1003020e  e81de2ffff               CALL CALL 0x1002e430
+10030213  83c404                   ADD ADD ESP,0x4
+10030216  b801000000               MOV MOV EAX,0x1
+1003021b  5e                       POP POP ESI
+1003021c  c3                       RET RET
+1003021d  a118cb0310               MOV MOV EAX,[0x1003cb18]
+10030222  8b08                     MOV MOV ECX,dword ptr [EAX]
+10030224  890e                     MOV MOV dword ptr [ESI],ECX
+10030226  a118cb0310               MOV MOV EAX,[0x1003cb18]
+1003022b  8b5004                   MOV MOV EDX,dword ptr [EAX + 0x4]
+1003022e  895604                   MOV MOV dword ptr [ESI + 0x4],EDX
+10030231  a118cb0310               MOV MOV EAX,[0x1003cb18]
+10030236  8b4808                   MOV MOV ECX,dword ptr [EAX + 0x8]
+10030239  894e08                   MOV MOV dword ptr [ESI + 0x8],ECX
+1003023c  8b15b0b50310             MOV MOV EDX,dword ptr [0x1003b5b0]
+10030242  893518cb0310             MOV MOV dword ptr [0x1003cb18],ESI
+10030248  52                       PUSH PUSH EDX
+10030249  e812020000               CALL CALL 0x10030460
+1003024e  83c404                   ADD ADD ESP,0x4
+10030251  8b0db0b50310             MOV MOV ECX,dword ptr [0x1003b5b0]
+10030257  51                       PUSH PUSH ECX
+10030258  e8d3e1ffff               CALL CALL 0x1002e430
+1003025d  83c404                   ADD ADD ESP,0x4
+10030260  33c0                     XOR XOR EAX,EAX
+10030262  8935b0b50310             MOV MOV dword ptr [0x1003b5b0],ESI
+10030268  5e                       POP POP ESI
+10030269  c3                       RET RET
+1003026a  a118cb0310               MOV MOV EAX,[0x1003cb18]
+1003026f  8b08                     MOV MOV ECX,dword ptr [EAX]
+10030271  890de8ca0310             MOV MOV dword ptr [0x1003cae8],ECX
+10030277  8b5004                   MOV MOV EDX,dword ptr [EAX + 0x4]
+1003027a  8915ecca0310             MOV MOV dword ptr [0x1003caec],EDX
+10030280  8b15b0b50310             MOV MOV EDX,dword ptr [0x1003b5b0]
+10030286  8b4808                   MOV MOV ECX,dword ptr [EAX + 0x8]
+10030289  52                       PUSH PUSH EDX
+1003028a  c70518cb0310e8ca0310     MOV MOV dword ptr [0x1003cb18],0x1003cae8
+10030294  890df0ca0310             MOV MOV dword ptr [0x1003caf0],ECX
+1003029a  e8c1010000               CALL CALL 0x10030460
+1003029f  83c404                   ADD ADD ESP,0x4
+100302a2  8b0db0b50310             MOV MOV ECX,dword ptr [0x1003b5b0]
+100302a8  51                       PUSH PUSH ECX
+100302a9  e882e1ffff               CALL CALL 0x1002e430
+100302ae  83c404                   ADD ADD ESP,0x4
+100302b1  33c0                     XOR XOR EAX,EAX
+100302b3  c705b0b5031000000000     MOV MOV dword ptr [0x1003b5b0],0x0
+100302bd  5e                       POP POP ESI
+100302be  c3                       RET RET

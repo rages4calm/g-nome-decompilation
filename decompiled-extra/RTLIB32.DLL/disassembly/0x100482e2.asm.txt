@@ -1,0 +1,5 @@
+100482e2  ddd8                     FSTP FSTP ST0
+100482e4  8acd                     MOV MOV CL,CH
+100482e6  eb00                     JMP JMP 0x100482e8
+100482e8  e8cfffffff               CALL CALL 0x100482bc
+100482ed  e9310a0000               JMP JMP 0x10048d23

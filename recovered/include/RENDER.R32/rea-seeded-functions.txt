@@ -1,0 +1,20 @@
+# RENDER.R32 - REA-seeded Ghidra pass functions outside the canonical unseeded inventory
+# 16 written functions: 14 confirmed seeds + 2 additional.
+# Format: <address>  <signature>  [REA-seeded; seed|additional; name]
+
+0x1002a590  void FUN_1002a590(void)  [REA-seeded; seed; FUN_1002a590]
+0x1002b522  float10 __fastcall FUN_1002b522(char param_1)  [REA-seeded; seed; FUN_1002b522]
+0x1002b585  float10 __fastcall FUN_1002b585(undefined4 param_1)  [REA-seeded; seed; FUN_1002b585]
+0x1002b5a2  void FUN_1002b5a2(void)  [REA-seeded; seed; FUN_1002b5a2]
+0x1002b837  void __fastcall FUN_1002b837(char param_1)  [REA-seeded; seed; FUN_1002b837]
+0x1002b83c  undefined1 [10] __fastcall FUN_1002b83c(char param_1)  [REA-seeded; seed; FUN_1002b83c]
+0x1002ba60  undefined4 FUN_1002ba60(void)  [REA-seeded; seed; FUN_1002ba60]
+0x1002db10  void __cdecl __fptrap(void)  [REA-seeded; seed; __fptrap]
+0x1002e5a6  float10 FUN_1002e5a6(void)  [REA-seeded; additional; FUN_1002e5a6]
+0x1002e648  undefined1 [10] FUN_1002e648(void)  [REA-seeded; additional; FUN_1002e648]
+0x1002f7f0  int __cdecl ___init_time(threadlocinfo *_LocInfo)  [REA-seeded; seed; ___init_time]
+0x100301d0  int __cdecl ___init_monetary(threadlocinfo *_LocInfo)  [REA-seeded; seed; ___init_monetary]
+0x10030780  undefined4 FUN_10030780(void)  [REA-seeded; seed; FUN_10030780]
+0x10030a20  void ___initstdio(void)  [REA-seeded; seed; ___initstdio]
+0x10030af0  void ___endstdio(void)  [REA-seeded; seed; ___endstdio]
+0x10032af0  int __cdecl __flushall(void)  [REA-seeded; seed; __flushall]

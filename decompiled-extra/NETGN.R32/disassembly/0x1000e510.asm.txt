@@ -1,0 +1,2 @@
+1000e510  33c0                     XOR XOR EAX,EAX
+1000e512  c3                       RET RET

@@ -1,0 +1,13 @@
+# cleanup code-run starts from remaining gaps
+0x10048c6d	function	TAIL_10048c6d
+0x10048c5d	function	TAIL_10048c5d
+0x100481a3	function	TAIL_100481a3
+0x1004819c	function	TAIL_1004819c
+0x10048192	function	TAIL_10048192
+0x10048188	function	TAIL_10048188
+0x10048181	function	TAIL_10048181
+0x1004817a	function	TAIL_1004817a
+0x10025494	function	TAIL_10025494
+0x1001ee57	function	TAIL_1001ee57
+0x1001ee0b	function	TAIL_1001ee0b
+0x1000f291	function	TAIL_1000f291

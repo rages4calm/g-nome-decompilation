@@ -1,0 +1,14 @@
+10048262  d9e1                     FABS FABS
+10048264  d9e8                     FLD1 FLD1
+10048266  8ae9                     MOV MOV CH,CL
+10048268  32c9                     XOR XOR CL,CL
+1004826a  eb0f                     JMP JMP 0x1004827b
+1004827b  d9f3                     FPATAN FPATAN
+1004827d  0ac9                     OR OR CL,CL
+1004827f  7404                     JZ JZ 0x10048285
+10048281  d9eb                     FLDPI FLDPI
+10048283  dee1                     FSUBRP FSUBRP
+10048285  0aed                     OR OR CH,CH
+10048287  7402                     JZ JZ 0x1004828b
+10048289  d9e0                     FCHS FCHS
+1004828b  c3                       RET RET

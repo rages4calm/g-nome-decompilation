@@ -1,0 +1,4 @@
+10003d90  6a01                     PUSH PUSH 0x1
+10003d92  e809000000               CALL CALL 0x10003da0
+10003d97  83c404                   ADD ADD ESP,0x4
+10003d9a  c3                       RET RET

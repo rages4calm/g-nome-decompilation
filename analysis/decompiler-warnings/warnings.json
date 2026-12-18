@@ -1,0 +1,1393 @@
+{
+  "schema": "gnome-decompiler-warning-audit/1",
+  "generated_by": "tools/audit_decompiler_warnings.py",
+  "note": "Warnings are Ghidra diagnostics, not REA/decompile failures. Counts are per source line; one construct can emit more than one warning line.",
+  "totals": {
+    "subroutine_noreturn": 25,
+    "globals_overlap": 333,
+    "jumptable_unrecovered": 201,
+    "indirect_jump_as_call": 202,
+    "spacebase": 4,
+    "restarted_deadcode": 2,
+    "unreachable_block_removed": 60,
+    "type_propagation": 3,
+    "variable_unmapped": 2,
+    "jumptable_sanity": 1
+  },
+  "modules": [
+    {
+      "module": "G-NOME.EXE",
+      "written_functions": 81,
+      "functions_with_warnings": 12,
+      "warning_counts": {
+        "subroutine_noreturn": 4,
+        "globals_overlap": 6,
+        "jumptable_unrecovered": 6,
+        "indirect_jump_as_call": 6
+      },
+      "total_warning_lines": 22,
+      "functions": [
+        {
+          "address": "0x401000",
+          "file": "decompiled/G-NOME.EXE/functions/0x401000.c",
+          "warnings": {
+            "subroutine_noreturn": 1
+          }
+        },
+        {
+          "address": "0x401190",
+          "file": "decompiled/G-NOME.EXE/functions/0x401190.c",
+          "warnings": {
+            "globals_overlap": 1,
+            "subroutine_noreturn": 1
+          }
+        },
+        {
+          "address": "0x401290",
+          "file": "decompiled/G-NOME.EXE/functions/0x401290.c",
+          "warnings": {
+            "globals_overlap": 1,
+            "subroutine_noreturn": 2
+          }
+        },
+        {
+          "address": "0x4018e0",
+          "file": "decompiled/G-NOME.EXE/functions/0x4018e0.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x4019d0",
+          "file": "decompiled/G-NOME.EXE/functions/0x4019d0.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x401dd0",
+          "file": "decompiled/G-NOME.EXE/functions/0x401dd0.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x402000",
+          "file": "decompiled/G-NOME.EXE/functions/0x402000.c",
+          "warnings": {
+            "jumptable_unrecovered": 2,
+            "indirect_jump_as_call": 2
+          }
+        },
+        {
+          "address": "0x4020b0",
+          "file": "decompiled/G-NOME.EXE/functions/0x4020b0.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x403d32",
+          "file": "decompiled/G-NOME.EXE/functions/0x403d32.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x403d38",
+          "file": "decompiled/G-NOME.EXE/functions/0x403d38.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x403d3e",
+          "file": "decompiled/G-NOME.EXE/functions/0x403d3e.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x403d44",
+          "file": "decompiled/G-NOME.EXE/functions/0x403d44.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        }
+      ]
+    },
+    {
+      "module": "NETGN.R32",
+      "written_functions": 288,
+      "functions_with_warnings": 31,
+      "warning_counts": {
+        "unreachable_block_removed": 1,
+        "globals_overlap": 16,
+        "restarted_deadcode": 1,
+        "jumptable_unrecovered": 14,
+        "indirect_jump_as_call": 14,
+        "subroutine_noreturn": 1
+      },
+      "total_warning_lines": 47,
+      "functions": [
+        {
+          "address": "0x10004b8d",
+          "file": "decompiled/NETGN.R32/functions/0x10004b8d.c",
+          "warnings": {
+            "unreachable_block_removed": 1
+          }
+        },
+        {
+          "address": "0x100058b9",
+          "file": "decompiled/NETGN.R32/functions/0x100058b9.c",
+          "warnings": {
+            "globals_overlap": 1,
+            "restarted_deadcode": 1
+          }
+        },
+        {
+          "address": "0x10007113",
+          "file": "decompiled/NETGN.R32/functions/0x10007113.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x100072b4",
+          "file": "decompiled/NETGN.R32/functions/0x100072b4.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x10007305",
+          "file": "decompiled/NETGN.R32/functions/0x10007305.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x10007330",
+          "file": "decompiled/NETGN.R32/functions/0x10007330.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x1000789c",
+          "file": "decompiled/NETGN.R32/functions/0x1000789c.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x100078a2",
+          "file": "decompiled/NETGN.R32/functions/0x100078a2.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x100078a8",
+          "file": "decompiled/NETGN.R32/functions/0x100078a8.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x100078ae",
+          "file": "decompiled/NETGN.R32/functions/0x100078ae.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x100078b4",
+          "file": "decompiled/NETGN.R32/functions/0x100078b4.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x100078ba",
+          "file": "decompiled/NETGN.R32/functions/0x100078ba.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x100078c0",
+          "file": "decompiled/NETGN.R32/functions/0x100078c0.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x100078c6",
+          "file": "decompiled/NETGN.R32/functions/0x100078c6.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x100078cc",
+          "file": "decompiled/NETGN.R32/functions/0x100078cc.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x10007b60",
+          "file": "decompiled/NETGN.R32/functions/0x10007b60.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x10007c40",
+          "file": "decompiled/NETGN.R32/functions/0x10007c40.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x100090e0",
+          "file": "decompiled/NETGN.R32/functions/0x100090e0.c",
+          "warnings": {
+            "subroutine_noreturn": 1
+          }
+        },
+        {
+          "address": "0x10009670",
+          "file": "decompiled/NETGN.R32/functions/0x10009670.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x10009760",
+          "file": "decompiled/NETGN.R32/functions/0x10009760.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x100099d0",
+          "file": "decompiled/NETGN.R32/functions/0x100099d0.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x10009c00",
+          "file": "decompiled/NETGN.R32/functions/0x10009c00.c",
+          "warnings": {
+            "jumptable_unrecovered": 2,
+            "indirect_jump_as_call": 2
+          }
+        },
+        {
+          "address": "0x10009cb0",
+          "file": "decompiled/NETGN.R32/functions/0x10009cb0.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x1000a330",
+          "file": "decompiled/NETGN.R32/functions/0x1000a330.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x1000af20",
+          "file": "decompiled/NETGN.R32/functions/0x1000af20.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x1000b090",
+          "file": "decompiled/NETGN.R32/functions/0x1000b090.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x1000dcf0",
+          "file": "decompiled/NETGN.R32/functions/0x1000dcf0.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x1000ee90",
+          "file": "decompiled/NETGN.R32/functions/0x1000ee90.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x1000f350",
+          "file": "decompiled/NETGN.R32/functions/0x1000f350.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1000f356",
+          "file": "decompiled/NETGN.R32/functions/0x1000f356.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1000f35c",
+          "file": "decompiled/NETGN.R32/functions/0x1000f35c.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        }
+      ]
+    },
+    {
+      "module": "RENDER.R32",
+      "written_functions": 692,
+      "functions_with_warnings": 70,
+      "warning_counts": {
+        "globals_overlap": 18,
+        "type_propagation": 1,
+        "jumptable_unrecovered": 51,
+        "indirect_jump_as_call": 51,
+        "subroutine_noreturn": 1
+      },
+      "total_warning_lines": 122,
+      "functions": [
+        {
+          "address": "0x100025e5",
+          "file": "decompiled/RENDER.R32/functions/0x100025e5.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x10004b4d",
+          "file": "decompiled/RENDER.R32/functions/0x10004b4d.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x10006a8d",
+          "file": "decompiled/RENDER.R32/functions/0x10006a8d.c",
+          "warnings": {
+            "type_propagation": 1
+          }
+        },
+        {
+          "address": "0x1001252c",
+          "file": "decompiled/RENDER.R32/functions/0x1001252c.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x10025193",
+          "file": "decompiled/RENDER.R32/functions/0x10025193.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x10029856",
+          "file": "decompiled/RENDER.R32/functions/0x10029856.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x1002a44e",
+          "file": "decompiled/RENDER.R32/functions/0x1002a44e.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002a454",
+          "file": "decompiled/RENDER.R32/functions/0x1002a454.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002a45a",
+          "file": "decompiled/RENDER.R32/functions/0x1002a45a.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002a460",
+          "file": "decompiled/RENDER.R32/functions/0x1002a460.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002a466",
+          "file": "decompiled/RENDER.R32/functions/0x1002a466.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002a46c",
+          "file": "decompiled/RENDER.R32/functions/0x1002a46c.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002a472",
+          "file": "decompiled/RENDER.R32/functions/0x1002a472.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002a478",
+          "file": "decompiled/RENDER.R32/functions/0x1002a478.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002a47e",
+          "file": "decompiled/RENDER.R32/functions/0x1002a47e.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002a484",
+          "file": "decompiled/RENDER.R32/functions/0x1002a484.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002a48a",
+          "file": "decompiled/RENDER.R32/functions/0x1002a48a.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002a490",
+          "file": "decompiled/RENDER.R32/functions/0x1002a490.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002a496",
+          "file": "decompiled/RENDER.R32/functions/0x1002a496.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002a49c",
+          "file": "decompiled/RENDER.R32/functions/0x1002a49c.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002a4a2",
+          "file": "decompiled/RENDER.R32/functions/0x1002a4a2.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002a4a8",
+          "file": "decompiled/RENDER.R32/functions/0x1002a4a8.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002a4ae",
+          "file": "decompiled/RENDER.R32/functions/0x1002a4ae.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002a4b4",
+          "file": "decompiled/RENDER.R32/functions/0x1002a4b4.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002a4ba",
+          "file": "decompiled/RENDER.R32/functions/0x1002a4ba.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002a4c0",
+          "file": "decompiled/RENDER.R32/functions/0x1002a4c0.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002a4c6",
+          "file": "decompiled/RENDER.R32/functions/0x1002a4c6.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002a4cc",
+          "file": "decompiled/RENDER.R32/functions/0x1002a4cc.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002a4d2",
+          "file": "decompiled/RENDER.R32/functions/0x1002a4d2.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002a4d8",
+          "file": "decompiled/RENDER.R32/functions/0x1002a4d8.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002a4de",
+          "file": "decompiled/RENDER.R32/functions/0x1002a4de.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002a4e4",
+          "file": "decompiled/RENDER.R32/functions/0x1002a4e4.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002a4ea",
+          "file": "decompiled/RENDER.R32/functions/0x1002a4ea.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002a4f0",
+          "file": "decompiled/RENDER.R32/functions/0x1002a4f0.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002a4f6",
+          "file": "decompiled/RENDER.R32/functions/0x1002a4f6.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002a4fc",
+          "file": "decompiled/RENDER.R32/functions/0x1002a4fc.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002a502",
+          "file": "decompiled/RENDER.R32/functions/0x1002a502.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002a508",
+          "file": "decompiled/RENDER.R32/functions/0x1002a508.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002a50e",
+          "file": "decompiled/RENDER.R32/functions/0x1002a50e.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002a514",
+          "file": "decompiled/RENDER.R32/functions/0x1002a514.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002a51a",
+          "file": "decompiled/RENDER.R32/functions/0x1002a51a.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002a520",
+          "file": "decompiled/RENDER.R32/functions/0x1002a520.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002a526",
+          "file": "decompiled/RENDER.R32/functions/0x1002a526.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002a52c",
+          "file": "decompiled/RENDER.R32/functions/0x1002a52c.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002a532",
+          "file": "decompiled/RENDER.R32/functions/0x1002a532.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002a538",
+          "file": "decompiled/RENDER.R32/functions/0x1002a538.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002a53e",
+          "file": "decompiled/RENDER.R32/functions/0x1002a53e.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002a544",
+          "file": "decompiled/RENDER.R32/functions/0x1002a544.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002a54a",
+          "file": "decompiled/RENDER.R32/functions/0x1002a54a.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002a550",
+          "file": "decompiled/RENDER.R32/functions/0x1002a550.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002a556",
+          "file": "decompiled/RENDER.R32/functions/0x1002a556.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002a55c",
+          "file": "decompiled/RENDER.R32/functions/0x1002a55c.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002a570",
+          "file": "decompiled/RENDER.R32/functions/0x1002a570.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x1002a860",
+          "file": "decompiled/RENDER.R32/functions/0x1002a860.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x1002ab10",
+          "file": "decompiled/RENDER.R32/functions/0x1002ab10.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x1002b57c",
+          "file": "decompiled/RENDER.R32/functions/0x1002b57c.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x1002c8c0",
+          "file": "decompiled/RENDER.R32/functions/0x1002c8c0.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x1002cb40",
+          "file": "decompiled/RENDER.R32/functions/0x1002cb40.c",
+          "warnings": {
+            "subroutine_noreturn": 1
+          }
+        },
+        {
+          "address": "0x1002cf00",
+          "file": "decompiled/RENDER.R32/functions/0x1002cf00.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x1002cff0",
+          "file": "decompiled/RENDER.R32/functions/0x1002cff0.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x1002d260",
+          "file": "decompiled/RENDER.R32/functions/0x1002d260.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x1002d490",
+          "file": "decompiled/RENDER.R32/functions/0x1002d490.c",
+          "warnings": {
+            "jumptable_unrecovered": 2,
+            "indirect_jump_as_call": 2
+          }
+        },
+        {
+          "address": "0x1002d540",
+          "file": "decompiled/RENDER.R32/functions/0x1002d540.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x1002db20",
+          "file": "decompiled/RENDER.R32/functions/0x1002db20.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x1002e4a0",
+          "file": "decompiled/RENDER.R32/functions/0x1002e4a0.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002e507",
+          "file": "decompiled/RENDER.R32/functions/0x1002e507.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002e646",
+          "file": "decompiled/RENDER.R32/functions/0x1002e646.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x1002ff60",
+          "file": "decompiled/RENDER.R32/functions/0x1002ff60.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x100328d0",
+          "file": "decompiled/RENDER.R32/functions/0x100328d0.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x100339d0",
+          "file": "decompiled/RENDER.R32/functions/0x100339d0.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        }
+      ]
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "written_functions": 1368,
+      "functions_with_warnings": 44,
+      "warning_counts": {
+        "unreachable_block_removed": 6,
+        "globals_overlap": 29,
+        "subroutine_noreturn": 1,
+        "jumptable_unrecovered": 8,
+        "indirect_jump_as_call": 8,
+        "variable_unmapped": 2,
+        "type_propagation": 1
+      },
+      "total_warning_lines": 55,
+      "functions": [
+        {
+          "address": "0x10002990",
+          "file": "decompiled/RTLIB32.DLL/functions/0x10002990.c",
+          "warnings": {
+            "unreachable_block_removed": 1
+          }
+        },
+        {
+          "address": "0x10020551",
+          "file": "decompiled/RTLIB32.DLL/functions/0x10020551.c",
+          "warnings": {
+            "unreachable_block_removed": 1
+          }
+        },
+        {
+          "address": "0x100241c0",
+          "file": "decompiled/RTLIB32.DLL/functions/0x100241c0.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x10024330",
+          "file": "decompiled/RTLIB32.DLL/functions/0x10024330.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x10024e20",
+          "file": "decompiled/RTLIB32.DLL/functions/0x10024e20.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x10025240",
+          "file": "decompiled/RTLIB32.DLL/functions/0x10025240.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x10026bf0",
+          "file": "decompiled/RTLIB32.DLL/functions/0x10026bf0.c",
+          "warnings": {
+            "subroutine_noreturn": 1
+          }
+        },
+        {
+          "address": "0x10026fb0",
+          "file": "decompiled/RTLIB32.DLL/functions/0x10026fb0.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x100270a0",
+          "file": "decompiled/RTLIB32.DLL/functions/0x100270a0.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x10027310",
+          "file": "decompiled/RTLIB32.DLL/functions/0x10027310.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x10027540",
+          "file": "decompiled/RTLIB32.DLL/functions/0x10027540.c",
+          "warnings": {
+            "jumptable_unrecovered": 2,
+            "indirect_jump_as_call": 2
+          }
+        },
+        {
+          "address": "0x100275f0",
+          "file": "decompiled/RTLIB32.DLL/functions/0x100275f0.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x10028590",
+          "file": "decompiled/RTLIB32.DLL/functions/0x10028590.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x10029070",
+          "file": "decompiled/RTLIB32.DLL/functions/0x10029070.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x1002a010",
+          "file": "decompiled/RTLIB32.DLL/functions/0x1002a010.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x1002a5d0",
+          "file": "decompiled/RTLIB32.DLL/functions/0x1002a5d0.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x1002aef0",
+          "file": "decompiled/RTLIB32.DLL/functions/0x1002aef0.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002aef6",
+          "file": "decompiled/RTLIB32.DLL/functions/0x1002aef6.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002aefc",
+          "file": "decompiled/RTLIB32.DLL/functions/0x1002aefc.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x1002af65",
+          "file": "decompiled/RTLIB32.DLL/functions/0x1002af65.c",
+          "warnings": {
+            "unreachable_block_removed": 3
+          }
+        },
+        {
+          "address": "0x1002c190",
+          "file": "decompiled/RTLIB32.DLL/functions/0x1002c190.c",
+          "warnings": {
+            "unreachable_block_removed": 1
+          }
+        },
+        {
+          "address": "0x10030609",
+          "file": "decompiled/RTLIB32.DLL/functions/0x10030609.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x1003074e",
+          "file": "decompiled/RTLIB32.DLL/functions/0x1003074e.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x10030806",
+          "file": "decompiled/RTLIB32.DLL/functions/0x10030806.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x10030f40",
+          "file": "decompiled/RTLIB32.DLL/functions/0x10030f40.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x10031102",
+          "file": "decompiled/RTLIB32.DLL/functions/0x10031102.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x1003125e",
+          "file": "decompiled/RTLIB32.DLL/functions/0x1003125e.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x1003132c",
+          "file": "decompiled/RTLIB32.DLL/functions/0x1003132c.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x100342f0",
+          "file": "decompiled/RTLIB32.DLL/functions/0x100342f0.c",
+          "warnings": {
+            "variable_unmapped": 1
+          }
+        },
+        {
+          "address": "0x10034cc8",
+          "file": "decompiled/RTLIB32.DLL/functions/0x10034cc8.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x10034dc7",
+          "file": "decompiled/RTLIB32.DLL/functions/0x10034dc7.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x10034fe0",
+          "file": "decompiled/RTLIB32.DLL/functions/0x10034fe0.c",
+          "warnings": {
+            "variable_unmapped": 1
+          }
+        },
+        {
+          "address": "0x10039f4c",
+          "file": "decompiled/RTLIB32.DLL/functions/0x10039f4c.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x1003abd0",
+          "file": "decompiled/RTLIB32.DLL/functions/0x1003abd0.c",
+          "warnings": {
+            "type_propagation": 1
+          }
+        },
+        {
+          "address": "0x10044640",
+          "file": "decompiled/RTLIB32.DLL/functions/0x10044640.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x100446c5",
+          "file": "decompiled/RTLIB32.DLL/functions/0x100446c5.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x10044721",
+          "file": "decompiled/RTLIB32.DLL/functions/0x10044721.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x100481c0",
+          "file": "decompiled/RTLIB32.DLL/functions/0x100481c0.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x100482bc",
+          "file": "decompiled/RTLIB32.DLL/functions/0x100482bc.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x10048b60",
+          "file": "decompiled/RTLIB32.DLL/functions/0x10048b60.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x10048bc7",
+          "file": "decompiled/RTLIB32.DLL/functions/0x10048bc7.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x10048d06",
+          "file": "decompiled/RTLIB32.DLL/functions/0x10048d06.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x10049de0",
+          "file": "decompiled/RTLIB32.DLL/functions/0x10049de0.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x1004af9c",
+          "file": "decompiled/RTLIB32.DLL/functions/0x1004af9c.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        }
+      ]
+    },
+    {
+      "module": "SMACKER.R32",
+      "written_functions": 99,
+      "functions_with_warnings": 16,
+      "warning_counts": {
+        "globals_overlap": 6,
+        "jumptable_unrecovered": 10,
+        "indirect_jump_as_call": 10,
+        "subroutine_noreturn": 1
+      },
+      "total_warning_lines": 27,
+      "functions": [
+        {
+          "address": "0x100011a4",
+          "file": "decompiled/SMACKER.R32/functions/0x100011a4.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x10001b22",
+          "file": "decompiled/SMACKER.R32/functions/0x10001b22.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x10001b28",
+          "file": "decompiled/SMACKER.R32/functions/0x10001b28.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x10001b2e",
+          "file": "decompiled/SMACKER.R32/functions/0x10001b2e.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x10001b34",
+          "file": "decompiled/SMACKER.R32/functions/0x10001b34.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x10001b3a",
+          "file": "decompiled/SMACKER.R32/functions/0x10001b3a.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x10001b40",
+          "file": "decompiled/SMACKER.R32/functions/0x10001b40.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x10001b46",
+          "file": "decompiled/SMACKER.R32/functions/0x10001b46.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x10001b4c",
+          "file": "decompiled/SMACKER.R32/functions/0x10001b4c.c",
+          "warnings": {
+            "jumptable_unrecovered": 1,
+            "indirect_jump_as_call": 1
+          }
+        },
+        {
+          "address": "0x10001b60",
+          "file": "decompiled/SMACKER.R32/functions/0x10001b60.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x10001e20",
+          "file": "decompiled/SMACKER.R32/functions/0x10001e20.c",
+          "warnings": {
+            "subroutine_noreturn": 1
+          }
+        },
+        {
+          "address": "0x100023b0",
+          "file": "decompiled/SMACKER.R32/functions/0x100023b0.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x100024a0",
+          "file": "decompiled/SMACKER.R32/functions/0x100024a0.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x10002710",
+          "file": "decompiled/SMACKER.R32/functions/0x10002710.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        },
+        {
+          "address": "0x10002940",
+          "file": "decompiled/SMACKER.R32/functions/0x10002940.c",
+          "warnings": {
+            "jumptable_unrecovered": 2,
+            "indirect_jump_as_call": 2
+          }
+        },
+        {
+          "address": "0x100029f0",
+          "file": "decompiled/SMACKER.R32/functions/0x100029f0.c",
+          "warnings": {
+            "globals_overlap": 1
+          }
+        }
+      ]
+    }
+  ]
+}

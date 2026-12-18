@@ -1,0 +1,135 @@
+{
+  "schema": "gnome-rea-deep-comparison/1",
+  "generated_by": "tools/analyze_rea_deep.py",
+  "prior_union_exec_bytes": 2143276,
+  "final_union_exec_bytes": 2202266,
+  "union_gain_bytes": 58990,
+  "contributing_functions": 1322,
+  "passes": {
+    "ptrtargets": {
+      "selected": 8648,
+      "written": 7225,
+      "failed": 11,
+      "external": 1412,
+      "seeded_functions": 850,
+      "seed_failed": 10,
+      "contributing_functions": 877,
+      "attributed_new_bytes": 40367,
+      "modules": {
+        "G-NOME.EXE": {
+          "contributing_functions": 3,
+          "attributed_new_bytes": 229
+        },
+        "RTLIB32.DLL": {
+          "contributing_functions": 48,
+          "attributed_new_bytes": 1981
+        },
+        "RENDER.R32": {
+          "contributing_functions": 104,
+          "attributed_new_bytes": 3061
+        },
+        "NETGN.R32": {
+          "contributing_functions": 17,
+          "attributed_new_bytes": 654
+        },
+        "SMACKER.R32": {
+          "contributing_functions": 2,
+          "attributed_new_bytes": 35
+        }
+      }
+    },
+    "coderuns": {
+      "selected": 8290,
+      "written": 6953,
+      "failed": 0,
+      "external": 1337,
+      "seeded_functions": 701,
+      "seed_failed": 0,
+      "contributing_functions": 270,
+      "attributed_new_bytes": 15511,
+      "modules": {
+        "RTLIB32.DLL": {
+          "contributing_functions": 4,
+          "attributed_new_bytes": 220
+        },
+        "RENDER.R32": {
+          "contributing_functions": 35,
+          "attributed_new_bytes": 2083
+        }
+      }
+    },
+    "tailcleanup": {
+      "selected": 7938,
+      "written": 6530,
+      "failed": 0,
+      "external": 1408,
+      "seeded_functions": 151,
+      "seed_failed": 0,
+      "contributing_functions": 161,
+      "attributed_new_bytes": 2875,
+      "modules": {
+        "G-NOME.EXE": {
+          "contributing_functions": 1,
+          "attributed_new_bytes": 9
+        },
+        "RTLIB32.DLL": {
+          "contributing_functions": 12,
+          "attributed_new_bytes": 183
+        },
+        "RENDER.R32": {
+          "contributing_functions": 29,
+          "attributed_new_bytes": 471
+        },
+        "NETGN.R32": {
+          "contributing_functions": 3,
+          "attributed_new_bytes": 183
+        },
+        "SMACKER.R32": {
+          "contributing_functions": 1,
+          "attributed_new_bytes": 4
+        }
+      }
+    },
+    "fragments": {
+      "selected": 3308,
+      "written": 2622,
+      "failed": 0,
+      "external": 686,
+      "seeded_functions": 8,
+      "seed_failed": 0,
+      "contributing_functions": 8,
+      "attributed_new_bytes": 178,
+      "modules": {
+        "RENDER.R32": {
+          "contributing_functions": 1,
+          "attributed_new_bytes": 14
+        },
+        "NETGN.R32": {
+          "contributing_functions": 1,
+          "attributed_new_bytes": 14
+        }
+      }
+    },
+    "blocktails": {
+      "selected": 4928,
+      "written": 4197,
+      "failed": 0,
+      "external": 731,
+      "seeded_functions": 6,
+      "seed_failed": 0,
+      "contributing_functions": 6,
+      "attributed_new_bytes": 59,
+      "modules": {
+        "RTLIB32.DLL": {
+          "contributing_functions": 1,
+          "attributed_new_bytes": 15
+        },
+        "RENDER.R32": {
+          "contributing_functions": 1,
+          "attributed_new_bytes": 15
+        }
+      }
+    }
+  },
+  "note": "Each pass was decompiled with REA decompile-all using the patched Ghidra 12.2 decompiler; the curated tree keeps only functions whose body contributes previously uncovered executable bytes. Full probe outputs remain under work/*-probe and are reproducible from the archived seeds."
+}

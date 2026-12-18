@@ -1,0 +1,7 @@
+# SMACKER.R32 - supplemental functions found by the coverage audit
+# 3 with Ghidra pseudocode; 0 disassembly-only (Ghidra decompile failed).
+# Format: <address>  <signature>  [supplemental; confidence; origin]
+
+0x10003b10  void FUN_10003b10(void)  [supplemental; strong; pointer]
+0x10003be0  int FUN_10003be0(void)  [supplemental; strong; pointer]
+0x10003d90  void FUN_10003d90(void)  [supplemental; strong; direct_call]

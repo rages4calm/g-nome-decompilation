@@ -1,0 +1,258 @@
+[
+ {
+  "module": "NETGN.R32",
+  "address": "0x10007b80",
+  "candidate": {
+   "address": "0x10007b80",
+   "confidence": "strong",
+   "pointer_count": 2,
+   "origin": "pointer",
+   "code_bytes": 1,
+   "first_insn": "ret"
+  },
+  "status": "decompiled_new_function",
+  "confirmed_missed": true,
+  "confirmed_missed_via": "decompiled_new_function",
+  "ghidra_existed_before": false,
+  "ghidra_name": "FUN_10007b80",
+  "ghidra_entry": "0x10007b80",
+  "ghidra_body_ranges": [
+   {
+    "start": "0x10007b80",
+    "end": "0x10007b81"
+   }
+  ],
+  "ghidra_body_bytes": 1,
+  "decompile_completed": true,
+  "decompile_error": "",
+  "pseudocode_file": "decompiled-extra/NETGN.R32/functions/0x10007b80.c",
+  "pseudocode_bytes": 809,
+  "pseudocode_chars": 809,
+  "disassembly_file": "decompiled-extra/NETGN.R32/disassembly/0x10007b80.asm.txt",
+  "disassembly_insn_count": 1
+ },
+ {
+  "module": "NETGN.R32",
+  "address": "0x1000afa0",
+  "candidate": {
+   "address": "0x1000afa0",
+   "confidence": "strong",
+   "pointer_count": 1,
+   "origin": "pointer",
+   "code_bytes": 199,
+   "first_insn": "cmp dword ptr [0x1001f2e0], 0"
+  },
+  "status": "decompiled_new_function",
+  "confirmed_missed": true,
+  "confirmed_missed_via": "decompiled_new_function",
+  "ghidra_existed_before": false,
+  "ghidra_name": "FUN_1000afa0",
+  "ghidra_entry": "0x1000afa0",
+  "ghidra_body_ranges": [
+   {
+    "start": "0x1000afa0",
+    "end": "0x1000b067"
+   }
+  ],
+  "ghidra_body_bytes": 199,
+  "decompile_completed": true,
+  "decompile_error": "",
+  "pseudocode_file": "decompiled-extra/NETGN.R32/functions/0x1000afa0.c",
+  "pseudocode_bytes": 1829,
+  "pseudocode_chars": 1829,
+  "disassembly_file": "decompiled-extra/NETGN.R32/disassembly/0x1000afa0.asm.txt",
+  "disassembly_insn_count": 57
+ },
+ {
+  "module": "NETGN.R32",
+  "address": "0x1000b070",
+  "candidate": {
+   "address": "0x1000b070",
+   "confidence": "strong",
+   "pointer_count": 1,
+   "origin": "pointer",
+   "code_bytes": 20,
+   "first_insn": "call 0x1000d460"
+  },
+  "status": "decompiled_new_function",
+  "confirmed_missed": true,
+  "confirmed_missed_via": "decompiled_new_function",
+  "ghidra_existed_before": false,
+  "ghidra_name": "FUN_1000b070",
+  "ghidra_entry": "0x1000b070",
+  "ghidra_body_ranges": [
+   {
+    "start": "0x1000b070",
+    "end": "0x1000b084"
+   }
+  ],
+  "ghidra_body_bytes": 20,
+  "decompile_completed": true,
+  "decompile_error": "",
+  "pseudocode_file": "decompiled-extra/NETGN.R32/functions/0x1000b070.c",
+  "pseudocode_bytes": 1663,
+  "pseudocode_chars": 1663,
+  "disassembly_file": "decompiled-extra/NETGN.R32/disassembly/0x1000b070.asm.txt",
+  "disassembly_insn_count": 5
+ },
+ {
+  "module": "NETGN.R32",
+  "address": "0x1000c170",
+  "candidate": {
+   "address": "0x1000c170",
+   "confidence": "strong",
+   "pointer_count": 1,
+   "origin": "pointer",
+   "code_bytes": 3,
+   "first_insn": "xor eax, eax"
+  },
+  "status": "decompiled_new_function",
+  "confirmed_missed": true,
+  "confirmed_missed_via": "decompiled_new_function",
+  "ghidra_existed_before": false,
+  "ghidra_name": "FUN_1000c170",
+  "ghidra_entry": "0x1000c170",
+  "ghidra_body_ranges": [
+   {
+    "start": "0x1000c170",
+    "end": "0x1000c173"
+   }
+  ],
+  "ghidra_body_bytes": 3,
+  "decompile_completed": true,
+  "decompile_error": "",
+  "pseudocode_file": "decompiled-extra/NETGN.R32/functions/0x1000c170.c",
+  "pseudocode_bytes": 826,
+  "pseudocode_chars": 826,
+  "disassembly_file": "decompiled-extra/NETGN.R32/disassembly/0x1000c170.asm.txt",
+  "disassembly_insn_count": 2
+ },
+ {
+  "module": "NETGN.R32",
+  "address": "0x1000d460",
+  "candidate": {
+   "address": "0x1000d460",
+   "confidence": "strong",
+   "pointer_count": 0,
+   "origin": "direct_call",
+   "code_bytes": 11,
+   "first_insn": "push 1"
+  },
+  "status": "decompiled_new_function",
+  "confirmed_missed": true,
+  "confirmed_missed_via": "decompiled_new_function",
+  "ghidra_existed_before": false,
+  "ghidra_name": "FUN_1000d460",
+  "ghidra_entry": "0x1000d460",
+  "ghidra_body_ranges": [
+   {
+    "start": "0x1000d460",
+    "end": "0x1000d46b"
+   }
+  ],
+  "ghidra_body_bytes": 11,
+  "decompile_completed": true,
+  "decompile_error": "",
+  "pseudocode_file": "decompiled-extra/NETGN.R32/functions/0x1000d460.c",
+  "pseudocode_bytes": 831,
+  "pseudocode_chars": 831,
+  "disassembly_file": "decompiled-extra/NETGN.R32/disassembly/0x1000d460.asm.txt",
+  "disassembly_insn_count": 4
+ },
+ {
+  "module": "NETGN.R32",
+  "address": "0x1000d580",
+  "candidate": {
+   "address": "0x1000d580",
+   "confidence": "strong",
+   "pointer_count": 1,
+   "origin": "pointer",
+   "code_bytes": 172,
+   "first_insn": "cmp dword ptr [0x100132bc], 0"
+  },
+  "status": "decompiled_new_function",
+  "confirmed_missed": true,
+  "confirmed_missed_via": "decompiled_new_function",
+  "ghidra_existed_before": false,
+  "ghidra_name": "FUN_1000d580",
+  "ghidra_entry": "0x1000d580",
+  "ghidra_body_ranges": [
+   {
+    "start": "0x1000d580",
+    "end": "0x1000d62c"
+   }
+  ],
+  "ghidra_body_bytes": 172,
+  "decompile_completed": true,
+  "decompile_error": "",
+  "pseudocode_file": "decompiled-extra/NETGN.R32/functions/0x1000d580.c",
+  "pseudocode_bytes": 1420,
+  "pseudocode_chars": 1420,
+  "disassembly_file": "decompiled-extra/NETGN.R32/disassembly/0x1000d580.asm.txt",
+  "disassembly_insn_count": 53
+ },
+ {
+  "module": "NETGN.R32",
+  "address": "0x1000df60",
+  "candidate": {
+   "address": "0x1000df60",
+   "confidence": "strong",
+   "pointer_count": 1,
+   "origin": "pointer",
+   "code_bytes": 239,
+   "first_insn": "cmp dword ptr [0x100132b4], 0"
+  },
+  "status": "decompiled_new_function",
+  "confirmed_missed": true,
+  "confirmed_missed_via": "decompiled_new_function",
+  "ghidra_existed_before": false,
+  "ghidra_name": "FUN_1000df60",
+  "ghidra_entry": "0x1000df60",
+  "ghidra_body_ranges": [
+   {
+    "start": "0x1000df60",
+    "end": "0x1000e04f"
+   }
+  ],
+  "ghidra_body_bytes": 239,
+  "decompile_completed": true,
+  "decompile_error": "",
+  "pseudocode_file": "decompiled-extra/NETGN.R32/functions/0x1000df60.c",
+  "pseudocode_bytes": 1771,
+  "pseudocode_chars": 1771,
+  "disassembly_file": "decompiled-extra/NETGN.R32/disassembly/0x1000df60.asm.txt",
+  "disassembly_insn_count": 69
+ },
+ {
+  "module": "NETGN.R32",
+  "address": "0x1000e510",
+  "candidate": {
+   "address": "0x1000e510",
+   "confidence": "strong",
+   "pointer_count": 1,
+   "origin": "pointer",
+   "code_bytes": 3,
+   "first_insn": "xor eax, eax"
+  },
+  "status": "decompiled_new_function",
+  "confirmed_missed": true,
+  "confirmed_missed_via": "decompiled_new_function",
+  "ghidra_existed_before": false,
+  "ghidra_name": "FUN_1000e510",
+  "ghidra_entry": "0x1000e510",
+  "ghidra_body_ranges": [
+   {
+    "start": "0x1000e510",
+    "end": "0x1000e513"
+   }
+  ],
+  "ghidra_body_bytes": 3,
+  "decompile_completed": true,
+  "decompile_error": "",
+  "pseudocode_file": "decompiled-extra/NETGN.R32/functions/0x1000e510.c",
+  "pseudocode_bytes": 826,
+  "pseudocode_chars": 826,
+  "disassembly_file": "decompiled-extra/NETGN.R32/disassembly/0x1000e510.asm.txt",
+  "disassembly_insn_count": 2
+ }
+]

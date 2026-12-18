@@ -1,0 +1,314 @@
+{
+  "totals": {
+    "seeds": 128,
+    "seed_written": 128,
+    "seed_failed": 0,
+    "seed_missing": 0,
+    "additional_written": 19,
+    "pass_selected": 5199,
+    "pass_written": 4418,
+    "pass_failed": 0,
+    "pass_external": 781
+  },
+  "modules": [
+    {
+      "module": "G-NOME.EXE",
+      "seeds": 2,
+      "seed_written": 2,
+      "seed_failed": 0,
+      "seed_missing": 0,
+      "additional_written": 0,
+      "counts": {
+        "selected": 133,
+        "excluded": 0,
+        "requested": 133,
+        "written": 83,
+        "failed": 0,
+        "external": 50,
+        "skipped": 0,
+        "remaining": 0
+      }
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "seeds": 6,
+      "seed_written": 6,
+      "seed_failed": 0,
+      "seed_missing": 0,
+      "additional_written": 1,
+      "counts": {
+        "selected": 1623,
+        "excluded": 0,
+        "requested": 1623,
+        "written": 1375,
+        "failed": 0,
+        "external": 248,
+        "skipped": 0,
+        "remaining": 0
+      }
+    },
+    {
+      "module": "RENDER.R32",
+      "seeds": 6,
+      "seed_written": 6,
+      "seed_failed": 0,
+      "seed_missing": 0,
+      "additional_written": 1,
+      "counts": {
+        "selected": 829,
+        "excluded": 0,
+        "requested": 829,
+        "written": 699,
+        "failed": 0,
+        "external": 130,
+        "skipped": 0,
+        "remaining": 0
+      }
+    }
+  ],
+  "seeded_code_blocks": [
+    {
+      "module": "G-NOME.EXE",
+      "address": "0x401411",
+      "name": "BLOCK_401411",
+      "status": "written",
+      "relative_path": "functions/0x401411.c",
+      "artifact_path": "decompiled-rea-codeblocks/G-NOME.EXE/functions/0x401411.c",
+      "category": "missed_code_block",
+      "confidence": "eh_funclet_or_local",
+      "code_bytes": 38,
+      "body_ranges": [
+        {
+          "start": "0x401411",
+          "end": "0x401436"
+        }
+      ]
+    },
+    {
+      "module": "G-NOME.EXE",
+      "address": "0x4013f6",
+      "name": "BLOCK_4013f6",
+      "status": "written",
+      "relative_path": "functions/0x4013f6.c",
+      "artifact_path": "decompiled-rea-codeblocks/G-NOME.EXE/functions/0x4013f6.c",
+      "category": "missed_code_block",
+      "confidence": "eh_funclet_or_local",
+      "code_bytes": 27,
+      "body_ranges": [
+        {
+          "start": "0x4013f6",
+          "end": "0x401410"
+        }
+      ]
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "address": "0x10048cc7",
+      "name": "BLOCK_10048cc7",
+      "status": "written",
+      "relative_path": "functions/0x10048cc7.c",
+      "artifact_path": "decompiled-rea-codeblocks/RTLIB32.DLL/functions/0x10048cc7.c",
+      "category": "missed_code_block",
+      "confidence": "eh_funclet_or_local",
+      "code_bytes": 63,
+      "body_ranges": [
+        {
+          "start": "0x10048cc7",
+          "end": "0x10048d05"
+        }
+      ]
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "address": "0x10048c9f",
+      "name": "BLOCK_10048c9f",
+      "status": "written",
+      "relative_path": "functions/0x10048c9f.c",
+      "artifact_path": "decompiled-rea-codeblocks/RTLIB32.DLL/functions/0x10048c9f.c",
+      "category": "missed_code_block",
+      "confidence": "interior_or_shared",
+      "code_bytes": 40,
+      "body_ranges": [
+        {
+          "start": "0x10048c9f",
+          "end": "0x10048cc6"
+        }
+      ]
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "address": "0x10048c9d",
+      "name": "BLOCK_10048c9d",
+      "status": "written",
+      "relative_path": "functions/0x10048c9d.c",
+      "artifact_path": "decompiled-rea-codeblocks/RTLIB32.DLL/functions/0x10048c9d.c",
+      "category": "missed_code_block",
+      "confidence": "eh_funclet_or_local",
+      "code_bytes": 42,
+      "body_ranges": [
+        {
+          "start": "0x10048c9d",
+          "end": "0x10048c9e"
+        }
+      ]
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "address": "0x10048c72",
+      "name": "BLOCK_10048c72",
+      "status": "written",
+      "relative_path": "functions/0x10048c72.c",
+      "artifact_path": "decompiled-rea-codeblocks/RTLIB32.DLL/functions/0x10048c72.c",
+      "category": "missed_code_block",
+      "confidence": "eh_funclet_or_local",
+      "code_bytes": 43,
+      "body_ranges": [
+        {
+          "start": "0x10048c72",
+          "end": "0x10048c9c"
+        }
+      ]
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "address": "0x10048259",
+      "name": "BLOCK_10048259",
+      "status": "written",
+      "relative_path": "functions/0x10048259.c",
+      "artifact_path": "decompiled-rea-codeblocks/RTLIB32.DLL/functions/0x10048259.c",
+      "category": "missed_code_block",
+      "confidence": "local_dispatch_target",
+      "code_bytes": 26,
+      "body_ranges": [
+        {
+          "start": "0x10048259",
+          "end": "0x10048261"
+        }
+      ]
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "address": "0x10048250",
+      "name": "BLOCK_10048250",
+      "status": "written",
+      "relative_path": "functions/0x10048250.c",
+      "artifact_path": "decompiled-rea-codeblocks/RTLIB32.DLL/functions/0x10048250.c",
+      "category": "missed_code_block",
+      "confidence": "local_dispatch_target",
+      "code_bytes": 26,
+      "body_ranges": [
+        {
+          "start": "0x10048250",
+          "end": "0x10048258"
+        }
+      ]
+    },
+    {
+      "module": "RENDER.R32",
+      "address": "0x1002e607",
+      "name": "BLOCK_1002e607",
+      "status": "written",
+      "relative_path": "functions/0x1002e607.c",
+      "artifact_path": "decompiled-rea-codeblocks/RENDER.R32/functions/0x1002e607.c",
+      "category": "missed_code_block",
+      "confidence": "eh_funclet_or_local",
+      "code_bytes": 63,
+      "body_ranges": [
+        {
+          "start": "0x1002e607",
+          "end": "0x1002e645"
+        }
+      ]
+    },
+    {
+      "module": "RENDER.R32",
+      "address": "0x1002e5df",
+      "name": "BLOCK_1002e5df",
+      "status": "written",
+      "relative_path": "functions/0x1002e5df.c",
+      "artifact_path": "decompiled-rea-codeblocks/RENDER.R32/functions/0x1002e5df.c",
+      "category": "missed_code_block",
+      "confidence": "interior_or_shared",
+      "code_bytes": 40,
+      "body_ranges": [
+        {
+          "start": "0x1002e5df",
+          "end": "0x1002e606"
+        }
+      ]
+    },
+    {
+      "module": "RENDER.R32",
+      "address": "0x1002e5dd",
+      "name": "BLOCK_1002e5dd",
+      "status": "written",
+      "relative_path": "functions/0x1002e5dd.c",
+      "artifact_path": "decompiled-rea-codeblocks/RENDER.R32/functions/0x1002e5dd.c",
+      "category": "missed_code_block",
+      "confidence": "eh_funclet_or_local",
+      "code_bytes": 42,
+      "body_ranges": [
+        {
+          "start": "0x1002e5dd",
+          "end": "0x1002e5de"
+        }
+      ]
+    },
+    {
+      "module": "RENDER.R32",
+      "address": "0x1002e5b2",
+      "name": "BLOCK_1002e5b2",
+      "status": "written",
+      "relative_path": "functions/0x1002e5b2.c",
+      "artifact_path": "decompiled-rea-codeblocks/RENDER.R32/functions/0x1002e5b2.c",
+      "category": "missed_code_block",
+      "confidence": "eh_funclet_or_local",
+      "code_bytes": 43,
+      "body_ranges": [
+        {
+          "start": "0x1002e5b2",
+          "end": "0x1002e5dc"
+        }
+      ]
+    },
+    {
+      "module": "RENDER.R32",
+      "address": "0x1002b519",
+      "name": "BLOCK_1002b519",
+      "status": "written",
+      "relative_path": "functions/0x1002b519.c",
+      "artifact_path": "decompiled-rea-codeblocks/RENDER.R32/functions/0x1002b519.c",
+      "category": "missed_code_block",
+      "confidence": "local_dispatch_target",
+      "code_bytes": 26,
+      "body_ranges": [
+        {
+          "start": "0x1002b519",
+          "end": "0x1002b521"
+        }
+      ]
+    },
+    {
+      "module": "RENDER.R32",
+      "address": "0x1002b510",
+      "name": "BLOCK_1002b510",
+      "status": "written",
+      "relative_path": "functions/0x1002b510.c",
+      "artifact_path": "decompiled-rea-codeblocks/RENDER.R32/functions/0x1002b510.c",
+      "category": "missed_code_block",
+      "confidence": "local_dispatch_target",
+      "code_bytes": 26,
+      "body_ranges": [
+        {
+          "start": "0x1002b510",
+          "end": "0x1002b518"
+        }
+      ]
+    }
+  ],
+  "categories": {
+    "missed_code_block|eh_funclet_or_local": 119,
+    "missed_code_block|interior_or_shared": 3,
+    "missed_code_block|local_dispatch_target": 6
+  }
+}

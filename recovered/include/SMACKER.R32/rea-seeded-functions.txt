@@ -1,0 +1,7 @@
+# SMACKER.R32 - REA-seeded Ghidra pass functions outside the canonical unseeded inventory
+# 3 written functions: 3 confirmed seeds + 0 additional.
+# Format: <address>  <signature>  [REA-seeded; seed|additional; name]
+
+0x10003b10  void ___initstdio(void)  [REA-seeded; seed; ___initstdio]
+0x10003be0  void ___endstdio(void)  [REA-seeded; seed; ___endstdio]
+0x10003d90  int __cdecl __flushall(void)  [REA-seeded; seed; __flushall]

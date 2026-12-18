@@ -1,0 +1,16 @@
+# REA_GHIDRA_SEED_FILE for RENDER.R32: coverage-audit confirmed missed functions
+# Derived from the independent coverage audit; caller assertions, not Ghidra discoveries.
+0x10032af0	function	FUN_10032af0
+0x10030af0	function	FUN_10030af0
+0x10030a20	function	FUN_10030a20
+0x10030780	function	FUN_10030780
+0x100301d0	function	FUN_100301d0
+0x1002f7f0	function	FUN_1002f7f0
+0x1002db10	function	FUN_1002db10
+0x1002ba60	function	FUN_1002ba60
+0x1002b83c	function	FUN_1002b83c
+0x1002b837	function	FUN_1002b837
+0x1002b5a2	function	FUN_1002b5a2
+0x1002b585	function	FUN_1002b585
+0x1002b522	function	FUN_1002b522
+0x1002a590	function	FUN_1002a590

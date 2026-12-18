@@ -1,0 +1,1233 @@
+{
+ "schema": "gnome-script-vm-coverage/1",
+ "generated_by": "tools/rt_vm/cli.py",
+ "source_bin": "extracted/G-NOME/G-NOME.BIN",
+ "source_bin_sha256": "85e658d37dd4177463cc3cc0fd6a48e03ba34339195896122381f02f9c4e2d3c",
+ "source_bin_size": 1131347,
+ "generated_utc": "2026-12-18T17:47:32Z",
+ "overall_status": "PASS",
+ "checks": {
+  "all_2342_scripts_present": true,
+  "all_scripts_decoded_without_error": true,
+  "all_scripts_exact_resource_length": true,
+  "sum_script_bytes_equals_record_sum": true,
+  "all_833366_script_bytes_accounted": true,
+  "no_unknown_or_invalid_opcode": true,
+  "every_instruction_has_known_handler_or_inline_arm": true,
+  "expression_padding_rule_holds": true,
+  "expression_pretty_print_no_warnings": true,
+  "all_branch_targets_are_instruction_boundaries_or_script_end": true,
+  "all_tables_start_with_00dc_marker": true,
+  "all_0x0e_fragments_decode": true,
+  "dispatch_table_matches_dll": true,
+  "script_record_table_non_overlapping": true,
+  "all_observed_builtin_call_sites_named": true
+ },
+ "type_0x13_scripts": {
+  "record_type": "0x13",
+  "record_count": 2342,
+  "scripts_decoded": 2342,
+  "decode_failures": [],
+  "total_bytes": 833366,
+  "instruction_count": 29301,
+  "instruction_bytes": 828050,
+  "embedded_table_count": 81,
+  "embedded_table_entries": 443,
+  "embedded_table_bytes": 5316,
+  "covered_bytes": 833366,
+  "uncovered_bytes": 0,
+  "unknown_opcode_count": 0,
+  "ambiguous_opcode_count": 0,
+  "used_opcode_count": 38,
+  "valid_opcode_count": 90,
+  "unused_valid_opcodes": [
+   "0x01",
+   "0x04",
+   "0x0b",
+   "0x0d",
+   "0x11",
+   "0x14",
+   "0x17",
+   "0x1a",
+   "0x1c",
+   "0x1e",
+   "0x23",
+   "0x2b",
+   "0x36",
+   "0x3a",
+   "0x3e",
+   "0x40",
+   "0x42",
+   "0x48",
+   "0x53",
+   "0x59",
+   "0x5c",
+   "0x5e",
+   "0x60",
+   "0x61",
+   "0x63",
+   "0x65",
+   "0x6a",
+   "0x72",
+   "0x78",
+   "0x7a",
+   "0x7c",
+   "0x8a",
+   "0x8f",
+   "0x91",
+   "0x95",
+   "0x99",
+   "0x9a",
+   "0xa3",
+   "0xa7",
+   "0xa9",
+   "0xb3",
+   "0xb7",
+   "0xc6",
+   "0xca",
+   "0xd3",
+   "0xd4",
+   "0xd5",
+   "0xd6",
+   "0xde",
+   "0xe0",
+   "0xe1",
+   "0xe6"
+  ],
+  "scripts_with_tables": 81,
+  "scripts_with_multiple_tables": [
+   339,
+   2523,
+   5943
+  ],
+  "table_entry_count_distribution": {
+   "2": 5,
+   "3": 33,
+   "4": 26,
+   "5": 3,
+   "6": 2,
+   "10": 1,
+   "11": 1,
+   "12": 2,
+   "14": 1,
+   "16": 1,
+   "17": 1,
+   "18": 2,
+   "20": 1,
+   "23": 1,
+   "32": 1
+  },
+  "max_instruction_bytes": 144,
+  "embedded_expression_count": 24866,
+  "embedded_expression_raw_bytes": 607330,
+  "embedded_expression_padded_bytes": 614838,
+  "embedded_expression_short_circuit_guard_count": 942,
+  "embedded_expression_warnings": 0,
+  "embedded_expression_root_kinds": {
+   "assign": 8044,
+   "bin": 2845,
+   "postinc": 476,
+   "imm": 648,
+   "call": 11140,
+   "var": 1037,
+   "postdec": 32,
+   "un": 589,
+   "deref": 55
+  },
+  "reachable_instruction_count": 29174,
+  "unreachable_instruction_count": 127,
+  "reachable_instruction_bytes": 826766,
+  "unreachable_instruction_bytes": 1284,
+  "scripts_with_unreachable_instructions": 78,
+  "unreachable_blocks_note": "Linear decoding accounts for every byte; CFG reachability from offset 0 marks dead/alternate blocks that are never reached through any branch target. Unreachable instructions are still fully decoded instructions, not leftover bytes."
+ },
+ "type_0x0e_fragments": {
+  "record_type": "0x0e",
+  "record_count": 82,
+  "fragments_decoded": 82,
+  "decode_failures": [],
+  "total_bytes": 63730,
+  "instruction_count": 1679,
+  "instruction_bytes": 63730,
+  "covered_bytes": 63730,
+  "uncovered_bytes": 0,
+  "embedded_table_count": 0,
+  "embedded_table_bytes": 0,
+  "reachable_instruction_count": 1679,
+  "unreachable_instruction_count": 0,
+  "used_opcodes": [
+   "0x2c",
+   "0xa9",
+   "0xaf",
+   "0xb9",
+   "0xc0",
+   "0xc2"
+  ],
+  "opcode_histogram": {
+   "0x2c": 20,
+   "0xa9": 1011,
+   "0xaf": 48,
+   "0xb9": 21,
+   "0xc0": 538,
+   "0xc2": 41
+  },
+  "note": "These 82 records in the shared script image decode 100% with the same VM decoder; they use only opcodes 0x2c,0xa9,0xaf,0xb9,0xc0,0xc2 and are emitted under decompiled-scripts/fragments_0e.jsonl, asm_0e/, pseudo_c_0e/.",
+  "loader_evidence": "FUN_100114e5 dispatches resource type 0x0e (and 0x12) alongside type 0x13 in RTLIB32.DLL."
+ },
+ "type_0x12_fragments": {
+  "record_type": "0x12",
+  "record_count": 95,
+  "total_bytes": 4514,
+  "records_decoded_as_standalone_vm_stream": 0,
+  "status": "NOT A STANDALONE VM BYTECODE STREAM / data-like",
+  "error_class_counts": {
+   "script #N: invalid opcode 0xN at 0xN": 86,
+   "bad encoded size 32 for opcode 0xN at 0xN": 8,
+   "bad encoded size 26 for opcode 0xN at 0xN": 1
+  },
+  "note": "Attempted with the same strict decoder; 0/95 records decode from offset 0. First words resemble u32/u16 tables (e.g. resource #461 starts 02 00 00 00 00 00 04 00 ..., resource #556 starts 15 00 08 00 00 00 02 00). Not forced into instruction output; recorded as unresolved data-like fragments. Type-0x12 sizes total 4,514 bytes."
+ },
+ "opcode_histogram": {
+  "0x02": 430,
+  "0x0e": 98,
+  "0x10": 185,
+  "0x1b": 46,
+  "0x2c": 17,
+  "0x39": 5,
+  "0x3c": 15,
+  "0x3d": 12,
+  "0x3f": 49,
+  "0x4d": 6,
+  "0x5a": 1,
+  "0x5b": 4001,
+  "0x68": 2041,
+  "0x6b": 47,
+  "0x6d": 68,
+  "0x71": 31,
+  "0x74": 1,
+  "0x75": 58,
+  "0x8e": 20,
+  "0x9c": 17,
+  "0xa1": 821,
+  "0xa2": 313,
+  "0xa4": 6,
+  "0xaf": 19558,
+  "0xb4": 10,
+  "0xb8": 6,
+  "0xb9": 161,
+  "0xc0": 64,
+  "0xc2": 150,
+  "0xc3": 36,
+  "0xc4": 90,
+  "0xd2": 8,
+  "0xd9": 139,
+  "0xda": 7,
+  "0xdb": 74,
+  "0xdf": 280,
+  "0xe3": 412,
+  "0xe4": 18
+ },
+ "external_calls": {
+  "expression_call_sites": 9420,
+  "mapped_extern_calls": 5902,
+  "builtin_calls": 3518,
+  "builtin_distinct_indices": 19,
+  "builtin_named_distinct_indices": 19,
+  "builtin_named_call_sites": 3518,
+  "builtin_unresolved_distinct_indices": 0,
+  "builtin_unresolved_call_sites": 0,
+  "top_called_externs": [
+   {
+    "index": 122,
+    "name": "SetProperty",
+    "plugin": "render",
+    "calls": 1962
+   },
+   {
+    "index": 29,
+    "name": "GetProperty",
+    "plugin": "render",
+    "calls": 1336
+   },
+   {
+    "index": 50,
+    "name": "ListDestroy",
+    "plugin": "render",
+    "calls": 302
+   },
+   {
+    "index": 130,
+    "name": "SetUpdateScript",
+    "plugin": "render",
+    "calls": 126
+   },
+   {
+    "index": 158,
+    "name": "addTrigger",
+    "plugin": "render",
+    "calls": 124
+   },
+   {
+    "index": 154,
+    "name": "addAnimation",
+    "plugin": "render",
+    "calls": 120
+   },
+   {
+    "index": 49,
+    "name": "ListCreate",
+    "plugin": "render",
+    "calls": 106
+   },
+   {
+    "index": 111,
+    "name": "SetModelDimensions",
+    "plugin": "render",
+    "calls": 73
+   },
+   {
+    "index": 52,
+    "name": "ListGetElem",
+    "plugin": "render",
+    "calls": 70
+   },
+   {
+    "index": 171,
+    "name": "insertTask",
+    "plugin": "render",
+    "calls": 69
+   },
+   {
+    "index": 48,
+    "name": "LinkModel",
+    "plugin": "render",
+    "calls": 68
+   },
+   {
+    "index": 164,
+    "name": "getTaskField",
+    "plugin": "render",
+    "calls": 64
+   },
+   {
+    "index": 55,
+    "name": "ListSetElem",
+    "plugin": "render",
+    "calls": 51
+   },
+   {
+    "index": 67,
+    "name": "ObjectDistance",
+    "plugin": "render",
+    "calls": 51
+   },
+   {
+    "index": 74,
+    "name": "ObjectSetState",
+    "plugin": "render",
+    "calls": 50
+   },
+   {
+    "index": 218,
+    "name": "DSPlayWave",
+    "plugin": "render",
+    "calls": 49
+   },
+   {
+    "index": 110,
+    "name": "SetMaxAngularVelocity",
+    "plugin": "render",
+    "calls": 42
+   },
+   {
+    "index": 109,
+    "name": "SetMaxAngularAccel",
+    "plugin": "render",
+    "calls": 40
+   },
+   {
+    "index": 149,
+    "name": "ViewportCrop",
+    "plugin": "render",
+    "calls": 40
+   },
+   {
+    "index": 169,
+    "name": "setCurrentTask",
+    "plugin": "render",
+    "calls": 38
+   }
+  ],
+  "top_called_builtins": [
+   {
+    "index": 82,
+    "mnemonic": "ARRAY_GET",
+    "calls": 1879,
+    "confidence": "high"
+   },
+   {
+    "index": 206,
+    "mnemonic": "SPRITE_SEND_MESSAGE",
+    "calls": 644,
+    "confidence": "high"
+   },
+   {
+    "index": 193,
+    "mnemonic": "ARRAY_SET",
+    "calls": 536,
+    "confidence": "high"
+   },
+   {
+    "index": 68,
+    "mnemonic": "ARRAY_HEADER_FIELD",
+    "calls": 191,
+    "confidence": "high"
+   },
+   {
+    "index": 25,
+    "mnemonic": "COPY_RESOURCE",
+    "calls": 104,
+    "confidence": "high"
+   },
+   {
+    "index": 153,
+    "mnemonic": "RANDOM_RANGE",
+    "calls": 57,
+    "confidence": "high"
+   },
+   {
+    "index": 34,
+    "mnemonic": "DELETE_RESOURCE",
+    "calls": 24,
+    "confidence": "high"
+   },
+   {
+    "index": 225,
+    "mnemonic": "SPRITE_IS_VISIBLE",
+    "calls": 18,
+    "confidence": "high"
+   },
+   {
+    "index": 213,
+    "mnemonic": "STRING_COMPARE",
+    "calls": 15,
+    "confidence": "high"
+   },
+   {
+    "index": 231,
+    "mnemonic": "SPRITE_SET_SYNC",
+    "calls": 14,
+    "confidence": "high"
+   },
+   {
+    "index": 215,
+    "mnemonic": "STRING_LENGTH",
+    "calls": 14,
+    "confidence": "high"
+   },
+   {
+    "index": 141,
+    "mnemonic": "PAUSE_GAME_TIMERS",
+    "calls": 6,
+    "confidence": "high"
+   },
+   {
+    "index": 3,
+    "mnemonic": "ABS",
+    "calls": 5,
+    "confidence": "high"
+   },
+   {
+    "index": 140,
+    "mnemonic": "SPRITE_PAUSE",
+    "calls": 4,
+    "confidence": "high"
+   },
+   {
+    "index": 200,
+    "mnemonic": "SPRITE_SCREEN_SHAKE",
+    "calls": 2,
+    "confidence": "high"
+   },
+   {
+    "index": 226,
+    "mnemonic": "SET_FLAG_94DD",
+    "calls": 2,
+    "confidence": "medium"
+   },
+   {
+    "index": 242,
+    "mnemonic": "RESOURCE_FILE_RESTORE",
+    "calls": 1,
+    "confidence": "medium"
+   },
+   {
+    "index": 232,
+    "mnemonic": "RESOURCE_FILE_COPY_TO_PATH",
+    "calls": 1,
+    "confidence": "medium"
+   },
+   {
+    "index": 11,
+    "mnemonic": "GET_ANGLE",
+    "calls": 1,
+    "confidence": "high"
+   }
+  ]
+ },
+ "builtins": {
+  "file": "analysis/script-vm/builtins.json",
+  "index_range": "0..249 (250 slots)",
+  "switch_coverage": "cases exist for indices 2..248 except gaps; guard if (param_3 - 2U < 0xf7) at 0x10003fad+507",
+  "present_arm_count": 181,
+  "named_count": 62,
+  "named_and_present_count": 62,
+  "named_observed_count": 19,
+  "named_unobserved_count": 43,
+  "unresolved_present_arm_count": 111,
+  "fallthrough_alias_count": 8,
+  "not_present_default_count": 69,
+  "observed_distinct_indices": 19,
+  "observed_call_sites": 3518,
+  "observed_named_distinct_indices": 19,
+  "observed_named_call_sites": 3518,
+  "observed_unresolved_distinct_indices": 0,
+  "observed_unresolved_call_sites": 0,
+  "observed_call_site_coverage_pct": 100.0,
+  "top_called_builtins": [
+   {
+    "index": 82,
+    "mnemonic": "ARRAY_GET",
+    "calls": 1879,
+    "confidence": "high"
+   },
+   {
+    "index": 206,
+    "mnemonic": "SPRITE_SEND_MESSAGE",
+    "calls": 644,
+    "confidence": "high"
+   },
+   {
+    "index": 193,
+    "mnemonic": "ARRAY_SET",
+    "calls": 536,
+    "confidence": "high"
+   },
+   {
+    "index": 68,
+    "mnemonic": "ARRAY_HEADER_FIELD",
+    "calls": 191,
+    "confidence": "high"
+   },
+   {
+    "index": 25,
+    "mnemonic": "COPY_RESOURCE",
+    "calls": 104,
+    "confidence": "high"
+   },
+   {
+    "index": 153,
+    "mnemonic": "RANDOM_RANGE",
+    "calls": 57,
+    "confidence": "high"
+   },
+   {
+    "index": 34,
+    "mnemonic": "DELETE_RESOURCE",
+    "calls": 24,
+    "confidence": "high"
+   },
+   {
+    "index": 225,
+    "mnemonic": "SPRITE_IS_VISIBLE",
+    "calls": 18,
+    "confidence": "high"
+   },
+   {
+    "index": 213,
+    "mnemonic": "STRING_COMPARE",
+    "calls": 15,
+    "confidence": "high"
+   },
+   {
+    "index": 231,
+    "mnemonic": "SPRITE_SET_SYNC",
+    "calls": 14,
+    "confidence": "high"
+   },
+   {
+    "index": 215,
+    "mnemonic": "STRING_LENGTH",
+    "calls": 14,
+    "confidence": "high"
+   },
+   {
+    "index": 141,
+    "mnemonic": "PAUSE_GAME_TIMERS",
+    "calls": 6,
+    "confidence": "high"
+   },
+   {
+    "index": 3,
+    "mnemonic": "ABS",
+    "calls": 5,
+    "confidence": "high"
+   },
+   {
+    "index": 140,
+    "mnemonic": "SPRITE_PAUSE",
+    "calls": 4,
+    "confidence": "high"
+   },
+   {
+    "index": 200,
+    "mnemonic": "SPRITE_SCREEN_SHAKE",
+    "calls": 2,
+    "confidence": "high"
+   },
+   {
+    "index": 226,
+    "mnemonic": "SET_FLAG_94DD",
+    "calls": 2,
+    "confidence": "medium"
+   },
+   {
+    "index": 242,
+    "mnemonic": "RESOURCE_FILE_RESTORE",
+    "calls": 1,
+    "confidence": "medium"
+   },
+   {
+    "index": 232,
+    "mnemonic": "RESOURCE_FILE_COPY_TO_PATH",
+    "calls": 1,
+    "confidence": "medium"
+   },
+   {
+    "index": 11,
+    "mnemonic": "GET_ANGLE",
+    "calls": 1,
+    "confidence": "high"
+   }
+  ],
+  "note": "All 19 distinct internal builtin indices observed in the corpus (3,518 call sites) are named from FUN_10003fad arm/helper evidence; remaining implemented arms and default gaps are listed honestly as unresolved in builtins.json."
+ },
+ "dynamic_strings": {
+  "file": "analysis/script-vm/dynamic_strings.json",
+  "status": "NOT_STATICALLY_RESOLVABLE_FROM_G-NOME.BIN",
+  "summary": "Dynamic string ids (no 0x8000 bit) are 1-based indexes into a per-scene runtime table (state+0x319b entry at state+0x3cc3). The entry is created by FUN_1001da09 from the scene filename loaded by FUN_1001d0d4; its slot count comes from ResCountStrings (engine+0x3cc), which only ResSetStringCount can set, and slot text only RtSetString can write. Neither setter has any caller/import in the available binaries/modules, and ResEnumVariables populates only the integer variable snapshot. Thus no static mapping can be emitted; ids remain dynstr(id) in pseudo-C and raw ids are preserved in JSON.",
+  "direct_dynamic_references": 133,
+  "direct_distinct_dynamic_ids": 25,
+  "expression_literal_dynamic_references": 29,
+  "expression_literal_distinct_dynamic_ids": 8
+ },
+ "string_pool": {
+  "file_offset": 95512,
+  "size": 8605,
+  "resolved_const_string_count": 541,
+  "note": "0x8000|offset string IDs resolve into key resource 4; IDs without 0x8000 select a per-scene runtime table and remain dynstr(id). See dynamic_strings.json for the traced load/populate mechanism and why no static mapping is emitted."
+ },
+ "key_resources": {
+  "header": {
+   "magic_hex": "37 4c a8 01 33 32 08 47",
+   "chunk_count": 11,
+   "chunk_cumulative_sizes": [
+    0,
+    99998,
+    199698,
+    298828,
+    398682,
+    498532,
+    598512,
+    698454,
+    798322,
+    897678,
+    997660,
+    1020546
+   ],
+   "chunk_cumulative_sizes_hex": [
+    "0x0",
+    "0x1869e",
+    "0x30c12",
+    "0x48f4c",
+    "0x6155a",
+    "0x79b64",
+    "0x921f0",
+    "0xaa856",
+    "0xc2e72",
+    "0xdb28e",
+    "0xf391c",
+    "0xf9282"
+   ],
+   "key_resource_table_offset": 312,
+   "resource_index_offset": 424,
+   "resource_record_count": 9440,
+   "resource_record_size": 10,
+   "script_image_file_offset": 104117,
+   "script_image_size": 1020546,
+   "anonymous_header_fields_0x120_0x130": {
+    "0x11c": 11,
+    "0x120": 236,
+    "0x124": 0,
+    "0x128": 5500,
+    "0x12c": 39,
+    "0x130": 667,
+    "0x134": 3573547009
+   }
+  },
+  "key_resources": [
+   {
+    "id": 0,
+    "offset": 424,
+    "size": 94400,
+    "offset_hex": "0x1a8",
+    "size_hex": "0x170c0",
+    "description": "resource index (9440 x 10-byte records)"
+   },
+   {
+    "id": 1,
+    "offset": 0,
+    "size": 0,
+    "offset_hex": "0x0",
+    "size_hex": "0x0",
+    "description": ""
+   },
+   {
+    "id": 2,
+    "offset": 0,
+    "size": 0,
+    "offset_hex": "0x0",
+    "size_hex": "0x0",
+    "description": ""
+   },
+   {
+    "id": 3,
+    "offset": 94824,
+    "size": 688,
+    "offset_hex": "0x17268",
+    "size_hex": "0x2b0",
+    "description": "global variable initial values (86 pairs {u32 index,i32 value})",
+    "globals_init_count": 86,
+    "globals_init": [
+     {
+      "index": 977,
+      "initial_value": 1
+     },
+     {
+      "index": 1203,
+      "initial_value": -1
+     },
+     {
+      "index": 1212,
+      "initial_value": -1
+     },
+     {
+      "index": 1219,
+      "initial_value": -2
+     },
+     {
+      "index": 1222,
+      "initial_value": 1
+     },
+     {
+      "index": 1223,
+      "initial_value": 2
+     },
+     {
+      "index": 1224,
+      "initial_value": 3
+     },
+     {
+      "index": 1225,
+      "initial_value": 98
+     },
+     {
+      "index": 1226,
+      "initial_value": 3929
+     },
+     {
+      "index": 1227,
+      "initial_value": 2234
+     },
+     {
+      "index": 1228,
+      "initial_value": 15
+     },
+     {
+      "index": 1229,
+      "initial_value": 128
+     },
+     {
+      "index": 1230,
+      "initial_value": 1000
+     },
+     {
+      "index": 1231,
+      "initial_value": 2000
+     },
+     {
+      "index": 1232,
+      "initial_value": 1200
+     },
+     {
+      "index": 1240,
+      "initial_value": 440
+     },
+     {
+      "index": 1241,
+      "initial_value": 441
+     },
+     {
+      "index": 1242,
+      "initial_value": 442
+     },
+     {
+      "index": 1243,
+      "initial_value": 443
+     },
+     {
+      "index": 1244,
+      "initial_value": -1
+     },
+     {
+      "index": 1263,
+      "initial_value": -1
+     },
+     {
+      "index": 1264,
+      "initial_value": 100
+     },
+     {
+      "index": 1266,
+      "initial_value": 1
+     },
+     {
+      "index": 1276,
+      "initial_value": 1
+     },
+     {
+      "index": 1810,
+      "initial_value": -1
+     },
+     {
+      "index": 1833,
+      "initial_value": 14000
+     },
+     {
+      "index": 1835,
+      "initial_value": 14000
+     },
+     {
+      "index": 1846,
+      "initial_value": 235
+     },
+     {
+      "index": 1853,
+      "initial_value": 5000
+     },
+     {
+      "index": 1854,
+      "initial_value": 11
+     },
+     {
+      "index": 1855,
+      "initial_value": 11
+     },
+     {
+      "index": 1857,
+      "initial_value": 1
+     },
+     {
+      "index": 1858,
+      "initial_value": 1
+     },
+     {
+      "index": 1980,
+      "initial_value": -1
+     },
+     {
+      "index": 1981,
+      "initial_value": 4228
+     },
+     {
+      "index": 1985,
+      "initial_value": 1
+     },
+     {
+      "index": 2039,
+      "initial_value": 4
+     },
+     {
+      "index": 2040,
+      "initial_value": 4
+     },
+     {
+      "index": 2041,
+      "initial_value": 4
+     },
+     {
+      "index": 2042,
+      "initial_value": 4
+     },
+     {
+      "index": 2043,
+      "initial_value": 4
+     },
+     {
+      "index": 2044,
+      "initial_value": 4
+     },
+     {
+      "index": 2045,
+      "initial_value": 4
+     },
+     {
+      "index": 2046,
+      "initial_value": 4
+     },
+     {
+      "index": 2118,
+      "initial_value": 80
+     },
+     {
+      "index": 2119,
+      "initial_value": 1
+     },
+     {
+      "index": 2179,
+      "initial_value": -1
+     },
+     {
+      "index": 2350,
+      "initial_value": 5
+     },
+     {
+      "index": 2351,
+      "initial_value": 5
+     },
+     {
+      "index": 2353,
+      "initial_value": 1
+     },
+     {
+      "index": 2428,
+      "initial_value": 1
+     },
+     {
+      "index": 2431,
+      "initial_value": 1
+     },
+     {
+      "index": 2432,
+      "initial_value": 5
+     },
+     {
+      "index": 2433,
+      "initial_value": 1
+     },
+     {
+      "index": 2437,
+      "initial_value": 1
+     },
+     {
+      "index": 2440,
+      "initial_value": 1
+     },
+     {
+      "index": 2443,
+      "initial_value": 1
+     },
+     {
+      "index": 2450,
+      "initial_value": 1
+     },
+     {
+      "index": 2461,
+      "initial_value": 1
+     },
+     {
+      "index": 2464,
+      "initial_value": 1
+     },
+     {
+      "index": 2465,
+      "initial_value": 1
+     },
+     {
+      "index": 2466,
+      "initial_value": 1
+     },
+     {
+      "index": 2470,
+      "initial_value": 1
+     },
+     {
+      "index": 2471,
+      "initial_value": 10
+     },
+     {
+      "index": 2473,
+      "initial_value": 1
+     },
+     {
+      "index": 2478,
+      "initial_value": 1
+     },
+     {
+      "index": 2479,
+      "initial_value": 1
+     },
+     {
+      "index": 2480,
+      "initial_value": 1
+     },
+     {
+      "index": 2483,
+      "initial_value": 1
+     },
+     {
+      "index": 2484,
+      "initial_value": 1
+     },
+     {
+      "index": 2486,
+      "initial_value": 1
+     },
+     {
+      "index": 2487,
+      "initial_value": 8
+     },
+     {
+      "index": 2488,
+      "initial_value": 10
+     },
+     {
+      "index": 2489,
+      "initial_value": 1
+     },
+     {
+      "index": 2493,
+      "initial_value": 1
+     },
+     {
+      "index": 2494,
+      "initial_value": 1
+     },
+     {
+      "index": 2497,
+      "initial_value": 1
+     },
+     {
+      "index": 2499,
+      "initial_value": 1
+     },
+     {
+      "index": 2502,
+      "initial_value": 1
+     },
+     {
+      "index": 2504,
+      "initial_value": 1
+     },
+     {
+      "index": 2507,
+      "initial_value": 1
+     },
+     {
+      "index": 2508,
+      "initial_value": 1
+     },
+     {
+      "index": 2509,
+      "initial_value": 1
+     },
+     {
+      "index": 2511,
+      "initial_value": 1
+     },
+     {
+      "index": 2514,
+      "initial_value": -1
+     },
+     {
+      "index": 2515,
+      "initial_value": 1
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "offset": 95512,
+    "size": 8605,
+    "offset_hex": "0x17518",
+    "size_hex": "0x219d",
+    "description": "constant string pool (ResGetConstStr byte offsets)"
+   },
+   {
+    "id": 5,
+    "offset": 104117,
+    "size": 1020546,
+    "offset_hex": "0x196b5",
+    "size_hex": "0xf9282",
+    "description": "script image (type-0x13 bytecode + type-0x0e / type-0x12 fragments)"
+   },
+   {
+    "id": 6,
+    "offset": 1124663,
+    "size": 944,
+    "offset_hex": "0x112937",
+    "size_hex": "0x3b0",
+    "description": "236-entry RGBX fade palette (ResLoadPalette; ResGetMaxFadeColors=236)",
+    "entry_count": 236,
+    "record_format": "236 x RGBX palette entries (u32 each, 0x00RRGGBB layout assumed)",
+    "evidence": "ResLoadPalette loads key 6; ResGetMaxFadeColors returns 236",
+    "sample_entries_hex": [
+     "0x00412100",
+     "0x00898b8d",
+     "0x00474a00",
+     "0x004a2116",
+     "0x00939a9f",
+     "0x00380d09",
+     "0x0099fd98",
+     "0x00515ed1"
+    ]
+   },
+   {
+    "id": 7,
+    "offset": 0,
+    "size": 0,
+    "offset_hex": "0x0",
+    "size_hex": "0x0",
+    "description": ""
+   },
+   {
+    "id": 8,
+    "offset": 0,
+    "size": 0,
+    "offset_hex": "0x0",
+    "size_hex": "0x0",
+    "description": ""
+   },
+   {
+    "id": 9,
+    "offset": 0,
+    "size": 0,
+    "offset_hex": "0x0",
+    "size_hex": "0x0",
+    "description": ""
+   },
+   {
+    "id": 10,
+    "offset": 1125607,
+    "size": 21,
+    "offset_hex": "0x112ce7",
+    "size_hex": "0x15",
+    "description": "plugin names (NUL-separated: render, netgn, smacker)",
+    "preview": "render\\0netgn\\0smacker\\0"
+   },
+   {
+    "id": 11,
+    "offset": 1125628,
+    "size": 4495,
+    "offset_hex": "0x112cfc",
+    "size_hex": "0x118f",
+    "description": "extern function names (306 NUL-terminated names)",
+    "preview": "AddGround\\0AddObject\\0AddStars\\0AllocLights\\0AllocObjects\\0AmputateCl"
+   },
+   {
+    "id": 12,
+    "offset": 1130123,
+    "size": 1224,
+    "offset_hex": "0x113e8b",
+    "size_hex": "0x4c8",
+    "description": "extern plugin ids (306 u32 indexes into key 10)",
+    "preview": "\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0"
+   },
+   {
+    "id": 13,
+    "offset": 0,
+    "size": 0,
+    "offset_hex": "0x0",
+    "size_hex": "0x0",
+    "description": ""
+   }
+  ]
+ },
+ "resource_layout": {
+  "chunk_count": 11,
+  "chunks": [
+   0,
+   99998,
+   199698,
+   298828,
+   398682,
+   498532,
+   598512,
+   698454,
+   798322,
+   897678,
+   997660,
+   1020546
+  ],
+  "key_resources_nonempty": [
+   [
+    0,
+    424,
+    94400,
+    94824
+   ],
+   [
+    3,
+    94824,
+    688,
+    95512
+   ],
+   [
+    4,
+    95512,
+    8605,
+    104117
+   ],
+   [
+    5,
+    104117,
+    1020546,
+    1124663
+   ],
+   [
+    6,
+    1124663,
+    944,
+    1125607
+   ],
+   [
+    10,
+    1125607,
+    21,
+    1125628
+   ],
+   [
+    11,
+    1125628,
+    4495,
+    1130123
+   ],
+   [
+    12,
+    1130123,
+    1224,
+    1131347
+   ]
+  ],
+  "key_resources_contiguous": true,
+  "resource_count": 9440,
+  "script_count": 2342,
+  "script_bytes_total": 833366,
+  "script_offsets_min": 0,
+  "script_offsets_max_end": 1020546,
+  "script_records_non_overlapping": true,
+  "script_records_fileindex_values": [
+   0
+  ]
+ }
+}

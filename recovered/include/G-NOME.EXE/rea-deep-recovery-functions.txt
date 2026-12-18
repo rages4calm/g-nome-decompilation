@@ -1,0 +1,8 @@
+# G-NOME.EXE - REA deep-recovery functions (patched Ghidra 12.2 decompiler)
+# 4 contributing functions/blocks from ptrtargets/coderuns/tailcleanup/fragments passes.
+# Format: <address>  <signature>  [pass; entity kind; attributed new bytes; name]
+
+0x4016d5  void __fastcall TAIL_4016d5(undefined4 param_1)  [tailcleanup; named_function; +9 B; TAIL_4016d5]
+0x402088  void __fastcall switchD_00402066::switchdataD_00402088(undefined4 param_1,int param_2)  [ptrtargets; dispatch_or_case_block; +20 B; switchD_00402066::switchdataD_00402088]
+0x40209c  void switchD_00402066::switchdataD_0040209c(void)  [ptrtargets; dispatch_or_case_block; +20 B; switchD_00402066::switchdataD_0040209c]
+0x402404  undefined4 __cdecl __except_handler3(int param_1,PVOID param_2,undefined4 param_3)  [ptrtargets; named_function; +189 B; __except_handler3]

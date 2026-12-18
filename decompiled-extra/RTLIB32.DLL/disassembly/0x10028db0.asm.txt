@@ -1,0 +1,2 @@
+10028db0  33c0                     XOR XOR EAX,EAX
+10028db2  c3                       RET RET

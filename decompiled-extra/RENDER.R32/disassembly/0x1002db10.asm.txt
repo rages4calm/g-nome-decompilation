@@ -1,0 +1,4 @@
+1002db10  6a02                     PUSH PUSH 0x2
+1002db12  e819d2ffff               CALL CALL 0x1002ad30
+1002db17  83c404                   ADD ADD ESP,0x4
+1002db1a  c3                       RET RET

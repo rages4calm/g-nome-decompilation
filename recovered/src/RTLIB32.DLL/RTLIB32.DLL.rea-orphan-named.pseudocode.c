@@ -1,0 +1,145 @@
+/* RTLIB32.DLL - REA orphan-seeded library-named functions
+ * 3 functions recovered outside the canonical inventory and the 1,261 confirmed seeds
+ * (3 directly seeded orphan candidates, 0 auto-discovered after orphan seeding).
+ * Produced by REA 7.1.0 decompile-all with REA_GHIDRA_SEED_FILE (analysis/rea-orphans/README.md).
+ * Names are Ghidra library/MFC matching output; these are alternative-boundary library helpers, not original source.
+ */
+
+/* ===== REA orphan-named 0x10048680 __cropzeros (orphan_seed) ===== */
+// rea decompile_all
+// name: __cropzeros
+// address: 0x10048680
+// body: available
+// range: 0x10048680-0x100486d8 inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: 3f5d1802ca8771c8f95a0b62fbba6febf21254b2635744d813b3d719a47101d9
+// pseudocode_language: unavailable
+// pseudocode_representation: unavailable
+// pseudocode_source: unavailable
+// limitations: The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.; Ghidra Program checkpoint mode is disabled: closing discards metadata edits; original executable bytes are unchanged. For stock ELF/PE/Mach-O on Linux/macOS, set REA_GHIDRA_CHECKPOINT_DIR to a private absolute directory before starting REA (restart MCP after changing its startup environment).; Cancelling an active Ghidra read request stops only that request when Ghidra answers it within 2000 ms, as a decompilation does (REA_GHIDRA_CANCEL_GRACE_MS, default). Cancelling an active edit (annotate_native_function, define_native_data_types, set_address_name, set_addresses_names), or a read Ghidra does not answer in time, terminates the ephemeral database and discards session annotations; the selected target remains open and the next provider query imports the original artifact again.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Windows Ghidra P0 accepts native x86, x86-64, ARMNT (Thumb-2) and ARM64 PE applications and DLLs, DOS MZ images, and explicitly selected raw 6502 images; managed, hostile, sensitive, and mutable-path targets are unsupported.; The Windows bridge uses authenticated IPv4 loopback because Node path-based IPC does not expose Java AF_UNIX sockets; the endpoint file contains no bearer token.; Windows sessions require the matching packaged Windows x64 native addon, local NTFS/ReFS targets and runtimes, and Windows 10 or later. Native handles enforce path admission, private DACLs, and Job Object ownership automatically.; Ghidra analysis was seeded before auto-analysis from E:\gnome-decomp\work\rea-orphan-seeds\RTLIB32.DLL.tsv (sha256 357a8c329b4f295cd6754d4b230738baa1cf7cb9ab3983652810d2d6f610bb4d: 70 function, 0 code, 0 label entries). Seeded functions, code and names are caller assertions, not Ghidra discoveries.; Seed outcome: 70 functions created, 0 already present, 0 failed; 0 code seeds decoded, 0 failed; 0 labels applied, 0 failed; 0 seeds outside initialized memory.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source; .c extension is resume-stable path naming only and does not establish C syntax
+
+
+/* Library Function - Single Match
+    __cropzeros
+   
+   Library: Visual Studio 1998 Release */
+
+void __cdecl __cropzeros(char *_Buf)
+
+{
+  char cVar1;
+  char *pcVar2;
+  char *pcVar3;
+  
+  cVar1 = *_Buf;
+  while ((cVar1 != '\0' && (*_Buf != DAT_1004e6f8))) {
+    _Buf = _Buf + 1;
+    cVar1 = *_Buf;
+  }
+  pcVar2 = _Buf + 1;
+  if (*_Buf != '\0') {
+    cVar1 = *pcVar2;
+    while (((cVar1 != '\0' && (*pcVar2 != 'e')) && (*pcVar2 != 'E'))) {
+      pcVar2 = pcVar2 + 1;
+      cVar1 = *pcVar2;
+    }
+    pcVar3 = pcVar2 + -1;
+    cVar1 = *pcVar3;
+    while (cVar1 == '0') {
+      pcVar3 = pcVar3 + -1;
+      cVar1 = *pcVar3;
+    }
+    if (*pcVar3 == DAT_1004e6f8) {
+      pcVar3 = pcVar3 + -1;
+    }
+    do {
+      cVar1 = *pcVar2;
+      pcVar3 = pcVar3 + 1;
+      pcVar2 = pcVar2 + 1;
+      *pcVar3 = cVar1;
+    } while (cVar1 != '\0');
+  }
+  return;
+}
+
+/* ===== REA orphan-named 0x10048700 __fassign (orphan_seed) ===== */
+// rea decompile_all
+// name: __fassign
+// address: 0x10048700
+// body: available
+// range: 0x10048700-0x1004874b inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: 3f5d1802ca8771c8f95a0b62fbba6febf21254b2635744d813b3d719a47101d9
+// pseudocode_language: unavailable
+// pseudocode_representation: unavailable
+// pseudocode_source: unavailable
+// limitations: The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.; Ghidra Program checkpoint mode is disabled: closing discards metadata edits; original executable bytes are unchanged. For stock ELF/PE/Mach-O on Linux/macOS, set REA_GHIDRA_CHECKPOINT_DIR to a private absolute directory before starting REA (restart MCP after changing its startup environment).; Cancelling an active Ghidra read request stops only that request when Ghidra answers it within 2000 ms, as a decompilation does (REA_GHIDRA_CANCEL_GRACE_MS, default). Cancelling an active edit (annotate_native_function, define_native_data_types, set_address_name, set_addresses_names), or a read Ghidra does not answer in time, terminates the ephemeral database and discards session annotations; the selected target remains open and the next provider query imports the original artifact again.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Windows Ghidra P0 accepts native x86, x86-64, ARMNT (Thumb-2) and ARM64 PE applications and DLLs, DOS MZ images, and explicitly selected raw 6502 images; managed, hostile, sensitive, and mutable-path targets are unsupported.; The Windows bridge uses authenticated IPv4 loopback because Node path-based IPC does not expose Java AF_UNIX sockets; the endpoint file contains no bearer token.; Windows sessions require the matching packaged Windows x64 native addon, local NTFS/ReFS targets and runtimes, and Windows 10 or later. Native handles enforce path admission, private DACLs, and Job Object ownership automatically.; Ghidra analysis was seeded before auto-analysis from E:\gnome-decomp\work\rea-orphan-seeds\RTLIB32.DLL.tsv (sha256 357a8c329b4f295cd6754d4b230738baa1cf7cb9ab3983652810d2d6f610bb4d: 70 function, 0 code, 0 label entries). Seeded functions, code and names are caller assertions, not Ghidra discoveries.; Seed outcome: 70 functions created, 0 already present, 0 failed; 0 code seeds decoded, 0 failed; 0 labels applied, 0 failed; 0 seeds outside initialized memory.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source; .c extension is resume-stable path naming only and does not establish C syntax
+
+
+/* Library Function - Single Match
+    __fassign
+   
+   Library: Visual Studio 1998 Release */
+
+void __cdecl __fassign(int flag,char *argument,char *number)
+
+{
+  _CRT_FLOAT local_c;
+  _CRT_FLOAT local_8;
+  undefined4 local_4;
+  
+  if (flag == 0) {
+    FID_conflict___atodbl(&local_c,number);
+    *(float *)argument = local_c.f;
+    return;
+  }
+  FID_conflict___atodbl(&local_8,number);
+  *(float *)argument = local_8.f;
+  *(undefined4 *)(argument + 4) = local_4;
+  return;
+}
+
+/* ===== REA orphan-named 0x10048aa0 __cfltcvt (orphan_seed) ===== */
+// rea decompile_all
+// name: __cfltcvt
+// address: 0x10048aa0
+// body: available
+// range: 0x10048aa0-0x10048b04 inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: 3f5d1802ca8771c8f95a0b62fbba6febf21254b2635744d813b3d719a47101d9
+// pseudocode_language: unavailable
+// pseudocode_representation: unavailable
+// pseudocode_source: unavailable
+// limitations: The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.; Ghidra Program checkpoint mode is disabled: closing discards metadata edits; original executable bytes are unchanged. For stock ELF/PE/Mach-O on Linux/macOS, set REA_GHIDRA_CHECKPOINT_DIR to a private absolute directory before starting REA (restart MCP after changing its startup environment).; Cancelling an active Ghidra read request stops only that request when Ghidra answers it within 2000 ms, as a decompilation does (REA_GHIDRA_CANCEL_GRACE_MS, default). Cancelling an active edit (annotate_native_function, define_native_data_types, set_address_name, set_addresses_names), or a read Ghidra does not answer in time, terminates the ephemeral database and discards session annotations; the selected target remains open and the next provider query imports the original artifact again.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Windows Ghidra P0 accepts native x86, x86-64, ARMNT (Thumb-2) and ARM64 PE applications and DLLs, DOS MZ images, and explicitly selected raw 6502 images; managed, hostile, sensitive, and mutable-path targets are unsupported.; The Windows bridge uses authenticated IPv4 loopback because Node path-based IPC does not expose Java AF_UNIX sockets; the endpoint file contains no bearer token.; Windows sessions require the matching packaged Windows x64 native addon, local NTFS/ReFS targets and runtimes, and Windows 10 or later. Native handles enforce path admission, private DACLs, and Job Object ownership automatically.; Ghidra analysis was seeded before auto-analysis from E:\gnome-decomp\work\rea-orphan-seeds\RTLIB32.DLL.tsv (sha256 357a8c329b4f295cd6754d4b230738baa1cf7cb9ab3983652810d2d6f610bb4d: 70 function, 0 code, 0 label entries). Seeded functions, code and names are caller assertions, not Ghidra discoveries.; Seed outcome: 70 functions created, 0 already present, 0 failed; 0 code seeds decoded, 0 failed; 0 labels applied, 0 failed; 0 seeds outside initialized memory.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source; .c extension is resume-stable path naming only and does not establish C syntax
+
+
+/* Library Function - Single Match
+    __cfltcvt
+   
+   Library: Visual Studio 1998 Release */
+
+errno_t __cdecl
+__cfltcvt(double *arg,char *buffer,size_t sizeInBytes,int format,int precision,int caps)
+
+{
+  errno_t eVar1;
+  int unaff_retaddr;
+  
+  if ((sizeInBytes == 0x65) || (sizeInBytes == 0x45)) {
+    eVar1 = __cftoe(arg,buffer,format,precision,unaff_retaddr);
+    return eVar1;
+  }
+  if (sizeInBytes == 0x66) {
+    eVar1 = __cftof(arg,buffer,format,unaff_retaddr);
+    return eVar1;
+  }
+  eVar1 = __cftog(arg,buffer,format,precision);
+  return eVar1;
+}
+

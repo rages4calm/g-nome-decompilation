@@ -1,0 +1,68 @@
+{
+  "schema": "gnome-rea-deep-integration/1",
+  "generated_by": "tools/analyze_rea_deep.py",
+  "counts": {
+    "contributing_functions": 1322,
+    "entity_kinds": {
+      "dispatch_or_case_block": 219,
+      "function": 656,
+      "named_function": 383,
+      "thunk_or_import": 64
+    },
+    "attributed_new_bytes": 58990,
+    "prior_union_exec_bytes": 2143276,
+    "final_union_exec_bytes": 2202266,
+    "exec_virtual_bytes": 2244259,
+    "union_exec_coverage_pct": 98.1289,
+    "remaining_bytes": 41993
+  },
+  "passes": {
+    "ptrtargets": {
+      "selected": 8648,
+      "written": 7225,
+      "failed": 11,
+      "external": 1412,
+      "contributing_functions": 877,
+      "attributed_new_bytes": 40367
+    },
+    "coderuns": {
+      "selected": 8290,
+      "written": 6953,
+      "failed": 0,
+      "external": 1337,
+      "contributing_functions": 270,
+      "attributed_new_bytes": 15511
+    },
+    "tailcleanup": {
+      "selected": 7938,
+      "written": 6530,
+      "failed": 0,
+      "external": 1408,
+      "contributing_functions": 161,
+      "attributed_new_bytes": 2875
+    },
+    "fragments": {
+      "selected": 3308,
+      "written": 2622,
+      "failed": 0,
+      "external": 686,
+      "contributing_functions": 8,
+      "attributed_new_bytes": 178
+    },
+    "blocktails": {
+      "selected": 4928,
+      "written": 4197,
+      "failed": 0,
+      "external": 731,
+      "contributing_functions": 6,
+      "attributed_new_bytes": 59
+    }
+  },
+  "outputs": {
+    "tree": "decompiled-rea-deep/",
+    "evidence": "analysis/rea-deep/",
+    "aggregated_source": "recovered/src/<module>/<module>.rea-deep-recovery.pseudocode.c",
+    "signatures": "recovered/include/<module>/rea-deep-recovery-functions.txt",
+    "manifest": "recovered/manifest/deep-recovery-functions.jsonl"
+  }
+}

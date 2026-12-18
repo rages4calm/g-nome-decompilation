@@ -1,0 +1,10 @@
+# REA_GHIDRA_SEED_FILE for NETGN.R32: coverage-audit confirmed missed functions
+# Derived from the independent coverage audit; caller assertions, not Ghidra discoveries.
+0x1000e510	function	FUN_1000e510
+0x1000df60	function	FUN_1000df60
+0x1000d580	function	FUN_1000d580
+0x1000d460	function	FUN_1000d460
+0x1000c170	function	FUN_1000c170
+0x1000b070	function	FUN_1000b070
+0x1000afa0	function	FUN_1000afa0
+0x10007b80	function	FUN_10007b80

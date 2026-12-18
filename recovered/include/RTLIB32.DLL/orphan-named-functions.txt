@@ -1,0 +1,7 @@
+# RTLIB32.DLL - REA orphan-seed pass library-named functions
+# 3 functions outside canonical and the 1,261 confirmed seeds.
+# Format: <address>  <signature>  [REA orphan-named; source; name]
+
+0x10048680  void __cdecl __cropzeros(char *_Buf)  [REA orphan-named; orphan_seed; __cropzeros]
+0x10048700  void __cdecl __fassign(int flag,char *argument,char *number)  [REA orphan-named; orphan_seed; __fassign]
+0x10048aa0  errno_t __cdecl __cfltcvt(double *arg,char *buffer,size_t sizeInBytes,int format,int precision,int caps)  [REA orphan-named; orphan_seed; __cfltcvt]

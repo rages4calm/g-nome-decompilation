@@ -1,0 +1,466 @@
+[
+ {
+  "module": "RENDER.R32",
+  "address": "0x1002a590",
+  "candidate": {
+   "address": "0x1002a590",
+   "confidence": "strong",
+   "pointer_count": 2,
+   "origin": "pointer",
+   "code_bytes": 1,
+   "first_insn": "ret"
+  },
+  "status": "decompiled_new_function",
+  "confirmed_missed": true,
+  "confirmed_missed_via": "decompiled_new_function",
+  "ghidra_existed_before": false,
+  "ghidra_name": "FUN_1002a590",
+  "ghidra_entry": "0x1002a590",
+  "ghidra_body_ranges": [
+   {
+    "start": "0x1002a590",
+    "end": "0x1002a591"
+   }
+  ],
+  "ghidra_body_bytes": 1,
+  "decompile_completed": true,
+  "decompile_error": "",
+  "pseudocode_file": "decompiled-extra/RENDER.R32/functions/0x1002a590.c",
+  "pseudocode_bytes": 811,
+  "pseudocode_chars": 811,
+  "disassembly_file": "decompiled-extra/RENDER.R32/disassembly/0x1002a590.asm.txt",
+  "disassembly_insn_count": 1
+ },
+ {
+  "module": "RENDER.R32",
+  "address": "0x1002b522",
+  "candidate": {
+   "address": "0x1002b522",
+   "confidence": "strong",
+   "pointer_count": 1,
+   "origin": "pointer",
+   "code_bytes": 27,
+   "first_insn": "fabs"
+  },
+  "status": "decompiled_new_function",
+  "confirmed_missed": true,
+  "confirmed_missed_via": "decompiled_new_function",
+  "ghidra_existed_before": false,
+  "ghidra_name": "FUN_1002b522",
+  "ghidra_entry": "0x1002b522",
+  "ghidra_body_ranges": [
+   {
+    "start": "0x1002b522",
+    "end": "0x1002b52c"
+   },
+   {
+    "start": "0x1002b53b",
+    "end": "0x1002b54c"
+   }
+  ],
+  "ghidra_body_bytes": 27,
+  "decompile_completed": true,
+  "decompile_error": "",
+  "pseudocode_file": "decompiled-extra/RENDER.R32/functions/0x1002b522.c",
+  "pseudocode_bytes": 1040,
+  "pseudocode_chars": 1040,
+  "disassembly_file": "decompiled-extra/RENDER.R32/disassembly/0x1002b522.asm.txt",
+  "disassembly_insn_count": 14
+ },
+ {
+  "module": "RENDER.R32",
+  "address": "0x1002b585",
+  "candidate": {
+   "address": "0x1002b585",
+   "confidence": "strong",
+   "pointer_count": 4,
+   "origin": "pointer",
+   "code_bytes": 27,
+   "first_insn": "fstp st(0)"
+  },
+  "status": "decompiled_new_function",
+  "confirmed_missed": true,
+  "confirmed_missed_via": "decompiled_new_function",
+  "ghidra_existed_before": false,
+  "ghidra_name": "FUN_1002b585",
+  "ghidra_entry": "0x1002b585",
+  "ghidra_body_ranges": [
+   {
+    "start": "0x1002b585",
+    "end": "0x1002b59b"
+   },
+   {
+    "start": "0x1002e5a6",
+    "end": "0x1002e5ab"
+   }
+  ],
+  "ghidra_body_bytes": 27,
+  "decompile_completed": true,
+  "decompile_error": "",
+  "pseudocode_file": "decompiled-extra/RENDER.R32/functions/0x1002b585.c",
+  "pseudocode_bytes": 1038,
+  "pseudocode_chars": 1038,
+  "disassembly_file": "decompiled-extra/RENDER.R32/disassembly/0x1002b585.asm.txt",
+  "disassembly_insn_count": 13
+ },
+ {
+  "module": "RENDER.R32",
+  "address": "0x1002b5a2",
+  "candidate": {
+   "address": "0x1002b5a2",
+   "confidence": "strong",
+   "pointer_count": 3,
+   "origin": "pointer",
+   "code_bytes": 16,
+   "first_insn": "fstp st(0)"
+  },
+  "status": "decompiled_new_function",
+  "confirmed_missed": true,
+  "confirmed_missed_via": "decompiled_new_function",
+  "ghidra_existed_before": false,
+  "ghidra_name": "FUN_1002b5a2",
+  "ghidra_entry": "0x1002b5a2",
+  "ghidra_body_ranges": [
+   {
+    "start": "0x1002b5a2",
+    "end": "0x1002b5b2"
+   }
+  ],
+  "ghidra_body_bytes": 16,
+  "decompile_completed": true,
+  "decompile_error": "",
+  "pseudocode_file": "decompiled-extra/RENDER.R32/functions/0x1002b5a2.c",
+  "pseudocode_bytes": 856,
+  "pseudocode_chars": 856,
+  "disassembly_file": "decompiled-extra/RENDER.R32/disassembly/0x1002b5a2.asm.txt",
+  "disassembly_insn_count": 5
+ },
+ {
+  "module": "RENDER.R32",
+  "address": "0x1002b837",
+  "candidate": {
+   "address": "0x1002b837",
+   "confidence": "strong",
+   "pointer_count": 1,
+   "origin": "pointer",
+   "code_bytes": 10,
+   "first_insn": "or cl, cl"
+  },
+  "status": "decompiled_new_function",
+  "confirmed_missed": true,
+  "confirmed_missed_via": "decompiled_new_function",
+  "ghidra_existed_before": false,
+  "ghidra_name": "FUN_1002b837",
+  "ghidra_entry": "0x1002b837",
+  "ghidra_body_ranges": [
+   {
+    "start": "0x1002b837",
+    "end": "0x1002b83c"
+   },
+   {
+    "start": "0x1002b846",
+    "end": "0x1002b84b"
+   }
+  ],
+  "ghidra_body_bytes": 10,
+  "decompile_completed": true,
+  "decompile_error": "",
+  "pseudocode_file": "decompiled-extra/RENDER.R32/functions/0x1002b837.c",
+  "pseudocode_bytes": 1159,
+  "pseudocode_chars": 1159,
+  "disassembly_file": "decompiled-extra/RENDER.R32/disassembly/0x1002b837.asm.txt",
+  "disassembly_insn_count": 4
+ },
+ {
+  "module": "RENDER.R32",
+  "address": "0x1002b83c",
+  "candidate": {
+   "address": "0x1002b83c",
+   "confidence": "strong",
+   "pointer_count": 1,
+   "origin": "pointer",
+   "code_bytes": 22,
+   "first_insn": "ftst"
+  },
+  "status": "decompiled_new_function",
+  "confirmed_missed": true,
+  "confirmed_missed_via": "decompiled_new_function",
+  "ghidra_existed_before": false,
+  "ghidra_name": "FUN_1002b83c",
+  "ghidra_entry": "0x1002b83c",
+  "ghidra_body_ranges": [
+   {
+    "start": "0x1002b830",
+    "end": "0x1002b837"
+   },
+   {
+    "start": "0x1002b83c",
+    "end": "0x1002b84b"
+   }
+  ],
+  "ghidra_body_bytes": 22,
+  "decompile_completed": true,
+  "decompile_error": "",
+  "pseudocode_file": "decompiled-extra/RENDER.R32/functions/0x1002b83c.c",
+  "pseudocode_bytes": 1210,
+  "pseudocode_chars": 1210,
+  "disassembly_file": "decompiled-extra/RENDER.R32/disassembly/0x1002b83c.asm.txt",
+  "disassembly_insn_count": 11
+ },
+ {
+  "module": "RENDER.R32",
+  "address": "0x1002ba60",
+  "candidate": {
+   "address": "0x1002ba60",
+   "confidence": "strong",
+   "pointer_count": 1,
+   "origin": "pointer",
+   "code_bytes": 3,
+   "first_insn": "xor eax, eax"
+  },
+  "status": "decompiled_new_function",
+  "confirmed_missed": true,
+  "confirmed_missed_via": "decompiled_new_function",
+  "ghidra_existed_before": false,
+  "ghidra_name": "FUN_1002ba60",
+  "ghidra_entry": "0x1002ba60",
+  "ghidra_body_ranges": [
+   {
+    "start": "0x1002ba60",
+    "end": "0x1002ba63"
+   }
+  ],
+  "ghidra_body_bytes": 3,
+  "decompile_completed": true,
+  "decompile_error": "",
+  "pseudocode_file": "decompiled-extra/RENDER.R32/functions/0x1002ba60.c",
+  "pseudocode_bytes": 828,
+  "pseudocode_chars": 828,
+  "disassembly_file": "decompiled-extra/RENDER.R32/disassembly/0x1002ba60.asm.txt",
+  "disassembly_insn_count": 2
+ },
+ {
+  "module": "RENDER.R32",
+  "address": "0x1002db10",
+  "candidate": {
+   "address": "0x1002db10",
+   "confidence": "strong",
+   "pointer_count": 6,
+   "origin": "pointer",
+   "code_bytes": 11,
+   "first_insn": "push 2"
+  },
+  "status": "decompiled_new_function",
+  "confirmed_missed": true,
+  "confirmed_missed_via": "decompiled_new_function",
+  "ghidra_existed_before": false,
+  "ghidra_name": "FUN_1002db10",
+  "ghidra_entry": "0x1002db10",
+  "ghidra_body_ranges": [
+   {
+    "start": "0x1002db10",
+    "end": "0x1002db1b"
+   }
+  ],
+  "ghidra_body_bytes": 11,
+  "decompile_completed": true,
+  "decompile_error": "",
+  "pseudocode_file": "decompiled-extra/RENDER.R32/functions/0x1002db10.c",
+  "pseudocode_bytes": 834,
+  "pseudocode_chars": 834,
+  "disassembly_file": "decompiled-extra/RENDER.R32/disassembly/0x1002db10.asm.txt",
+  "disassembly_insn_count": 4
+ },
+ {
+  "module": "RENDER.R32",
+  "address": "0x1002f7f0",
+  "candidate": {
+   "address": "0x1002f7f0",
+   "confidence": "strong",
+   "pointer_count": 1,
+   "origin": "pointer",
+   "code_bytes": 172,
+   "first_insn": "cmp dword ptr [0x1003ac64], 0"
+  },
+  "status": "decompiled_new_function",
+  "confirmed_missed": true,
+  "confirmed_missed_via": "decompiled_new_function",
+  "ghidra_existed_before": false,
+  "ghidra_name": "FUN_1002f7f0",
+  "ghidra_entry": "0x1002f7f0",
+  "ghidra_body_ranges": [
+   {
+    "start": "0x1002f7f0",
+    "end": "0x1002f89c"
+   }
+  ],
+  "ghidra_body_bytes": 172,
+  "decompile_completed": true,
+  "decompile_error": "",
+  "pseudocode_file": "decompiled-extra/RENDER.R32/functions/0x1002f7f0.c",
+  "pseudocode_bytes": 1422,
+  "pseudocode_chars": 1422,
+  "disassembly_file": "decompiled-extra/RENDER.R32/disassembly/0x1002f7f0.asm.txt",
+  "disassembly_insn_count": 53
+ },
+ {
+  "module": "RENDER.R32",
+  "address": "0x100301d0",
+  "candidate": {
+   "address": "0x100301d0",
+   "confidence": "strong",
+   "pointer_count": 1,
+   "origin": "pointer",
+   "code_bytes": 239,
+   "first_insn": "cmp dword ptr [0x1003ac5c], 0"
+  },
+  "status": "decompiled_new_function",
+  "confirmed_missed": true,
+  "confirmed_missed_via": "decompiled_new_function",
+  "ghidra_existed_before": false,
+  "ghidra_name": "FUN_100301d0",
+  "ghidra_entry": "0x100301d0",
+  "ghidra_body_ranges": [
+   {
+    "start": "0x100301d0",
+    "end": "0x100302bf"
+   }
+  ],
+  "ghidra_body_bytes": 239,
+  "decompile_completed": true,
+  "decompile_error": "",
+  "pseudocode_file": "decompiled-extra/RENDER.R32/functions/0x100301d0.c",
+  "pseudocode_bytes": 1773,
+  "pseudocode_chars": 1773,
+  "disassembly_file": "decompiled-extra/RENDER.R32/disassembly/0x100301d0.asm.txt",
+  "disassembly_insn_count": 69
+ },
+ {
+  "module": "RENDER.R32",
+  "address": "0x10030780",
+  "candidate": {
+   "address": "0x10030780",
+   "confidence": "strong",
+   "pointer_count": 1,
+   "origin": "pointer",
+   "code_bytes": 3,
+   "first_insn": "xor eax, eax"
+  },
+  "status": "decompiled_new_function",
+  "confirmed_missed": true,
+  "confirmed_missed_via": "decompiled_new_function",
+  "ghidra_existed_before": false,
+  "ghidra_name": "FUN_10030780",
+  "ghidra_entry": "0x10030780",
+  "ghidra_body_ranges": [
+   {
+    "start": "0x10030780",
+    "end": "0x10030783"
+   }
+  ],
+  "ghidra_body_bytes": 3,
+  "decompile_completed": true,
+  "decompile_error": "",
+  "pseudocode_file": "decompiled-extra/RENDER.R32/functions/0x10030780.c",
+  "pseudocode_bytes": 828,
+  "pseudocode_chars": 828,
+  "disassembly_file": "decompiled-extra/RENDER.R32/disassembly/0x10030780.asm.txt",
+  "disassembly_insn_count": 2
+ },
+ {
+  "module": "RENDER.R32",
+  "address": "0x10030a20",
+  "candidate": {
+   "address": "0x10030a20",
+   "confidence": "strong",
+   "pointer_count": 1,
+   "origin": "pointer",
+   "code_bytes": 199,
+   "first_insn": "cmp dword ptr [0x10042c80], 0"
+  },
+  "status": "decompiled_new_function",
+  "confirmed_missed": true,
+  "confirmed_missed_via": "decompiled_new_function",
+  "ghidra_existed_before": false,
+  "ghidra_name": "FUN_10030a20",
+  "ghidra_entry": "0x10030a20",
+  "ghidra_body_ranges": [
+   {
+    "start": "0x10030a20",
+    "end": "0x10030ae7"
+   }
+  ],
+  "ghidra_body_bytes": 199,
+  "decompile_completed": true,
+  "decompile_error": "",
+  "pseudocode_file": "decompiled-extra/RENDER.R32/functions/0x10030a20.c",
+  "pseudocode_bytes": 1831,
+  "pseudocode_chars": 1831,
+  "disassembly_file": "decompiled-extra/RENDER.R32/disassembly/0x10030a20.asm.txt",
+  "disassembly_insn_count": 57
+ },
+ {
+  "module": "RENDER.R32",
+  "address": "0x10030af0",
+  "candidate": {
+   "address": "0x10030af0",
+   "confidence": "strong",
+   "pointer_count": 1,
+   "origin": "pointer",
+   "code_bytes": 20,
+   "first_insn": "call 0x10032af0"
+  },
+  "status": "decompiled_new_function",
+  "confirmed_missed": true,
+  "confirmed_missed_via": "decompiled_new_function",
+  "ghidra_existed_before": false,
+  "ghidra_name": "FUN_10030af0",
+  "ghidra_entry": "0x10030af0",
+  "ghidra_body_ranges": [
+   {
+    "start": "0x10030af0",
+    "end": "0x10030b04"
+   }
+  ],
+  "ghidra_body_bytes": 20,
+  "decompile_completed": true,
+  "decompile_error": "",
+  "pseudocode_file": "decompiled-extra/RENDER.R32/functions/0x10030af0.c",
+  "pseudocode_bytes": 1665,
+  "pseudocode_chars": 1665,
+  "disassembly_file": "decompiled-extra/RENDER.R32/disassembly/0x10030af0.asm.txt",
+  "disassembly_insn_count": 5
+ },
+ {
+  "module": "RENDER.R32",
+  "address": "0x10032af0",
+  "candidate": {
+   "address": "0x10032af0",
+   "confidence": "strong",
+   "pointer_count": 0,
+   "origin": "direct_call",
+   "code_bytes": 11,
+   "first_insn": "push 1"
+  },
+  "status": "decompiled_new_function",
+  "confirmed_missed": true,
+  "confirmed_missed_via": "decompiled_new_function",
+  "ghidra_existed_before": false,
+  "ghidra_name": "FUN_10032af0",
+  "ghidra_entry": "0x10032af0",
+  "ghidra_body_ranges": [
+   {
+    "start": "0x10032af0",
+    "end": "0x10032afb"
+   }
+  ],
+  "ghidra_body_bytes": 11,
+  "decompile_completed": true,
+  "decompile_error": "",
+  "pseudocode_file": "decompiled-extra/RENDER.R32/functions/0x10032af0.c",
+  "pseudocode_bytes": 833,
+  "pseudocode_chars": 833,
+  "disassembly_file": "decompiled-extra/RENDER.R32/disassembly/0x10032af0.asm.txt",
+  "disassembly_insn_count": 4
+ }
+]

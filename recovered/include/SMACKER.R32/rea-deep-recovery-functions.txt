@@ -1,0 +1,7 @@
+# SMACKER.R32 - REA deep-recovery functions (patched Ghidra 12.2 decompiler)
+# 3 contributing functions/blocks from ptrtargets/coderuns/tailcleanup/fragments passes.
+# Format: <address>  <signature>  [pass; entity kind; attributed new bytes; name]
+
+0x10001db4  void TAIL_10001db4(void)  [tailcleanup; named_function; +4 B; TAIL_10001db4]
+0x100029c8  void __fastcall switchD_100029a6::switchdataD_100029c8(undefined4 param_1,char param_2)  [ptrtargets; dispatch_or_case_block; +15 B; switchD_100029a6::switchdataD_100029c8]
+0x100029dc  void switchD_100029a6::switchdataD_100029dc(void)  [ptrtargets; dispatch_or_case_block; +20 B; switchD_100029a6::switchdataD_100029dc]

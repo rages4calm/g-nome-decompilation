@@ -1,0 +1,529 @@
+{
+  "checks": {
+    "sha256": "85e658d37dd4177463cc3cc0fd6a48e03ba34339195896122381f02f9c4e2d3c",
+    "size": 1131347,
+    "header_byte_sum_mod_256": 0,
+    "magic_low16": "0x4c37",
+    "header_size_high16": 424,
+    "version_word_at_0x56": 2,
+    "script_image_partition": {
+      "covered_bytes": 1020546,
+      "gaps": [],
+      "overlaps": 0
+    },
+    "raw_subfiles": {
+      "count": 80,
+      "all_exactly_covered": true,
+      "total_bytes": 78321793
+    },
+    "const_strings": {
+      "nonempty_count": 541,
+      "blob_size": 8605,
+      "first_offset": 0
+    }
+  },
+  "script_image_records": 4447,
+  "raw_records": 4993,
+  "raw_subfiles": {
+    "0": {
+      "path": "G-NOME.000",
+      "file_size": 14153571,
+      "records": 2123,
+      "covered_until": 14153571
+    },
+    "1": {
+      "path": "G-NOME.001",
+      "file_size": 20252339,
+      "records": 699,
+      "covered_until": 20252339
+    },
+    "2": {
+      "path": "G-NOME.002",
+      "file_size": 879407,
+      "records": 17,
+      "covered_until": 879407
+    },
+    "3": {
+      "path": "G-NOME.003",
+      "file_size": 877848,
+      "records": 16,
+      "covered_until": 877848
+    },
+    "4": {
+      "path": "G-NOME.004",
+      "file_size": 530232,
+      "records": 14,
+      "covered_until": 530232
+    },
+    "5": {
+      "path": "G-NOME.005",
+      "file_size": 619428,
+      "records": 171,
+      "covered_until": 619428
+    },
+    "6": {
+      "path": "G-NOME.006",
+      "file_size": 539772,
+      "records": 162,
+      "covered_until": 539772
+    },
+    "7": {
+      "path": "G-NOME.007",
+      "file_size": 604480,
+      "records": 159,
+      "covered_until": 604480
+    },
+    "8": {
+      "path": "G-NOME.008",
+      "file_size": 635092,
+      "records": 141,
+      "covered_until": 635092
+    },
+    "10": {
+      "path": "G-NOME.010",
+      "file_size": 1106273,
+      "records": 51,
+      "covered_until": 1106273
+    },
+    "11": {
+      "path": "G-NOME.011",
+      "file_size": 884137,
+      "records": 51,
+      "covered_until": 884137
+    },
+    "12": {
+      "path": "G-NOME.012",
+      "file_size": 1097871,
+      "records": 42,
+      "covered_until": 1097871
+    },
+    "13": {
+      "path": "G-NOME.013",
+      "file_size": 514133,
+      "records": 31,
+      "covered_until": 514133
+    },
+    "14": {
+      "path": "G-NOME.014",
+      "file_size": 527712,
+      "records": 23,
+      "covered_until": 527712
+    },
+    "15": {
+      "path": "G-NOME.015",
+      "file_size": 877497,
+      "records": 51,
+      "covered_until": 877497
+    },
+    "16": {
+      "path": "G-NOME.016",
+      "file_size": 1099720,
+      "records": 51,
+      "covered_until": 1099720
+    },
+    "17": {
+      "path": "G-NOME.017",
+      "file_size": 568370,
+      "records": 31,
+      "covered_until": 568370
+    },
+    "18": {
+      "path": "G-NOME.018",
+      "file_size": 505103,
+      "records": 23,
+      "covered_until": 505103
+    },
+    "19": {
+      "path": "G-NOME.019",
+      "file_size": 1147674,
+      "records": 51,
+      "covered_until": 1147674
+    },
+    "20": {
+      "path": "G-NOME.020",
+      "file_size": 1226309,
+      "records": 51,
+      "covered_until": 1226309
+    },
+    "21": {
+      "path": "G-NOME.021",
+      "file_size": 718748,
+      "records": 34,
+      "covered_until": 718748
+    },
+    "22": {
+      "path": "G-NOME.022",
+      "file_size": 1032025,
+      "records": 42,
+      "covered_until": 1032025
+    },
+    "23": {
+      "path": "G-NOME.023",
+      "file_size": 515798,
+      "records": 31,
+      "covered_until": 515798
+    },
+    "24": {
+      "path": "G-NOME.024",
+      "file_size": 1028516,
+      "records": 31,
+      "covered_until": 1028516
+    },
+    "25": {
+      "path": "G-NOME.025",
+      "file_size": 852040,
+      "records": 51,
+      "covered_until": 852040
+    },
+    "26": {
+      "path": "G-NOME.026",
+      "file_size": 1148976,
+      "records": 51,
+      "covered_until": 1148976
+    },
+    "27": {
+      "path": "G-NOME.027",
+      "file_size": 878773,
+      "records": 42,
+      "covered_until": 878773
+    },
+    "28": {
+      "path": "G-NOME.028",
+      "file_size": 500687,
+      "records": 31,
+      "covered_until": 500687
+    },
+    "29": {
+      "path": "G-NOME.029",
+      "file_size": 526976,
+      "records": 23,
+      "covered_until": 526976
+    },
+    "35": {
+      "path": "G-NOME.035",
+      "file_size": 80868,
+      "records": 36,
+      "covered_until": 80868
+    },
+    "36": {
+      "path": "G-NOME.036",
+      "file_size": 79776,
+      "records": 36,
+      "covered_until": 79776
+    },
+    "37": {
+      "path": "G-NOME.037",
+      "file_size": 79604,
+      "records": 36,
+      "covered_until": 79604
+    },
+    "38": {
+      "path": "G-NOME.038",
+      "file_size": 78160,
+      "records": 36,
+      "covered_until": 78160
+    },
+    "39": {
+      "path": "G-NOME.039",
+      "file_size": 119293,
+      "records": 5,
+      "covered_until": 119293
+    },
+    "40": {
+      "path": "G-NOME.040",
+      "file_size": 168551,
+      "records": 4,
+      "covered_until": 168551
+    },
+    "41": {
+      "path": "G-NOME.041",
+      "file_size": 510486,
+      "records": 10,
+      "covered_until": 510486
+    },
+    "42": {
+      "path": "G-NOME.042",
+      "file_size": 673428,
+      "records": 10,
+      "covered_until": 673428
+    },
+    "43": {
+      "path": "G-NOME.043",
+      "file_size": 469338,
+      "records": 8,
+      "covered_until": 469338
+    },
+    "44": {
+      "path": "G-NOME.044",
+      "file_size": 673070,
+      "records": 12,
+      "covered_until": 673070
+    },
+    "45": {
+      "path": "G-NOME.045",
+      "file_size": 544182,
+      "records": 15,
+      "covered_until": 544182
+    },
+    "46": {
+      "path": "G-NOME.046",
+      "file_size": 526802,
+      "records": 10,
+      "covered_until": 526802
+    },
+    "47": {
+      "path": "G-NOME.047",
+      "file_size": 555489,
+      "records": 14,
+      "covered_until": 555489
+    },
+    "48": {
+      "path": "G-NOME.048",
+      "file_size": 571042,
+      "records": 17,
+      "covered_until": 571042
+    },
+    "49": {
+      "path": "G-NOME.049",
+      "file_size": 675732,
+      "records": 19,
+      "covered_until": 675732
+    },
+    "50": {
+      "path": "G-NOME.050",
+      "file_size": 203501,
+      "records": 10,
+      "covered_until": 203501
+    },
+    "51": {
+      "path": "G-NOME.051",
+      "file_size": 757137,
+      "records": 20,
+      "covered_until": 757137
+    },
+    "52": {
+      "path": "G-NOME.052",
+      "file_size": 2247618,
+      "records": 25,
+      "covered_until": 2247618
+    },
+    "53": {
+      "path": "G-NOME.053",
+      "file_size": 1559715,
+      "records": 16,
+      "covered_until": 1559715
+    },
+    "54": {
+      "path": "G-NOME.054",
+      "file_size": 881783,
+      "records": 18,
+      "covered_until": 881783
+    },
+    "55": {
+      "path": "G-NOME.055",
+      "file_size": 504856,
+      "records": 10,
+      "covered_until": 504856
+    },
+    "56": {
+      "path": "G-NOME.056",
+      "file_size": 358496,
+      "records": 8,
+      "covered_until": 358496
+    },
+    "57": {
+      "path": "G-NOME.057",
+      "file_size": 1350750,
+      "records": 18,
+      "covered_until": 1350750
+    },
+    "58": {
+      "path": "G-NOME.058",
+      "file_size": 775302,
+      "records": 8,
+      "covered_until": 775302
+    },
+    "59": {
+      "path": "G-NOME.059",
+      "file_size": 350591,
+      "records": 7,
+      "covered_until": 350591
+    },
+    "60": {
+      "path": "G-NOME.060",
+      "file_size": 521607,
+      "records": 9,
+      "covered_until": 521607
+    },
+    "61": {
+      "path": "G-NOME.061",
+      "file_size": 348380,
+      "records": 6,
+      "covered_until": 348380
+    },
+    "71": {
+      "path": "G-NOME.071",
+      "file_size": 79879,
+      "records": 1,
+      "covered_until": 79879
+    },
+    "72": {
+      "path": "G-NOME.072",
+      "file_size": 84597,
+      "records": 1,
+      "covered_until": 84597
+    },
+    "73": {
+      "path": "G-NOME.073",
+      "file_size": 98569,
+      "records": 1,
+      "covered_until": 98569
+    },
+    "74": {
+      "path": "G-NOME.074",
+      "file_size": 83499,
+      "records": 1,
+      "covered_until": 83499
+    },
+    "75": {
+      "path": "G-NOME.075",
+      "file_size": 85500,
+      "records": 1,
+      "covered_until": 85500
+    },
+    "76": {
+      "path": "G-NOME.076",
+      "file_size": 101692,
+      "records": 1,
+      "covered_until": 101692
+    },
+    "77": {
+      "path": "G-NOME.077",
+      "file_size": 105219,
+      "records": 1,
+      "covered_until": 105219
+    },
+    "78": {
+      "path": "G-NOME.078",
+      "file_size": 97977,
+      "records": 1,
+      "covered_until": 97977
+    },
+    "79": {
+      "path": "G-NOME.079",
+      "file_size": 122560,
+      "records": 1,
+      "covered_until": 122560
+    },
+    "80": {
+      "path": "G-NOME.080",
+      "file_size": 131354,
+      "records": 1,
+      "covered_until": 131354
+    },
+    "81": {
+      "path": "G-NOME.081",
+      "file_size": 80716,
+      "records": 1,
+      "covered_until": 80716
+    },
+    "82": {
+      "path": "G-NOME.082",
+      "file_size": 96415,
+      "records": 1,
+      "covered_until": 96415
+    },
+    "88": {
+      "path": "G-NOME.088",
+      "file_size": 531872,
+      "records": 22,
+      "covered_until": 531872
+    },
+    "89": {
+      "path": "G-NOME.089",
+      "file_size": 597716,
+      "records": 22,
+      "covered_until": 597716
+    },
+    "90": {
+      "path": "G-NOME.090",
+      "file_size": 414740,
+      "records": 24,
+      "covered_until": 414740
+    },
+    "91": {
+      "path": "G-NOME.091",
+      "file_size": 473440,
+      "records": 22,
+      "covered_until": 473440
+    },
+    "92": {
+      "path": "G-NOME.092",
+      "file_size": 470960,
+      "records": 22,
+      "covered_until": 470960
+    },
+    "93": {
+      "path": "G-NOME.093",
+      "file_size": 371956,
+      "records": 26,
+      "covered_until": 371956
+    },
+    "94": {
+      "path": "G-NOME.094",
+      "file_size": 445044,
+      "records": 22,
+      "covered_until": 445044
+    },
+    "95": {
+      "path": "G-NOME.095",
+      "file_size": 533816,
+      "records": 22,
+      "covered_until": 533816
+    },
+    "96": {
+      "path": "G-NOME.096",
+      "file_size": 261760,
+      "records": 14,
+      "covered_until": 261760
+    },
+    "97": {
+      "path": "G-NOME.097",
+      "file_size": 483316,
+      "records": 22,
+      "covered_until": 483316
+    },
+    "98": {
+      "path": "G-NOME.098",
+      "file_size": 568512,
+      "records": 22,
+      "covered_until": 568512
+    },
+    "99": {
+      "path": "G-NOME.099",
+      "file_size": 485620,
+      "records": 24,
+      "covered_until": 485620
+    }
+  },
+  "type_counts": {
+    "0x01": 1240,
+    "0x02": 835,
+    "0x04": 333,
+    "0x07": 647,
+    "0x08": 154,
+    "0x09": 426,
+    "0x0a": 57,
+    "0x0b": 709,
+    "0x0c": 592,
+    "0x0d": 17,
+    "0x0e": 82,
+    "0x0f": 290,
+    "0x10": 66,
+    "0x11": 14,
+    "0x12": 95,
+    "0x13": 2342,
+    "0x14": 913,
+    "0x15": 628
+  }
+}

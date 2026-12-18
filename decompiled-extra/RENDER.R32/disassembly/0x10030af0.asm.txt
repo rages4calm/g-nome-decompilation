@@ -1,0 +1,5 @@
+10030af0  e8fb1f0000               CALL CALL 0x10032af0
+10030af5  803d60b0031000           CMP CMP byte ptr [0x1003b060],0x0
+10030afc  7405                     JZ JZ 0x10030b03
+10030afe  e99d1e0000               JMP JMP 0x100329a0
+10030b03  c3                       RET RET

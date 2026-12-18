@@ -1,0 +1,2616 @@
+{
+ "source": {
+  "plugin_names": {
+   "file_offset": 1125607,
+   "size": 21,
+   "format": "NUL-separated ASCII"
+  },
+  "extern_names": {
+   "file_offset": 1125628,
+   "size": 4495,
+   "format": "NUL-separated ASCII"
+  },
+  "plugin_ids": {
+   "file_offset": 1130123,
+   "size": 1224,
+   "format": "306 little-endian u32, index into plugin_names"
+  }
+ },
+ "evidence": [
+  "FUN_100104aa loads key resource 12 (plugin ids) and key resource 11 (extern names) and GetProcAddress's each name in the selected module.",
+  "FUN_100101c6 loads key resource 10 (plugin names), appends .r32, LoadLibraryA's each module.",
+  "FUN_10009b6c (ExternalCall wrapper) maps expression-call function index param_1 to extern table index param_1-0xFA.",
+  "FUN_10003f4b routes expression opcode 0x0d with resolved function index < 0xFA to the builtin switch FUN_10003fad, else to FUN_10009b6c."
+ ],
+ "plugins": [
+  "render",
+  "netgn",
+  "smacker"
+ ],
+ "plugin_id_counts": {
+  "render": 245,
+  "netgn": 55,
+  "smacker": 6
+ },
+ "extern_base_index": 250,
+ "count": 306,
+ "externs": [
+  {
+   "index": 0,
+   "function_index": 250,
+   "name": "AddGround",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 1,
+   "function_index": 251,
+   "name": "AddObject",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 13
+  },
+  {
+   "index": 2,
+   "function_index": 252,
+   "name": "AddStars",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 3,
+   "function_index": 253,
+   "name": "AllocLights",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 4,
+   "function_index": 254,
+   "name": "AllocObjects",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 1
+  },
+  {
+   "index": 5,
+   "function_index": 255,
+   "name": "AmputateClump",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 1
+  },
+  {
+   "index": 6,
+   "function_index": 256,
+   "name": "AnimateFrame",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 5
+  },
+  {
+   "index": 7,
+   "function_index": 257,
+   "name": "AnimateModelFrame",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 8
+  },
+  {
+   "index": 8,
+   "function_index": 258,
+   "name": "AttachCamera",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 11
+  },
+  {
+   "index": 9,
+   "function_index": 259,
+   "name": "ClumpToClump",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 2
+  },
+  {
+   "index": 10,
+   "function_index": 260,
+   "name": "CollisionClump",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 1
+  },
+  {
+   "index": 11,
+   "function_index": 261,
+   "name": "CollisionBounce",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 12,
+   "function_index": 262,
+   "name": "DamageRect",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 13,
+   "function_index": 263,
+   "name": "DefaultClumpHealths",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 1
+  },
+  {
+   "index": 14,
+   "function_index": 264,
+   "name": "DotProduct",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 7
+  },
+  {
+   "index": 15,
+   "function_index": 265,
+   "name": "DotProduct2D",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 2
+  },
+  {
+   "index": 16,
+   "function_index": 266,
+   "name": "ExplodeModel",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 4
+  },
+  {
+   "index": 17,
+   "function_index": 267,
+   "name": "FullRedraw",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 4
+  },
+  {
+   "index": 18,
+   "function_index": 268,
+   "name": "FreeAllObjects",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 1
+  },
+  {
+   "index": 19,
+   "function_index": 269,
+   "name": "FreeAllTextures",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 5
+  },
+  {
+   "index": 20,
+   "function_index": 270,
+   "name": "GetCameraPitch",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 2
+  },
+  {
+   "index": 21,
+   "function_index": 271,
+   "name": "GetCameraPos",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 1
+  },
+  {
+   "index": 22,
+   "function_index": 272,
+   "name": "GetCameraYaw",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 23,
+   "function_index": 273,
+   "name": "GetClumpDirection",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 24,
+   "function_index": 274,
+   "name": "GetFrameRate",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 7
+  },
+  {
+   "index": 25,
+   "function_index": 275,
+   "name": "GetNumClumps",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 4
+  },
+  {
+   "index": 26,
+   "function_index": 276,
+   "name": "GetNumFrames",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 27,
+   "function_index": 277,
+   "name": "GetObjectHeading",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 1
+  },
+  {
+   "index": 28,
+   "function_index": 278,
+   "name": "GetObjectPosition",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 25
+  },
+  {
+   "index": 29,
+   "function_index": 279,
+   "name": "GetProperty",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 1336
+  },
+  {
+   "index": 30,
+   "function_index": 280,
+   "name": "GetRadius",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 12
+  },
+  {
+   "index": 31,
+   "function_index": 281,
+   "name": "GetTextureNumFrames",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 32,
+   "function_index": 282,
+   "name": "GetUpdateScript",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 8
+  },
+  {
+   "index": 33,
+   "function_index": 283,
+   "name": "GetVelocityForward",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 34,
+   "function_index": 284,
+   "name": "IncrementObjectPitch",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 35,
+   "function_index": 285,
+   "name": "IncrementObjectRoll",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 36,
+   "function_index": 286,
+   "name": "IncrementObjectYaw",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 37,
+   "function_index": 287,
+   "name": "Init3D",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 1
+  },
+  {
+   "index": 38,
+   "function_index": 288,
+   "name": "LightAddPoint",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 39,
+   "function_index": 289,
+   "name": "LightAddDirectional",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 40,
+   "function_index": 290,
+   "name": "LightAddConical",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 41,
+   "function_index": 291,
+   "name": "LightAttachToClump",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 42,
+   "function_index": 292,
+   "name": "LightSetBrightness",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 43,
+   "function_index": 293,
+   "name": "LightSetColor",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 44,
+   "function_index": 294,
+   "name": "LightSetConeAngle",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 45,
+   "function_index": 295,
+   "name": "LightSetPosition",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 46,
+   "function_index": 296,
+   "name": "LightSetState",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 47,
+   "function_index": 297,
+   "name": "LightSetVector",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 48,
+   "function_index": 298,
+   "name": "LinkModel",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 68
+  },
+  {
+   "index": 49,
+   "function_index": 299,
+   "name": "ListCreate",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 106
+  },
+  {
+   "index": 50,
+   "function_index": 300,
+   "name": "ListDestroy",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 302
+  },
+  {
+   "index": 51,
+   "function_index": 301,
+   "name": "ListElemPosition",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 21
+  },
+  {
+   "index": 52,
+   "function_index": 302,
+   "name": "ListGetElem",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 70
+  },
+  {
+   "index": 53,
+   "function_index": 303,
+   "name": "ListIterate",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 3
+  },
+  {
+   "index": 54,
+   "function_index": 304,
+   "name": "ListLength",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 4
+  },
+  {
+   "index": 55,
+   "function_index": 305,
+   "name": "ListSetElem",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 51
+  },
+  {
+   "index": 56,
+   "function_index": 306,
+   "name": "ListAdd",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 13
+  },
+  {
+   "index": 57,
+   "function_index": 307,
+   "name": "ListRemove",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 58,
+   "function_index": 308,
+   "name": "MoveInCircle",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 8
+  },
+  {
+   "index": 59,
+   "function_index": 309,
+   "name": "MoveSubClumpToFace",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 3
+  },
+  {
+   "index": 60,
+   "function_index": 310,
+   "name": "MoveToEvade",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 1
+  },
+  {
+   "index": 61,
+   "function_index": 311,
+   "name": "MoveToFlock",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 1
+  },
+  {
+   "index": 62,
+   "function_index": 312,
+   "name": "MoveToFollow",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 1
+  },
+  {
+   "index": 63,
+   "function_index": 313,
+   "name": "MoveToParallel",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 1
+  },
+  {
+   "index": 64,
+   "function_index": 314,
+   "name": "MoveToPursue",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 1
+  },
+  {
+   "index": 65,
+   "function_index": 315,
+   "name": "MoveToTrueLead",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 1
+  },
+  {
+   "index": 66,
+   "function_index": 316,
+   "name": "ObjectDeviate",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 67,
+   "function_index": 317,
+   "name": "ObjectDistance",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 51
+  },
+  {
+   "index": 68,
+   "function_index": 318,
+   "name": "ObjectMoveForwardUp",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 69,
+   "function_index": 319,
+   "name": "ObjectMoveUp",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 70,
+   "function_index": 320,
+   "name": "ObjectPitch",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 1
+  },
+  {
+   "index": 71,
+   "function_index": 321,
+   "name": "ObjectPitchAbsolute",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 72,
+   "function_index": 322,
+   "name": "ObjectPlayWave",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 10
+  },
+  {
+   "index": 73,
+   "function_index": 323,
+   "name": "ObjectSetScene",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 17
+  },
+  {
+   "index": 74,
+   "function_index": 324,
+   "name": "ObjectSetState",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 50
+  },
+  {
+   "index": 75,
+   "function_index": 325,
+   "name": "ObjectSortFlag",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 3
+  },
+  {
+   "index": 76,
+   "function_index": 326,
+   "name": "ObjectYaw",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 4
+  },
+  {
+   "index": 77,
+   "function_index": 327,
+   "name": "ObjectYawAbsolute",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 78,
+   "function_index": 328,
+   "name": "OrientModels",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 8
+  },
+  {
+   "index": 79,
+   "function_index": 329,
+   "name": "Pause3D",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 12
+  },
+  {
+   "index": 80,
+   "function_index": 330,
+   "name": "Resume3D",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 5
+  },
+  {
+   "index": 81,
+   "function_index": 331,
+   "name": "PointAt",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 2
+  },
+  {
+   "index": 82,
+   "function_index": 332,
+   "name": "PointAtXZ",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 1
+  },
+  {
+   "index": 83,
+   "function_index": 333,
+   "name": "QueryClumpList",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 2
+  },
+  {
+   "index": 84,
+   "function_index": 334,
+   "name": "RadarClear",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 1
+  },
+  {
+   "index": 85,
+   "function_index": 335,
+   "name": "RadarDraw",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 1
+  },
+  {
+   "index": 86,
+   "function_index": 336,
+   "name": "RemoveGround",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 87,
+   "function_index": 337,
+   "name": "RenderToBitmap",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 4
+  },
+  {
+   "index": 88,
+   "function_index": 338,
+   "name": "ReplaceClump",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 1
+  },
+  {
+   "index": 89,
+   "function_index": 339,
+   "name": "RevertPosition",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 5
+  },
+  {
+   "index": 90,
+   "function_index": 340,
+   "name": "RotateSubClump",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 7
+  },
+  {
+   "index": 91,
+   "function_index": 341,
+   "name": "ScreenToXZ",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 92,
+   "function_index": 342,
+   "name": "XZToScreen",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 2
+  },
+  {
+   "index": 93,
+   "function_index": 343,
+   "name": "SetAnimatedTexture",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 3
+  },
+  {
+   "index": 94,
+   "function_index": 344,
+   "name": "SetAnimation",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 95,
+   "function_index": 345,
+   "name": "SetBackgroundColor",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 4
+  },
+  {
+   "index": 96,
+   "function_index": 346,
+   "name": "SetBackProcess",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 5
+  },
+  {
+   "index": 97,
+   "function_index": 347,
+   "name": "SetCamera",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 2
+  },
+  {
+   "index": 98,
+   "function_index": 348,
+   "name": "SetCameraBackdrop",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 1
+  },
+  {
+   "index": 99,
+   "function_index": 349,
+   "name": "SetCameraClipping",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 4
+  },
+  {
+   "index": 100,
+   "function_index": 350,
+   "name": "SetCameraPitch",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 8
+  },
+  {
+   "index": 101,
+   "function_index": 351,
+   "name": "SetCameraViewwindow",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 102,
+   "function_index": 352,
+   "name": "SetCameraYaw",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 5
+  },
+  {
+   "index": 103,
+   "function_index": 353,
+   "name": "SetClumpHints",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 29
+  },
+  {
+   "index": 104,
+   "function_index": 354,
+   "name": "SetFogDepthColor",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 2
+  },
+  {
+   "index": 105,
+   "function_index": 355,
+   "name": "SetGroundFlag",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 1
+  },
+  {
+   "index": 106,
+   "function_index": 356,
+   "name": "SetGravity",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 5
+  },
+  {
+   "index": 107,
+   "function_index": 357,
+   "name": "SetLevel",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 19
+  },
+  {
+   "index": 108,
+   "function_index": 358,
+   "name": "SetMaxAccel",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 24
+  },
+  {
+   "index": 109,
+   "function_index": 359,
+   "name": "SetMaxAngularAccel",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 40
+  },
+  {
+   "index": 110,
+   "function_index": 360,
+   "name": "SetMaxAngularVelocity",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 42
+  },
+  {
+   "index": 111,
+   "function_index": 361,
+   "name": "SetModelDimensions",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 73
+  },
+  {
+   "index": 112,
+   "function_index": 362,
+   "name": "SetModelTexture",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 6
+  },
+  {
+   "index": 113,
+   "function_index": 363,
+   "name": "SetObjectDirection",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 114,
+   "function_index": 364,
+   "name": "SetObjectDirAbs",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 115,
+   "function_index": 365,
+   "name": "SetObjectFramerate",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 2
+  },
+  {
+   "index": 116,
+   "function_index": 366,
+   "name": "SetObjectMotion",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 117,
+   "function_index": 367,
+   "name": "SetObjOpacity",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 2
+  },
+  {
+   "index": 118,
+   "function_index": 368,
+   "name": "SetObjPerspective",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 9
+  },
+  {
+   "index": 119,
+   "function_index": 369,
+   "name": "SetObjDoubleface",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 6
+  },
+  {
+   "index": 120,
+   "function_index": 370,
+   "name": "SetPosition",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 16
+  },
+  {
+   "index": 121,
+   "function_index": 371,
+   "name": "SetPositionInFront",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 122,
+   "function_index": 372,
+   "name": "SetProperty",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 1962
+  },
+  {
+   "index": 123,
+   "function_index": 373,
+   "name": "SetRadius",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 15
+  },
+  {
+   "index": 124,
+   "function_index": 374,
+   "name": "SetScaleFactor",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 125,
+   "function_index": 375,
+   "name": "SetTargetAxis",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 3
+  },
+  {
+   "index": 126,
+   "function_index": 376,
+   "name": "SetTargetAxisAngle",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 4
+  },
+  {
+   "index": 127,
+   "function_index": 377,
+   "name": "SetTargetTwist",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 1
+  },
+  {
+   "index": 128,
+   "function_index": 378,
+   "name": "SetTargetTwistAngle",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 6
+  },
+  {
+   "index": 129,
+   "function_index": 379,
+   "name": "SetTextureFrame",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 4
+  },
+  {
+   "index": 130,
+   "function_index": 380,
+   "name": "SetUpdateScript",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 126
+  },
+  {
+   "index": 131,
+   "function_index": 381,
+   "name": "SetVelocityForward",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 8
+  },
+  {
+   "index": 132,
+   "function_index": 382,
+   "name": "SetVelocityXZ",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 133,
+   "function_index": 383,
+   "name": "SphericalToRectangular",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 3
+  },
+  {
+   "index": 134,
+   "function_index": 384,
+   "name": "Srand",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 3
+  },
+  {
+   "index": 135,
+   "function_index": 385,
+   "name": "StepTwist",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 2
+  },
+  {
+   "index": 136,
+   "function_index": 386,
+   "name": "TurnOffTextures",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 137,
+   "function_index": 387,
+   "name": "UpdateAnimTex",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 1
+  },
+  {
+   "index": 138,
+   "function_index": 388,
+   "name": "UpdateAnimTexCycle",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 2
+  },
+  {
+   "index": 139,
+   "function_index": 389,
+   "name": "UpdateFrameCycle",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 140,
+   "function_index": 390,
+   "name": "UpdateFrameTerm",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 141,
+   "function_index": 391,
+   "name": "UpdateGroundCheck",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 3
+  },
+  {
+   "index": 142,
+   "function_index": 392,
+   "name": "UpdateGroundHeight",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 143,
+   "function_index": 393,
+   "name": "UpdateOrient",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 144,
+   "function_index": 394,
+   "name": "UpdateLOD",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 2
+  },
+  {
+   "index": 145,
+   "function_index": 395,
+   "name": "UpdatePos",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 1
+  },
+  {
+   "index": 146,
+   "function_index": 396,
+   "name": "UpdatePosOrient",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 26
+  },
+  {
+   "index": 147,
+   "function_index": 397,
+   "name": "UpdateTimeStep",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 1
+  },
+  {
+   "index": 148,
+   "function_index": 398,
+   "name": "UpdateCollideCheck",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 1
+  },
+  {
+   "index": 149,
+   "function_index": 399,
+   "name": "ViewportCrop",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 40
+  },
+  {
+   "index": 150,
+   "function_index": 400,
+   "name": "PickObject",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 151,
+   "function_index": 401,
+   "name": "animationSetupProps",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 1
+  },
+  {
+   "index": 152,
+   "function_index": 402,
+   "name": "createAnimationList",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 2
+  },
+  {
+   "index": 153,
+   "function_index": 403,
+   "name": "removeAnimations",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 1
+  },
+  {
+   "index": 154,
+   "function_index": 404,
+   "name": "addAnimation",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 120
+  },
+  {
+   "index": 155,
+   "function_index": 405,
+   "name": "installAnimation",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 156,
+   "function_index": 406,
+   "name": "installAnimationType",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 24
+  },
+  {
+   "index": 157,
+   "function_index": 407,
+   "name": "doAnimationUpdate",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 158,
+   "function_index": 408,
+   "name": "addTrigger",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 124
+  },
+  {
+   "index": 159,
+   "function_index": 409,
+   "name": "getCurrentAnimationType",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 9
+  },
+  {
+   "index": 160,
+   "function_index": 410,
+   "name": "findAnimationType",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 161,
+   "function_index": 411,
+   "name": "setLOD",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 10
+  },
+  {
+   "index": 162,
+   "function_index": 412,
+   "name": "ApproachTargetSpeed",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 1
+  },
+  {
+   "index": 163,
+   "function_index": 413,
+   "name": "setTaskProps",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 1
+  },
+  {
+   "index": 164,
+   "function_index": 414,
+   "name": "getTaskField",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 64
+  },
+  {
+   "index": 165,
+   "function_index": 415,
+   "name": "setTaskField",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 17
+  },
+  {
+   "index": 166,
+   "function_index": 416,
+   "name": "clearTask",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 2
+  },
+  {
+   "index": 167,
+   "function_index": 417,
+   "name": "clearTaskList",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 11
+  },
+  {
+   "index": 168,
+   "function_index": 418,
+   "name": "doNextTask",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 1
+  },
+  {
+   "index": 169,
+   "function_index": 419,
+   "name": "setCurrentTask",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 38
+  },
+  {
+   "index": 170,
+   "function_index": 420,
+   "name": "setNextTask",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 7
+  },
+  {
+   "index": 171,
+   "function_index": 421,
+   "name": "insertTask",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 69
+  },
+  {
+   "index": 172,
+   "function_index": 422,
+   "name": "TaskSetHighestIndex",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 1
+  },
+  {
+   "index": 173,
+   "function_index": 423,
+   "name": "completeTask",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 32
+  },
+  {
+   "index": 174,
+   "function_index": 424,
+   "name": "changeTaskPriority",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 175,
+   "function_index": 425,
+   "name": "existsGoal",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 15
+  },
+  {
+   "index": 176,
+   "function_index": 426,
+   "name": "activateGoal",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 11
+  },
+  {
+   "index": 177,
+   "function_index": 427,
+   "name": "equalizeGoalPriorities",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 178,
+   "function_index": 428,
+   "name": "getHighestPriority",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 11
+  },
+  {
+   "index": 179,
+   "function_index": 429,
+   "name": "getLowestPriority",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 180,
+   "function_index": 430,
+   "name": "MakeSpriteDraw",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 1
+  },
+  {
+   "index": 181,
+   "function_index": 431,
+   "name": "MakeSpriteExtern",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 15
+  },
+  {
+   "index": 182,
+   "function_index": 432,
+   "name": "AllocHotspots",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 2
+  },
+  {
+   "index": 183,
+   "function_index": 433,
+   "name": "AddHotSpot",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 2
+  },
+  {
+   "index": 184,
+   "function_index": 434,
+   "name": "CheckPositionCollision",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 185,
+   "function_index": 435,
+   "name": "ClearAllHotspots",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 186,
+   "function_index": 436,
+   "name": "ClearHotSpotFlag",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 187,
+   "function_index": 437,
+   "name": "CollideHotSpot",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 188,
+   "function_index": 438,
+   "name": "DestroyAllHotspots",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 2
+  },
+  {
+   "index": 189,
+   "function_index": 439,
+   "name": "GetHotSpotFlags",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 1
+  },
+  {
+   "index": 190,
+   "function_index": 440,
+   "name": "GetHotSpotHeight",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 191,
+   "function_index": 441,
+   "name": "GetHotSpotType",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 192,
+   "function_index": 442,
+   "name": "GetNumHotSpots",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 193,
+   "function_index": 443,
+   "name": "GetCallbackParm",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 7
+  },
+  {
+   "index": 194,
+   "function_index": 444,
+   "name": "ObjectPositionCollision",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 1
+  },
+  {
+   "index": 195,
+   "function_index": 445,
+   "name": "SetCallbackID",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 196,
+   "function_index": 446,
+   "name": "SetCallbackParm",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 197,
+   "function_index": 447,
+   "name": "SetHotSpotFlags",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 1
+  },
+  {
+   "index": 198,
+   "function_index": 448,
+   "name": "SetHotSpotHeight",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 6
+  },
+  {
+   "index": 199,
+   "function_index": 449,
+   "name": "SetHotSpotType",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 200,
+   "function_index": 450,
+   "name": "DeflectHotspot",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 2
+  },
+  {
+   "index": 201,
+   "function_index": 451,
+   "name": "DeflectObject",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 1
+  },
+  {
+   "index": 202,
+   "function_index": 452,
+   "name": "FastmovingHotspotCollide",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 203,
+   "function_index": 453,
+   "name": "SetHotSpotRadius",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 2
+  },
+  {
+   "index": 204,
+   "function_index": 454,
+   "name": "SetHotSpotXYZ",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 1
+  },
+  {
+   "index": 205,
+   "function_index": 455,
+   "name": "StopProjectileObject",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 4
+  },
+  {
+   "index": 206,
+   "function_index": 456,
+   "name": "FileOpen",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 10
+  },
+  {
+   "index": 207,
+   "function_index": 457,
+   "name": "FileClose",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 14
+  },
+  {
+   "index": 208,
+   "function_index": 458,
+   "name": "FileGetC",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 4
+  },
+  {
+   "index": 209,
+   "function_index": 459,
+   "name": "FilePutC",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 210,
+   "function_index": 460,
+   "name": "FileGetS",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 211,
+   "function_index": 461,
+   "name": "FilePutS",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 212,
+   "function_index": 462,
+   "name": "FileGetL",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 7
+  },
+  {
+   "index": 213,
+   "function_index": 463,
+   "name": "FilePutL",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 5
+  },
+  {
+   "index": 214,
+   "function_index": 464,
+   "name": "FileRead",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 4
+  },
+  {
+   "index": 215,
+   "function_index": 465,
+   "name": "FileWrite",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 216,
+   "function_index": 466,
+   "name": "FileSeek",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 5
+  },
+  {
+   "index": 217,
+   "function_index": 467,
+   "name": "FileLength",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 218,
+   "function_index": 468,
+   "name": "DSPlayWave",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 49
+  },
+  {
+   "index": 219,
+   "function_index": 469,
+   "name": "DSStopWave",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 26
+  },
+  {
+   "index": 220,
+   "function_index": 470,
+   "name": "DSGetVolume",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 221,
+   "function_index": 471,
+   "name": "DSSetVolume",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 222,
+   "function_index": 472,
+   "name": "DSGetPan",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 223,
+   "function_index": 473,
+   "name": "DSSetPan",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 224,
+   "function_index": 474,
+   "name": "DSLoadWave",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 11
+  },
+  {
+   "index": 225,
+   "function_index": 475,
+   "name": "DSUnloadWave",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 36
+  },
+  {
+   "index": 226,
+   "function_index": 476,
+   "name": "DSGetDSObj",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 227,
+   "function_index": 477,
+   "name": "DSPauseAudio",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 8
+  },
+  {
+   "index": 228,
+   "function_index": 478,
+   "name": "DSSetFormatPrimary",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 229,
+   "function_index": 479,
+   "name": "DSDeInitWavePlay",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 1
+  },
+  {
+   "index": 230,
+   "function_index": 480,
+   "name": "DSInitWavePlay",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 2
+  },
+  {
+   "index": 231,
+   "function_index": 481,
+   "name": "BFDrawText",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 232,
+   "function_index": 482,
+   "name": "BFDrawTextShadow",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 233,
+   "function_index": 483,
+   "name": "BFClearRect",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 234,
+   "function_index": 484,
+   "name": "BFRepaintRect",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 0
+  },
+  {
+   "index": 235,
+   "function_index": 485,
+   "name": "EnableJoystick",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 15
+  },
+  {
+   "index": 236,
+   "function_index": 486,
+   "name": "MapActionKeys",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 2
+  },
+  {
+   "index": 237,
+   "function_index": 487,
+   "name": "CheckActionState",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 33
+  },
+  {
+   "index": 238,
+   "function_index": 488,
+   "name": "RangeJoystickAxis",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 1
+  },
+  {
+   "index": 239,
+   "function_index": 489,
+   "name": "CaptureKey",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 1
+  },
+  {
+   "index": 240,
+   "function_index": 490,
+   "name": "SetPauseScript",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 14
+  },
+  {
+   "index": 241,
+   "function_index": 491,
+   "name": "MouseOnOff",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 17
+  },
+  {
+   "index": 242,
+   "function_index": 492,
+   "name": "Decrement_Recharge_Timers",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 1
+  },
+  {
+   "index": 243,
+   "function_index": 493,
+   "name": "Process_Sector_Collisions",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 1
+  },
+  {
+   "index": 244,
+   "function_index": 494,
+   "name": "Projectile_Update",
+   "plugin_id": 0,
+   "plugin_name": "render",
+   "observed_calls": 1
+  },
+  {
+   "index": 245,
+   "function_index": 495,
+   "name": "DPIsValidVersion",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 0
+  },
+  {
+   "index": 246,
+   "function_index": 496,
+   "name": "DPCheckForConnect",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 0
+  },
+  {
+   "index": 247,
+   "function_index": 497,
+   "name": "DPEnumProviders",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 1
+  },
+  {
+   "index": 248,
+   "function_index": 498,
+   "name": "DPInit",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 2
+  },
+  {
+   "index": 249,
+   "function_index": 499,
+   "name": "DPInitINetAddress",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 0
+  },
+  {
+   "index": 250,
+   "function_index": 500,
+   "name": "DPInitPhoneAddress",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 0
+  },
+  {
+   "index": 251,
+   "function_index": 501,
+   "name": "DPInitSerialAddress",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 0
+  },
+  {
+   "index": 252,
+   "function_index": 502,
+   "name": "DPEnumSessions",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 2
+  },
+  {
+   "index": 253,
+   "function_index": 503,
+   "name": "DPEnableNewPlayers",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 1
+  },
+  {
+   "index": 254,
+   "function_index": 504,
+   "name": "DPEnumInSession",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 2
+  },
+  {
+   "index": 255,
+   "function_index": 505,
+   "name": "DPJoinSession",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 1
+  },
+  {
+   "index": 256,
+   "function_index": 506,
+   "name": "DPCreateSession",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 1
+  },
+  {
+   "index": 257,
+   "function_index": 507,
+   "name": "DPClose",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 7
+  },
+  {
+   "index": 258,
+   "function_index": 508,
+   "name": "DPEnumPlayers",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 4
+  },
+  {
+   "index": 259,
+   "function_index": 509,
+   "name": "DPCreatePlayer",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 1
+  },
+  {
+   "index": 260,
+   "function_index": 510,
+   "name": "DPDestroyPlayer",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 6
+  },
+  {
+   "index": 261,
+   "function_index": 511,
+   "name": "DPDeInit",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 4
+  },
+  {
+   "index": 262,
+   "function_index": 512,
+   "name": "DPGetMaxBufLen",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 0
+  },
+  {
+   "index": 263,
+   "function_index": 513,
+   "name": "DPGetNumPlayers",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 0
+  },
+  {
+   "index": 264,
+   "function_index": 514,
+   "name": "DPGetPlayerInfo",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 4
+  },
+  {
+   "index": 265,
+   "function_index": 515,
+   "name": "DPSendMsg",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 16
+  },
+  {
+   "index": 266,
+   "function_index": 516,
+   "name": "DPReceiveMsg",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 2
+  },
+  {
+   "index": 267,
+   "function_index": 517,
+   "name": "DPStrToBuf",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 3
+  },
+  {
+   "index": 268,
+   "function_index": 518,
+   "name": "DPBufToStr",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 3
+  },
+  {
+   "index": 269,
+   "function_index": 519,
+   "name": "DPGetIndex",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 1
+  },
+  {
+   "index": 270,
+   "function_index": 520,
+   "name": "DPPlayerIsHost",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 20
+  },
+  {
+   "index": 271,
+   "function_index": 521,
+   "name": "NetDPListen",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 5
+  },
+  {
+   "index": 272,
+   "function_index": 522,
+   "name": "NetDPSendCreDO",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 1
+  },
+  {
+   "index": 273,
+   "function_index": 523,
+   "name": "NetDPSendUpdDO",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 1
+  },
+  {
+   "index": 274,
+   "function_index": 524,
+   "name": "NetDPSendUpdNDO",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 2
+  },
+  {
+   "index": 275,
+   "function_index": 525,
+   "name": "NetDPDelta",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 1
+  },
+  {
+   "index": 276,
+   "function_index": 526,
+   "name": "NetDPSendDestObj",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 1
+  },
+  {
+   "index": 277,
+   "function_index": 527,
+   "name": "NetDPSendDamage",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 1
+  },
+  {
+   "index": 278,
+   "function_index": 528,
+   "name": "NetDPSendIFF",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 3
+  },
+  {
+   "index": 279,
+   "function_index": 529,
+   "name": "NetDPSendMsg",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 16
+  },
+  {
+   "index": 280,
+   "function_index": 530,
+   "name": "NetDPGetMsg",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 1
+  },
+  {
+   "index": 281,
+   "function_index": 531,
+   "name": "NetDPGetLocalID",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 14
+  },
+  {
+   "index": 282,
+   "function_index": 532,
+   "name": "NetDPProcessMessage",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 21
+  },
+  {
+   "index": 283,
+   "function_index": 533,
+   "name": "NetDPGetIndx",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 1
+  },
+  {
+   "index": 284,
+   "function_index": 534,
+   "name": "NetDPGetType",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 1
+  },
+  {
+   "index": 285,
+   "function_index": 535,
+   "name": "NetDPGetTarget",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 11
+  },
+  {
+   "index": 286,
+   "function_index": 536,
+   "name": "NetDPGetTag",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 1
+  },
+  {
+   "index": 287,
+   "function_index": 537,
+   "name": "NetDPGetArmor",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 1
+  },
+  {
+   "index": 288,
+   "function_index": 538,
+   "name": "NetDPGetHealth",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 1
+  },
+  {
+   "index": 289,
+   "function_index": 539,
+   "name": "NetDPGetParent",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 1
+  },
+  {
+   "index": 290,
+   "function_index": 540,
+   "name": "NetDPGetSeed",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 1
+  },
+  {
+   "index": 291,
+   "function_index": 541,
+   "name": "NetDPGetKiller",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 4
+  },
+  {
+   "index": 292,
+   "function_index": 542,
+   "name": "NetDPSendPleaseKill",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 1
+  },
+  {
+   "index": 293,
+   "function_index": 543,
+   "name": "NetDPGetShields",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 1
+  },
+  {
+   "index": 294,
+   "function_index": 544,
+   "name": "NetDPSendStole",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 1
+  },
+  {
+   "index": 295,
+   "function_index": 545,
+   "name": "NetDPSendHitched",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 1
+  },
+  {
+   "index": 296,
+   "function_index": 546,
+   "name": "NetDPSendSteal",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 1
+  },
+  {
+   "index": 297,
+   "function_index": 547,
+   "name": "NetDPSendEject",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 2
+  },
+  {
+   "index": 298,
+   "function_index": 548,
+   "name": "NetDPLostConnect",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 0
+  },
+  {
+   "index": 299,
+   "function_index": 549,
+   "name": "NetDPGetInstance",
+   "plugin_id": 1,
+   "plugin_name": "netgn",
+   "observed_calls": 4
+  },
+  {
+   "index": 300,
+   "function_index": 550,
+   "name": "SmackerSetupView",
+   "plugin_id": 2,
+   "plugin_name": "smacker",
+   "observed_calls": 1
+  },
+  {
+   "index": 301,
+   "function_index": 551,
+   "name": "SmackerPlayAnimation",
+   "plugin_id": 2,
+   "plugin_name": "smacker",
+   "observed_calls": 1
+  },
+  {
+   "index": 302,
+   "function_index": 552,
+   "name": "SmackerSetScreenRes",
+   "plugin_id": 2,
+   "plugin_name": "smacker",
+   "observed_calls": 0
+  },
+  {
+   "index": 303,
+   "function_index": 553,
+   "name": "SmackerUnload",
+   "plugin_id": 2,
+   "plugin_name": "smacker",
+   "observed_calls": 3
+  },
+  {
+   "index": 304,
+   "function_index": 554,
+   "name": "SmackerMessageBox",
+   "plugin_id": 2,
+   "plugin_name": "smacker",
+   "observed_calls": 0
+  },
+  {
+   "index": 305,
+   "function_index": 555,
+   "name": "SmackerActive",
+   "plugin_id": 2,
+   "plugin_name": "smacker",
+   "observed_calls": 1
+  }
+ ],
+ "observed": {
+  "external_call_expression_count": 9420,
+  "builtin_call_expression_count": 3518,
+  "builtin_call_sites_named": 3518,
+  "mapped_extern_call_count": 5902,
+  "extern_calls_out_of_range": 0,
+  "top_called_externs": [
+   {
+    "index": 122,
+    "name": "SetProperty",
+    "plugin": "render",
+    "calls": 1962
+   },
+   {
+    "index": 29,
+    "name": "GetProperty",
+    "plugin": "render",
+    "calls": 1336
+   },
+   {
+    "index": 50,
+    "name": "ListDestroy",
+    "plugin": "render",
+    "calls": 302
+   },
+   {
+    "index": 130,
+    "name": "SetUpdateScript",
+    "plugin": "render",
+    "calls": 126
+   },
+   {
+    "index": 158,
+    "name": "addTrigger",
+    "plugin": "render",
+    "calls": 124
+   },
+   {
+    "index": 154,
+    "name": "addAnimation",
+    "plugin": "render",
+    "calls": 120
+   },
+   {
+    "index": 49,
+    "name": "ListCreate",
+    "plugin": "render",
+    "calls": 106
+   },
+   {
+    "index": 111,
+    "name": "SetModelDimensions",
+    "plugin": "render",
+    "calls": 73
+   },
+   {
+    "index": 52,
+    "name": "ListGetElem",
+    "plugin": "render",
+    "calls": 70
+   },
+   {
+    "index": 171,
+    "name": "insertTask",
+    "plugin": "render",
+    "calls": 69
+   },
+   {
+    "index": 48,
+    "name": "LinkModel",
+    "plugin": "render",
+    "calls": 68
+   },
+   {
+    "index": 164,
+    "name": "getTaskField",
+    "plugin": "render",
+    "calls": 64
+   },
+   {
+    "index": 55,
+    "name": "ListSetElem",
+    "plugin": "render",
+    "calls": 51
+   },
+   {
+    "index": 67,
+    "name": "ObjectDistance",
+    "plugin": "render",
+    "calls": 51
+   },
+   {
+    "index": 74,
+    "name": "ObjectSetState",
+    "plugin": "render",
+    "calls": 50
+   },
+   {
+    "index": 218,
+    "name": "DSPlayWave",
+    "plugin": "render",
+    "calls": 49
+   },
+   {
+    "index": 110,
+    "name": "SetMaxAngularVelocity",
+    "plugin": "render",
+    "calls": 42
+   },
+   {
+    "index": 109,
+    "name": "SetMaxAngularAccel",
+    "plugin": "render",
+    "calls": 40
+   },
+   {
+    "index": 149,
+    "name": "ViewportCrop",
+    "plugin": "render",
+    "calls": 40
+   },
+   {
+    "index": 169,
+    "name": "setCurrentTask",
+    "plugin": "render",
+    "calls": 38
+   }
+  ]
+ }
+}

@@ -1,0 +1,91 @@
+// rea decompile_all
+// name: ___getlocaleinfo
+// address: 0x100324a0
+// body: available
+// range: 0x100324a0-0x10032655 inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: 84467a72d2937c4bc041971379d78f764be49c1e017cb06c1e0bcb83482bb65b
+// pseudocode_language: unavailable
+// pseudocode_representation: unavailable
+// pseudocode_source: unavailable
+// limitations: The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.; Ghidra Program checkpoint mode is disabled: closing discards metadata edits; original executable bytes are unchanged. For stock ELF/PE/Mach-O on Linux/macOS, set REA_GHIDRA_CHECKPOINT_DIR to a private absolute directory before starting REA (restart MCP after changing its startup environment).; Cancelling an active Ghidra read request stops only that request when Ghidra answers it within 2000 ms, as a decompilation does (REA_GHIDRA_CANCEL_GRACE_MS, default). Cancelling an active edit (annotate_native_function, define_native_data_types, set_address_name, set_addresses_names), or a read Ghidra does not answer in time, terminates the ephemeral database and discards session annotations; the selected target remains open and the next provider query imports the original artifact again.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Windows Ghidra P0 accepts native x86, x86-64, ARMNT (Thumb-2) and ARM64 PE applications and DLLs, DOS MZ images, and explicitly selected raw 6502 images; managed, hostile, sensitive, and mutable-path targets are unsupported.; The Windows bridge uses authenticated IPv4 loopback because Node path-based IPC does not expose Java AF_UNIX sockets; the endpoint file contains no bearer token.; Windows sessions require the matching packaged Windows x64 native addon, local NTFS/ReFS targets and runtimes, and Windows 10 or later. Native handles enforce path admission, private DACLs, and Job Object ownership automatically.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source; .c extension is resume-stable path naming only and does not establish C syntax
+
+
+/* Library Function - Single Match
+    ___getlocaleinfo
+   
+   Library: Visual Studio 1998 Release */
+
+int __cdecl
+___getlocaleinfo(_locale_t _Locale,int _Lc_type,LPCWSTR _LocaleName,LCTYPE _FieldType,void *_Address
+                )
+
+{
+  bool bVar1;
+  size_t _Size;
+  DWORD DVar2;
+  LPSTR _LpLCData;
+  byte *pbVar3;
+  char *_Dest;
+  int iVar4;
+  uint uVar5;
+  byte local_80 [128];
+  
+  if (_Locale != (_locale_t)0x1) {
+    if (_Locale != (_locale_t)0x0) {
+      return -1;
+    }
+    iVar4 = ___crtGetLocaleInfoW(_Lc_type,(LCTYPE)_LocaleName,(LPWSTR)&DAT_10041bc0,4,0);
+    if (iVar4 == 0) {
+      return -1;
+    }
+    pbVar3 = &DAT_10041bc0;
+    *(undefined1 *)_FieldType = 0;
+    while( true ) {
+      local_80[0] = *pbVar3;
+      if (DAT_1003ae84 < 2) {
+        uVar5 = *(ushort *)(PTR_DAT_1003ac78 + (uint)local_80[0] * 2) & 4;
+      }
+      else {
+        uVar5 = __isctype((uint)local_80[0],4);
+      }
+      if (uVar5 == 0) break;
+      pbVar3 = pbVar3 + 2;
+      *(byte *)_FieldType = local_80[0] + *(char *)_FieldType * '\n' + -0x30;
+      if (&DAT_10041bc8 <= pbVar3) {
+        return 0;
+      }
+    }
+    return 0;
+  }
+  pbVar3 = local_80;
+  bVar1 = false;
+  _Size = ___crtGetLocaleInfoA((_locale_t)_Lc_type,_LocaleName,(LCTYPE)local_80,(LPSTR)0x80,0);
+  if (_Size == 0) {
+    DVar2 = GetLastError();
+    if (((DVar2 != 0x7a) ||
+        (_LpLCData = (LPSTR)___crtGetLocaleInfoA((_locale_t)_Lc_type,_LocaleName,0,(LPSTR)0x0,0),
+        _LpLCData == (LPSTR)0x0)) || (pbVar3 = _malloc((size_t)_LpLCData), pbVar3 == (byte *)0x0))
+    goto LAB_10032577;
+    bVar1 = true;
+    _Size = ___crtGetLocaleInfoA((_locale_t)_Lc_type,_LocaleName,(LCTYPE)pbVar3,_LpLCData,0);
+    if (_Size == 0) goto LAB_10032577;
+  }
+  _Dest = _malloc(_Size);
+  *(char **)_FieldType = _Dest;
+  if (_Dest != (char *)0x0) {
+    _strncpy(_Dest,(char *)pbVar3,_Size);
+    if (bVar1) {
+      _free(pbVar3);
+    }
+    return 0;
+  }
+LAB_10032577:
+  if (bVar1) {
+    _free(pbVar3);
+  }
+  return -1;
+}
+

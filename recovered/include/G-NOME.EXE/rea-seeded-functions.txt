@@ -1,0 +1,7 @@
+# G-NOME.EXE - REA-seeded Ghidra pass functions outside the canonical unseeded inventory
+# 3 written functions: 3 confirmed seeds + 0 additional.
+# Format: <address>  <signature>  [REA-seeded; seed|additional; name]
+
+0x402860  void ___initstdio(void)  [REA-seeded; seed; ___initstdio]
+0x402930  void ___endstdio(void)  [REA-seeded; seed; ___endstdio]
+0x403490  int __cdecl __flushall(void)  [REA-seeded; seed; __flushall]

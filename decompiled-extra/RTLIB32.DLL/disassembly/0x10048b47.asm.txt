@@ -1,0 +1,4 @@
+10048b47  0ac9                     OR OR CL,CL
+10048b49  750b                     JNZ JNZ 0x10048b56
+10048b4b  c3                       RET RET
+10048b56  e9ad010000               JMP JMP 0x10048d08

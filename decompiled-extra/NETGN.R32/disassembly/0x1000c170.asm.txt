@@ -1,0 +1,2 @@
+1000c170  33c0                     XOR XOR EAX,EAX
+1000c172  c3                       RET RET

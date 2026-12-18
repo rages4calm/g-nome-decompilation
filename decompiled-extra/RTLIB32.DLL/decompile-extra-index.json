@@ -1,0 +1,434 @@
+[
+ {
+  "module": "RTLIB32.DLL",
+  "address": "0x10025750",
+  "candidate": {
+   "address": "0x10025750",
+   "confidence": "strong",
+   "pointer_count": 1,
+   "origin": "pointer",
+   "code_bytes": 3,
+   "first_insn": "xor eax, eax"
+  },
+  "status": "decompiled_new_function",
+  "confirmed_missed": true,
+  "confirmed_missed_via": "decompiled_new_function",
+  "ghidra_existed_before": false,
+  "ghidra_name": "FUN_10025750",
+  "ghidra_entry": "0x10025750",
+  "ghidra_body_ranges": [
+   {
+    "start": "0x10025750",
+    "end": "0x10025753"
+   }
+  ],
+  "ghidra_body_bytes": 3,
+  "decompile_completed": true,
+  "decompile_error": "",
+  "pseudocode_file": "decompiled-extra/RTLIB32.DLL/functions/0x10025750.c",
+  "pseudocode_bytes": 830,
+  "pseudocode_chars": 830,
+  "disassembly_file": "decompiled-extra/RTLIB32.DLL/disassembly/0x10025750.asm.txt",
+  "disassembly_insn_count": 2
+ },
+ {
+  "module": "RTLIB32.DLL",
+  "address": "0x10027e20",
+  "candidate": {
+   "address": "0x10027e20",
+   "confidence": "strong",
+   "pointer_count": 1,
+   "origin": "pointer",
+   "code_bytes": 172,
+   "first_insn": "cmp dword ptr [0x1004e94c], 0"
+  },
+  "status": "decompiled_new_function",
+  "confirmed_missed": true,
+  "confirmed_missed_via": "decompiled_new_function",
+  "ghidra_existed_before": false,
+  "ghidra_name": "FUN_10027e20",
+  "ghidra_entry": "0x10027e20",
+  "ghidra_body_ranges": [
+   {
+    "start": "0x10027e20",
+    "end": "0x10027ecc"
+   }
+  ],
+  "ghidra_body_bytes": 172,
+  "decompile_completed": true,
+  "decompile_error": "",
+  "pseudocode_file": "decompiled-extra/RTLIB32.DLL/functions/0x10027e20.c",
+  "pseudocode_bytes": 1424,
+  "pseudocode_chars": 1424,
+  "disassembly_file": "decompiled-extra/RTLIB32.DLL/disassembly/0x10027e20.asm.txt",
+  "disassembly_insn_count": 53
+ },
+ {
+  "module": "RTLIB32.DLL",
+  "address": "0x10028800",
+  "candidate": {
+   "address": "0x10028800",
+   "confidence": "strong",
+   "pointer_count": 1,
+   "origin": "pointer",
+   "code_bytes": 239,
+   "first_insn": "cmp dword ptr [0x1004e944], 0"
+  },
+  "status": "decompiled_new_function",
+  "confirmed_missed": true,
+  "confirmed_missed_via": "decompiled_new_function",
+  "ghidra_existed_before": false,
+  "ghidra_name": "FUN_10028800",
+  "ghidra_entry": "0x10028800",
+  "ghidra_body_ranges": [
+   {
+    "start": "0x10028800",
+    "end": "0x100288ef"
+   }
+  ],
+  "ghidra_body_bytes": 239,
+  "decompile_completed": true,
+  "decompile_error": "",
+  "pseudocode_file": "decompiled-extra/RTLIB32.DLL/functions/0x10028800.c",
+  "pseudocode_bytes": 1775,
+  "pseudocode_chars": 1775,
+  "disassembly_file": "decompiled-extra/RTLIB32.DLL/disassembly/0x10028800.asm.txt",
+  "disassembly_insn_count": 69
+ },
+ {
+  "module": "RTLIB32.DLL",
+  "address": "0x10028db0",
+  "candidate": {
+   "address": "0x10028db0",
+   "confidence": "strong",
+   "pointer_count": 1,
+   "origin": "pointer",
+   "code_bytes": 3,
+   "first_insn": "xor eax, eax"
+  },
+  "status": "decompiled_new_function",
+  "confirmed_missed": true,
+  "confirmed_missed_via": "decompiled_new_function",
+  "ghidra_existed_before": false,
+  "ghidra_name": "FUN_10028db0",
+  "ghidra_entry": "0x10028db0",
+  "ghidra_body_ranges": [
+   {
+    "start": "0x10028db0",
+    "end": "0x10028db3"
+   }
+  ],
+  "ghidra_body_bytes": 3,
+  "decompile_completed": true,
+  "decompile_error": "",
+  "pseudocode_file": "decompiled-extra/RTLIB32.DLL/functions/0x10028db0.c",
+  "pseudocode_bytes": 830,
+  "pseudocode_chars": 830,
+  "disassembly_file": "decompiled-extra/RTLIB32.DLL/disassembly/0x10028db0.asm.txt",
+  "disassembly_insn_count": 2
+ },
+ {
+  "module": "RTLIB32.DLL",
+  "address": "0x10028f80",
+  "candidate": {
+   "address": "0x10028f80",
+   "confidence": "strong",
+   "pointer_count": 1,
+   "origin": "pointer",
+   "code_bytes": 199,
+   "first_insn": "cmp dword ptr [0x10061ac0], 0"
+  },
+  "status": "decompiled_new_function",
+  "confirmed_missed": true,
+  "confirmed_missed_via": "decompiled_new_function",
+  "ghidra_existed_before": false,
+  "ghidra_name": "FUN_10028f80",
+  "ghidra_entry": "0x10028f80",
+  "ghidra_body_ranges": [
+   {
+    "start": "0x10028f80",
+    "end": "0x10029047"
+   }
+  ],
+  "ghidra_body_bytes": 199,
+  "decompile_completed": true,
+  "decompile_error": "",
+  "pseudocode_file": "decompiled-extra/RTLIB32.DLL/functions/0x10028f80.c",
+  "pseudocode_bytes": 1833,
+  "pseudocode_chars": 1833,
+  "disassembly_file": "decompiled-extra/RTLIB32.DLL/disassembly/0x10028f80.asm.txt",
+  "disassembly_insn_count": 57
+ },
+ {
+  "module": "RTLIB32.DLL",
+  "address": "0x10029050",
+  "candidate": {
+   "address": "0x10029050",
+   "confidence": "strong",
+   "pointer_count": 1,
+   "origin": "pointer",
+   "code_bytes": 20,
+   "first_insn": "call 0x1002a230"
+  },
+  "status": "decompiled_new_function",
+  "confirmed_missed": true,
+  "confirmed_missed_via": "decompiled_new_function",
+  "ghidra_existed_before": false,
+  "ghidra_name": "FUN_10029050",
+  "ghidra_entry": "0x10029050",
+  "ghidra_body_ranges": [
+   {
+    "start": "0x10029050",
+    "end": "0x10029064"
+   }
+  ],
+  "ghidra_body_bytes": 20,
+  "decompile_completed": true,
+  "decompile_error": "",
+  "pseudocode_file": "decompiled-extra/RTLIB32.DLL/functions/0x10029050.c",
+  "pseudocode_bytes": 1667,
+  "pseudocode_chars": 1667,
+  "disassembly_file": "decompiled-extra/RTLIB32.DLL/disassembly/0x10029050.asm.txt",
+  "disassembly_insn_count": 5
+ },
+ {
+  "module": "RTLIB32.DLL",
+  "address": "0x1002a230",
+  "candidate": {
+   "address": "0x1002a230",
+   "confidence": "strong",
+   "pointer_count": 0,
+   "origin": "direct_call",
+   "code_bytes": 11,
+   "first_insn": "push 1"
+  },
+  "status": "decompiled_new_function",
+  "confirmed_missed": true,
+  "confirmed_missed_via": "decompiled_new_function",
+  "ghidra_existed_before": false,
+  "ghidra_name": "FUN_1002a230",
+  "ghidra_entry": "0x1002a230",
+  "ghidra_body_ranges": [
+   {
+    "start": "0x1002a230",
+    "end": "0x1002a23b"
+   }
+  ],
+  "ghidra_body_bytes": 11,
+  "decompile_completed": true,
+  "decompile_error": "",
+  "pseudocode_file": "decompiled-extra/RTLIB32.DLL/functions/0x1002a230.c",
+  "pseudocode_bytes": 835,
+  "pseudocode_chars": 835,
+  "disassembly_file": "decompiled-extra/RTLIB32.DLL/disassembly/0x1002a230.asm.txt",
+  "disassembly_insn_count": 4
+ },
+ {
+  "module": "RTLIB32.DLL",
+  "address": "0x100481e0",
+  "candidate": {
+   "address": "0x100481e0",
+   "confidence": "strong",
+   "pointer_count": 2,
+   "origin": "pointer",
+   "code_bytes": 1,
+   "first_insn": "ret"
+  },
+  "status": "decompiled_new_function",
+  "confirmed_missed": true,
+  "confirmed_missed_via": "decompiled_new_function",
+  "ghidra_existed_before": false,
+  "ghidra_name": "FUN_100481e0",
+  "ghidra_entry": "0x100481e0",
+  "ghidra_body_ranges": [
+   {
+    "start": "0x100481e0",
+    "end": "0x100481e1"
+   }
+  ],
+  "ghidra_body_bytes": 1,
+  "decompile_completed": true,
+  "decompile_error": "",
+  "pseudocode_file": "decompiled-extra/RTLIB32.DLL/functions/0x100481e0.c",
+  "pseudocode_bytes": 813,
+  "pseudocode_chars": 813,
+  "disassembly_file": "decompiled-extra/RTLIB32.DLL/disassembly/0x100481e0.asm.txt",
+  "disassembly_insn_count": 1
+ },
+ {
+  "module": "RTLIB32.DLL",
+  "address": "0x10048262",
+  "candidate": {
+   "address": "0x10048262",
+   "confidence": "strong",
+   "pointer_count": 1,
+   "origin": "pointer",
+   "code_bytes": 27,
+   "first_insn": "fabs"
+  },
+  "status": "decompiled_new_function",
+  "confirmed_missed": true,
+  "confirmed_missed_via": "decompiled_new_function",
+  "ghidra_existed_before": false,
+  "ghidra_name": "FUN_10048262",
+  "ghidra_entry": "0x10048262",
+  "ghidra_body_ranges": [
+   {
+    "start": "0x10048262",
+    "end": "0x1004826c"
+   },
+   {
+    "start": "0x1004827b",
+    "end": "0x1004828c"
+   }
+  ],
+  "ghidra_body_bytes": 27,
+  "decompile_completed": true,
+  "decompile_error": "",
+  "pseudocode_file": "decompiled-extra/RTLIB32.DLL/functions/0x10048262.c",
+  "pseudocode_bytes": 1042,
+  "pseudocode_chars": 1042,
+  "disassembly_file": "decompiled-extra/RTLIB32.DLL/disassembly/0x10048262.asm.txt",
+  "disassembly_insn_count": 14
+ },
+ {
+  "module": "RTLIB32.DLL",
+  "address": "0x100482c5",
+  "candidate": {
+   "address": "0x100482c5",
+   "confidence": "strong",
+   "pointer_count": 4,
+   "origin": "pointer",
+   "code_bytes": 27,
+   "first_insn": "fstp st(0)"
+  },
+  "status": "decompiled_new_function",
+  "confirmed_missed": true,
+  "confirmed_missed_via": "decompiled_new_function",
+  "ghidra_existed_before": false,
+  "ghidra_name": "FUN_100482c5",
+  "ghidra_entry": "0x100482c5",
+  "ghidra_body_ranges": [
+   {
+    "start": "0x100482c5",
+    "end": "0x100482db"
+   },
+   {
+    "start": "0x10048c66",
+    "end": "0x10048c6b"
+   }
+  ],
+  "ghidra_body_bytes": 27,
+  "decompile_completed": true,
+  "decompile_error": "",
+  "pseudocode_file": "decompiled-extra/RTLIB32.DLL/functions/0x100482c5.c",
+  "pseudocode_bytes": 1040,
+  "pseudocode_chars": 1040,
+  "disassembly_file": "decompiled-extra/RTLIB32.DLL/disassembly/0x100482c5.asm.txt",
+  "disassembly_insn_count": 13
+ },
+ {
+  "module": "RTLIB32.DLL",
+  "address": "0x100482e2",
+  "candidate": {
+   "address": "0x100482e2",
+   "confidence": "strong",
+   "pointer_count": 3,
+   "origin": "pointer",
+   "code_bytes": 16,
+   "first_insn": "fstp st(0)"
+  },
+  "status": "decompiled_new_function",
+  "confirmed_missed": true,
+  "confirmed_missed_via": "decompiled_new_function",
+  "ghidra_existed_before": false,
+  "ghidra_name": "FUN_100482e2",
+  "ghidra_entry": "0x100482e2",
+  "ghidra_body_ranges": [
+   {
+    "start": "0x100482e2",
+    "end": "0x100482f2"
+   }
+  ],
+  "ghidra_body_bytes": 16,
+  "decompile_completed": true,
+  "decompile_error": "",
+  "pseudocode_file": "decompiled-extra/RTLIB32.DLL/functions/0x100482e2.c",
+  "pseudocode_bytes": 858,
+  "pseudocode_chars": 858,
+  "disassembly_file": "decompiled-extra/RTLIB32.DLL/disassembly/0x100482e2.asm.txt",
+  "disassembly_insn_count": 5
+ },
+ {
+  "module": "RTLIB32.DLL",
+  "address": "0x10048b47",
+  "candidate": {
+   "address": "0x10048b47",
+   "confidence": "strong",
+   "pointer_count": 1,
+   "origin": "pointer",
+   "code_bytes": 10,
+   "first_insn": "or cl, cl"
+  },
+  "status": "decompiled_new_function",
+  "confirmed_missed": true,
+  "confirmed_missed_via": "decompiled_new_function",
+  "ghidra_existed_before": false,
+  "ghidra_name": "FUN_10048b47",
+  "ghidra_entry": "0x10048b47",
+  "ghidra_body_ranges": [
+   {
+    "start": "0x10048b47",
+    "end": "0x10048b4c"
+   },
+   {
+    "start": "0x10048b56",
+    "end": "0x10048b5b"
+   }
+  ],
+  "ghidra_body_bytes": 10,
+  "decompile_completed": true,
+  "decompile_error": "",
+  "pseudocode_file": "decompiled-extra/RTLIB32.DLL/functions/0x10048b47.c",
+  "pseudocode_bytes": 1161,
+  "pseudocode_chars": 1161,
+  "disassembly_file": "decompiled-extra/RTLIB32.DLL/disassembly/0x10048b47.asm.txt",
+  "disassembly_insn_count": 4
+ },
+ {
+  "module": "RTLIB32.DLL",
+  "address": "0x10048b4c",
+  "candidate": {
+   "address": "0x10048b4c",
+   "confidence": "strong",
+   "pointer_count": 1,
+   "origin": "pointer",
+   "code_bytes": 22,
+   "first_insn": "ftst"
+  },
+  "status": "decompiled_new_function",
+  "confirmed_missed": true,
+  "confirmed_missed_via": "decompiled_new_function",
+  "ghidra_existed_before": false,
+  "ghidra_name": "FUN_10048b4c",
+  "ghidra_entry": "0x10048b4c",
+  "ghidra_body_ranges": [
+   {
+    "start": "0x10048b40",
+    "end": "0x10048b47"
+   },
+   {
+    "start": "0x10048b4c",
+    "end": "0x10048b5b"
+   }
+  ],
+  "ghidra_body_bytes": 22,
+  "decompile_completed": true,
+  "decompile_error": "",
+  "pseudocode_file": "decompiled-extra/RTLIB32.DLL/functions/0x10048b4c.c",
+  "pseudocode_bytes": 1212,
+  "pseudocode_chars": 1212,
+  "disassembly_file": "decompiled-extra/RTLIB32.DLL/disassembly/0x10048b4c.asm.txt",
+  "disassembly_insn_count": 11
+ }
+]

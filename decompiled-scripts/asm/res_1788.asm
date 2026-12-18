@@ -1,0 +1,9 @@
+; G-NOME script resource #1788 (script ordinal 383)
+; script-image virtual address (relative): 0x00020180  size: 0x40 (64 bytes)
+; file offset: 0x00039835   chunk: 1   fileIndex: 0
+; instructions: 2  tables: 0  covered: 64/64
+
+  0000: af 00 20 00 00 00 01 7c 01 00 00 02 5e 01 00 00 01 2e 11 00 00 0d 00 00 00 00 02 00 00 00 00 00
+        ; EVAL_EXPR  ; eval: SetUpdateScript(g[350], 4398)
+  0020: af 00 20 00 00 00 01 f2 06 00 00 02 5e 01 00 00 01 00 00 00 00 0e 00 00 00 00 02 00 00 00 00 00
+        ; EVAL_EXPR  ; eval: script_1778(g[350], 0)

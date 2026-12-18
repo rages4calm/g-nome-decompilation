@@ -1,0 +1,14 @@
+1002b522  d9e1                     FABS FABS
+1002b524  d9e8                     FLD1 FLD1
+1002b526  8ae9                     MOV MOV CH,CL
+1002b528  32c9                     XOR XOR CL,CL
+1002b52a  eb0f                     JMP JMP 0x1002b53b
+1002b53b  d9f3                     FPATAN FPATAN
+1002b53d  0ac9                     OR OR CL,CL
+1002b53f  7404                     JZ JZ 0x1002b545
+1002b541  d9eb                     FLDPI FLDPI
+1002b543  dee1                     FSUBRP FSUBRP
+1002b545  0aed                     OR OR CH,CH
+1002b547  7402                     JZ JZ 0x1002b54b
+1002b549  d9e0                     FCHS FCHS
+1002b54b  c3                       RET RET

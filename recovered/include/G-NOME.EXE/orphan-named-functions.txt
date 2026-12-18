@@ -1,0 +1,5 @@
+# G-NOME.EXE - REA orphan-seed pass library-named functions
+# 1 functions outside canonical and the 1,261 confirmed seeds.
+# Format: <address>  <signature>  [REA orphan-named; source; name]
+
+0x4016b2  int __cdecl __abnormal_termination(void)  [REA orphan-named; orphan_seed; __abnormal_termination]

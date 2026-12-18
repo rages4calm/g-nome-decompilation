@@ -1,0 +1,47 @@
+// rea decompile_all
+// name: FUN_10024502
+// address: 0x10024502
+// body: available
+// range: 0x10024502-0x10024615 inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: 84467a72d2937c4bc041971379d78f764be49c1e017cb06c1e0bcb83482bb65b
+// pseudocode_language: unavailable
+// pseudocode_representation: unavailable
+// pseudocode_source: unavailable
+// limitations: The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.; Ghidra Program checkpoint mode is disabled: closing discards metadata edits; original executable bytes are unchanged. For stock ELF/PE/Mach-O on Linux/macOS, set REA_GHIDRA_CHECKPOINT_DIR to a private absolute directory before starting REA (restart MCP after changing its startup environment).; Cancelling an active Ghidra read request stops only that request when Ghidra answers it within 2000 ms, as a decompilation does (REA_GHIDRA_CANCEL_GRACE_MS, default). Cancelling an active edit (annotate_native_function, define_native_data_types, set_address_name, set_addresses_names), or a read Ghidra does not answer in time, terminates the ephemeral database and discards session annotations; the selected target remains open and the next provider query imports the original artifact again.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Windows Ghidra P0 accepts native x86, x86-64, ARMNT (Thumb-2) and ARM64 PE applications and DLLs, DOS MZ images, and explicitly selected raw 6502 images; managed, hostile, sensitive, and mutable-path targets are unsupported.; The Windows bridge uses authenticated IPv4 loopback because Node path-based IPC does not expose Java AF_UNIX sockets; the endpoint file contains no bearer token.; Windows sessions require the matching packaged Windows x64 native addon, local NTFS/ReFS targets and runtimes, and Windows 10 or later. Native handles enforce path admission, private DACLs, and Job Object ownership automatically.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source; .c extension is resume-stable path naming only and does not establish C syntax
+
+
+void FUN_10024502(uint *param_1)
+
+{
+  short sVar1;
+  HMMIO pHVar2;
+  uint local_128 [4];
+  undefined4 local_118;
+  uint local_114 [64];
+  CHAR local_14 [4];
+  undefined1 local_10;
+  
+  GetWindowsDirectoryA((LPSTR)local_114,0x100);
+  LoadStringA(DAT_10054790,0xc9,local_14,0x10);
+  local_10 = 0;
+  local_118 = (uint)local_118._2_2_ << 0x10;
+  do {
+    if (99 < (local_118 & 0xffff)) {
+      lstrcpyA((LPSTR)local_128,local_14);
+      lstrcatA((LPSTR)local_128,&DAT_1004e4a0);
+      MakeFullPath(param_1,local_114,local_128);
+      return;
+    }
+    sVar1 = (short)local_118 + 1;
+    local_118 = CONCAT22(local_118._2_2_,sVar1);
+    wsprintfA((LPSTR)local_128,s__s_04i_1004e490,local_14,sVar1);
+    lstrcatA((LPSTR)local_128,&DAT_1004e498);
+    MakeFullPath(param_1,local_114,local_128);
+    pHVar2 = mmioOpenA((LPSTR)param_1,(LPMMIOINFO)0x0,0x4000);
+  } while (pHVar2 != (HMMIO)0x0);
+  return;
+}
+

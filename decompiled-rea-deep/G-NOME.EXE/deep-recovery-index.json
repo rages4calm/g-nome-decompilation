@@ -1,0 +1,118 @@
+{
+  "schema": "gnome-rea-deep-index/1",
+  "module": "G-NOME.EXE",
+  "description": "Curated contributing functions from four REA deep passes; bodies are alternative boundaries and are NOT merged into the 7,552 primary confirmed function count.",
+  "passes": [
+    "ptrtargets",
+    "coderuns",
+    "tailcleanup",
+    "fragments",
+    "blocktails"
+  ],
+  "functions": [
+    {
+      "module": "G-NOME.EXE",
+      "pass": "ptrtargets",
+      "address": "0x402088",
+      "name": "switchD_00402066::switchdataD_00402088",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/G-NOME.EXE/functions/ptrtargets__0x402088.c",
+      "source_artifact_path": "work/allptr-probe/G-NOME.EXE/functions/0x402088.c",
+      "body_ranges": [
+        {
+          "start": "0x402088",
+          "end": "0x40209b"
+        }
+      ],
+      "body_bytes": 20,
+      "attributed_new_bytes": 20,
+      "attributed_new_segments": [
+        {
+          "start": "0x402088",
+          "end": "0x40209b"
+        }
+      ],
+      "signature": "void __fastcall switchD_00402066::switchdataD_00402088(undefined4 param_1,int param_2)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "G-NOME.EXE",
+      "pass": "ptrtargets",
+      "address": "0x40209c",
+      "name": "switchD_00402066::switchdataD_0040209c",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/G-NOME.EXE/functions/ptrtargets__0x40209c.c",
+      "source_artifact_path": "work/allptr-probe/G-NOME.EXE/functions/0x40209c.c",
+      "body_ranges": [
+        {
+          "start": "0x40209c",
+          "end": "0x4020af"
+        }
+      ],
+      "body_bytes": 20,
+      "attributed_new_bytes": 20,
+      "attributed_new_segments": [
+        {
+          "start": "0x40209c",
+          "end": "0x4020af"
+        }
+      ],
+      "signature": "void switchD_00402066::switchdataD_0040209c(void)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "G-NOME.EXE",
+      "pass": "ptrtargets",
+      "address": "0x402404",
+      "name": "__except_handler3",
+      "entity_kind": "named_function",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/G-NOME.EXE/functions/ptrtargets__0x402404.c",
+      "source_artifact_path": "work/allptr-probe/G-NOME.EXE/functions/0x402404.c",
+      "body_ranges": [
+        {
+          "start": "0x402404",
+          "end": "0x4024c0"
+        }
+      ],
+      "body_bytes": 189,
+      "attributed_new_bytes": 189,
+      "attributed_new_segments": [
+        {
+          "start": "0x402404",
+          "end": "0x4024c0"
+        }
+      ],
+      "signature": "undefined4 __cdecl __except_handler3(int param_1,PVOID param_2,undefined4 param_3)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "G-NOME.EXE",
+      "pass": "tailcleanup",
+      "address": "0x4016d5",
+      "name": "TAIL_4016d5",
+      "entity_kind": "named_function",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/G-NOME.EXE/functions/tailcleanup__0x4016d5.c",
+      "source_artifact_path": "work/cleanup-probe/G-NOME.EXE/functions/0x4016d5.c",
+      "body_ranges": [
+        {
+          "start": "0x4016d5",
+          "end": "0x4016dd"
+        }
+      ],
+      "body_bytes": 9,
+      "attributed_new_bytes": 9,
+      "attributed_new_segments": [
+        {
+          "start": "0x4016d5",
+          "end": "0x4016dd"
+        }
+      ],
+      "signature": "void __fastcall TAIL_4016d5(undefined4 param_1)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    }
+  ]
+}

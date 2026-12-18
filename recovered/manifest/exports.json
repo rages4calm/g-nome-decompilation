@@ -1,0 +1,6445 @@
+{
+  "count": 1217,
+  "exports": [
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 1,
+      "name": "AudioActivate",
+      "rva": "0x2c2a3",
+      "va": "0x1002c2a3",
+      "matched_function": "AudioActivate",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 2,
+      "name": "AudioBreakMidiLoops",
+      "rva": "0x2c944",
+      "va": "0x1002c944",
+      "matched_function": "AudioBreakMidiLoops",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 3,
+      "name": "AudioBreakWaveLoops",
+      "rva": "0x2d0f6",
+      "va": "0x1002d0f6",
+      "matched_function": "AudioBreakWaveLoops",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 4,
+      "name": "AudioClearNotifications",
+      "rva": "0x2d19d",
+      "va": "0x1002d19d",
+      "matched_function": "AudioClearNotifications",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 5,
+      "name": "AudioCloseWave",
+      "rva": "0x2e73f",
+      "va": "0x1002e73f",
+      "matched_function": "AudioCloseWave",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 6,
+      "name": "AudioCreateMidi",
+      "rva": "0x2eba6",
+      "va": "0x1002eba6",
+      "matched_function": "AudioCreateMidi",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 7,
+      "name": "AudioCreateWave",
+      "rva": "0x2f033",
+      "va": "0x1002f033",
+      "matched_function": "AudioCreateWave",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 8,
+      "name": "AudioCreateWaveFileSound",
+      "rva": "0x2f726",
+      "va": "0x1002f726",
+      "matched_function": "AudioCreateWaveFileSound",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 9,
+      "name": "AudioDestroyMidi",
+      "rva": "0x2edaf",
+      "va": "0x1002edaf",
+      "matched_function": "AudioDestroyMidi",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 10,
+      "name": "AudioDestroyWave",
+      "rva": "0x2f3e3",
+      "va": "0x1002f3e3",
+      "matched_function": "AudioDestroyWave",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 11,
+      "name": "AudioExitLibrary",
+      "rva": "0x2c351",
+      "va": "0x1002c351",
+      "matched_function": "AudioExitLibrary",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 12,
+      "name": "AudioGetCDPosition",
+      "rva": "0x30213",
+      "va": "0x10030213",
+      "matched_function": "AudioGetCDPosition",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 13,
+      "name": "AudioGetCDTrackLengths",
+      "rva": "0x3046d",
+      "va": "0x1003046d",
+      "matched_function": "AudioGetCDTrackLengths",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 14,
+      "name": "AudioGetCDTracks",
+      "rva": "0x302c3",
+      "va": "0x100302c3",
+      "matched_function": "AudioGetCDTracks",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 15,
+      "name": "AudioGetCDVolume",
+      "rva": "0x3044e",
+      "va": "0x1003044e",
+      "matched_function": "AudioGetCDVolume",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 16,
+      "name": "AudioGetMidiVolume",
+      "rva": "0x30e32",
+      "va": "0x10030e32",
+      "matched_function": "AudioGetMidiVolume",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 17,
+      "name": "AudioGetWaveDeviceInfo",
+      "rva": "0x2e7b2",
+      "va": "0x1002e7b2",
+      "matched_function": "AudioGetWaveDeviceInfo",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 18,
+      "name": "AudioGetWaveSoundInfo",
+      "rva": "0x2d208",
+      "va": "0x1002d208",
+      "matched_function": "AudioGetWaveSoundInfo",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 19,
+      "name": "AudioGetWaveSoundTime",
+      "rva": "0x2d2f3",
+      "va": "0x1002d2f3",
+      "matched_function": "AudioGetWaveSoundTime",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 20,
+      "name": "AudioGetWaveVolume",
+      "rva": "0x2e83f",
+      "va": "0x1002e83f",
+      "matched_function": "AudioGetWaveVolume",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 21,
+      "name": "AudioInitLibrary",
+      "rva": "0x2c3ce",
+      "va": "0x1002c3ce",
+      "matched_function": "AudioInitLibrary",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 22,
+      "name": "AudioIsCDPlaying",
+      "rva": "0x30589",
+      "va": "0x10030589",
+      "matched_function": "AudioIsCDPlaying",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 23,
+      "name": "AudioMute",
+      "rva": "0x2c5e6",
+      "va": "0x1002c5e6",
+      "matched_function": "AudioMute",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 24,
+      "name": "AudioOpenMidiDevice",
+      "rva": "0x30e9f",
+      "va": "0x10030e9f",
+      "matched_function": "AudioOpenMidiDevice",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 25,
+      "name": "AudioOpenWave",
+      "rva": "0x2e8bd",
+      "va": "0x1002e8bd",
+      "matched_function": "AudioOpenWave",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 26,
+      "name": "AudioPause",
+      "rva": "0x2c694",
+      "va": "0x1002c694",
+      "matched_function": "AudioPause",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 27,
+      "name": "AudioPauseMidi",
+      "rva": "0x2c714",
+      "va": "0x1002c714",
+      "matched_function": "AudioPauseMidi",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 28,
+      "name": "AudioPlayCD",
+      "rva": "0x305bc",
+      "va": "0x100305bc",
+      "matched_function": "AudioPlayCD",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 29,
+      "name": "AudioPlayCDTrack",
+      "rva": "0x3087c",
+      "va": "0x1003087c",
+      "matched_function": "AudioPlayCDTrack",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 30,
+      "name": "AudioPlayMidi",
+      "rva": "0x2c9dd",
+      "va": "0x1002c9dd",
+      "matched_function": "AudioPlayMidi",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 31,
+      "name": "AudioPlayWave",
+      "rva": "0x2d379",
+      "va": "0x1002d379",
+      "matched_function": "AudioPlayWave",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 32,
+      "name": "AudioPrepareMidiData",
+      "rva": "0x30f40",
+      "va": "0x10030f40",
+      "matched_function": "AudioPrepareMidiData",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 33,
+      "name": "AudioResampleWave",
+      "rva": "0x2c791",
+      "va": "0x1002c791",
+      "matched_function": "AudioResampleWave",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 34,
+      "name": "AudioResetLibrary",
+      "rva": "0x2c81b",
+      "va": "0x1002c81b",
+      "matched_function": "AudioResetLibrary",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 35,
+      "name": "AudioService",
+      "rva": "0x31970",
+      "va": "0x10031970",
+      "matched_function": "AudioService",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 36,
+      "name": "AudioSetCDVolume",
+      "rva": "0x309da",
+      "va": "0x100309da",
+      "matched_function": "AudioSetCDVolume",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 37,
+      "name": "AudioSetMidi",
+      "rva": "0x2cb33",
+      "va": "0x1002cb33",
+      "matched_function": "AudioSetMidi",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 38,
+      "name": "AudioSetMidiVolume",
+      "rva": "0x30ee2",
+      "va": "0x10030ee2",
+      "matched_function": "AudioSetMidiVolume",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 39,
+      "name": "AudioSetWaveFormats",
+      "rva": "0x2e8e0",
+      "va": "0x1002e8e0",
+      "matched_function": "AudioSetWaveFormats",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 40,
+      "name": "AudioSetWaveSoundVolume",
+      "rva": "0x2d9d2",
+      "va": "0x1002d9d2",
+      "matched_function": "AudioSetWaveSoundVolume",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 41,
+      "name": "AudioSetWaveVolume",
+      "rva": "0x2e908",
+      "va": "0x1002e908",
+      "matched_function": "AudioSetWaveVolume",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 42,
+      "name": "AudioStopCD",
+      "rva": "0x30a1f",
+      "va": "0x10030a1f",
+      "matched_function": "AudioStopCD",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 43,
+      "name": "AudioStopMidi",
+      "rva": "0x2cc7c",
+      "va": "0x1002cc7c",
+      "matched_function": "AudioStopMidi",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 44,
+      "name": "AudioStopWave",
+      "rva": "0x2da4d",
+      "va": "0x1002da4d",
+      "matched_function": "AudioStopWave",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 45,
+      "name": "AudioTimerProc",
+      "rva": "0x32334",
+      "va": "0x10032334",
+      "matched_function": "AudioTimerProc",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 46,
+      "name": "BinarySearch",
+      "rva": "0x2b062",
+      "va": "0x1002b062",
+      "matched_function": "BinarySearch",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 47,
+      "name": "Collide",
+      "rva": "0x2b3d4",
+      "va": "0x1002b3d4",
+      "matched_function": "Collide",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 48,
+      "name": "CompressBitmapData",
+      "rva": "0x33672",
+      "va": "0x10033672",
+      "matched_function": "CompressBitmapData",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 49,
+      "name": "CompressBitmapExit",
+      "rva": "0x33b1c",
+      "va": "0x10033b1c",
+      "matched_function": "CompressBitmapExit",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 50,
+      "name": "CompressBitmapInit",
+      "rva": "0x335b0",
+      "va": "0x100335b0",
+      "matched_function": "CompressBitmapInit",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 51,
+      "name": "CompressBitmapWriteEOD",
+      "rva": "0x33ae0",
+      "va": "0x10033ae0",
+      "matched_function": "CompressBitmapWriteEOD",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 52,
+      "name": "CompressWaveData",
+      "rva": "0x33b60",
+      "va": "0x10033b60",
+      "matched_function": "CompressWaveData",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 53,
+      "name": "CompressWaveExit",
+      "rva": "0x33c0f",
+      "va": "0x10033c0f",
+      "matched_function": "CompressWaveExit",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 54,
+      "name": "CompressWaveInit",
+      "rva": "0x33c6b",
+      "va": "0x10033c6b",
+      "matched_function": "CompressWaveInit",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 55,
+      "name": "CopyHugeBytes",
+      "rva": "0x2af04",
+      "va": "0x1002af04",
+      "matched_function": "CopyHugeBytes",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 56,
+      "name": "CopyHugeStr",
+      "rva": "0x2af30",
+      "va": "0x1002af30",
+      "matched_function": "CopyHugeStr",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 57,
+      "name": "CopyString",
+      "rva": "0x2b66f",
+      "va": "0x1002b66f",
+      "matched_function": "CopyString",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 58,
+      "name": "Cosine",
+      "rva": "0x2b140",
+      "va": "0x1002b140",
+      "matched_function": "Cosine",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 59,
+      "name": "DebugMessage",
+      "rva": "0x2b940",
+      "va": "0x1002b940",
+      "matched_function": "DebugMessage",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 60,
+      "name": "DebugStr",
+      "rva": "0x2b952",
+      "va": "0x1002b952",
+      "matched_function": "DebugStr",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 61,
+      "name": "DecompressBitmapData",
+      "rva": "0x33da5",
+      "va": "0x10033da5",
+      "matched_function": "DecompressBitmapData",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 62,
+      "name": "DecompressBitmapExit",
+      "rva": "0x33f67",
+      "va": "0x10033f67",
+      "matched_function": "DecompressBitmapExit",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 63,
+      "name": "DecompressBitmapInit",
+      "rva": "0x33d90",
+      "va": "0x10033d90",
+      "matched_function": "DecompressBitmapInit",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 64,
+      "name": "DecompressWaveData",
+      "rva": "0x33f90",
+      "va": "0x10033f90",
+      "matched_function": "DecompressWaveData",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 65,
+      "name": "DecompressWaveExit",
+      "rva": "0x340be",
+      "va": "0x100340be",
+      "matched_function": "DecompressWaveExit",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 66,
+      "name": "DecompressWaveInit",
+      "rva": "0x3411a",
+      "va": "0x1003411a",
+      "matched_function": "DecompressWaveInit",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 67,
+      "name": "DecompressWaveReset",
+      "rva": "0x34269",
+      "va": "0x10034269",
+      "matched_function": "DecompressWaveReset",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 68,
+      "name": "Distance",
+      "rva": "0x2b582",
+      "va": "0x1002b582",
+      "matched_function": "Distance",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 69,
+      "name": "ExternalCall",
+      "rva": "0x2af65",
+      "va": "0x1002af65",
+      "matched_function": "ExternalCall",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 70,
+      "name": "FileExist",
+      "rva": "0x2ba00",
+      "va": "0x1002ba00",
+      "matched_function": "FileExist",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 71,
+      "name": "GetAngle",
+      "rva": "0x2b1e4",
+      "va": "0x1002b1e4",
+      "matched_function": "GetAngle",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 72,
+      "name": "GetIntersect",
+      "rva": "0x2bd30",
+      "va": "0x1002bd30",
+      "matched_function": "GetIntersect",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 73,
+      "name": "GetPathAndFile",
+      "rva": "0x2baa3",
+      "va": "0x1002baa3",
+      "matched_function": "GetPathAndFile",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 74,
+      "name": "GetProcessorType",
+      "rva": "0x2bff0",
+      "va": "0x1002bff0",
+      "matched_function": "GetProcessorType",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 75,
+      "name": "GetQuadrant",
+      "rva": "0x2b232",
+      "va": "0x1002b232",
+      "matched_function": "GetQuadrant",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 76,
+      "name": "HugeStrLen",
+      "rva": "0x2af4c",
+      "va": "0x1002af4c",
+      "matched_function": "HugeStrLen",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 77,
+      "name": "IsMMX",
+      "rva": "0x2c005",
+      "va": "0x1002c005",
+      "matched_function": "IsMMX",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 78,
+      "name": "LinearSearch",
+      "rva": "0x2afb8",
+      "va": "0x1002afb8",
+      "matched_function": "LinearSearch",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 79,
+      "name": "MakeFullPath",
+      "rva": "0x2bb59",
+      "va": "0x1002bb59",
+      "matched_function": "MakeFullPath",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 80,
+      "name": "MakeModulePath",
+      "rva": "0x2bc75",
+      "va": "0x1002bc75",
+      "matched_function": "MakeModulePath",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 81,
+      "name": "MapBytes",
+      "rva": "0x2b112",
+      "va": "0x1002b112",
+      "matched_function": "MapBytes",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 82,
+      "name": "MemMgrPreAllocate",
+      "rva": "0x2b8ff",
+      "va": "0x1002b8ff",
+      "matched_function": "MemMgrPreAllocate",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 83,
+      "name": "MemMgrSize",
+      "rva": "0x2b913",
+      "va": "0x1002b913",
+      "matched_function": "MemMgrSize",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 84,
+      "name": "MemSetNotify",
+      "rva": "0x2b928",
+      "va": "0x1002b928",
+      "matched_function": "MemSetNotify",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 85,
+      "name": "NormalizeAngle",
+      "rva": "0x2b28b",
+      "va": "0x1002b28b",
+      "matched_function": "NormalizeAngle",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 86,
+      "name": "ReflectAngle",
+      "rva": "0x2b5fb",
+      "va": "0x1002b5fb",
+      "matched_function": "ReflectAngle",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 87,
+      "name": "ResCloseFile",
+      "rva": "0x44d64",
+      "va": "0x10044d64",
+      "matched_function": "ResCloseFile",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 88,
+      "name": "ResCopyResource",
+      "rva": "0x44fa4",
+      "va": "0x10044fa4",
+      "matched_function": "ResCopyResource",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 89,
+      "name": "ResCountResources",
+      "rva": "0x466d0",
+      "va": "0x100466d0",
+      "matched_function": "ResCountResources",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 90,
+      "name": "ResCountStrings",
+      "rva": "0x4670c",
+      "va": "0x1004670c",
+      "matched_function": "ResCountStrings",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 91,
+      "name": "ResCountVariables",
+      "rva": "0x46727",
+      "va": "0x10046727",
+      "matched_function": "ResCountVariables",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 92,
+      "name": "ResCreateFile",
+      "rva": "0x46d51",
+      "va": "0x10046d51",
+      "matched_function": "ResCreateFile",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 93,
+      "name": "ResCreateMidiEvent",
+      "rva": "0x472ca",
+      "va": "0x100472ca",
+      "matched_function": "ResCreateMidiEvent",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 94,
+      "name": "ResCreateWaveEvent",
+      "rva": "0x47451",
+      "va": "0x10047451",
+      "matched_function": "ResCreateWaveEvent",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 95,
+      "name": "ResDeleteResource",
+      "rva": "0x45221",
+      "va": "0x10045221",
+      "matched_function": "ResDeleteResource",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 96,
+      "name": "ResDynamicResource",
+      "rva": "0x45190",
+      "va": "0x10045190",
+      "matched_function": "ResDynamicResource",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 97,
+      "name": "ResEnumEntries",
+      "rva": "0x46742",
+      "va": "0x10046742",
+      "matched_function": "ResEnumEntries",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 98,
+      "name": "ResEnumResources",
+      "rva": "0x467d0",
+      "va": "0x100467d0",
+      "matched_function": "ResEnumResources",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 99,
+      "name": "ResEnumVariables",
+      "rva": "0x46861",
+      "va": "0x10046861",
+      "matched_function": "ResEnumVariables",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 100,
+      "name": "ResExitLibrary",
+      "rva": "0x474d0",
+      "va": "0x100474d0",
+      "matched_function": "ResExitLibrary",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 101,
+      "name": "ResExpandBitmapDib",
+      "rva": "0x452c2",
+      "va": "0x100452c2",
+      "matched_function": "ResExpandBitmapDib",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 102,
+      "name": "ResExpandBitmapRec",
+      "rva": "0x452e3",
+      "va": "0x100452e3",
+      "matched_function": "ResExpandBitmapRec",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 103,
+      "name": "ResExtractFile",
+      "rva": "0x45367",
+      "va": "0x10045367",
+      "matched_function": "ResExtractFile",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 104,
+      "name": "ResGetBuildType",
+      "rva": "0x46903",
+      "va": "0x10046903",
+      "matched_function": "ResGetBuildType",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 105,
+      "name": "ResGetConstStr",
+      "rva": "0x46941",
+      "va": "0x10046941",
+      "matched_function": "ResGetConstStr",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 106,
+      "name": "ResGetHeader",
+      "rva": "0x46e1e",
+      "va": "0x10046e1e",
+      "matched_function": "ResGetHeader",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 107,
+      "name": "ResGetIndex",
+      "rva": "0x469be",
+      "va": "0x100469be",
+      "matched_function": "ResGetIndex",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 108,
+      "name": "ResGetMaxFadeColors",
+      "rva": "0x46aaa",
+      "va": "0x10046aaa",
+      "matched_function": "ResGetMaxFadeColors",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 109,
+      "name": "ResGetMaxTransColors",
+      "rva": "0x46ad6",
+      "va": "0x10046ad6",
+      "matched_function": "ResGetMaxTransColors",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 110,
+      "name": "ResGetSize",
+      "rva": "0x46b47",
+      "va": "0x10046b47",
+      "matched_function": "ResGetSize",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 111,
+      "name": "ResGetTitle",
+      "rva": "0x456a7",
+      "va": "0x100456a7",
+      "matched_function": "ResGetTitle",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 112,
+      "name": "ResGetType",
+      "rva": "0x46b8c",
+      "va": "0x10046b8c",
+      "matched_function": "ResGetType",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 113,
+      "name": "ResInitLibrary",
+      "rva": "0x474e2",
+      "va": "0x100474e2",
+      "matched_function": "ResInitLibrary",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 114,
+      "name": "ResLoadKeyResource",
+      "rva": "0x45701",
+      "va": "0x10045701",
+      "matched_function": "ResLoadKeyResource",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 115,
+      "name": "ResLoadNameTable",
+      "rva": "0x457d4",
+      "va": "0x100457d4",
+      "matched_function": "ResLoadNameTable",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 116,
+      "name": "ResLoadPalette",
+      "rva": "0x457f5",
+      "va": "0x100457f5",
+      "matched_function": "ResLoadPalette",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 117,
+      "name": "ResLoadResource",
+      "rva": "0x45893",
+      "va": "0x10045893",
+      "matched_function": "ResLoadResource",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 118,
+      "name": "ResOpenFile",
+      "rva": "0x45d57",
+      "va": "0x10045d57",
+      "matched_function": "ResOpenFile",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 119,
+      "name": "ResSetBuildType",
+      "rva": "0x46e7a",
+      "va": "0x10046e7a",
+      "matched_function": "ResSetBuildType",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 120,
+      "name": "ResSetCallBack",
+      "rva": "0x46bf2",
+      "va": "0x10046bf2",
+      "matched_function": "ResSetCallBack",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 121,
+      "name": "ResSetEntryId",
+      "rva": "0x46ea5",
+      "va": "0x10046ea5",
+      "matched_function": "ResSetEntryId",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 122,
+      "name": "ResSetNotify",
+      "rva": "0x46bd4",
+      "va": "0x10046bd4",
+      "matched_function": "ResSetNotify",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 123,
+      "name": "ResSetStringCount",
+      "rva": "0x46ed0",
+      "va": "0x10046ed0",
+      "matched_function": "ResSetStringCount",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 124,
+      "name": "ResSetTitle",
+      "rva": "0x46efb",
+      "va": "0x10046efb",
+      "matched_function": "ResSetTitle",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 125,
+      "name": "ResSetVariableCount",
+      "rva": "0x46fb6",
+      "va": "0x10046fb6",
+      "matched_function": "ResSetVariableCount",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 126,
+      "name": "ResWriteHeader",
+      "rva": "0x46e43",
+      "va": "0x10046e43",
+      "matched_function": "ResWriteHeader",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 127,
+      "name": "ResWriteIndexBufs",
+      "rva": "0x46fe1",
+      "va": "0x10046fe1",
+      "matched_function": "ResWriteIndexBufs",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 128,
+      "name": "ResWriteKeyResource",
+      "rva": "0x470b7",
+      "va": "0x100470b7",
+      "matched_function": "ResWriteKeyResource",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 129,
+      "name": "ResWritePalette",
+      "rva": "0x4716a",
+      "va": "0x1004716a",
+      "matched_function": "ResWritePalette",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 130,
+      "name": "ResWriteScriptBuf",
+      "rva": "0x471aa",
+      "va": "0x100471aa",
+      "matched_function": "ResWriteScriptBuf",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 131,
+      "name": "RtBackgroundProcess",
+      "rva": "0x1a850",
+      "va": "0x1001a850",
+      "matched_function": "RtBackgroundProcess",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 132,
+      "name": "RtCopy",
+      "rva": "0x1a930",
+      "va": "0x1001a930",
+      "matched_function": "RtCopy",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 133,
+      "name": "RtCursor",
+      "rva": "0x1a951",
+      "va": "0x1001a951",
+      "matched_function": "RtCursor",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 134,
+      "name": "RtDelete",
+      "rva": "0x1a9a1",
+      "va": "0x1001a9a1",
+      "matched_function": "RtDelete",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 135,
+      "name": "RtDeviceBitmapToDibData",
+      "rva": "0x1a974",
+      "va": "0x1001a974",
+      "matched_function": "RtDeviceBitmapToDibData",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 136,
+      "name": "RtDynamicResource",
+      "rva": "0x1a9c2",
+      "va": "0x1001a9c2",
+      "matched_function": "RtDynamicResource",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 137,
+      "name": "RtEnableDirectDraw",
+      "rva": "0x1aa1f",
+      "va": "0x1001aa1f",
+      "matched_function": "RtEnableDirectDraw",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 138,
+      "name": "RtFadeIn",
+      "rva": "0x1aa6f",
+      "va": "0x1001aa6f",
+      "matched_function": "RtFadeIn",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 139,
+      "name": "RtFadeOut",
+      "rva": "0x1aa90",
+      "va": "0x1001aa90",
+      "matched_function": "RtFadeOut",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 140,
+      "name": "RtFileExistsOnCD",
+      "rva": "0x1a88d",
+      "va": "0x1001a88d",
+      "matched_function": "RtFileExistsOnCD",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 141,
+      "name": "RtFree",
+      "rva": "0x1b3fa",
+      "va": "0x1001b3fa",
+      "matched_function": "RtFree",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 142,
+      "name": "RtGetBrowseEvents",
+      "rva": "0x1c230",
+      "va": "0x1001c230",
+      "matched_function": "RtGetBrowseEvents",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 143,
+      "name": "RtGetClickRects",
+      "rva": "0x1c267",
+      "va": "0x1001c267",
+      "matched_function": "RtGetClickRects",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 144,
+      "name": "RtGetCopyId",
+      "rva": "0x1c2a4",
+      "va": "0x1001c2a4",
+      "matched_function": "RtGetCopyId",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 145,
+      "name": "RtGetDC",
+      "rva": "0x1aab1",
+      "va": "0x1001aab1",
+      "matched_function": "RtGetDC",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 146,
+      "name": "RtGetErrFile",
+      "rva": "0x1c308",
+      "va": "0x1001c308",
+      "matched_function": "RtGetErrFile",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 147,
+      "name": "RtGetHAL",
+      "rva": "0x1aad4",
+      "va": "0x1001aad4",
+      "matched_function": "RtGetHAL",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 148,
+      "name": "RtGetHRL",
+      "rva": "0x1ab1a",
+      "va": "0x1001ab1a",
+      "matched_function": "RtGetHRL",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 149,
+      "name": "RtGetHResfile",
+      "rva": "0x1aaf7",
+      "va": "0x1001aaf7",
+      "matched_function": "RtGetHResfile",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 150,
+      "name": "RtGetHSL",
+      "rva": "0x1ab3d",
+      "va": "0x1001ab3d",
+      "matched_function": "RtGetHSL",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 151,
+      "name": "RtGetHiliteTable",
+      "rva": "0x1ab60",
+      "va": "0x1001ab60",
+      "matched_function": "RtGetHiliteTable",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 152,
+      "name": "RtGetLibraryState",
+      "rva": "0x10696",
+      "va": "0x10010696",
+      "matched_function": "RtGetLibraryState",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 153,
+      "name": "RtGetModulePath",
+      "rva": "0x1ab7d",
+      "va": "0x1001ab7d",
+      "matched_function": "RtGetModulePath",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 154,
+      "name": "RtGetNumResources",
+      "rva": "0x1c344",
+      "va": "0x1001c344",
+      "matched_function": "RtGetNumResources",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 155,
+      "name": "RtGetResNames",
+      "rva": "0x1c367",
+      "va": "0x1001c367",
+      "matched_function": "RtGetResNames",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 156,
+      "name": "RtGetResOffsets",
+      "rva": "0x1c38a",
+      "va": "0x1001c38a",
+      "matched_function": "RtGetResOffsets",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 157,
+      "name": "RtGetResType",
+      "rva": "0x1c3ad",
+      "va": "0x1001c3ad",
+      "matched_function": "RtGetResType",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 158,
+      "name": "RtGetResource",
+      "rva": "0x1abfd",
+      "va": "0x1001abfd",
+      "matched_function": "RtGetResource",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 159,
+      "name": "RtGetSceneName",
+      "rva": "0x1ac1e",
+      "va": "0x1001ac1e",
+      "matched_function": "RtGetSceneName",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 160,
+      "name": "RtGetScrollBox",
+      "rva": "0x1c0b",
+      "va": "0x10001c0b",
+      "matched_function": "RtGetScrollBox",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 161,
+      "name": "RtGetShadowTable",
+      "rva": "0x1ac41",
+      "va": "0x1001ac41",
+      "matched_function": "RtGetShadowTable",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 162,
+      "name": "RtGetSignonPath",
+      "rva": "0x1c3da",
+      "va": "0x1001c3da",
+      "matched_function": "RtGetSignonPath",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 163,
+      "name": "RtGetString",
+      "rva": "0x1ac5e",
+      "va": "0x1001ac5e",
+      "matched_function": "RtGetString",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 164,
+      "name": "RtGetTitleString",
+      "rva": "0x1c3fc",
+      "va": "0x1001c3fc",
+      "matched_function": "RtGetTitleString",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 165,
+      "name": "RtGetTrackInfo",
+      "rva": "0x1c41e",
+      "va": "0x1001c41e",
+      "matched_function": "RtGetTrackInfo",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 166,
+      "name": "RtGetVar",
+      "rva": "0x1ac7f",
+      "va": "0x1001ac7f",
+      "matched_function": "RtGetVar",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 167,
+      "name": "RtGetVarPtr",
+      "rva": "0x1aca7",
+      "va": "0x1001aca7",
+      "matched_function": "RtGetVarPtr",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 168,
+      "name": "RtGetVariableString",
+      "rva": "0x1ad06",
+      "va": "0x1001ad06",
+      "matched_function": "RtGetVariableString",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 169,
+      "name": "RtGetVars",
+      "rva": "0x1acc9",
+      "va": "0x1001acc9",
+      "matched_function": "RtGetVars",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 170,
+      "name": "RtGetViewportOrg",
+      "rva": "0x1c468",
+      "va": "0x1001c468",
+      "matched_function": "RtGetViewportOrg",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 171,
+      "name": "RtGetWaveDeviceFormat",
+      "rva": "0x1ad27",
+      "va": "0x1001ad27",
+      "matched_function": "RtGetWaveDeviceFormat",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 172,
+      "name": "RtGetWindow",
+      "rva": "0x1ad4c",
+      "va": "0x1001ad4c",
+      "matched_function": "RtGetWindow",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 173,
+      "name": "RtInit",
+      "rva": "0x1b484",
+      "va": "0x1001b484",
+      "matched_function": "RtInit",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 174,
+      "name": "RtIsDirectDraw",
+      "rva": "0x1ad6f",
+      "va": "0x1001ad6f",
+      "matched_function": "RtIsDirectDraw",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 175,
+      "name": "RtIsMMX",
+      "rva": "0x1ad96",
+      "va": "0x1001ad96",
+      "matched_function": "RtIsMMX",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 176,
+      "name": "RtIsPaused",
+      "rva": "0x1c48a",
+      "va": "0x1001c48a",
+      "matched_function": "RtIsPaused",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 177,
+      "name": "RtIsRunning",
+      "rva": "0x1c4b1",
+      "va": "0x1001c4b1",
+      "matched_function": "RtIsRunning",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 178,
+      "name": "RtIsTrackingRect",
+      "rva": "0x1c4d8",
+      "va": "0x1001c4d8",
+      "matched_function": "RtIsTrackingRect",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 179,
+      "name": "RtLevel",
+      "rva": "0x1adbd",
+      "va": "0x1001adbd",
+      "matched_function": "RtLevel",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 180,
+      "name": "RtLoad",
+      "rva": "0x1ae18",
+      "va": "0x1001ae18",
+      "matched_function": "RtLoad",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 181,
+      "name": "RtMapPoint",
+      "rva": "0x1ae58",
+      "va": "0x1001ae58",
+      "matched_function": "RtMapPoint",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 182,
+      "name": "RtMessage",
+      "rva": "0x1c4ff",
+      "va": "0x1001c4ff",
+      "matched_function": "RtMessage",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 183,
+      "name": "RtPost",
+      "rva": "0x1ae9b",
+      "va": "0x1001ae9b",
+      "matched_function": "RtPost",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 184,
+      "name": "RtProcessRunMsgs",
+      "rva": "0x1c528",
+      "va": "0x1001c528",
+      "matched_function": "RtProcessRunMsgs",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 185,
+      "name": "RtRun",
+      "rva": "0x1aec4",
+      "va": "0x1001aec4",
+      "matched_function": "RtRun",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 186,
+      "name": "RtRunMsg",
+      "rva": "0x1af10",
+      "va": "0x1001af10",
+      "matched_function": "RtRunMsg",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 187,
+      "name": "RtSceneIn",
+      "rva": "0x1c557",
+      "va": "0x1001c557",
+      "matched_function": "RtSceneIn",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 188,
+      "name": "RtSceneOut",
+      "rva": "0x1c57c",
+      "va": "0x1001c57c",
+      "matched_function": "RtSceneOut",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 189,
+      "name": "RtSceneRestart",
+      "rva": "0x1c599",
+      "va": "0x1001c599",
+      "matched_function": "RtSceneRestart",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 190,
+      "name": "RtService",
+      "rva": "0x1c130",
+      "va": "0x1001c130",
+      "matched_function": "RtService",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 191,
+      "name": "RtSetBackground",
+      "rva": "0x1c38",
+      "va": "0x10001c38",
+      "matched_function": "RtSetBackground",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 192,
+      "name": "RtSetBkgIndex",
+      "rva": "0x1c61c",
+      "va": "0x1001c61c",
+      "matched_function": "RtSetBkgIndex",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 193,
+      "name": "RtSetComposeBackground",
+      "rva": "0x1c94",
+      "va": "0x10001c94",
+      "matched_function": "RtSetComposeBackground",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 194,
+      "name": "RtSetCursorId",
+      "rva": "0x1c643",
+      "va": "0x1001c643",
+      "matched_function": "RtSetCursorId",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 195,
+      "name": "RtSetDebug",
+      "rva": "0x1c66a",
+      "va": "0x1001c66a",
+      "matched_function": "RtSetDebug",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 196,
+      "name": "RtSetInteractive",
+      "rva": "0x1c691",
+      "va": "0x1001c691",
+      "matched_function": "RtSetInteractive",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 197,
+      "name": "RtSetPlayer",
+      "rva": "0x1c6b8",
+      "va": "0x1001c6b8",
+      "matched_function": "RtSetPlayer",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 198,
+      "name": "RtSetPos",
+      "rva": "0x1af52",
+      "va": "0x1001af52",
+      "matched_function": "RtSetPos",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 199,
+      "name": "RtSetRenderCopyProc",
+      "rva": "0x1af95",
+      "va": "0x1001af95",
+      "matched_function": "RtSetRenderCopyProc",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 200,
+      "name": "RtSetRenderFreeProc",
+      "rva": "0x1afbc",
+      "va": "0x1001afbc",
+      "matched_function": "RtSetRenderFreeProc",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 201,
+      "name": "RtSetRenderLoadProc",
+      "rva": "0x1afe3",
+      "va": "0x1001afe3",
+      "matched_function": "RtSetRenderLoadProc",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 202,
+      "name": "RtSetScreenRes",
+      "rva": "0x1b00a",
+      "va": "0x1001b00a",
+      "matched_function": "RtSetScreenRes",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 203,
+      "name": "RtSetScriptProc",
+      "rva": "0x1c6df",
+      "va": "0x1001c6df",
+      "matched_function": "RtSetScriptProc",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 204,
+      "name": "RtSetScrollBox",
+      "rva": "0x1ce6",
+      "va": "0x10001ce6",
+      "matched_function": "RtSetScrollBox",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 205,
+      "name": "RtSetString",
+      "rva": "0x1b1b1",
+      "va": "0x1001b1b1",
+      "matched_function": "RtSetString",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 206,
+      "name": "RtSetSync",
+      "rva": "0x1b247",
+      "va": "0x1001b247",
+      "matched_function": "RtSetSync",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 207,
+      "name": "RtSetText",
+      "rva": "0x1b274",
+      "va": "0x1001b274",
+      "matched_function": "RtSetText",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 208,
+      "name": "RtSetTileBackground",
+      "rva": "0x1d74",
+      "va": "0x10001d74",
+      "matched_function": "RtSetTileBackground",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 209,
+      "name": "RtSetVar",
+      "rva": "0x1b2de",
+      "va": "0x1001b2de",
+      "matched_function": "RtSetVar",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 210,
+      "name": "RtSetVars",
+      "rva": "0x1b309",
+      "va": "0x1001b309",
+      "matched_function": "RtSetVars",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 211,
+      "name": "RtSetWindowBox",
+      "rva": "0x1c706",
+      "va": "0x1001c706",
+      "matched_function": "RtSetWindowBox",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 212,
+      "name": "RtSrand",
+      "rva": "0x1b346",
+      "va": "0x1001b346",
+      "matched_function": "RtSrand",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 213,
+      "name": "RtStartup",
+      "rva": "0x1bc18",
+      "va": "0x1001bc18",
+      "matched_function": "RtStartup",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 214,
+      "name": "RtUnload",
+      "rva": "0x1b362",
+      "va": "0x1001b362",
+      "matched_function": "RtUnload",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 215,
+      "name": "SetHugeBytes",
+      "rva": "0x2b0e7",
+      "va": "0x1002b0e7",
+      "matched_function": "SetHugeBytes",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 216,
+      "name": "Sine",
+      "rva": "0x2b2bf",
+      "va": "0x1002b2bf",
+      "matched_function": "Sine",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 217,
+      "name": "SkipPath",
+      "rva": "0x2bcd1",
+      "va": "0x1002bcd1",
+      "matched_function": "SkipPath",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 218,
+      "name": "SpriteAnimate",
+      "rva": "0x358e0",
+      "va": "0x100358e0",
+      "matched_function": "SpriteAnimate",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 219,
+      "name": "SpriteAppendBitmap",
+      "rva": "0x35cf0",
+      "va": "0x10035cf0",
+      "matched_function": "SpriteAppendBitmap",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 220,
+      "name": "SpriteAppendBitmaps",
+      "rva": "0x35f66",
+      "va": "0x10035f66",
+      "matched_function": "SpriteAppendBitmaps",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 221,
+      "name": "SpriteBreakLoops",
+      "rva": "0x36fe3",
+      "va": "0x10036fe3",
+      "matched_function": "SpriteBreakLoops",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 222,
+      "name": "SpriteCallBack",
+      "rva": "0x37014",
+      "va": "0x10037014",
+      "matched_function": "SpriteCallBack",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 223,
+      "name": "SpriteChangePalette",
+      "rva": "0x38607",
+      "va": "0x10038607",
+      "matched_function": "SpriteChangePalette",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 224,
+      "name": "SpriteClearUpdate",
+      "rva": "0x3712f",
+      "va": "0x1003712f",
+      "matched_function": "SpriteClearUpdate",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 225,
+      "name": "SpriteCompToBackground",
+      "rva": "0x38ec4",
+      "va": "0x10038ec4",
+      "matched_function": "SpriteCompToBackground",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 226,
+      "name": "SpriteCopy",
+      "rva": "0x36138",
+      "va": "0x10036138",
+      "matched_function": "SpriteCopy",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 227,
+      "name": "SpriteCopyRect",
+      "rva": "0x37054",
+      "va": "0x10037054",
+      "matched_function": "SpriteCopyRect",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 228,
+      "name": "SpriteCreate",
+      "rva": "0x364a8",
+      "va": "0x100364a8",
+      "matched_function": "SpriteCreate",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 229,
+      "name": "SpriteCurvePoint",
+      "rva": "0x3714e",
+      "va": "0x1003714e",
+      "matched_function": "SpriteCurvePoint",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 230,
+      "name": "SpriteDestroy",
+      "rva": "0x365c2",
+      "va": "0x100365c2",
+      "matched_function": "SpriteDestroy",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 231,
+      "name": "SpriteDestroyAll",
+      "rva": "0x36864",
+      "va": "0x10036864",
+      "matched_function": "SpriteDestroyAll",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 232,
+      "name": "SpriteDibCopy",
+      "rva": "0x39bb2",
+      "va": "0x10039bb2",
+      "matched_function": "SpriteDibCopy",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 233,
+      "name": "SpriteDibCreate",
+      "rva": "0x39afc",
+      "va": "0x10039afc",
+      "matched_function": "SpriteDibCreate",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 234,
+      "name": "SpriteDibDiff",
+      "rva": "0x39beb",
+      "va": "0x10039beb",
+      "matched_function": "SpriteDibDiff",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 235,
+      "name": "SpriteDibFree",
+      "rva": "0x39c24",
+      "va": "0x10039c24",
+      "matched_function": "SpriteDibFree",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 236,
+      "name": "SpriteDibGetBox",
+      "rva": "0x39c3f",
+      "va": "0x10039c3f",
+      "matched_function": "SpriteDibGetBox",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 237,
+      "name": "SpriteDibMerge",
+      "rva": "0x39cbc",
+      "va": "0x10039cbc",
+      "matched_function": "SpriteDibMerge",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 238,
+      "name": "SpriteDibSet",
+      "rva": "0x39d01",
+      "va": "0x10039d01",
+      "matched_function": "SpriteDibSet",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 239,
+      "name": "SpriteEmptyQueue",
+      "rva": "0x3b02a",
+      "va": "0x1003b02a",
+      "matched_function": "SpriteEmptyQueue",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 240,
+      "name": "SpriteEnable",
+      "rva": "0x3719c",
+      "va": "0x1003719c",
+      "matched_function": "SpriteEnable",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 241,
+      "name": "SpriteExitLibrary",
+      "rva": "0x3b77b",
+      "va": "0x1003b77b",
+      "matched_function": "SpriteExitLibrary",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 242,
+      "name": "SpriteFadePalette",
+      "rva": "0x38848",
+      "va": "0x10038848",
+      "matched_function": "SpriteFadePalette",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 243,
+      "name": "SpriteGetBounds",
+      "rva": "0x35a7f",
+      "va": "0x10035a7f",
+      "matched_function": "SpriteGetBounds",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 244,
+      "name": "SpriteGetExtraId",
+      "rva": "0x371ce",
+      "va": "0x100371ce",
+      "matched_function": "SpriteGetExtraId",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 245,
+      "name": "SpriteGetId",
+      "rva": "0x371e9",
+      "va": "0x100371e9",
+      "matched_function": "SpriteGetId",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 246,
+      "name": "SpriteGetInfo",
+      "rva": "0x37201",
+      "va": "0x10037201",
+      "matched_function": "SpriteGetInfo",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 247,
+      "name": "SpriteGetNumCels",
+      "rva": "0x37362",
+      "va": "0x10037362",
+      "matched_function": "SpriteGetNumCels",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 248,
+      "name": "SpriteGetPalette",
+      "rva": "0x387a5",
+      "va": "0x100387a5",
+      "matched_function": "SpriteGetPalette",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 249,
+      "name": "SpriteGetPosition",
+      "rva": "0x35b10",
+      "va": "0x10035b10",
+      "matched_function": "SpriteGetPosition",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 250,
+      "name": "SpriteGetRgbPalette",
+      "rva": "0x387e4",
+      "va": "0x100387e4",
+      "matched_function": "SpriteGetRgbPalette",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 251,
+      "name": "SpriteGetScrollPos",
+      "rva": "0x3bf7d",
+      "va": "0x1003bf7d",
+      "matched_function": "SpriteGetScrollPos",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 252,
+      "name": "SpriteHide",
+      "rva": "0x3d992",
+      "va": "0x1003d992",
+      "matched_function": "SpriteHide",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 253,
+      "name": "SpriteHitDetect",
+      "rva": "0x3dd10",
+      "va": "0x1003dd10",
+      "matched_function": "SpriteHitDetect",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 254,
+      "name": "SpriteHitDetectRect",
+      "rva": "0x3e0ab",
+      "va": "0x1003e0ab",
+      "matched_function": "SpriteHitDetectRect",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 255,
+      "name": "SpriteInitLibrary",
+      "rva": "0x3b857",
+      "va": "0x1003b857",
+      "matched_function": "SpriteInitLibrary",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 256,
+      "name": "SpriteIsPicked",
+      "rva": "0x37531",
+      "va": "0x10037531",
+      "matched_function": "SpriteIsPicked",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 257,
+      "name": "SpriteIsValid",
+      "rva": "0x3737a",
+      "va": "0x1003737a",
+      "matched_function": "SpriteIsValid",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 258,
+      "name": "SpriteIsVisible",
+      "rva": "0x373a9",
+      "va": "0x100373a9",
+      "matched_function": "SpriteIsVisible",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 259,
+      "name": "SpriteLinePoint",
+      "rva": "0x373ca",
+      "va": "0x100373ca",
+      "matched_function": "SpriteLinePoint",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 260,
+      "name": "SpriteOffset",
+      "rva": "0x35b4f",
+      "va": "0x10035b4f",
+      "matched_function": "SpriteOffset",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 261,
+      "name": "SpritePaint",
+      "rva": "0x39022",
+      "va": "0x10039022",
+      "matched_function": "SpritePaint",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 262,
+      "name": "SpritePaintRect",
+      "rva": "0x3913d",
+      "va": "0x1003913d",
+      "matched_function": "SpritePaintRect",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 263,
+      "name": "SpritePause",
+      "rva": "0x37413",
+      "va": "0x10037413",
+      "matched_function": "SpritePause",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 264,
+      "name": "SpritePicked",
+      "rva": "0x376e3",
+      "va": "0x100376e3",
+      "matched_function": "SpritePicked",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 265,
+      "name": "SpritePostMessage",
+      "rva": "0x3e1b0",
+      "va": "0x1003e1b0",
+      "matched_function": "SpritePostMessage",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 266,
+      "name": "SpriteRealizePalette",
+      "rva": "0x38902",
+      "va": "0x10038902",
+      "matched_function": "SpriteRealizePalette",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 267,
+      "name": "SpriteRefreshRect",
+      "rva": "0x391da",
+      "va": "0x100391da",
+      "matched_function": "SpriteRefreshRect",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 268,
+      "name": "SpriteReplaceBitmap",
+      "rva": "0x3da10",
+      "va": "0x1003da10",
+      "matched_function": "SpriteReplaceBitmap",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 269,
+      "name": "SpriteReplaceCellRange",
+      "rva": "0x37911",
+      "va": "0x10037911",
+      "matched_function": "SpriteReplaceCellRange",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 270,
+      "name": "SpriteResetLibrary",
+      "rva": "0x3bb93",
+      "va": "0x1003bb93",
+      "matched_function": "SpriteResetLibrary",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 271,
+      "name": "SpriteScreenShake",
+      "rva": "0x38355",
+      "va": "0x10038355",
+      "matched_function": "SpriteScreenShake",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 272,
+      "name": "SpriteScroll",
+      "rva": "0x3c60c",
+      "va": "0x1003c60c",
+      "matched_function": "SpriteScroll",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 273,
+      "name": "SpriteSelectPalette",
+      "rva": "0x3897b",
+      "va": "0x1003897b",
+      "matched_function": "SpriteSelectPalette",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 274,
+      "name": "SpriteSendMessage",
+      "rva": "0x3f672",
+      "va": "0x1003f672",
+      "matched_function": "SpriteSendMessage",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 275,
+      "name": "SpriteSetBackground",
+      "rva": "0x3926e",
+      "va": "0x1003926e",
+      "matched_function": "SpriteSetBackground",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 276,
+      "name": "SpriteSetBkgTransparent",
+      "rva": "0x39592",
+      "va": "0x10039592",
+      "matched_function": "SpriteSetBkgTransparent",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 277,
+      "name": "SpriteSetClipBox",
+      "rva": "0x395bb",
+      "va": "0x100395bb",
+      "matched_function": "SpriteSetClipBox",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 278,
+      "name": "SpriteSetComposeFlags",
+      "rva": "0x3be91",
+      "va": "0x1003be91",
+      "matched_function": "SpriteSetComposeFlags",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 279,
+      "name": "SpriteSetDebugProc",
+      "rva": "0x37a4f",
+      "va": "0x10037a4f",
+      "matched_function": "SpriteSetDebugProc",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 280,
+      "name": "SpriteSetDisplayProc",
+      "rva": "0x37a75",
+      "va": "0x10037a75",
+      "matched_function": "SpriteSetDisplayProc",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 281,
+      "name": "SpriteSetExternalDraw",
+      "rva": "0x37a9c",
+      "va": "0x10037a9c",
+      "matched_function": "SpriteSetExternalDraw",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 282,
+      "name": "SpriteSetExtraId",
+      "rva": "0x37ad0",
+      "va": "0x10037ad0",
+      "matched_function": "SpriteSetExtraId",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 283,
+      "name": "SpriteSetId",
+      "rva": "0x37aee",
+      "va": "0x10037aee",
+      "matched_function": "SpriteSetId",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 284,
+      "name": "SpriteSetLevel",
+      "rva": "0x37b09",
+      "va": "0x10037b09",
+      "matched_function": "SpriteSetLevel",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 285,
+      "name": "SpriteSetMessageProc",
+      "rva": "0x3b0e8",
+      "va": "0x1003b0e8",
+      "matched_function": "SpriteSetMessageProc",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 286,
+      "name": "SpriteSetMotion",
+      "rva": "0x35c02",
+      "va": "0x10035c02",
+      "matched_function": "SpriteSetMotion",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 287,
+      "name": "SpriteSetMovieProc",
+      "rva": "0x3f94d",
+      "va": "0x1003f94d",
+      "matched_function": "SpriteSetMovieProc",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 288,
+      "name": "SpriteSetPaintHook",
+      "rva": "0x37ce6",
+      "va": "0x10037ce6",
+      "matched_function": "SpriteSetPaintHook",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 289,
+      "name": "SpriteSetPalette",
+      "rva": "0x389c6",
+      "va": "0x100389c6",
+      "matched_function": "SpriteSetPalette",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 290,
+      "name": "SpriteSetPickMode",
+      "rva": "0x37d46",
+      "va": "0x10037d46",
+      "matched_function": "SpriteSetPickMode",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 291,
+      "name": "SpriteSetPosition",
+      "rva": "0x35c44",
+      "va": "0x10035c44",
+      "matched_function": "SpriteSetPosition",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 292,
+      "name": "SpriteSetPriority",
+      "rva": "0x37ede",
+      "va": "0x10037ede",
+      "matched_function": "SpriteSetPriority",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 293,
+      "name": "SpriteSetQueue",
+      "rva": "0x3b10e",
+      "va": "0x1003b10e",
+      "matched_function": "SpriteSetQueue",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 294,
+      "name": "SpriteSetScrollPos",
+      "rva": "0x3c32a",
+      "va": "0x1003c32a",
+      "matched_function": "SpriteSetScrollPos",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 295,
+      "name": "SpriteSetScrollable",
+      "rva": "0x3bfb8",
+      "va": "0x1003bfb8",
+      "matched_function": "SpriteSetScrollable",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 296,
+      "name": "SpriteSetSendMsg",
+      "rva": "0x37d81",
+      "va": "0x10037d81",
+      "matched_function": "SpriteSetSendMsg",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 297,
+      "name": "SpriteSetServiceProc",
+      "rva": "0x35c75",
+      "va": "0x10035c75",
+      "matched_function": "SpriteSetServiceProc",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 298,
+      "name": "SpriteSetSpeed",
+      "rva": "0x35caa",
+      "va": "0x10035caa",
+      "matched_function": "SpriteSetSpeed",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 299,
+      "name": "SpriteSetStretch",
+      "rva": "0x39683",
+      "va": "0x10039683",
+      "matched_function": "SpriteSetStretch",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 300,
+      "name": "SpriteSetSync",
+      "rva": "0x38193",
+      "va": "0x10038193",
+      "matched_function": "SpriteSetSync",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 301,
+      "name": "SpriteSetTileBackground",
+      "rva": "0x397c0",
+      "va": "0x100397c0",
+      "matched_function": "SpriteSetTileBackground",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 302,
+      "name": "SpriteSetTopMost",
+      "rva": "0x37f41",
+      "va": "0x10037f41",
+      "matched_function": "SpriteSetTopMost",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 303,
+      "name": "SpriteSetVarTable",
+      "rva": "0x37eb5",
+      "va": "0x10037eb5",
+      "matched_function": "SpriteSetVarTable",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 304,
+      "name": "SpriteSetZoom",
+      "rva": "0x396ac",
+      "va": "0x100396ac",
+      "matched_function": "SpriteSetZoom",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 305,
+      "name": "SpriteShow",
+      "rva": "0x3db7b",
+      "va": "0x1003db7b",
+      "matched_function": "SpriteShow",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 306,
+      "name": "SpriteShowOpaque",
+      "rva": "0x3dc83",
+      "va": "0x1003dc83",
+      "matched_function": "SpriteShowOpaque",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 307,
+      "name": "SpriteSwapOrder",
+      "rva": "0x38074",
+      "va": "0x10038074",
+      "matched_function": "SpriteSwapOrder",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 308,
+      "name": "SpriteTransfer",
+      "rva": "0x38204",
+      "va": "0x10038204",
+      "matched_function": "SpriteTransfer",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 309,
+      "name": "SquareRoot",
+      "rva": "0x2b5d3",
+      "va": "0x1002b5d3",
+      "matched_function": "SquareRoot",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 310,
+      "name": "Tangent",
+      "rva": "0x2b35e",
+      "va": "0x1002b35e",
+      "matched_function": "Tangent",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 311,
+      "name": "UtilsExitDebug",
+      "rva": "0x2c01a",
+      "va": "0x1002c01a",
+      "matched_function": "UtilsExitDebug",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 312,
+      "name": "UtilsExitLibrary",
+      "rva": "0x2c044",
+      "va": "0x1002c044",
+      "matched_function": "UtilsExitLibrary",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 313,
+      "name": "UtilsInitDebug",
+      "rva": "0x2c02a",
+      "va": "0x1002c02a",
+      "matched_function": "UtilsInitDebug",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 314,
+      "name": "UtilsInitLibrary",
+      "rva": "0x2c059",
+      "va": "0x1002c059",
+      "matched_function": "UtilsInitLibrary",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 315,
+      "name": "ima2pcm",
+      "rva": "0x342f0",
+      "va": "0x100342f0",
+      "matched_function": "ima2pcm",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 316,
+      "name": "winfree",
+      "rva": "0x2b6c1",
+      "va": "0x1002b6c1",
+      "matched_function": "winfree",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 317,
+      "name": "winmalloc",
+      "rva": "0x2b72a",
+      "va": "0x1002b72a",
+      "matched_function": "winmalloc",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 318,
+      "name": "winptrcpy",
+      "rva": "0x2b7af",
+      "va": "0x1002b7af",
+      "matched_function": "winptrcpy",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "ordinal": 319,
+      "name": "winrealloc",
+      "rva": "0x2b832",
+      "va": "0x1002b832",
+      "matched_function": "winrealloc",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 1,
+      "name": "AddGround",
+      "rva": "0x193a0",
+      "va": "0x100193a0",
+      "matched_function": "AddGround",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 2,
+      "name": "AddHotSpot",
+      "rva": "0x2232a",
+      "va": "0x1002232a",
+      "matched_function": "AddHotSpot",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 3,
+      "name": "AddObject",
+      "rva": "0x100f0",
+      "va": "0x100100f0",
+      "matched_function": "AddObject",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 4,
+      "name": "AddStars",
+      "rva": "0x7142",
+      "va": "0x10007142",
+      "matched_function": "AddStars",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 5,
+      "name": "AllocHotspots",
+      "rva": "0x2223c",
+      "va": "0x1002223c",
+      "matched_function": "AllocHotspots",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 6,
+      "name": "AllocLights",
+      "rva": "0x1fe0",
+      "va": "0x10001fe0",
+      "matched_function": "AllocLights",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 7,
+      "name": "AllocObjects",
+      "rva": "0x10762",
+      "va": "0x10010762",
+      "matched_function": "AllocObjects",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 8,
+      "name": "AmputateClump",
+      "rva": "0x7152",
+      "va": "0x10007152",
+      "matched_function": "AmputateClump",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 9,
+      "name": "AnimateFrame",
+      "rva": "0x105ec",
+      "va": "0x100105ec",
+      "matched_function": "AnimateFrame",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 10,
+      "name": "AnimateModelFrame",
+      "rva": "0x106bb",
+      "va": "0x100106bb",
+      "matched_function": "AnimateModelFrame",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 11,
+      "name": "ApproachTargetSpeed",
+      "rva": "0xba71",
+      "va": "0x1000ba71",
+      "matched_function": "ApproachTargetSpeed",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 12,
+      "name": "AttachCamera",
+      "rva": "0x748b",
+      "va": "0x1000748b",
+      "matched_function": "AttachCamera",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 13,
+      "name": "BFClearRect",
+      "rva": "0xf08a",
+      "va": "0x1000f08a",
+      "matched_function": "BFClearRect",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 14,
+      "name": "BFDrawText",
+      "rva": "0xe470",
+      "va": "0x1000e470",
+      "matched_function": "BFDrawText",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 15,
+      "name": "BFDrawTextShadow",
+      "rva": "0xe95a",
+      "va": "0x1000e95a",
+      "matched_function": "BFDrawTextShadow",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 16,
+      "name": "BFRepaintRect",
+      "rva": "0xf1d9",
+      "va": "0x1000f1d9",
+      "matched_function": "BFRepaintRect",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 17,
+      "name": "CaptureKey",
+      "rva": "0xdb64",
+      "va": "0x1000db64",
+      "matched_function": "CaptureKey",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 18,
+      "name": "CheckActionState",
+      "rva": "0xc631",
+      "va": "0x1000c631",
+      "matched_function": "CheckActionState",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 19,
+      "name": "CheckPositionCollision",
+      "rva": "0x2325c",
+      "va": "0x1002325c",
+      "matched_function": "CheckPositionCollision",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 20,
+      "name": "ClearAllHotspots",
+      "rva": "0x23795",
+      "va": "0x10023795",
+      "matched_function": "ClearAllHotspots",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 21,
+      "name": "ClearHotSpotFlag",
+      "rva": "0x237b4",
+      "va": "0x100237b4",
+      "matched_function": "ClearHotSpotFlag",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 22,
+      "name": "ClumpToClump",
+      "rva": "0x107cc",
+      "va": "0x100107cc",
+      "matched_function": "ClumpToClump",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 23,
+      "name": "CollideHotSpot",
+      "rva": "0x23803",
+      "va": "0x10023803",
+      "matched_function": "CollideHotSpot",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 24,
+      "name": "CollisionBounce",
+      "rva": "0x10d0f",
+      "va": "0x10010d0f",
+      "matched_function": "CollisionBounce",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 25,
+      "name": "CollisionClump",
+      "rva": "0x10dbc",
+      "va": "0x10010dbc",
+      "matched_function": "CollisionClump",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 26,
+      "name": "DSDeInitWavePlay",
+      "rva": "0x1f3fe",
+      "va": "0x1001f3fe",
+      "matched_function": "DSDeInitWavePlay",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 27,
+      "name": "DSGetDSObj",
+      "rva": "0x1fb29",
+      "va": "0x1001fb29",
+      "matched_function": "DSGetDSObj",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 28,
+      "name": "DSGetPan",
+      "rva": "0x20c55",
+      "va": "0x10020c55",
+      "matched_function": "DSGetPan",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 29,
+      "name": "DSGetVolume",
+      "rva": "0x20b1b",
+      "va": "0x10020b1b",
+      "matched_function": "DSGetVolume",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 30,
+      "name": "DSInitWavePlay",
+      "rva": "0x1f2a3",
+      "va": "0x1001f2a3",
+      "matched_function": "DSInitWavePlay",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 31,
+      "name": "DSLoadWave",
+      "rva": "0x1f4ee",
+      "va": "0x1001f4ee",
+      "matched_function": "DSLoadWave",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 32,
+      "name": "DSPauseAudio",
+      "rva": "0x20d85",
+      "va": "0x10020d85",
+      "matched_function": "DSPauseAudio",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 33,
+      "name": "DSPlayWave",
+      "rva": "0x1fd0c",
+      "va": "0x1001fd0c",
+      "matched_function": "DSPlayWave",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 34,
+      "name": "DSSetFormatPrimary",
+      "rva": "0x209f3",
+      "va": "0x100209f3",
+      "matched_function": "DSSetFormatPrimary",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 35,
+      "name": "DSSetPan",
+      "rva": "0x20cf0",
+      "va": "0x10020cf0",
+      "matched_function": "DSSetPan",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 36,
+      "name": "DSSetVolume",
+      "rva": "0x20bbb",
+      "va": "0x10020bbb",
+      "matched_function": "DSSetVolume",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 37,
+      "name": "DSStopWave",
+      "rva": "0x20746",
+      "va": "0x10020746",
+      "matched_function": "DSStopWave",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 38,
+      "name": "DSUnloadWave",
+      "rva": "0x1fb4e",
+      "va": "0x1001fb4e",
+      "matched_function": "DSUnloadWave",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 39,
+      "name": "DamageRect",
+      "rva": "0x11acb",
+      "va": "0x10011acb",
+      "matched_function": "DamageRect",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 40,
+      "name": "Decrement_Recharge_Timers",
+      "rva": "0x286ab",
+      "va": "0x100286ab",
+      "matched_function": "Decrement_Recharge_Timers",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 41,
+      "name": "DefaultClumpHealths",
+      "rva": "0x89ca",
+      "va": "0x100089ca",
+      "matched_function": "DefaultClumpHealths",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 42,
+      "name": "DeflectHotspot",
+      "rva": "0x2421e",
+      "va": "0x1002421e",
+      "matched_function": "DeflectHotspot",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 43,
+      "name": "DeflectObject",
+      "rva": "0x23dac",
+      "va": "0x10023dac",
+      "matched_function": "DeflectObject",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 44,
+      "name": "DestroyAllHotspots",
+      "rva": "0x2485f",
+      "va": "0x1002485f",
+      "matched_function": "DestroyAllHotspots",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 45,
+      "name": "DotProduct",
+      "rva": "0x11b21",
+      "va": "0x10011b21",
+      "matched_function": "DotProduct",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 46,
+      "name": "DotProduct2D",
+      "rva": "0x11cea",
+      "va": "0x10011cea",
+      "matched_function": "DotProduct2D",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 47,
+      "name": "EnableJoystick",
+      "rva": "0xd80b",
+      "va": "0x1000d80b",
+      "matched_function": "EnableJoystick",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 48,
+      "name": "ExplodeModel",
+      "rva": "0x12142",
+      "va": "0x10012142",
+      "matched_function": "ExplodeModel",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 49,
+      "name": "FastmovingHotspotCollide",
+      "rva": "0x2447f",
+      "va": "0x1002447f",
+      "matched_function": "FastmovingHotspotCollide",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 50,
+      "name": "FileClose",
+      "rva": "0xf230",
+      "va": "0x1000f230",
+      "matched_function": "FileClose",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 51,
+      "name": "FileDataOpen",
+      "rva": "0xfdc3",
+      "va": "0x1000fdc3",
+      "matched_function": "FileDataOpen",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 52,
+      "name": "FileDirCreate",
+      "rva": "0xfe91",
+      "va": "0x1000fe91",
+      "matched_function": "FileDirCreate",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 53,
+      "name": "FileDirCreateRel",
+      "rva": "0xfee6",
+      "va": "0x1000fee6",
+      "matched_function": "FileDirCreateRel",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 54,
+      "name": "FileDirRemove",
+      "rva": "0xff6d",
+      "va": "0x1000ff6d",
+      "matched_function": "FileDirRemove",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 55,
+      "name": "FileDirRemoveRel",
+      "rva": "0xffc0",
+      "va": "0x1000ffc0",
+      "matched_function": "FileDirRemoveRel",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 56,
+      "name": "FileFindClose",
+      "rva": "0xfbba",
+      "va": "0x1000fbba",
+      "matched_function": "FileFindClose",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 57,
+      "name": "FileFindFirst",
+      "rva": "0xf97c",
+      "va": "0x1000f97c",
+      "matched_function": "FileFindFirst",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 58,
+      "name": "FileFindNext",
+      "rva": "0xfb23",
+      "va": "0x1000fb23",
+      "matched_function": "FileFindNext",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 59,
+      "name": "FileGetC",
+      "rva": "0xf256",
+      "va": "0x1000f256",
+      "matched_function": "FileGetC",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 60,
+      "name": "FileGetL",
+      "rva": "0xf324",
+      "va": "0x1000f324",
+      "matched_function": "FileGetL",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 61,
+      "name": "FileGetS",
+      "rva": "0xf351",
+      "va": "0x1000f351",
+      "matched_function": "FileGetS",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 62,
+      "name": "FileGetTempDir",
+      "rva": "0x10033",
+      "va": "0x10010033",
+      "matched_function": "FileGetTempDir",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 63,
+      "name": "FileLength",
+      "rva": "0xf37e",
+      "va": "0x1000f37e",
+      "matched_function": "FileLength",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 64,
+      "name": "FileOpen",
+      "rva": "0xf3d0",
+      "va": "0x1000f3d0",
+      "matched_function": "FileOpen",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 65,
+      "name": "FilePutC",
+      "rva": "0xf549",
+      "va": "0x1000f549",
+      "matched_function": "FilePutC",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 66,
+      "name": "FilePutL",
+      "rva": "0xf666",
+      "va": "0x1000f666",
+      "matched_function": "FilePutL",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 67,
+      "name": "FilePutS",
+      "rva": "0xf693",
+      "va": "0x1000f693",
+      "matched_function": "FilePutS",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 68,
+      "name": "FileRead",
+      "rva": "0xf6c0",
+      "va": "0x1000f6c0",
+      "matched_function": "FileRead",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 69,
+      "name": "FileReadLine",
+      "rva": "0xf7a2",
+      "va": "0x1000f7a2",
+      "matched_function": "FileReadLine",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 70,
+      "name": "FileSeek",
+      "rva": "0xf8ef",
+      "va": "0x1000f8ef",
+      "matched_function": "FileSeek",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 71,
+      "name": "FileSetDataPath",
+      "rva": "0xfc6a",
+      "va": "0x1000fc6a",
+      "matched_function": "FileSetDataPath",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 72,
+      "name": "FileSetDataPathRel",
+      "rva": "0xfd19",
+      "va": "0x1000fd19",
+      "matched_function": "FileSetDataPathRel",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 73,
+      "name": "FileWrite",
+      "rva": "0xf731",
+      "va": "0x1000f731",
+      "matched_function": "FileWrite",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 74,
+      "name": "FileWriteLine",
+      "rva": "0xf86d",
+      "va": "0x1000f86d",
+      "matched_function": "FileWriteLine",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 75,
+      "name": "FreeAllObjects",
+      "rva": "0x121fc",
+      "va": "0x100121fc",
+      "matched_function": "FreeAllObjects",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 76,
+      "name": "FreeAllTextures",
+      "rva": "0x121d5",
+      "va": "0x100121d5",
+      "matched_function": "FreeAllTextures",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 77,
+      "name": "FullRedraw",
+      "rva": "0x297fb",
+      "va": "0x100297fb",
+      "matched_function": "FullRedraw",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 78,
+      "name": "GetCallbackParm",
+      "rva": "0x24c4d",
+      "va": "0x10024c4d",
+      "matched_function": "GetCallbackParm",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 79,
+      "name": "GetCameraPitch",
+      "rva": "0x12267",
+      "va": "0x10012267",
+      "matched_function": "GetCameraPitch",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 80,
+      "name": "GetCameraPos",
+      "rva": "0x1229c",
+      "va": "0x1001229c",
+      "matched_function": "GetCameraPos",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 81,
+      "name": "GetCameraYaw",
+      "rva": "0x12316",
+      "va": "0x10012316",
+      "matched_function": "GetCameraYaw",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 82,
+      "name": "GetClumpDirection",
+      "rva": "0x772e",
+      "va": "0x1000772e",
+      "matched_function": "GetClumpDirection",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 83,
+      "name": "GetFrameRate",
+      "rva": "0x1234b",
+      "va": "0x1001234b",
+      "matched_function": "GetFrameRate",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 84,
+      "name": "GetHotSpotFlags",
+      "rva": "0x24a0e",
+      "va": "0x10024a0e",
+      "matched_function": "GetHotSpotFlags",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 85,
+      "name": "GetHotSpotHeight",
+      "rva": "0x24a53",
+      "va": "0x10024a53",
+      "matched_function": "GetHotSpotHeight",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 86,
+      "name": "GetHotSpotType",
+      "rva": "0x24ac0",
+      "va": "0x10024ac0",
+      "matched_function": "GetHotSpotType",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 87,
+      "name": "GetNumClumps",
+      "rva": "0x123de",
+      "va": "0x100123de",
+      "matched_function": "GetNumClumps",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 88,
+      "name": "GetNumFrames",
+      "rva": "0x12431",
+      "va": "0x10012431",
+      "matched_function": "GetNumFrames",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 89,
+      "name": "GetNumHotSpots",
+      "rva": "0x24b12",
+      "va": "0x10024b12",
+      "matched_function": "GetNumHotSpots",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 90,
+      "name": "GetObjectHeading",
+      "rva": "0x1252c",
+      "va": "0x1001252c",
+      "matched_function": "GetObjectHeading",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 91,
+      "name": "GetObjectPosition",
+      "rva": "0x12484",
+      "va": "0x10012484",
+      "matched_function": "GetObjectPosition",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 92,
+      "name": "GetProperty",
+      "rva": "0x1271e",
+      "va": "0x1001271e",
+      "matched_function": "GetProperty",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 93,
+      "name": "GetRadius",
+      "rva": "0x126b1",
+      "va": "0x100126b1",
+      "matched_function": "GetRadius",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 94,
+      "name": "GetTextureNumFrames",
+      "rva": "0x1278e",
+      "va": "0x1001278e",
+      "matched_function": "GetTextureNumFrames",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 95,
+      "name": "GetUpdateScript",
+      "rva": "0x127ee",
+      "va": "0x100127ee",
+      "matched_function": "GetUpdateScript",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 96,
+      "name": "GetVelocityForward",
+      "rva": "0x1284e",
+      "va": "0x1001284e",
+      "matched_function": "GetVelocityForward",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 97,
+      "name": "IncrementObjectPitch",
+      "rva": "0x128be",
+      "va": "0x100128be",
+      "matched_function": "IncrementObjectPitch",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 98,
+      "name": "IncrementObjectRoll",
+      "rva": "0x1293e",
+      "va": "0x1001293e",
+      "matched_function": "IncrementObjectRoll",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 99,
+      "name": "IncrementObjectYaw",
+      "rva": "0x129be",
+      "va": "0x100129be",
+      "matched_function": "IncrementObjectYaw",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 100,
+      "name": "Init3D",
+      "rva": "0x77f6",
+      "va": "0x100077f6",
+      "matched_function": "Init3D",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 101,
+      "name": "LightAddConical",
+      "rva": "0x2182",
+      "va": "0x10002182",
+      "matched_function": "LightAddConical",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 102,
+      "name": "LightAddDirectional",
+      "rva": "0x2123",
+      "va": "0x10002123",
+      "matched_function": "LightAddDirectional",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 103,
+      "name": "LightAddPoint",
+      "rva": "0x204b",
+      "va": "0x1000204b",
+      "matched_function": "LightAddPoint",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 104,
+      "name": "LightAttachToClump",
+      "rva": "0x21e1",
+      "va": "0x100021e1",
+      "matched_function": "LightAttachToClump",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 105,
+      "name": "LightSetBrightness",
+      "rva": "0x2331",
+      "va": "0x10002331",
+      "matched_function": "LightSetBrightness",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 106,
+      "name": "LightSetColor",
+      "rva": "0x237d",
+      "va": "0x1000237d",
+      "matched_function": "LightSetColor",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 107,
+      "name": "LightSetConeAngle",
+      "rva": "0x23f5",
+      "va": "0x100023f5",
+      "matched_function": "LightSetConeAngle",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 108,
+      "name": "LightSetPosition",
+      "rva": "0x2441",
+      "va": "0x10002441",
+      "matched_function": "LightSetPosition",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 109,
+      "name": "LightSetState",
+      "rva": "0x24c8",
+      "va": "0x100024c8",
+      "matched_function": "LightSetState",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 110,
+      "name": "LightSetVector",
+      "rva": "0x253f",
+      "va": "0x1000253f",
+      "matched_function": "LightSetVector",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 111,
+      "name": "LinkModel",
+      "rva": "0x12af7",
+      "va": "0x10012af7",
+      "matched_function": "LinkModel",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 112,
+      "name": "ListAdd",
+      "rva": "0x12e60",
+      "va": "0x10012e60",
+      "matched_function": "ListAdd",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 113,
+      "name": "ListCreate",
+      "rva": "0x12c08",
+      "va": "0x10012c08",
+      "matched_function": "ListCreate",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 114,
+      "name": "ListDestroy",
+      "rva": "0x12ca3",
+      "va": "0x10012ca3",
+      "matched_function": "ListDestroy",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 115,
+      "name": "ListElemPosition",
+      "rva": "0x12ce6",
+      "va": "0x10012ce6",
+      "matched_function": "ListElemPosition",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 116,
+      "name": "ListGetElem",
+      "rva": "0x12d66",
+      "va": "0x10012d66",
+      "matched_function": "ListGetElem",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 117,
+      "name": "ListIterate",
+      "rva": "0x12d9a",
+      "va": "0x10012d9a",
+      "matched_function": "ListIterate",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 118,
+      "name": "ListLength",
+      "rva": "0x12dfa",
+      "va": "0x10012dfa",
+      "matched_function": "ListLength",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 119,
+      "name": "ListRemove",
+      "rva": "0x12f0f",
+      "va": "0x10012f0f",
+      "matched_function": "ListRemove",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 120,
+      "name": "ListSetElem",
+      "rva": "0x12e29",
+      "va": "0x10012e29",
+      "matched_function": "ListSetElem",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 121,
+      "name": "MakeSpriteDraw",
+      "rva": "0x12fa0",
+      "va": "0x10012fa0",
+      "matched_function": "MakeSpriteDraw",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 122,
+      "name": "MakeSpriteExtern",
+      "rva": "0x12ffe",
+      "va": "0x10012ffe",
+      "matched_function": "MakeSpriteExtern",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 123,
+      "name": "MapActionKeys",
+      "rva": "0xd6e7",
+      "va": "0x1000d6e7",
+      "matched_function": "MapActionKeys",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 124,
+      "name": "MouseOnOff",
+      "rva": "0xdbac",
+      "va": "0x1000dbac",
+      "matched_function": "MouseOnOff",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 125,
+      "name": "MoveInCircle",
+      "rva": "0x13054",
+      "va": "0x10013054",
+      "matched_function": "MoveInCircle",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 126,
+      "name": "MoveSubClumpToFace",
+      "rva": "0x137d7",
+      "va": "0x100137d7",
+      "matched_function": "MoveSubClumpToFace",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 127,
+      "name": "MoveToEvade",
+      "rva": "0x13575",
+      "va": "0x10013575",
+      "matched_function": "MoveToEvade",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 128,
+      "name": "MoveToFlock",
+      "rva": "0x13167",
+      "va": "0x10013167",
+      "matched_function": "MoveToFlock",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 129,
+      "name": "MoveToFollow",
+      "rva": "0x13179",
+      "va": "0x10013179",
+      "matched_function": "MoveToFollow",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 130,
+      "name": "MoveToParallel",
+      "rva": "0x1328c",
+      "va": "0x1001328c",
+      "matched_function": "MoveToParallel",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 131,
+      "name": "MoveToPursue",
+      "rva": "0x133c2",
+      "va": "0x100133c2",
+      "matched_function": "MoveToPursue",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 132,
+      "name": "MoveToTrueLead",
+      "rva": "0x1368c",
+      "va": "0x1001368c",
+      "matched_function": "MoveToTrueLead",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 133,
+      "name": "ObjectDeviate",
+      "rva": "0x13fc6",
+      "va": "0x10013fc6",
+      "matched_function": "ObjectDeviate",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 134,
+      "name": "ObjectDistance",
+      "rva": "0x13fd8",
+      "va": "0x10013fd8",
+      "matched_function": "ObjectDistance",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 135,
+      "name": "ObjectMoveForwardUp",
+      "rva": "0x1849d",
+      "va": "0x1001849d",
+      "matched_function": "ObjectMoveForwardUp",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 136,
+      "name": "ObjectMoveUp",
+      "rva": "0x18581",
+      "va": "0x10018581",
+      "matched_function": "ObjectMoveUp",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 137,
+      "name": "ObjectPitch",
+      "rva": "0x13ec6",
+      "va": "0x10013ec6",
+      "matched_function": "ObjectPitch",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 138,
+      "name": "ObjectPitchAbsolute",
+      "rva": "0x13f46",
+      "va": "0x10013f46",
+      "matched_function": "ObjectPitchAbsolute",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 139,
+      "name": "ObjectPlayWave",
+      "rva": "0x140ad",
+      "va": "0x100140ad",
+      "matched_function": "ObjectPlayWave",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 140,
+      "name": "ObjectPositionCollision",
+      "rva": "0x2338f",
+      "va": "0x1002338f",
+      "matched_function": "ObjectPositionCollision",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 141,
+      "name": "ObjectSetScene",
+      "rva": "0x14272",
+      "va": "0x10014272",
+      "matched_function": "ObjectSetScene",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 142,
+      "name": "ObjectSetState",
+      "rva": "0x14335",
+      "va": "0x10014335",
+      "matched_function": "ObjectSetState",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 143,
+      "name": "ObjectSortFlag",
+      "rva": "0x8ab1",
+      "va": "0x10008ab1",
+      "matched_function": "ObjectSortFlag",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 144,
+      "name": "ObjectYaw",
+      "rva": "0x143af",
+      "va": "0x100143af",
+      "matched_function": "ObjectYaw",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 145,
+      "name": "ObjectYawAbsolute",
+      "rva": "0x1442f",
+      "va": "0x1001442f",
+      "matched_function": "ObjectYawAbsolute",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 146,
+      "name": "OrientModels",
+      "rva": "0x7ccd",
+      "va": "0x10007ccd",
+      "matched_function": "OrientModels",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 147,
+      "name": "Pause3D",
+      "rva": "0x296b9",
+      "va": "0x100296b9",
+      "matched_function": "Pause3D",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 148,
+      "name": "PickObject",
+      "rva": "0xa9e5",
+      "va": "0x1000a9e5",
+      "matched_function": "PickObject",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 149,
+      "name": "PointAt",
+      "rva": "0x144af",
+      "va": "0x100144af",
+      "matched_function": "PointAt",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 150,
+      "name": "PointAtXZ",
+      "rva": "0x146b7",
+      "va": "0x100146b7",
+      "matched_function": "PointAtXZ",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 151,
+      "name": "Process_Sector_Collisions",
+      "rva": "0x289d0",
+      "va": "0x100289d0",
+      "matched_function": "Process_Sector_Collisions",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 152,
+      "name": "Projectile_Update",
+      "rva": "0x28170",
+      "va": "0x10028170",
+      "matched_function": "Projectile_Update",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 153,
+      "name": "QueryClumpList",
+      "rva": "0x853e",
+      "va": "0x1000853e",
+      "matched_function": "QueryClumpList",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 154,
+      "name": "RadarClear",
+      "rva": "0x14866",
+      "va": "0x10014866",
+      "matched_function": "RadarClear",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 155,
+      "name": "RadarDraw",
+      "rva": "0x14c8e",
+      "va": "0x10014c8e",
+      "matched_function": "RadarDraw",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 156,
+      "name": "RangeJoystickAxis",
+      "rva": "0xd184",
+      "va": "0x1000d184",
+      "matched_function": "RangeJoystickAxis",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 157,
+      "name": "RemoveGround",
+      "rva": "0x19491",
+      "va": "0x10019491",
+      "matched_function": "RemoveGround",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 158,
+      "name": "RenderToBitmap",
+      "rva": "0x8b3a",
+      "va": "0x10008b3a",
+      "matched_function": "RenderToBitmap",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 159,
+      "name": "ReplaceClump",
+      "rva": "0x9091",
+      "va": "0x10009091",
+      "matched_function": "ReplaceClump",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 160,
+      "name": "Resume3D",
+      "rva": "0x297b0",
+      "va": "0x100297b0",
+      "matched_function": "Resume3D",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 161,
+      "name": "RevertPosition",
+      "rva": "0x162fe",
+      "va": "0x100162fe",
+      "matched_function": "RevertPosition",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 162,
+      "name": "RotateSubClump",
+      "rva": "0x16374",
+      "va": "0x10016374",
+      "matched_function": "RotateSubClump",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 163,
+      "name": "RtLibFree",
+      "rva": "0x1ba2",
+      "va": "0x10001ba2",
+      "matched_function": "RtLibFree",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 164,
+      "name": "RtLibInit",
+      "rva": "0x1a86",
+      "va": "0x10001a86",
+      "matched_function": "RtLibInit",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 165,
+      "name": "ScreenToXZ",
+      "rva": "0x1643d",
+      "va": "0x1001643d",
+      "matched_function": "ScreenToXZ",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 166,
+      "name": "SetAnimatedTexture",
+      "rva": "0x9962",
+      "va": "0x10009962",
+      "matched_function": "SetAnimatedTexture",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 167,
+      "name": "SetAnimation",
+      "rva": "0x16538",
+      "va": "0x10016538",
+      "matched_function": "SetAnimation",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 168,
+      "name": "SetBackProcess",
+      "rva": "0x2970f",
+      "va": "0x1002970f",
+      "matched_function": "SetBackProcess",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 169,
+      "name": "SetBackgroundColor",
+      "rva": "0x9a20",
+      "va": "0x10009a20",
+      "matched_function": "SetBackgroundColor",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 170,
+      "name": "SetCallbackID",
+      "rva": "0x24b27",
+      "va": "0x10024b27",
+      "matched_function": "SetCallbackID",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 171,
+      "name": "SetCallbackParm",
+      "rva": "0x24b74",
+      "va": "0x10024b74",
+      "matched_function": "SetCallbackParm",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 172,
+      "name": "SetCamera",
+      "rva": "0x9a8e",
+      "va": "0x10009a8e",
+      "matched_function": "SetCamera",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 173,
+      "name": "SetCameraBackdrop",
+      "rva": "0x9c68",
+      "va": "0x10009c68",
+      "matched_function": "SetCameraBackdrop",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 174,
+      "name": "SetCameraClipping",
+      "rva": "0x9e99",
+      "va": "0x10009e99",
+      "matched_function": "SetCameraClipping",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 175,
+      "name": "SetCameraPitch",
+      "rva": "0x9f15",
+      "va": "0x10009f15",
+      "matched_function": "SetCameraPitch",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 176,
+      "name": "SetCameraViewwindow",
+      "rva": "0x9f73",
+      "va": "0x10009f73",
+      "matched_function": "SetCameraViewwindow",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 177,
+      "name": "SetCameraYaw",
+      "rva": "0x9fed",
+      "va": "0x10009fed",
+      "matched_function": "SetCameraYaw",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 178,
+      "name": "SetClumpHints",
+      "rva": "0xa04b",
+      "va": "0x1000a04b",
+      "matched_function": "SetClumpHints",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 179,
+      "name": "SetFogDepthColor",
+      "rva": "0xa108",
+      "va": "0x1000a108",
+      "matched_function": "SetFogDepthColor",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 180,
+      "name": "SetGravity",
+      "rva": "0x1662f",
+      "va": "0x1001662f",
+      "matched_function": "SetGravity",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 181,
+      "name": "SetGroundFlag",
+      "rva": "0x1669c",
+      "va": "0x1001669c",
+      "matched_function": "SetGroundFlag",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 182,
+      "name": "SetHotSpotFlags",
+      "rva": "0x24d24",
+      "va": "0x10024d24",
+      "matched_function": "SetHotSpotFlags",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 183,
+      "name": "SetHotSpotHeight",
+      "rva": "0x24d70",
+      "va": "0x10024d70",
+      "matched_function": "SetHotSpotHeight",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 184,
+      "name": "SetHotSpotRadius",
+      "rva": "0x24e32",
+      "va": "0x10024e32",
+      "matched_function": "SetHotSpotRadius",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 185,
+      "name": "SetHotSpotType",
+      "rva": "0x24ddb",
+      "va": "0x10024ddb",
+      "matched_function": "SetHotSpotType",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 186,
+      "name": "SetHotSpotXYZ",
+      "rva": "0x24eaa",
+      "va": "0x10024eaa",
+      "matched_function": "SetHotSpotXYZ",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 187,
+      "name": "SetLevel",
+      "rva": "0x166c5",
+      "va": "0x100166c5",
+      "matched_function": "SetLevel",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 188,
+      "name": "SetMaxAccel",
+      "rva": "0x1671e",
+      "va": "0x1001671e",
+      "matched_function": "SetMaxAccel",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 189,
+      "name": "SetMaxAngularAccel",
+      "rva": "0x16835",
+      "va": "0x10016835",
+      "matched_function": "SetMaxAngularAccel",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 190,
+      "name": "SetMaxAngularVelocity",
+      "rva": "0x1678e",
+      "va": "0x1001678e",
+      "matched_function": "SetMaxAngularVelocity",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 191,
+      "name": "SetModelDimensions",
+      "rva": "0x87ab",
+      "va": "0x100087ab",
+      "matched_function": "SetModelDimensions",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 192,
+      "name": "SetModelTexture",
+      "rva": "0xa592",
+      "va": "0x1000a592",
+      "matched_function": "SetModelTexture",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 193,
+      "name": "SetObjDoubleface",
+      "rva": "0xa439",
+      "va": "0x1000a439",
+      "matched_function": "SetObjDoubleface",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 194,
+      "name": "SetObjOpacity",
+      "rva": "0xa4e5",
+      "va": "0x1000a4e5",
+      "matched_function": "SetObjOpacity",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 195,
+      "name": "SetObjPerspective",
+      "rva": "0xa381",
+      "va": "0x1000a381",
+      "matched_function": "SetObjPerspective",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 196,
+      "name": "SetObjectDirAbs",
+      "rva": "0x16a6c",
+      "va": "0x10016a6c",
+      "matched_function": "SetObjectDirAbs",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 197,
+      "name": "SetObjectDirection",
+      "rva": "0x168dc",
+      "va": "0x100168dc",
+      "matched_function": "SetObjectDirection",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 198,
+      "name": "SetObjectFramerate",
+      "rva": "0x16b8f",
+      "va": "0x10016b8f",
+      "matched_function": "SetObjectFramerate",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 199,
+      "name": "SetObjectMotion",
+      "rva": "0x16b20",
+      "va": "0x10016b20",
+      "matched_function": "SetObjectMotion",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 200,
+      "name": "SetPauseScript",
+      "rva": "0xdb88",
+      "va": "0x1000db88",
+      "matched_function": "SetPauseScript",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 201,
+      "name": "SetPosition",
+      "rva": "0x16c76",
+      "va": "0x10016c76",
+      "matched_function": "SetPosition",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 202,
+      "name": "SetPositionInFront",
+      "rva": "0xa1f2",
+      "va": "0x1000a1f2",
+      "matched_function": "SetPositionInFront",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 203,
+      "name": "SetProperty",
+      "rva": "0x16c09",
+      "va": "0x10016c09",
+      "matched_function": "SetProperty",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 204,
+      "name": "SetRadius",
+      "rva": "0x16d31",
+      "va": "0x10016d31",
+      "matched_function": "SetRadius",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 205,
+      "name": "SetScaleFactor",
+      "rva": "0x16da8",
+      "va": "0x10016da8",
+      "matched_function": "SetScaleFactor",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 206,
+      "name": "SetTargetAxis",
+      "rva": "0x16dd9",
+      "va": "0x10016dd9",
+      "matched_function": "SetTargetAxis",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 207,
+      "name": "SetTargetAxisAngle",
+      "rva": "0x170de",
+      "va": "0x100170de",
+      "matched_function": "SetTargetAxisAngle",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 208,
+      "name": "SetTargetTwist",
+      "rva": "0x1714a",
+      "va": "0x1001714a",
+      "matched_function": "SetTargetTwist",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 209,
+      "name": "SetTargetTwistAngle",
+      "rva": "0x17408",
+      "va": "0x10017408",
+      "matched_function": "SetTargetTwistAngle",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 210,
+      "name": "SetTextureFrame",
+      "rva": "0xa2c9",
+      "va": "0x1000a2c9",
+      "matched_function": "SetTextureFrame",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 211,
+      "name": "SetUpdateScript",
+      "rva": "0x174b3",
+      "va": "0x100174b3",
+      "matched_function": "SetUpdateScript",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 212,
+      "name": "SetVelocityForward",
+      "rva": "0x17516",
+      "va": "0x10017516",
+      "matched_function": "SetVelocityForward",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 213,
+      "name": "SetVelocityXZ",
+      "rva": "0x175dc",
+      "va": "0x100175dc",
+      "matched_function": "SetVelocityXZ",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 214,
+      "name": "SphericalToRectangular",
+      "rva": "0x1766d",
+      "va": "0x1001766d",
+      "matched_function": "SphericalToRectangular",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 215,
+      "name": "Srand",
+      "rva": "0x17766",
+      "va": "0x10017766",
+      "matched_function": "Srand",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 216,
+      "name": "StepTwist",
+      "rva": "0x177a4",
+      "va": "0x100177a4",
+      "matched_function": "StepTwist",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 217,
+      "name": "StopProjectileObject",
+      "rva": "0x23f7f",
+      "va": "0x10023f7f",
+      "matched_function": "StopProjectileObject",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 218,
+      "name": "TaskSetHighestIndex",
+      "rva": "0x1b98c",
+      "va": "0x1001b98c",
+      "matched_function": "TaskSetHighestIndex",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 219,
+      "name": "TurnOffTextures",
+      "rva": "0x17b06",
+      "va": "0x10017b06",
+      "matched_function": "TurnOffTextures",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 220,
+      "name": "UpdateAnimTex",
+      "rva": "0xa64a",
+      "va": "0x1000a64a",
+      "matched_function": "UpdateAnimTex",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 221,
+      "name": "UpdateAnimTexCycle",
+      "rva": "0xa789",
+      "va": "0x1000a789",
+      "matched_function": "UpdateAnimTexCycle",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 222,
+      "name": "UpdateCollideCheck",
+      "rva": "0x182d0",
+      "va": "0x100182d0",
+      "matched_function": "UpdateCollideCheck",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 223,
+      "name": "UpdateFrameCycle",
+      "rva": "0x17b20",
+      "va": "0x10017b20",
+      "matched_function": "UpdateFrameCycle",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 224,
+      "name": "UpdateFrameTerm",
+      "rva": "0x17d88",
+      "va": "0x10017d88",
+      "matched_function": "UpdateFrameTerm",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 225,
+      "name": "UpdateGroundCheck",
+      "rva": "0x17fbb",
+      "va": "0x10017fbb",
+      "matched_function": "UpdateGroundCheck",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 226,
+      "name": "UpdateGroundHeight",
+      "rva": "0x1804c",
+      "va": "0x1001804c",
+      "matched_function": "UpdateGroundHeight",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 227,
+      "name": "UpdateLOD",
+      "rva": "0x29743",
+      "va": "0x10029743",
+      "matched_function": "UpdateLOD",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 228,
+      "name": "UpdateOrient",
+      "rva": "0x180fe",
+      "va": "0x100180fe",
+      "matched_function": "UpdateOrient",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 229,
+      "name": "UpdatePos",
+      "rva": "0x1817e",
+      "va": "0x1001817e",
+      "matched_function": "UpdatePos",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 230,
+      "name": "UpdatePosOrient",
+      "rva": "0x1821f",
+      "va": "0x1001821f",
+      "matched_function": "UpdatePosOrient",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 231,
+      "name": "UpdateTimeStep",
+      "rva": "0x11ec1",
+      "va": "0x10011ec1",
+      "matched_function": "UpdateTimeStep",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 232,
+      "name": "ViewportCrop",
+      "rva": "0xa8c2",
+      "va": "0x1000a8c2",
+      "matched_function": "ViewportCrop",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 233,
+      "name": "XZToScreen",
+      "rva": "0x946e",
+      "va": "0x1000946e",
+      "matched_function": "XZToScreen",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 234,
+      "name": "activateGoal",
+      "rva": "0x1bf97",
+      "va": "0x1001bf97",
+      "matched_function": "activateGoal",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 235,
+      "name": "addAnimation",
+      "rva": "0xae57",
+      "va": "0x1000ae57",
+      "matched_function": "addAnimation",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 236,
+      "name": "addTrigger",
+      "rva": "0xb961",
+      "va": "0x1000b961",
+      "matched_function": "addTrigger",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 237,
+      "name": "animationSetupProps",
+      "rva": "0xaac0",
+      "va": "0x1000aac0",
+      "matched_function": "animationSetupProps",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 238,
+      "name": "changeTaskPriority",
+      "rva": "0x1bc47",
+      "va": "0x1001bc47",
+      "matched_function": "changeTaskPriority",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 239,
+      "name": "clearTask",
+      "rva": "0x1aec9",
+      "va": "0x1001aec9",
+      "matched_function": "clearTask",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 240,
+      "name": "clearTaskList",
+      "rva": "0x1afd0",
+      "va": "0x1001afd0",
+      "matched_function": "clearTaskList",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 241,
+      "name": "completeTask",
+      "rva": "0x1bb74",
+      "va": "0x1001bb74",
+      "matched_function": "completeTask",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 242,
+      "name": "createAnimationList",
+      "rva": "0xaadc",
+      "va": "0x1000aadc",
+      "matched_function": "createAnimationList",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 243,
+      "name": "doAnimationUpdate",
+      "rva": "0xb75a",
+      "va": "0x1000b75a",
+      "matched_function": "doAnimationUpdate",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 244,
+      "name": "doNextTask",
+      "rva": "0x1b0e9",
+      "va": "0x1001b0e9",
+      "matched_function": "doNextTask",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 245,
+      "name": "equalizeGoalPriorities",
+      "rva": "0x1c162",
+      "va": "0x1001c162",
+      "matched_function": "equalizeGoalPriorities",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 246,
+      "name": "existsGoal",
+      "rva": "0x1bd54",
+      "va": "0x1001bd54",
+      "matched_function": "existsGoal",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 247,
+      "name": "findAnimationType",
+      "rva": "0xb0f7",
+      "va": "0x1000b0f7",
+      "matched_function": "findAnimationType",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 248,
+      "name": "getCurrentAnimationType",
+      "rva": "0xb5c7",
+      "va": "0x1000b5c7",
+      "matched_function": "getCurrentAnimationType",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 249,
+      "name": "getHighestPriority",
+      "rva": "0x1c2aa",
+      "va": "0x1001c2aa",
+      "matched_function": "getHighestPriority",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 250,
+      "name": "getLowestPriority",
+      "rva": "0x1c37e",
+      "va": "0x1001c37e",
+      "matched_function": "getLowestPriority",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 251,
+      "name": "getTaskField",
+      "rva": "0x1ac70",
+      "va": "0x1001ac70",
+      "matched_function": "getTaskField",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 252,
+      "name": "insertTask",
+      "rva": "0x1b625",
+      "va": "0x1001b625",
+      "matched_function": "insertTask",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 253,
+      "name": "installAnimation",
+      "rva": "0xb338",
+      "va": "0x1000b338",
+      "matched_function": "installAnimation",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 254,
+      "name": "installAnimationType",
+      "rva": "0xb573",
+      "va": "0x1000b573",
+      "matched_function": "installAnimationType",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 255,
+      "name": "removeAnimations",
+      "rva": "0xab87",
+      "va": "0x1000ab87",
+      "matched_function": "removeAnimations",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 256,
+      "name": "setCurrentTask",
+      "rva": "0x1b24f",
+      "va": "0x1001b24f",
+      "matched_function": "setCurrentTask",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 257,
+      "name": "setLOD",
+      "rva": "0xb193",
+      "va": "0x1000b193",
+      "matched_function": "setLOD",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 258,
+      "name": "setNextTask",
+      "rva": "0x1b426",
+      "va": "0x1001b426",
+      "matched_function": "setNextTask",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 259,
+      "name": "setTaskField",
+      "rva": "0x1ad57",
+      "va": "0x1001ad57",
+      "matched_function": "setTaskField",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "RENDER.R32",
+      "ordinal": 260,
+      "name": "setTaskProps",
+      "rva": "0x1ac50",
+      "va": "0x1001ac50",
+      "matched_function": "setTaskProps",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 1,
+      "name": "DPBufToStr",
+      "rva": "0x43cc",
+      "va": "0x100043cc",
+      "matched_function": "DPBufToStr",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 2,
+      "name": "DPCheckForConnect",
+      "rva": "0x22ed",
+      "va": "0x100022ed",
+      "matched_function": "DPCheckForConnect",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 3,
+      "name": "DPClose",
+      "rva": "0x3052",
+      "va": "0x10003052",
+      "matched_function": "DPClose",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 4,
+      "name": "DPCreatePlayer",
+      "rva": "0x3269",
+      "va": "0x10003269",
+      "matched_function": "DPCreatePlayer",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 5,
+      "name": "DPCreateSession",
+      "rva": "0x2e79",
+      "va": "0x10002e79",
+      "matched_function": "DPCreateSession",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 6,
+      "name": "DPDeInit",
+      "rva": "0x29cb",
+      "va": "0x100029cb",
+      "matched_function": "DPDeInit",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 7,
+      "name": "DPDestroyPlayer",
+      "rva": "0x351a",
+      "va": "0x1000351a",
+      "matched_function": "DPDestroyPlayer",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 8,
+      "name": "DPEnableNewPlayers",
+      "rva": "0x2bb4",
+      "va": "0x10002bb4",
+      "matched_function": "DPEnableNewPlayers",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 9,
+      "name": "DPEnumInSession",
+      "rva": "0x2be6",
+      "va": "0x10002be6",
+      "matched_function": "DPEnumInSession",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 10,
+      "name": "DPEnumPlayers",
+      "rva": "0x30f9",
+      "va": "0x100030f9",
+      "matched_function": "DPEnumPlayers",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 11,
+      "name": "DPEnumProviders",
+      "rva": "0x2359",
+      "va": "0x10002359",
+      "matched_function": "DPEnumProviders",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 12,
+      "name": "DPEnumSessions",
+      "rva": "0x2ac2",
+      "va": "0x10002ac2",
+      "matched_function": "DPEnumSessions",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 13,
+      "name": "DPGetIndex",
+      "rva": "0x72df",
+      "va": "0x100072df",
+      "matched_function": "DPGetIndex",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 14,
+      "name": "DPGetMaxBufLen",
+      "rva": "0x36de",
+      "va": "0x100036de",
+      "matched_function": "DPGetMaxBufLen",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 15,
+      "name": "DPGetNumPlayers",
+      "rva": "0x35cb",
+      "va": "0x100035cb",
+      "matched_function": "DPGetNumPlayers",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 16,
+      "name": "DPGetPlayerInfo",
+      "rva": "0x3636",
+      "va": "0x10003636",
+      "matched_function": "DPGetPlayerInfo",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 17,
+      "name": "DPInit",
+      "rva": "0x2458",
+      "va": "0x10002458",
+      "matched_function": "DPInit",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 18,
+      "name": "DPInitINetAddress",
+      "rva": "0x265b",
+      "va": "0x1000265b",
+      "matched_function": "DPInitINetAddress",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 19,
+      "name": "DPInitPhoneAddress",
+      "rva": "0x27e7",
+      "va": "0x100027e7",
+      "matched_function": "DPInitPhoneAddress",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 20,
+      "name": "DPInitSerialAddress",
+      "rva": "0x28ea",
+      "va": "0x100028ea",
+      "matched_function": "DPInitSerialAddress",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 21,
+      "name": "DPIsValidVersion",
+      "rva": "0x2214",
+      "va": "0x10002214",
+      "matched_function": "DPIsValidVersion",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 22,
+      "name": "DPJoinSession",
+      "rva": "0x2cc7",
+      "va": "0x10002cc7",
+      "matched_function": "DPJoinSession",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 23,
+      "name": "DPPlayerIsHost",
+      "rva": "0x37c2",
+      "va": "0x100037c2",
+      "matched_function": "DPPlayerIsHost",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 24,
+      "name": "DPReceiveMsg",
+      "rva": "0x3d1f",
+      "va": "0x10003d1f",
+      "matched_function": "DPReceiveMsg",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 25,
+      "name": "DPSendMsg",
+      "rva": "0x392f",
+      "va": "0x1000392f",
+      "matched_function": "DPSendMsg",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 26,
+      "name": "DPStrToBuf",
+      "rva": "0x441e",
+      "va": "0x1000441e",
+      "matched_function": "DPStrToBuf",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 27,
+      "name": "NetDPDelta",
+      "rva": "0x6839",
+      "va": "0x10006839",
+      "matched_function": "NetDPDelta",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 28,
+      "name": "NetDPGetArmor",
+      "rva": "0x72b4",
+      "va": "0x100072b4",
+      "matched_function": "NetDPGetArmor",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 29,
+      "name": "NetDPGetHealth",
+      "rva": "0x7305",
+      "va": "0x10007305",
+      "matched_function": "NetDPGetHealth",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 30,
+      "name": "NetDPGetIndx",
+      "rva": "0x70b6",
+      "va": "0x100070b6",
+      "matched_function": "NetDPGetIndx",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 31,
+      "name": "NetDPGetInstance",
+      "rva": "0x7262",
+      "va": "0x10007262",
+      "matched_function": "NetDPGetInstance",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 32,
+      "name": "NetDPGetKiller",
+      "rva": "0x735a",
+      "va": "0x1000735a",
+      "matched_function": "NetDPGetKiller",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 33,
+      "name": "NetDPGetLocalID",
+      "rva": "0x7088",
+      "va": "0x10007088",
+      "matched_function": "NetDPGetLocalID",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 34,
+      "name": "NetDPGetMsg",
+      "rva": "0x7038",
+      "va": "0x10007038",
+      "matched_function": "NetDPGetMsg",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 35,
+      "name": "NetDPGetParent",
+      "rva": "0x7330",
+      "va": "0x10007330",
+      "matched_function": "NetDPGetParent",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 36,
+      "name": "NetDPGetSeed",
+      "rva": "0x7113",
+      "va": "0x10007113",
+      "matched_function": "NetDPGetSeed",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 37,
+      "name": "NetDPGetShields",
+      "rva": "0x7384",
+      "va": "0x10007384",
+      "matched_function": "NetDPGetShields",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 38,
+      "name": "NetDPGetTag",
+      "rva": "0x7286",
+      "va": "0x10007286",
+      "matched_function": "NetDPGetTag",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 39,
+      "name": "NetDPGetTarget",
+      "rva": "0x717c",
+      "va": "0x1000717c",
+      "matched_function": "NetDPGetTarget",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 40,
+      "name": "NetDPGetType",
+      "rva": "0x70e4",
+      "va": "0x100070e4",
+      "matched_function": "NetDPGetType",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 41,
+      "name": "NetDPListen",
+      "rva": "0x58b9",
+      "va": "0x100058b9",
+      "matched_function": "NetDPListen",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 42,
+      "name": "NetDPLostConnect",
+      "rva": "0x7400",
+      "va": "0x10007400",
+      "matched_function": "NetDPLostConnect",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 43,
+      "name": "NetDPProcessMessage",
+      "rva": "0x713d",
+      "va": "0x1000713d",
+      "matched_function": "NetDPProcessMessage",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 44,
+      "name": "NetDPSendCreDO",
+      "rva": "0x5b27",
+      "va": "0x10005b27",
+      "matched_function": "NetDPSendCreDO",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 45,
+      "name": "NetDPSendDamage",
+      "rva": "0x61e5",
+      "va": "0x100061e5",
+      "matched_function": "NetDPSendDamage",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 46,
+      "name": "NetDPSendDestObj",
+      "rva": "0x6e0a",
+      "va": "0x10006e0a",
+      "matched_function": "NetDPSendDestObj",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 47,
+      "name": "NetDPSendEject",
+      "rva": "0x5e20",
+      "va": "0x10005e20",
+      "matched_function": "NetDPSendEject",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 48,
+      "name": "NetDPSendHitched",
+      "rva": "0x6036",
+      "va": "0x10006036",
+      "matched_function": "NetDPSendHitched",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 49,
+      "name": "NetDPSendIFF",
+      "rva": "0x613a",
+      "va": "0x1000613a",
+      "matched_function": "NetDPSendIFF",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 50,
+      "name": "NetDPSendMsg",
+      "rva": "0x6fc7",
+      "va": "0x10006fc7",
+      "matched_function": "NetDPSendMsg",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 51,
+      "name": "NetDPSendPleaseKill",
+      "rva": "0x6ee8",
+      "va": "0x10006ee8",
+      "matched_function": "NetDPSendPleaseKill",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 52,
+      "name": "NetDPSendSteal",
+      "rva": "0x5ce6",
+      "va": "0x10005ce6",
+      "matched_function": "NetDPSendSteal",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 53,
+      "name": "NetDPSendStole",
+      "rva": "0x5f26",
+      "va": "0x10005f26",
+      "matched_function": "NetDPSendStole",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 54,
+      "name": "NetDPSendUpdDO",
+      "rva": "0x6789",
+      "va": "0x10006789",
+      "matched_function": "NetDPSendUpdDO",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 55,
+      "name": "NetDPSendUpdNDO",
+      "rva": "0x62ea",
+      "va": "0x100062ea",
+      "matched_function": "NetDPSendUpdNDO",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 56,
+      "name": "RtLibFree",
+      "rva": "0x7696",
+      "va": "0x10007696",
+      "matched_function": "RtLibFree",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "NETGN.R32",
+      "ordinal": 57,
+      "name": "RtLibInit",
+      "rva": "0x7656",
+      "va": "0x10007656",
+      "matched_function": "RtLibInit",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "SMACKER.R32",
+      "ordinal": 2,
+      "name": "RtLibFree",
+      "rva": "0x1000",
+      "va": "0x10001000",
+      "matched_function": "RtLibFree",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "SMACKER.R32",
+      "ordinal": 3,
+      "name": "RtLibInit",
+      "rva": "0x1085",
+      "va": "0x10001085",
+      "matched_function": "RtLibInit",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "SMACKER.R32",
+      "ordinal": 4,
+      "name": "SmackerActive",
+      "rva": "0x1295",
+      "va": "0x10001295",
+      "matched_function": "SmackerActive",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "SMACKER.R32",
+      "ordinal": 1,
+      "name": "SmackerMessageBox",
+      "rva": "0x1ac1",
+      "va": "0x10001ac1",
+      "matched_function": "SmackerMessageBox",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "SMACKER.R32",
+      "ordinal": 5,
+      "name": "SmackerPlayAnimation",
+      "rva": "0x139d",
+      "va": "0x1000139d",
+      "matched_function": "SmackerPlayAnimation",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "SMACKER.R32",
+      "ordinal": 6,
+      "name": "SmackerSetScreenRes",
+      "rva": "0x1a07",
+      "va": "0x10001a07",
+      "matched_function": "SmackerSetScreenRes",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "SMACKER.R32",
+      "ordinal": 7,
+      "name": "SmackerSetupView",
+      "rva": "0x12ef",
+      "va": "0x100012ef",
+      "matched_function": "SmackerSetupView",
+      "function_status": "written",
+      "body_available": true
+    },
+    {
+      "module": "SMACKER.R32",
+      "ordinal": 8,
+      "name": "SmackerUnload",
+      "rva": "0x1a86",
+      "va": "0x10001a86",
+      "matched_function": "SmackerUnload",
+      "function_status": "written",
+      "body_available": true
+    }
+  ]
+}

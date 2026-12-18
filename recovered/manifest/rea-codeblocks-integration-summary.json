@@ -1,0 +1,27 @@
+{
+  "schema": "gnome-rea-codeblocks-integration/1",
+  "generated_by": "tools/build_rea_codeblocks_integration.py",
+  "source": "analysis/rea-codeblocks/comparison.json; decompiled-rea-codeblocks/",
+  "counts": {
+    "seeded_code_blocks": 128,
+    "written": 128,
+    "failed": 0,
+    "body_bytes": 2073,
+    "candidates_covered_all": 1409,
+    "candidates_uncovered": 0,
+    "union_after_codeblock_pass_exec_bytes": 2146385,
+    "exec_virtual_bytes": 2244259,
+    "union_after_codeblock_pass_pct": 95.639,
+    "remaining_after_codeblock_pass_bytes": 97874,
+    "final_union_exec_bytes": 2202266,
+    "final_union_exec_pct": 98.129,
+    "final_remaining_bytes": 41993,
+    "note": "The final_* fields include the five later REA deep-recovery passes and the written-only/inclusive-exclusive range correction; see analysis/final-coverage/summary.json."
+  },
+  "outputs": {
+    "tree": "decompiled-rea-codeblocks/",
+    "evidence": "analysis/rea-codeblocks/",
+    "aggregated_source": "recovered/src/<module>/<module>.rea-codeblocks.pseudocode.c",
+    "signatures": "recovered/include/<module>/rea-codeblocks-functions.txt"
+  }
+}

@@ -1,0 +1,12 @@
+# NETGN.R32 - supplemental functions found by the coverage audit
+# 8 with Ghidra pseudocode; 0 disassembly-only (Ghidra decompile failed).
+# Format: <address>  <signature>  [supplemental; confidence; origin]
+
+0x10007b80  void FUN_10007b80(void)  [supplemental; strong; pointer]
+0x1000afa0  void FUN_1000afa0(void)  [supplemental; strong; pointer]
+0x1000b070  int FUN_1000b070(void)  [supplemental; strong; pointer]
+0x1000c170  undefined4 FUN_1000c170(void)  [supplemental; strong; pointer]
+0x1000d460  void FUN_1000d460(void)  [supplemental; strong; direct_call]
+0x1000d580  undefined4 FUN_1000d580(void)  [supplemental; strong; pointer]
+0x1000df60  undefined4 FUN_1000df60(void)  [supplemental; strong; pointer]
+0x1000e510  undefined4 FUN_1000e510(void)  [supplemental; strong; pointer]

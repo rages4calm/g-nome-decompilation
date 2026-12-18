@@ -1,0 +1,47 @@
+--- a/Ghidra/Features/Decompiler/src/decompile/cpp/blockaction.cc
++++ b/Ghidra/Features/Decompiler/src/decompile/cpp/blockaction.cc
+@@ -1108,16 +1108,27 @@
+ bool CollapseStructure::clipExtraRoots(void)
+ 
+ {
+-  for(int4 i=1;i<graph.getSize();++i) {	// Skip the canonical root
++  // The canonical root is not guaranteed to remain at block index 0 after
++  // collapse.  Identify it as the root whose component contains block 0.
++  int4 extra_roots = 0;
++  FlowBlock *anchor = graph.getBlock(0);
++  for(int4 i=0;i<graph.getSize();++i) {
+     FlowBlock *bl = graph.getBlock(i);
+     if (bl->sizeIn() != 0) continue;
+     vector<FlowBlock *> body;
+     onlyReachableFromRoot(bl,body);
++    bool is_canonical = false;
++    for(int4 j=0;j<body.size();++j) {
++      if (body[j] == anchor) { is_canonical = true; break; }
++    }
++    if (is_canonical) { LoopBody::clearMarks(body); continue; }
++    extra_roots += 1;
+     int4 count = markExitsAsGotos(body);
+     LoopBody::clearMarks(body);
+     if (count != 0)
+       return true;
+   }
++  if (extra_roots == 0) return true;
+   return false;
+ }
+ 
+@@ -1451,6 +1462,15 @@
+ 
+ {
+   int4 sizeout = bl->sizeOut();
++  // GHIDRA-12.2 WORKAROUND (G-NOME RWDL8* large wrappers): a conditional whose
++  // two outgoing edges now point to the same collapsed block cannot be
++  // structured by the normal rules (the target has in-degree 2).  Mark one
++  // branch as an unstructured goto so collapse can proceed; the emitted
++  // "if (cond) goto L; L:" is semantically equivalent.
++  if (sizeout == 2 && !bl->isSwitchOut() && bl->getOut(0) == bl->getOut(1) &&
++      !bl->isGotoOut(0) && !bl->isGotoOut(1)) {
++    bl->setGotoBranch(1);
++  }
+   for(int4 i=0;i<sizeout;++i) {
+     if (bl->isGotoOut(i)) {
+       if (bl->isSwitchOut()) {

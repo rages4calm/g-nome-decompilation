@@ -1,0 +1,61 @@
+; G-NOME script resource #1223 (script ordinal 232)
+; script-image virtual address (relative): 0x00011F44  size: 0x1C0 (448 bytes)
+; file offset: 0x0002B5F9   chunk: 0   fileIndex: 0
+; instructions: 56  tables: 0  covered: 448/448
+
+  0000: df 00 71 03 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(881);
+  0008: df 00 c8 03 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(968);
+  0010: df 00 ca 03 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(970);
+  0018: df 00 d0 03 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(976);
+  0020: df 00 2d 03 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(813);
+  0028: df 00 40 03 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(832);
+  0030: df 00 53 03 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(851);
+  0038: df 00 48 02 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(584);
+  0040: df 00 4b 02 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(587);
+  0048: df 00 4e 02 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(590);
+  0050: df 00 51 02 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(593);
+  0058: df 00 54 02 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(596);
+  0060: df 00 5d 02 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(605);
+  0068: df 00 60 02 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(608);
+  0070: df 00 32 02 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(562);
+  0078: df 00 3b 02 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(571);
+  0080: df 00 66 02 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(614);
+  0088: df 00 cb 02 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(715);
+  0090: df 00 5a 06 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(1626);
+  0098: df 00 5c 06 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(1628);
+  00A0: df 00 5e 06 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(1630);
+  00A8: df 00 60 06 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(1632);
+  00B0: df 00 1a 05 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(1306);
+  00B8: df 00 1c 05 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(1308);
+  00C0: df 00 1e 05 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(1310);
+  00C8: df 00 20 05 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(1312);
+  00D0: df 00 06 05 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(1286);
+  00D8: df 00 09 05 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(1289);
+  00E0: df 00 0c 05 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(1292);
+  00E8: df 00 0f 05 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(1295);
+  00F0: df 00 12 05 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(1298);
+  00F8: df 00 14 05 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(1300);
+  0100: df 00 16 05 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(1302);
+  0108: df 00 18 05 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(1304);
+  0110: df 00 5e 05 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(1374);
+  0118: df 00 73 05 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(1395);
+  0120: df 00 88 05 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(1416);
+  0128: df 00 9d 05 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(1437);
+  0130: df 00 b2 05 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(1458);
+  0138: df 00 c7 05 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(1479);
+  0140: df 00 dc 05 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(1500);
+  0148: df 00 f1 05 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(1521);
+  0150: df 00 06 06 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(1542);
+  0158: df 00 1b 06 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(1563);
+  0160: df 00 30 06 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(1584);
+  0168: df 00 45 06 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(1605);
+  0170: df 00 ce 08 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(2254);
+  0178: df 00 d1 08 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(2257);
+  0180: df 00 4f 01 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(335);
+  0188: df 00 dc 06 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(1756);
+  0190: df 00 bc 01 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(444);
+  0198: df 00 ad 13 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(5037);
+  01A0: df 00 d2 01 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(466);
+  01A8: df 00 cc 01 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(460);
+  01B0: df 00 e8 01 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(488);
+  01B8: df 00 08 02 00 00 00 00                    RES_CMD_DF     ; RES_CMD_DF(520);

@@ -1,0 +1,6 @@
+module,exec_bytes_vs,exec_bytes_raw,body_bytes,uncovered_bytes,gaps,gap_reachable_code,gap_weak_code,gap_orphan_code,gap_int3,gap_pointer_tables,gap_zero,gap_other_residual,pointer_candidates,candidate_strong,candidate_likely,candidate_weak,candidate_interior_shared,candidate_eh_funclet,candidate_local_dispatch,candidate_data_table,orphan_candidates,direct_calls,direct_call_unresolved,ghidra_extra_candidates_attempted,confirmed_missed_functions,confirmed_missed_body_bytes,confirmed_missed_body_union_bytes,confirmed_missed_new_body_bytes,confirmed_missed_pseudocode_bytes,exec_coverage_with_confirmed_missed_pct
+G-NOME.EXE,11594,11776,10440,1154,70,295,0,86,519,20,19,215,4,3,0,0,0,2,0,0,3,172,0,3,3,230,230,230,4303,92.03
+RTLIB32.DLL,303010,303104,293859,9151,379,927,0,1082,2324,180,304,4323,22,13,0,0,3,4,3,0,70,3332,0,13,13,750,745,745,15320,97.226
+RENDER.R32,207318,207360,196384,10934,382,938,0,2903,1668,104,449,4864,23,14,0,0,3,4,3,0,143,1745,0,14,14,761,756,756,16128,95.091
+NETGN.R32,58210,58368,54008,4202,194,648,0,830,1323,253,134,1009,7,8,0,0,0,0,0,0,30,702,0,8,8,648,648,648,9975,93.895
+SMACKER.R32,13874,14336,13035,839,70,230,0,5,552,20,4,28,2,3,0,0,0,0,0,0,1,199,0,3,3,230,230,230,4335,95.61

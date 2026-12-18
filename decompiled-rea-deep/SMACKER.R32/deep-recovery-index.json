@@ -1,0 +1,92 @@
+{
+  "schema": "gnome-rea-deep-index/1",
+  "module": "SMACKER.R32",
+  "description": "Curated contributing functions from four REA deep passes; bodies are alternative boundaries and are NOT merged into the 7,552 primary confirmed function count.",
+  "passes": [
+    "ptrtargets",
+    "coderuns",
+    "tailcleanup",
+    "fragments",
+    "blocktails"
+  ],
+  "functions": [
+    {
+      "module": "SMACKER.R32",
+      "pass": "ptrtargets",
+      "address": "0x100029c8",
+      "name": "switchD_100029a6::switchdataD_100029c8",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/SMACKER.R32/functions/ptrtargets__0x100029c8.c",
+      "source_artifact_path": "work/allptr-probe/SMACKER.R32/functions/0x100029c8.c",
+      "body_ranges": [
+        {
+          "start": "0x100029c8",
+          "end": "0x100029d6"
+        }
+      ],
+      "body_bytes": 15,
+      "attributed_new_bytes": 15,
+      "attributed_new_segments": [
+        {
+          "start": "0x100029c8",
+          "end": "0x100029d6"
+        }
+      ],
+      "signature": "void __fastcall switchD_100029a6::switchdataD_100029c8(undefined4 param_1,char param_2)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "SMACKER.R32",
+      "pass": "ptrtargets",
+      "address": "0x100029dc",
+      "name": "switchD_100029a6::switchdataD_100029dc",
+      "entity_kind": "dispatch_or_case_block",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/SMACKER.R32/functions/ptrtargets__0x100029dc.c",
+      "source_artifact_path": "work/allptr-probe/SMACKER.R32/functions/0x100029dc.c",
+      "body_ranges": [
+        {
+          "start": "0x100029dc",
+          "end": "0x100029ef"
+        }
+      ],
+      "body_bytes": 20,
+      "attributed_new_bytes": 20,
+      "attributed_new_segments": [
+        {
+          "start": "0x100029dc",
+          "end": "0x100029ef"
+        }
+      ],
+      "signature": "void switchD_100029a6::switchdataD_100029dc(void)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    },
+    {
+      "module": "SMACKER.R32",
+      "pass": "tailcleanup",
+      "address": "0x10001db4",
+      "name": "TAIL_10001db4",
+      "entity_kind": "named_function",
+      "status": "written",
+      "artifact_path": "decompiled-rea-deep/SMACKER.R32/functions/tailcleanup__0x10001db4.c",
+      "source_artifact_path": "work/cleanup-probe/SMACKER.R32/functions/0x10001db4.c",
+      "body_ranges": [
+        {
+          "start": "0x10001db4",
+          "end": "0x10001db7"
+        }
+      ],
+      "body_bytes": 4,
+      "attributed_new_bytes": 4,
+      "attributed_new_segments": [
+        {
+          "start": "0x10001db4",
+          "end": "0x10001db7"
+        }
+      ],
+      "signature": "void TAIL_10001db4(void)",
+      "tier": "REA deep recovery (patched Ghidra 12.2 decompiler)"
+    }
+  ]
+}

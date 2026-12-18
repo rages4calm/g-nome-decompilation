@@ -1,0 +1,436 @@
+{
+  "header_count_field_0x130": 667,
+  "preset_count": 86,
+  "pairs": [
+    {
+      "index": 977,
+      "value_s32": 1,
+      "value_u32": 1
+    },
+    {
+      "index": 1203,
+      "value_s32": -1,
+      "value_u32": 4294967295
+    },
+    {
+      "index": 1212,
+      "value_s32": -1,
+      "value_u32": 4294967295
+    },
+    {
+      "index": 1219,
+      "value_s32": -2,
+      "value_u32": 4294967294
+    },
+    {
+      "index": 1222,
+      "value_s32": 1,
+      "value_u32": 1
+    },
+    {
+      "index": 1223,
+      "value_s32": 2,
+      "value_u32": 2
+    },
+    {
+      "index": 1224,
+      "value_s32": 3,
+      "value_u32": 3
+    },
+    {
+      "index": 1225,
+      "value_s32": 98,
+      "value_u32": 98
+    },
+    {
+      "index": 1226,
+      "value_s32": 3929,
+      "value_u32": 3929
+    },
+    {
+      "index": 1227,
+      "value_s32": 2234,
+      "value_u32": 2234
+    },
+    {
+      "index": 1228,
+      "value_s32": 15,
+      "value_u32": 15
+    },
+    {
+      "index": 1229,
+      "value_s32": 128,
+      "value_u32": 128
+    },
+    {
+      "index": 1230,
+      "value_s32": 1000,
+      "value_u32": 1000
+    },
+    {
+      "index": 1231,
+      "value_s32": 2000,
+      "value_u32": 2000
+    },
+    {
+      "index": 1232,
+      "value_s32": 1200,
+      "value_u32": 1200
+    },
+    {
+      "index": 1240,
+      "value_s32": 440,
+      "value_u32": 440
+    },
+    {
+      "index": 1241,
+      "value_s32": 441,
+      "value_u32": 441
+    },
+    {
+      "index": 1242,
+      "value_s32": 442,
+      "value_u32": 442
+    },
+    {
+      "index": 1243,
+      "value_s32": 443,
+      "value_u32": 443
+    },
+    {
+      "index": 1244,
+      "value_s32": -1,
+      "value_u32": 4294967295
+    },
+    {
+      "index": 1263,
+      "value_s32": -1,
+      "value_u32": 4294967295
+    },
+    {
+      "index": 1264,
+      "value_s32": 100,
+      "value_u32": 100
+    },
+    {
+      "index": 1266,
+      "value_s32": 1,
+      "value_u32": 1
+    },
+    {
+      "index": 1276,
+      "value_s32": 1,
+      "value_u32": 1
+    },
+    {
+      "index": 1810,
+      "value_s32": -1,
+      "value_u32": 4294967295
+    },
+    {
+      "index": 1833,
+      "value_s32": 14000,
+      "value_u32": 14000
+    },
+    {
+      "index": 1835,
+      "value_s32": 14000,
+      "value_u32": 14000
+    },
+    {
+      "index": 1846,
+      "value_s32": 235,
+      "value_u32": 235
+    },
+    {
+      "index": 1853,
+      "value_s32": 5000,
+      "value_u32": 5000
+    },
+    {
+      "index": 1854,
+      "value_s32": 11,
+      "value_u32": 11
+    },
+    {
+      "index": 1855,
+      "value_s32": 11,
+      "value_u32": 11
+    },
+    {
+      "index": 1857,
+      "value_s32": 1,
+      "value_u32": 1
+    },
+    {
+      "index": 1858,
+      "value_s32": 1,
+      "value_u32": 1
+    },
+    {
+      "index": 1980,
+      "value_s32": -1,
+      "value_u32": 4294967295
+    },
+    {
+      "index": 1981,
+      "value_s32": 4228,
+      "value_u32": 4228
+    },
+    {
+      "index": 1985,
+      "value_s32": 1,
+      "value_u32": 1
+    },
+    {
+      "index": 2039,
+      "value_s32": 4,
+      "value_u32": 4
+    },
+    {
+      "index": 2040,
+      "value_s32": 4,
+      "value_u32": 4
+    },
+    {
+      "index": 2041,
+      "value_s32": 4,
+      "value_u32": 4
+    },
+    {
+      "index": 2042,
+      "value_s32": 4,
+      "value_u32": 4
+    },
+    {
+      "index": 2043,
+      "value_s32": 4,
+      "value_u32": 4
+    },
+    {
+      "index": 2044,
+      "value_s32": 4,
+      "value_u32": 4
+    },
+    {
+      "index": 2045,
+      "value_s32": 4,
+      "value_u32": 4
+    },
+    {
+      "index": 2046,
+      "value_s32": 4,
+      "value_u32": 4
+    },
+    {
+      "index": 2118,
+      "value_s32": 80,
+      "value_u32": 80
+    },
+    {
+      "index": 2119,
+      "value_s32": 1,
+      "value_u32": 1
+    },
+    {
+      "index": 2179,
+      "value_s32": -1,
+      "value_u32": 4294967295
+    },
+    {
+      "index": 2350,
+      "value_s32": 5,
+      "value_u32": 5
+    },
+    {
+      "index": 2351,
+      "value_s32": 5,
+      "value_u32": 5
+    },
+    {
+      "index": 2353,
+      "value_s32": 1,
+      "value_u32": 1
+    },
+    {
+      "index": 2428,
+      "value_s32": 1,
+      "value_u32": 1
+    },
+    {
+      "index": 2431,
+      "value_s32": 1,
+      "value_u32": 1
+    },
+    {
+      "index": 2432,
+      "value_s32": 5,
+      "value_u32": 5
+    },
+    {
+      "index": 2433,
+      "value_s32": 1,
+      "value_u32": 1
+    },
+    {
+      "index": 2437,
+      "value_s32": 1,
+      "value_u32": 1
+    },
+    {
+      "index": 2440,
+      "value_s32": 1,
+      "value_u32": 1
+    },
+    {
+      "index": 2443,
+      "value_s32": 1,
+      "value_u32": 1
+    },
+    {
+      "index": 2450,
+      "value_s32": 1,
+      "value_u32": 1
+    },
+    {
+      "index": 2461,
+      "value_s32": 1,
+      "value_u32": 1
+    },
+    {
+      "index": 2464,
+      "value_s32": 1,
+      "value_u32": 1
+    },
+    {
+      "index": 2465,
+      "value_s32": 1,
+      "value_u32": 1
+    },
+    {
+      "index": 2466,
+      "value_s32": 1,
+      "value_u32": 1
+    },
+    {
+      "index": 2470,
+      "value_s32": 1,
+      "value_u32": 1
+    },
+    {
+      "index": 2471,
+      "value_s32": 10,
+      "value_u32": 10
+    },
+    {
+      "index": 2473,
+      "value_s32": 1,
+      "value_u32": 1
+    },
+    {
+      "index": 2478,
+      "value_s32": 1,
+      "value_u32": 1
+    },
+    {
+      "index": 2479,
+      "value_s32": 1,
+      "value_u32": 1
+    },
+    {
+      "index": 2480,
+      "value_s32": 1,
+      "value_u32": 1
+    },
+    {
+      "index": 2483,
+      "value_s32": 1,
+      "value_u32": 1
+    },
+    {
+      "index": 2484,
+      "value_s32": 1,
+      "value_u32": 1
+    },
+    {
+      "index": 2486,
+      "value_s32": 1,
+      "value_u32": 1
+    },
+    {
+      "index": 2487,
+      "value_s32": 8,
+      "value_u32": 8
+    },
+    {
+      "index": 2488,
+      "value_s32": 10,
+      "value_u32": 10
+    },
+    {
+      "index": 2489,
+      "value_s32": 1,
+      "value_u32": 1
+    },
+    {
+      "index": 2493,
+      "value_s32": 1,
+      "value_u32": 1
+    },
+    {
+      "index": 2494,
+      "value_s32": 1,
+      "value_u32": 1
+    },
+    {
+      "index": 2497,
+      "value_s32": 1,
+      "value_u32": 1
+    },
+    {
+      "index": 2499,
+      "value_s32": 1,
+      "value_u32": 1
+    },
+    {
+      "index": 2502,
+      "value_s32": 1,
+      "value_u32": 1
+    },
+    {
+      "index": 2504,
+      "value_s32": 1,
+      "value_u32": 1
+    },
+    {
+      "index": 2507,
+      "value_s32": 1,
+      "value_u32": 1
+    },
+    {
+      "index": 2508,
+      "value_s32": 1,
+      "value_u32": 1
+    },
+    {
+      "index": 2509,
+      "value_s32": 1,
+      "value_u32": 1
+    },
+    {
+      "index": 2511,
+      "value_s32": 1,
+      "value_u32": 1
+    },
+    {
+      "index": 2514,
+      "value_s32": -1,
+      "value_u32": 4294967295
+    },
+    {
+      "index": 2515,
+      "value_s32": 1,
+      "value_u32": 1
+    }
+  ]
+}

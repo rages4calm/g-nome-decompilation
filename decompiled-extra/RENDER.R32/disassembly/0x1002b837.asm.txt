@@ -1,0 +1,4 @@
+1002b837  0ac9                     OR OR CL,CL
+1002b839  750b                     JNZ JNZ 0x1002b846
+1002b83b  c3                       RET RET
+1002b846  e9fd2d0000               JMP JMP 0x1002e648

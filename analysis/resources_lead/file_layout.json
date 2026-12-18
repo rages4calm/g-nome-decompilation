@@ -1,0 +1,131 @@
+{
+  "size": 1131347,
+  "header_size": 424,
+  "regions": [
+    {
+      "name": "header",
+      "start": 0,
+      "end": 424
+    },
+    {
+      "name": "resource_index",
+      "start": 424,
+      "end": 94824
+    },
+    {
+      "name": "variables_key3",
+      "start": 94824,
+      "end": 95512
+    },
+    {
+      "name": "const_strings_key4",
+      "start": 95512,
+      "end": 104117
+    },
+    {
+      "name": "script_image_key5",
+      "start": 104117,
+      "end": 1124663
+    },
+    {
+      "name": "palette_key6",
+      "start": 1124663,
+      "end": 1125607
+    },
+    {
+      "name": "plugin_names_key10",
+      "start": 1125607,
+      "end": 1125628
+    },
+    {
+      "name": "extern_names_key11",
+      "start": 1125628,
+      "end": 1130123
+    },
+    {
+      "name": "extern_plugins_key12",
+      "start": 1130123,
+      "end": 1131347
+    }
+  ],
+  "script_chunks": [
+    {
+      "index": 0,
+      "cumulative_end": 99998,
+      "size": 99998
+    },
+    {
+      "index": 1,
+      "cumulative_end": 199698,
+      "size": 99700
+    },
+    {
+      "index": 2,
+      "cumulative_end": 298828,
+      "size": 99130
+    },
+    {
+      "index": 3,
+      "cumulative_end": 398682,
+      "size": 99854
+    },
+    {
+      "index": 4,
+      "cumulative_end": 498532,
+      "size": 99850
+    },
+    {
+      "index": 5,
+      "cumulative_end": 598512,
+      "size": 99980
+    },
+    {
+      "index": 6,
+      "cumulative_end": 698454,
+      "size": 99942
+    },
+    {
+      "index": 7,
+      "cumulative_end": 798322,
+      "size": 99868
+    },
+    {
+      "index": 8,
+      "cumulative_end": 897678,
+      "size": 99356
+    },
+    {
+      "index": 9,
+      "cumulative_end": 997660,
+      "size": 99982
+    },
+    {
+      "index": 10,
+      "cumulative_end": 1020546,
+      "size": 22886
+    }
+  ],
+  "checks": {
+    "sha256": "85e658d37dd4177463cc3cc0fd6a48e03ba34339195896122381f02f9c4e2d3c",
+    "size": 1131347,
+    "header_byte_sum_mod_256": 0,
+    "magic_low16": "0x4c37",
+    "header_size_high16": 424,
+    "version_word_at_0x56": 2,
+    "script_image_partition": {
+      "covered_bytes": 1020546,
+      "gaps": [],
+      "overlaps": 0
+    },
+    "raw_subfiles": {
+      "count": 80,
+      "all_exactly_covered": true,
+      "total_bytes": 78321793
+    },
+    "const_strings": {
+      "nonempty_count": 541,
+      "blob_size": 8605,
+      "first_offset": 0
+    }
+  }
+}

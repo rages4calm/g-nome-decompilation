@@ -1,0 +1,10 @@
+# RTLIB32.DLL - REA code-block candidates (patched Ghidra 12.2 decompiler)
+# 6 EH/local/dispatch/shared code blocks.
+# Format: <address>  <signature>  [REA codeblock; category; confidence; name]
+
+0x10048250  void BLOCK_10048250(void)  [REA codeblock; missed_code_block; local_dispatch_target; BLOCK_10048250]
+0x10048259  void BLOCK_10048259(void)  [REA codeblock; missed_code_block; local_dispatch_target; BLOCK_10048259]
+0x10048c72  float10 BLOCK_10048c72(void)  [REA codeblock; missed_code_block; eh_funclet_or_local; BLOCK_10048c72]
+0x10048c9d  float10 BLOCK_10048c9d(void)  [REA codeblock; missed_code_block; eh_funclet_or_local; BLOCK_10048c9d]
+0x10048c9f  float10 BLOCK_10048c9f(void)  [REA codeblock; missed_code_block; interior_or_shared; BLOCK_10048c9f]
+0x10048cc7  float10 BLOCK_10048cc7(void)  [REA codeblock; missed_code_block; eh_funclet_or_local; BLOCK_10048cc7]

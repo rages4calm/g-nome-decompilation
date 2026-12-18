@@ -1,0 +1,542 @@
+offset	file_offset	id	length	text
+0	95512	0x8000	12	domintro.smk
+13	95525	0x800d	10	g-nome.smk
+24	95536	0x8018	9	dream.smk
+34	95546	0x8022	11	credits.smk
+46	95558	0x802e	11	wilkins.smk
+58	95570	0x803a	8	news.smk
+68	95580	0x8044	6	System
+75	95587	0x804b	11	Frame Rate:
+87	95599	0x8057	12	Render time:
+100	95612	0x8064	11	Total time:
+112	95624	0x8070	12	Update time:
+125	95637	0x807d	1	0
+127	95639	0x807f	1	1
+129	95641	0x8081	1	2
+131	95643	0x8083	1	3
+133	95645	0x8085	1	4
+135	95647	0x8087	1	5
+137	95649	0x8089	1	6
+139	95651	0x808b	1	7
+141	95653	0x808d	1	8
+143	95655	0x808f	1	9
+145	95657	0x8091	3	100
+149	95661	0x8095	3	%im
+153	95665	0x8099	5	Arial
+159	95671	0x809f	4	0000
+164	95676	0x80a4	8	%d%d%d%d
+173	95685	0x80ad	16	                
+190	95702	0x80be	7	Unknown
+198	95710	0x80c6	10	Team %d AI
+209	95721	0x80d1	8	Union AI
+218	95730	0x80da	9	Darken AI
+228	95740	0x80e4	7	Merc AI
+236	95748	0x80ec	8	Scorp AI
+245	95757	0x80f5	5	Thane
+251	95763	0x80fb	5	Kylie
+257	95769	0x8101	8	Sheridan
+266	95778	0x810a	7	Wilkins
+274	95786	0x8112	3	   
+278	95790	0x8116	4	Name
+283	95795	0x811b	2	%i
+286	95798	0x811e	4	????
+291	95803	0x8123	6	FIL-30
+298	95810	0x812a	5	FLECH
+304	95816	0x8130	5	P2MEC
+310	95822	0x8136	6	SAG/5T
+317	95829	0x813d	6	3cROCK
+324	95836	0x8144	4	ECMp
+329	95841	0x8149	6	3cREAP
+336	95848	0x8150	4	HSSO
+341	95853	0x8155	4	SREM
+346	95858	0x815a	6	PRIF44
+353	95865	0x8161	6	GAUS30
+360	95872	0x8168	6	GAUS20
+367	95879	0x816f	5	VISOM
+373	95885	0x8175	5	GASHR
+379	95891	0x817b	4	EGGR
+384	95896	0x8180	5	GRAY7
+390	95902	0x8186	3	PUG
+394	95906	0x818a	4	CHUM
+399	95911	0x818f	4	DASY
+404	95916	0x8194	5	AIM-9
+410	95922	0x819a	6	HOMP11
+417	95929	0x81a1	4	RUPP
+422	95934	0x81a6	4	CETI
+427	95939	0x81ab	4	RAID
+432	95944	0x81b0	5	zWASP
+438	95950	0x81b6	5	UNKPA
+444	95956	0x81bc	4	LRIP
+449	95961	0x81c1	5	POPPR
+455	95967	0x81c7	5	ARC-M
+461	95973	0x81cd	4	WaRT
+466	95978	0x81d2	6	TAR-12
+473	95985	0x81d9	9	LaserSite
+483	95995	0x81e3	8	Keyboard
+492	96004	0x81ec	6	G-Nome
+499	96011	0x81f3	10	GKEY%d.map
+510	96022	0x81fe	10	DIRECTDRAW
+521	96033	0x8209	20	Jay Lee, Lead Artist
+542	96054	0x821e	17	Dan Borth, Artist
+560	96072	0x8230	19	Jay Hosfelt, Artist
+580	96092	0x8244	19	Tim Higgins, Artist
+600	96112	0x8258	17	Bill Daly, Artist
+618	96130	0x826a	18	Dave Haber, Artist
+637	96149	0x827d	18	Eric Smith, Artist
+656	96168	0x8290	23	Kurt Heiden, Lead Audio
+680	96192	0x82a8	19	Matthew Cox, Artist
+700	96212	0x82bc	16	Mike Ton, Artist
+717	96229	0x82cd	22	Chris DeSimone, Artist
+740	96252	0x82e4	20	Mario Merino, Artist
+761	96273	0x82f9	30	Kelly Hoerner, Assoc. Producer
+792	96304	0x8318	19	Dennis Gyor, Artist
+812	96324	0x832c	21	Mike Napodano, Artist
+834	96346	0x8342	20	Randy Avilla, Artist
+855	96367	0x8357	22	Russ Cable, Programmer
+878	96390	0x836e	26	Alan Josephson, Programmer
+905	96417	0x8389	23	Dan Donahue, Programmer
+929	96441	0x83a1	27	Bill Fahle, Lead Programmer
+957	96469	0x83bd	24	Todd Porter, Co-Producer
+982	96494	0x83d6	33	Jeremiah O'Flaherty, Art Director
+1016	96528	0x83f8	23	Early G-Nome Experiment
+1040	96552	0x8410	15	Range Goes Gory
+1056	96568	0x8420	17	Oh No! Less Japan
+1074	96586	0x8432	11	Redtop Trod
+1086	96598	0x843e	10	Half Libel
+1097	96609	0x8449	13	Had A Nude On
+1111	96623	0x8457	10	Brass Clue
+1122	96634	0x8462	15	Mother Mourn Us
+1138	96650	0x8472	11	Chaste Coed
+1150	96662	0x847e	11	Rotted Drop
+1162	96674	0x848a	14	Horny Elk Leer
+1177	96689	0x8499	7	O'Sarge
+1185	96697	0x84a1	12	Swiss Throat
+1198	96710	0x84ae	12	Dunk It Here
+1211	96723	0x84bb	11	A Mere Fart
+1223	96735	0x84c7	13	A Scramble On
+1237	96749	0x84d5	8	OldEntry
+1246	96758	0x84de	8	Joystick
+1255	96767	0x84e7	10	Difficulty
+1266	96778	0x84f2	5	Sound
+1272	96784	0x84f8	7	CDMusic
+1280	96792	0x8500	6	Detail
+1287	96799	0x8507	7	PdaMNum
+1295	96807	0x850f	9	TriviaOff
+1305	96817	0x8519	7	ChatOff
+1313	96825	0x8521	49	Host connection unrecoverably lost. Game aborted.
+1363	96875	0x8553	51	Player connection unrecoverably lost. Game aborted.
+1415	96927	0x8587	11	Courier New
+1427	96939	0x8593	11	SAVEGAME_%d
+1439	96951	0x859f	10	GNomeGames
+1450	96962	0x85aa	12	SGNOME%d.SAV
+1463	96975	0x85b7	7	CTRL %s
+1471	96983	0x85bf	7	SHFT %s
+1479	96991	0x85c7	13	Fire Weapon 1
+1493	97005	0x85d5	13	Fire Weapon 2
+1507	97019	0x85e3	13	Fire Weapon 3
+1521	97033	0x85f1	13	Fire Weapon 4
+1535	97047	0x85ff	9	Turn Left
+1545	97057	0x8609	10	Turn Right
+1556	97068	0x8614	17	Increase Throttle
+1574	97086	0x8626	17	Decrease Throttle
+1592	97104	0x8638	12	Move Forward
+1605	97117	0x8645	13	Move Backward
+1619	97131	0x8653	16	Twist Torso Left
+1636	97148	0x8664	17	Twist Torso Right
+1654	97166	0x8676	10	Pitch Down
+1665	97177	0x8681	8	Pitch Up
+1674	97186	0x868a	17	Joystick Throttle
+1692	97204	0x869c	14	Joystick Pitch
+1707	97219	0x86ab	16	Toggle VISOM Cam
+1724	97236	0x86bc	4	Stop
+1729	97241	0x86c1	12	Center Torso
+1742	97254	0x86ce	10	Align Body
+1753	97265	0x86d9	10	Auto-Pilot
+1764	97276	0x86e4	13	Full Throttle
+1778	97290	0x86f2	7	Reverse
+1786	97298	0x86fa	14	Comm Channel 1
+1801	97313	0x8709	14	Comm Channel 2
+1816	97328	0x8718	14	Comm Channel 3
+1831	97343	0x8727	14	Comm Channel 4
+1846	97358	0x8736	5	Eject
+1852	97364	0x873c	16	Eject Passengers
+1869	97381	0x874d	13	Hide/Show HUD
+1883	97395	0x875b	18	Self Destruct Code
+1902	97414	0x876e	19	Abort Self Destruct
+1922	97434	0x8782	15	Trailing Camera
+1938	97450	0x8792	15	External Camera
+1954	97466	0x87a2	6	Pan In
+1961	97473	0x87a9	7	Pan Out
+1969	97481	0x87b1	13	Pan Clockwise
+1983	97495	0x87bf	20	Pan Counterclockwise
+2004	97516	0x87d4	6	Pan Up
+2011	97523	0x87db	8	Pan Down
+2020	97532	0x87e4	15	Abort VISOM Cam
+2036	97548	0x87f4	11	Next Target
+2048	97560	0x8800	15	Previous Target
+2064	97576	0x8810	12	Clear Target
+2077	97589	0x881d	14	Inspect Target
+2092	97604	0x882c	13	Auto-Tracking
+2106	97618	0x883a	13	Select Target
+2120	97632	0x8848	13	Closest Enemy
+2134	97646	0x8856	13	Next Waypoint
+2148	97660	0x8864	11	IFF Digit 1
+2160	97672	0x8870	11	IFF Digit 2
+2172	97684	0x887c	11	IFF Digit 3
+2184	97696	0x8888	11	IFF Digit 4
+2196	97708	0x8894	9	Reset IFF
+2206	97718	0x889e	5	Kneel
+2212	97724	0x88a4	5	Stand
+2218	97730	0x88aa	5	Prone
+2224	97736	0x88b0	13	Zoom Radar In
+2238	97750	0x88be	14	Zoom Radar Out
+2253	97765	0x88cd	15	Review Briefing
+2269	97781	0x88dd	12	Exit Mission
+2282	97794	0x88ea	9	Exit Game
+2292	97804	0x88f4	4	Help
+2297	97809	0x88f9	8	Custom 1
+2306	97818	0x8902	8	Custom 2
+2315	97827	0x890b	8	Custom 3
+2324	97836	0x8914	8	Custom 4
+2333	97845	0x891d	17	G-NOME Flight Sim
+2351	97863	0x892f	13	G-NOME Arcade
+2365	97877	0x893d	17	MechWarrior2 (tm)
+2383	97895	0x894f	16	EarthSiege2 (tm)
+2400	97912	0x8960	20	Shattered Steel (tm)
+2421	97933	0x8975	1	A
+2423	97935	0x8977	1	B
+2425	97937	0x8979	1	C
+2427	97939	0x897b	1	D
+2429	97941	0x897d	1	E
+2431	97943	0x897f	1	F
+2433	97945	0x8981	1	G
+2435	97947	0x8983	1	H
+2437	97949	0x8985	1	I
+2439	97951	0x8987	1	J
+2441	97953	0x8989	1	K
+2443	97955	0x898b	1	L
+2445	97957	0x898d	1	M
+2447	97959	0x898f	1	N
+2449	97961	0x8991	1	O
+2451	97963	0x8993	1	P
+2453	97965	0x8995	1	Q
+2455	97967	0x8997	1	R
+2457	97969	0x8999	1	S
+2459	97971	0x899b	1	T
+2461	97973	0x899d	1	U
+2463	97975	0x899f	1	V
+2465	97977	0x89a1	1	W
+2467	97979	0x89a3	1	X
+2469	97981	0x89a5	1	Y
+2471	97983	0x89a7	1	Z
+2473	97985	0x89a9	7	LButton
+2481	97993	0x89b1	7	RButton
+2489	98001	0x89b9	6	Cancel
+2496	98008	0x89c0	7	MButton
+2504	98016	0x89c8	4	Back
+2509	98021	0x89cd	3	Tab
+2513	98025	0x89d1	5	Clear
+2519	98031	0x89d7	5	Enter
+2525	98037	0x89dd	4	SHFT
+2530	98042	0x89e2	4	CTRL
+2535	98047	0x89e7	4	Menu
+2540	98052	0x89ec	5	Pause
+2546	98058	0x89f2	7	Capital
+2554	98066	0x89fa	3	Esc
+2558	98070	0x89fe	5	Space
+2564	98076	0x8a04	4	PgUp
+2569	98081	0x8a09	4	PgDn
+2574	98086	0x8a0e	3	End
+2578	98090	0x8a12	4	Home
+2583	98095	0x8a17	4	Left
+2588	98100	0x8a1c	2	Up
+2591	98103	0x8a1f	5	Right
+2597	98109	0x8a25	4	Down
+2602	98114	0x8a2a	6	Select
+2609	98121	0x8a31	5	Print
+2615	98127	0x8a37	7	Execute
+2623	98135	0x8a3f	8	Snapshot
+2632	98144	0x8a48	6	Insert
+2639	98151	0x8a4f	6	Delete
+2646	98158	0x8a56	4	LWIN
+2651	98163	0x8a5b	4	RWIN
+2656	98168	0x8a60	4	APPS
+2661	98173	0x8a65	5	Pad 0
+2667	98179	0x8a6b	5	Pad 1
+2673	98185	0x8a71	5	Pad 2
+2679	98191	0x8a77	5	Pad 3
+2685	98197	0x8a7d	5	Pad 4
+2691	98203	0x8a83	5	Pad 5
+2697	98209	0x8a89	5	Pad 6
+2703	98215	0x8a8f	5	Pad 7
+2709	98221	0x8a95	5	Pad 8
+2715	98227	0x8a9b	5	Pad 9
+2721	98233	0x8aa1	5	Pad *
+2727	98239	0x8aa7	5	Pad +
+2733	98245	0x8aad	3	SEP
+2737	98249	0x8ab1	5	Pad -
+2743	98255	0x8ab7	5	Pad .
+2749	98261	0x8abd	5	Pad /
+2755	98267	0x8ac3	2	F1
+2758	98270	0x8ac6	2	F2
+2761	98273	0x8ac9	2	F3
+2764	98276	0x8acc	2	F4
+2767	98279	0x8acf	2	F5
+2770	98282	0x8ad2	2	F6
+2773	98285	0x8ad5	2	F7
+2776	98288	0x8ad8	2	F8
+2779	98291	0x8adb	2	F9
+2782	98294	0x8ade	3	F10
+2786	98298	0x8ae2	3	F11
+2790	98302	0x8ae6	3	F12
+2794	98306	0x8aea	3	F13
+2798	98310	0x8aee	3	F14
+2802	98314	0x8af2	3	F15
+2806	98318	0x8af6	3	F16
+2810	98322	0x8afa	3	F17
+2814	98326	0x8afe	3	F18
+2818	98330	0x8b02	3	F19
+2822	98334	0x8b06	3	F20
+2826	98338	0x8b0a	3	F21
+2830	98342	0x8b0e	3	F22
+2834	98346	0x8b12	3	F23
+2838	98350	0x8b16	3	F24
+2842	98354	0x8b1a	7	NumLock
+2850	98362	0x8b22	6	Scroll
+2857	98369	0x8b29	10	Semi-Colon
+2868	98380	0x8b34	5	Equal
+2874	98386	0x8b3a	5	Comma
+2880	98392	0x8b40	4	Dash
+2885	98397	0x8b45	3	Dot
+2889	98401	0x8b49	5	Slash
+2895	98407	0x8b4f	7	BkQuote
+2903	98415	0x8b57	8	LBracket
+2912	98424	0x8b60	7	BkSlash
+2920	98432	0x8b68	8	RBracket
+2929	98441	0x8b71	5	Quote
+2935	98447	0x8b77	9	Joy Right
+2945	98457	0x8b81	8	Joy Left
+2954	98466	0x8b8a	8	Joy Down
+2963	98475	0x8b93	6	Joy Up
+2970	98482	0x8b9a	11	Throttle Up
+2982	98494	0x8ba6	13	Throttle Down
+2996	98508	0x8bb4	12	Rudder Right
+3009	98521	0x8bc1	11	Rudder Left
+3021	98533	0x8bcd	8	Axis5 Up
+3030	98542	0x8bd6	10	Axis5 Down
+3041	98553	0x8be1	8	Axis6 Up
+3050	98562	0x8bea	10	Axis6 Down
+3061	98573	0x8bf5	6	Hat Up
+3068	98580	0x8bfc	8	Hat Down
+3077	98589	0x8c05	8	Hat Left
+3086	98598	0x8c0e	9	Hat Right
+3096	98608	0x8c18	9	Joy Btn 1
+3106	98618	0x8c22	9	Joy Btn 2
+3116	98628	0x8c2c	9	Joy Btn 3
+3126	98638	0x8c36	9	Joy Btn 4
+3136	98648	0x8c40	9	Joy Btn 5
+3146	98658	0x8c4a	9	Joy Btn 6
+3156	98668	0x8c54	9	Joy Btn 7
+3166	98678	0x8c5e	9	Joy Btn 8
+3176	98688	0x8c68	10	Left Click
+3187	98699	0x8c73	11	Right Click
+3199	98711	0x8c7f	9	Mid Click
+3209	98721	0x8c89	10	Mouse Left
+3220	98732	0x8c94	11	Mouse Right
+3232	98744	0x8ca0	8	Mouse Up
+3241	98753	0x8ca9	10	Mouse Down
+3252	98764	0x8cb4	21	Head for waypoint one
+3274	98786	0x8cca	35	Primary: Destroy Merc raiding party
+3310	98822	0x8cee	25	Commandeer Darken vehicle
+3336	98848	0x8d08	44	Primary: Lower bridge and cross River Angada
+3381	98893	0x8d35	40	Avoid sweep turret. Eject if surrounded.
+3422	98934	0x8d5e	34	Primary: Enter Darken HQ at Chansk
+3457	98969	0x8d81	31	Obtain IFF code from motor pool
+3489	99001	0x8da1	21	Commandeer Union HAWC
+3511	99023	0x8db7	28	Join Darken convoy to Chansk
+3540	99052	0x8dd4	39	Primary: Enter and Disable LATLON array
+3580	99092	0x8dfc	24	Defeat facility defenses
+3605	99117	0x8e15	24	Destroy Shield Generator
+3630	99142	0x8e2e	28	Destroy LATLON/Evacuate Area
+3659	99171	0x8e4b	54	Primary: Cross bridge at Chambers Pass. Contact Kylie.
+3714	99226	0x8e82	18	Defeat Meson Tower
+3733	99245	0x8e95	22	Defeat Security forces
+3756	99268	0x8eac	15	Set IFF to 0024
+3772	99284	0x8ebc	36	Primary: Rendezvous with Union HAWCs
+3809	99321	0x8ee1	21	Obtain transportation
+3831	99343	0x8ef7	42	Primary: Cross Spang River, destroy LATLON
+3874	99386	0x8f22	26	Use unoccupied Meson Tower
+3901	99413	0x8f3d	20	Destroy LATLON array
+3922	99434	0x8f52	43	Primary: Meet Thane at end of Flascen Gorge
+3966	99478	0x8f7e	37	Avoid or destroy Merc raiding parties
+4004	99516	0x8fa4	42	Primary: Help Thane Steal Merc Patrol HAWC
+4047	99559	0x8fcf	39	Lure Merc HAWC into Thane's EGGER range
+4087	99599	0x8ff7	22	Signal Thane to attack
+4110	99622	0x900e	43	Primary: Rendezvous at base of Mesa Caracon
+4154	99666	0x903a	21	Destroy base defenses
+4176	99688	0x9050	38	Defeat or utilize popup turret cluster
+4215	99727	0x9077	39	Draw sentry vehicles away from elevator
+4255	99767	0x909f	40	Rendezvous at elevator on Thane's signal
+4296	99808	0x90c8	33	Primary: Defend Citadel buildings
+4330	99842	0x90ea	25	Defeat Merc Assault force
+4356	99868	0x9104	41	Primary: Pass through Ur-Binshar crossing
+4398	99910	0x912e	44	Secure Scorp IFF code, commandeer Scorp HAWC
+4443	99955	0x915b	32	Join recon force to cross border
+4476	99988	0x917c	37	Primary: Destroy Scorp communications
+4514	100026	0x91a2	37	Kylie/Sheridan to attack rocket tower
+4552	100064	0x91c8	37	Thane to wait for signal at generator
+4590	100102	0x91ee	44	Destroy or disable Meson Tower, signal Thane
+4635	100147	0x921b	21	Proceed to waypoint 2
+4657	100169	0x9231	50	Primary: Instruct wingmen to occupy Scorp Vehicles
+4708	100220	0x9264	42	Lure Armored Support Vehicle into the open
+4751	100263	0x928f	18	Use Visom Missiles
+4770	100282	0x92a2	29	Use Egger to kill Scorp pilot
+4800	100312	0x92c0	40	Destroy Union HAWC before entering depot
+4841	100353	0x92e9	30	Destroy Scorp Depot of Ur-Ulit
+4872	100384	0x9308	48	Primary: Help Sheridan enter Scorp HQ at Ur-Alr'
+4921	100433	0x9339	43	Cross Eraskat River, defeat bridge defenses
+4965	100477	0x9365	30	Approach Ur-Alr': Waypoint two
+4996	100508	0x9384	14	Attack Ur-Alr'
+5011	100523	0x9393	34	Primary: Destroy G-Nome laboratory
+5046	100558	0x93b6	27	Defeat rocket tower defense
+5074	100586	0x93d2	34	Destroy laboratory with ion-strike
+5109	100621	0x93f5	42	Primary: Rescue Kylie at Scorp Imperial HQ
+5152	100664	0x9420	24	Primary: Defend Ur-Kinsk
+5177	100689	0x9439	19	Occupy guard towers
+5197	100709	0x944d	26	Command Sant Drones, F5-F8
+5224	100736	0x9468	49	Primary: Cross Shalten war zone to waypoint three
+5274	100786	0x949a	33	Use Union HAWCs and one airstrike
+5308	100820	0x94bc	31	Ammunition supply: Waypoint one
+5340	100852	0x94dc	35	Shield Doubler supply: Waypoint two
+5376	100888	0x9500	38	Reach edge of war zone: Waypoint three
+5415	100927	0x9527	40	Primary: Lower bridge for reinforcements
+5456	100968	0x9550	41	Kylie and Thane to reconnoiter laboratory
+5498	101010	0x957a	41	Primary: Destroy Recombination laboratory
+5540	101052	0x95a4	55	Achieve goal before arrival of transport ship (20 min.)
+5596	101108	0x95dc	47	Breach defenses, exchange vehicles with Wilkins
+5644	101156	0x960c	41	Paint lab with laser sight for ion-strike
+5686	101198	0x9636	47	Primary: Kill Sheridan and G-Nome: Waypoint one
+5734	101246	0x9666	21	Proceed to Waypoint 2
+5756	101268	0x967c	12	Pre-Briefing
+5769	101281	0x9689	19	1-1: Renegade Mercs
+5789	101301	0x969d	15	1-2: Drawbridge
+5805	101317	0x96ad	11	1-3: Convoy
+5817	101329	0x96b9	11	1-4: LATLON
+5829	101341	0x96c5	12	1-5: Rescue!
+5842	101354	0x96d2	24	2-1: Dropship Rendezvous
+5867	101379	0x96eb	15	2-2: River Race
+5883	101395	0x96fb	16	2-3: Canyon Maze
+5900	101412	0x970c	10	2-4: Egger
+5911	101423	0x9717	25	2-5: The Citadel Approach
+5937	101449	0x9731	25	2-6: Battle in the Clouds
+5963	101475	0x974b	19	3-1: Scorp Crossing
+5983	101495	0x975f	26	3-2: CommArray at Ur-Kinsk
+6010	101522	0x977a	20	3-3: Raid on Ur-Ulit
+6031	101543	0x978f	11	3-4: Ur-Alr
+6043	101555	0x979b	15	3-5: Ion-Strike
+6059	101571	0x97ab	14	4-1: Captured!
+6074	101586	0x97ba	18	4-2: Scorp Defense
+6093	101605	0x97cd	13	4-3: War Zone
+6107	101619	0x97db	21	4-4: General Delivery
+6129	101641	0x97f1	20	4-5: Sheridan's Lair
+6150	101662	0x9806	16	4-6: Mano-a-Mano
+6167	101679	0x9817	34	[ Click on bulletpoint to review ]
+6202	101714	0x983a	11	NetGameName
+6214	101726	0x9846	12	GNomeNetwork
+6227	101739	0x9853	13	NetPlayerName
+6241	101753	0x9861	9	Unlimited
+6251	101763	0x986b	2	10
+6254	101766	0x986e	11	Hell on Ice
+6266	101778	0x987a	11	Desert Fury
+6278	101790	0x9886	14	Fields of Fire
+6293	101805	0x9895	10	Fog of War
+6304	101816	0x98a0	12	Last Defense
+6317	101829	0x98ad	17	RedHot Bottleneck
+6335	101847	0x98bf	16	King of the Hill
+6352	101864	0x98d0	107	Deathmatch. A new meaning to the Dead of Winter. Occupy Headquarters buildings to obtain hand-held weapons.
+6460	101972	0x993c	92	Deathmatch. It's a hot time in the desert. Occupy Headquarters buildings to resupply GASHRs.
+6553	102065	0x9999	117	Deathmatch. There's a storm brewing, and it's not just the weather. Occupy Headquarters buildings to resupply GASHRs.
+6671	102183	0x9a0f	94	Deathmatch. Winter. Fog. No Radar. No Gashers. Close quarters. Just another day on the slopes.
+6766	102278	0x9a6e	117	Team One: Attack and destroy Team Two's Headquarters. Team Two: Survive for 20 minutes, or defeat Team One's assault.
+6884	102396	0x9ae4	72	HAWCs that pass in the night...to destroy the other team's Headquarters.
+6957	102469	0x9b2d	71	You know the rules. First team to occupy the Citadel for 1 minute wins.
+7029	102541	0x9b75	43	Selected game is not accepting new players.
+7073	102585	0x9ba1	29	 Waiting for reply from Host.
+7103	102615	0x9bbf	29	You must first select a race.
+7133	102645	0x9bdd	1	?
+7135	102647	0x9bdf	4	WAIT
+7140	102652	0x9be4	2	GO
+7143	102655	0x9be7	13	Chat Disabled
+7157	102669	0x9bf5	36	Host has rejected you from the game.
+7194	102706	0x9c1a	26	Host has aborted the game.
+7221	102733	0x9c35	21	Game connection lost.
+7243	102755	0x9c4b	7	Trivia!
+7251	102763	0x9c53	41	Sorry, that mission has already launched.
+7293	102805	0x9c7d	51	Incompatible G-NOME version: Session host is newer.
+7345	102857	0x9cb1	51	Incompatible G-NOME version: Session host is older.
+7397	102909	0x9ce5	10	TRIVIA.IDX
+7408	102920	0x9cf0	10	TRIVIA.DAT
+7419	102931	0x9cfb	21	You are the new Host.
+7441	102953	0x9d11	5	Union
+7447	102959	0x9d17	5	Scorp
+7453	102965	0x9d1d	6	Darken
+7460	102972	0x9d24	4	Merc
+7465	102977	0x9d29	6	Sentry
+7472	102984	0x9d30	8	Tact-Def
+7481	102993	0x9d39	7	Cruiser
+7489	103001	0x9d41	7	Assault
+7497	103009	0x9d49	7	Treaded
+7505	103017	0x9d51	5	Hover
+7511	103023	0x9d57	3	ALL
+7515	103027	0x9d5b	4	TEAM
+7520	103032	0x9d60	3	T%d
+7524	103036	0x9d64	2	%d
+7527	103039	0x9d67	12	%s killed %s
+7540	103052	0x9d74	17	%s left the game.
+7558	103070	0x9d86	15	UNKNOWN SOLDIER
+7574	103086	0x9d96	23	model %d, %d is %d tall
+7598	103110	0x9dae	11	LABTEXT.DAT
+7610	103122	0x9dba	29	Height %d, Width %d, Depth %d
+7640	103152	0x9dd8	36	No current game-in-progress to save.
+7677	103189	0x9dfd	32	ALL Players Must Be GO To Launch
+7710	103222	0x9e1e	12	Start a Game
+7723	103235	0x9e2b	25	Start a Multi-Player Game
+7749	103261	0x9e45	28	View HAWCs and Installations
+7778	103290	0x9e62	19	Change Game Options
+7798	103310	0x9e76	16	Start a New Game
+7815	103327	0x9e87	17	Load a Saved Game
+7833	103345	0x9e99	21	Save the Current Game
+7855	103367	0x9eaf	22	Begin at the Beginning
+7878	103390	0x9ec6	22	Play Training Missions
+7901	103413	0x9edd	24	Select a Mission to Play
+7926	103438	0x9ef6	28	Host a New Multi-Player Game
+7955	103467	0x9f13	21	Join an Existing Game
+7977	103489	0x9f29	15	Review Vehicles
+7993	103505	0x9f39	17	Review Structures
+8011	103523	0x9f4b	16	Review Personnel
+8028	103540	0x9f5c	14	Review Weapons
+8043	103555	0x9f6b	13	Of the Darken
+8057	103569	0x9f79	9	Of Humans
+8067	103579	0x9f83	11	Of the Merc
+8079	103591	0x9f8f	12	Of the Scorp
+8092	103604	0x9f9c	23	Configure Input Devices
+8116	103628	0x9fb4	17	Adjust Difficulty
+8134	103646	0x9fc6	23	Adjust Sound Parameters
+8158	103670	0x9fde	25	Adjust Graphic Parameters
+8184	103696	0x9ff8	23	Change Keyboard Mapping
+8208	103720	0xa010	15	Configure Mouse
+8224	103736	0xa020	18	Configure Joystick
+8243	103755	0xa033	23	Select Network Protocol
+8267	103779	0xa04b	11	Exit G-Nome
+8279	103791	0xa057	26	Launch All Network Players
+8306	103818	0xa072	23	Reject Player from Game
+8330	103842	0xa08a	26	Abort Game for All Players
+8357	103869	0xa0a5	29	View Network Mission Settings
+8387	103899	0xa0c3	26	Launch the Current Mission
+8414	103926	0xa0de	19	View G-Nome Credits
+8434	103946	0xa0f2	24	Continue to Next Mission
+8459	103971	0xa10b	24	Network Options Complete
+8484	103996	0xa124	42	Network Play not available in this version
+8527	104039	0xa14f	25	Host must launch the game
+8553	104065	0xa169	24	Host must reject players
+8578	104090	0xa182	26	Leave Current Network Game

@@ -1,0 +1,11 @@
+1002b830  0ac9                     OR OR CL,CL
+1002b832  7512                     JNZ JNZ 0x1002b846
+1002b834  d9fa                     FSQRT FSQRT
+1002b836  c3                       RET RET
+1002b83c  d9e4                     FTST FTST
+1002b83e  9bdfe0                   FSTSW FSTSW AX
+1002b841  9b                       WAIT WAIT
+1002b842  9e                       SAHF SAHF
+1002b843  75eb                     JNZ JNZ 0x1002b830
+1002b845  c3                       RET RET
+1002b846  e9fd2d0000               JMP JMP 0x1002e648

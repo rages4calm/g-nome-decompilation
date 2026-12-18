@@ -1,0 +1,586 @@
+{
+  "totals": {
+    "seeds": 1261,
+    "seeds_written": 1229,
+    "seeds_failed": 32,
+    "canonical_written_missing_from_seeded": 24,
+    "seeded_extra_functions": 67,
+    "renamed_seed_functions": 101,
+    "canonical_written": 6291,
+    "seeded_written": 7563,
+    "seeded_failed": 32,
+    "seeded_selected": 9003,
+    "seeded_external": 1408
+  },
+  "modules": [
+    {
+      "module": "G-NOME.EXE",
+      "seeds": 3,
+      "seed_outcome": "Ghidra (ghidra 12.2) list_procedures: Seed outcome: 3 functions created, 0 already present, 0 failed; 0 code seeds decoded, 0 failed; 0 labels applied, 0 failed; 0 seeds outside initialized memory.",
+      "canonical": {
+        "selected": 131,
+        "written": 81,
+        "failed": 0,
+        "external": 50,
+        "skipped": 0,
+        "remaining": 0
+      },
+      "seeded": {
+        "selected": 134,
+        "written": 84,
+        "failed": 0,
+        "external": 50,
+        "skipped": 0,
+        "remaining": 0
+      },
+      "seeds_written": 3,
+      "seeds_failed": 0,
+      "seeds_missing": 0,
+      "seed_failed_addresses": [],
+      "seed_missing_addresses": [],
+      "canonical_written_missing_from_seeded": 0,
+      "canonical_gone": [],
+      "seeded_extra_functions": 0,
+      "seeded_extra": [],
+      "renamed_seed_functions": 3,
+      "renamed": [
+        {
+          "module": "G-NOME.EXE",
+          "address": "0x402930",
+          "direct_name": "FUN_00402930",
+          "rea_seeded_name": "___endstdio",
+          "name": "___endstdio",
+          "status": "written"
+        },
+        {
+          "module": "G-NOME.EXE",
+          "address": "0x402860",
+          "direct_name": "FUN_00402860",
+          "rea_seeded_name": "___initstdio",
+          "name": "___initstdio",
+          "status": "written"
+        },
+        {
+          "module": "G-NOME.EXE",
+          "address": "0x403490",
+          "direct_name": "FUN_00403490",
+          "rea_seeded_name": "__flushall",
+          "name": "__flushall",
+          "status": "written"
+        }
+      ],
+      "canonical_external_vs_seeded_external": 0
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "seeds": 13,
+      "seed_outcome": "Ghidra (ghidra 12.2) list_procedures: Seed outcome: 13 functions created, 0 already present, 0 failed; 0 code seeds decoded, 0 failed; 0 labels applied, 0 failed; 0 seeds outside initialized memory.",
+      "canonical": {
+        "selected": 1616,
+        "written": 1368,
+        "failed": 0,
+        "external": 248,
+        "skipped": 0,
+        "remaining": 0
+      },
+      "seeded": {
+        "selected": 1631,
+        "written": 1383,
+        "failed": 0,
+        "external": 248,
+        "skipped": 0,
+        "remaining": 0
+      },
+      "seeds_written": 13,
+      "seeds_failed": 0,
+      "seeds_missing": 0,
+      "seed_failed_addresses": [],
+      "seed_missing_addresses": [],
+      "canonical_written_missing_from_seeded": 0,
+      "canonical_gone": [],
+      "seeded_extra_functions": 2,
+      "seeded_extra": [
+        {
+          "address": "0x10048c66",
+          "name": "FUN_10048c66"
+        },
+        {
+          "address": "0x10048d08",
+          "name": "FUN_10048d08"
+        }
+      ],
+      "renamed_seed_functions": 5,
+      "renamed": [
+        {
+          "module": "RTLIB32.DLL",
+          "address": "0x10028800",
+          "direct_name": "FUN_10028800",
+          "rea_seeded_name": "___init_monetary",
+          "name": "___init_monetary",
+          "status": "written"
+        },
+        {
+          "module": "RTLIB32.DLL",
+          "address": "0x10029050",
+          "direct_name": "FUN_10029050",
+          "rea_seeded_name": "___endstdio",
+          "name": "___endstdio",
+          "status": "written"
+        },
+        {
+          "module": "RTLIB32.DLL",
+          "address": "0x10027e20",
+          "direct_name": "FUN_10027e20",
+          "rea_seeded_name": "___init_time",
+          "name": "___init_time",
+          "status": "written"
+        },
+        {
+          "module": "RTLIB32.DLL",
+          "address": "0x10028f80",
+          "direct_name": "FUN_10028f80",
+          "rea_seeded_name": "___initstdio",
+          "name": "___initstdio",
+          "status": "written"
+        },
+        {
+          "module": "RTLIB32.DLL",
+          "address": "0x1002a230",
+          "direct_name": "FUN_1002a230",
+          "rea_seeded_name": "__flushall",
+          "name": "__flushall",
+          "status": "written"
+        }
+      ],
+      "canonical_external_vs_seeded_external": 0
+    },
+    {
+      "module": "RENDER.R32",
+      "seeds": 14,
+      "seed_outcome": "Ghidra (ghidra 12.2) list_procedures: Seed outcome: 14 functions created, 0 already present, 0 failed; 0 code seeds decoded, 0 failed; 0 labels applied, 0 failed; 0 seeds outside initialized memory.",
+      "canonical": {
+        "selected": 822,
+        "written": 692,
+        "failed": 0,
+        "external": 130,
+        "skipped": 0,
+        "remaining": 0
+      },
+      "seeded": {
+        "selected": 838,
+        "written": 708,
+        "failed": 0,
+        "external": 130,
+        "skipped": 0,
+        "remaining": 0
+      },
+      "seeds_written": 14,
+      "seeds_failed": 0,
+      "seeds_missing": 0,
+      "seed_failed_addresses": [],
+      "seed_missing_addresses": [],
+      "canonical_written_missing_from_seeded": 0,
+      "canonical_gone": [],
+      "seeded_extra_functions": 2,
+      "seeded_extra": [
+        {
+          "address": "0x1002e5a6",
+          "name": "FUN_1002e5a6"
+        },
+        {
+          "address": "0x1002e648",
+          "name": "FUN_1002e648"
+        }
+      ],
+      "renamed_seed_functions": 6,
+      "renamed": [
+        {
+          "module": "RENDER.R32",
+          "address": "0x100301d0",
+          "direct_name": "FUN_100301d0",
+          "rea_seeded_name": "___init_monetary",
+          "name": "___init_monetary",
+          "status": "written"
+        },
+        {
+          "module": "RENDER.R32",
+          "address": "0x10030a20",
+          "direct_name": "FUN_10030a20",
+          "rea_seeded_name": "___initstdio",
+          "name": "___initstdio",
+          "status": "written"
+        },
+        {
+          "module": "RENDER.R32",
+          "address": "0x1002db10",
+          "direct_name": "FUN_1002db10",
+          "rea_seeded_name": "__fptrap",
+          "name": "__fptrap",
+          "status": "written"
+        },
+        {
+          "module": "RENDER.R32",
+          "address": "0x1002f7f0",
+          "direct_name": "FUN_1002f7f0",
+          "rea_seeded_name": "___init_time",
+          "name": "___init_time",
+          "status": "written"
+        },
+        {
+          "module": "RENDER.R32",
+          "address": "0x10032af0",
+          "direct_name": "FUN_10032af0",
+          "rea_seeded_name": "__flushall",
+          "name": "__flushall",
+          "status": "written"
+        },
+        {
+          "module": "RENDER.R32",
+          "address": "0x10030af0",
+          "direct_name": "FUN_10030af0",
+          "rea_seeded_name": "___endstdio",
+          "name": "___endstdio",
+          "status": "written"
+        }
+      ],
+      "canonical_external_vs_seeded_external": 0
+    },
+    {
+      "module": "NETGN.R32",
+      "seeds": 8,
+      "seed_outcome": "Ghidra (ghidra 12.2) list_procedures: Seed outcome: 8 functions created, 0 already present, 0 failed; 0 code seeds decoded, 0 failed; 0 labels applied, 0 failed; 0 seeds outside initialized memory.",
+      "canonical": {
+        "selected": 356,
+        "written": 288,
+        "failed": 0,
+        "external": 68,
+        "skipped": 0,
+        "remaining": 0
+      },
+      "seeded": {
+        "selected": 364,
+        "written": 296,
+        "failed": 0,
+        "external": 68,
+        "skipped": 0,
+        "remaining": 0
+      },
+      "seeds_written": 8,
+      "seeds_failed": 0,
+      "seeds_missing": 0,
+      "seed_failed_addresses": [],
+      "seed_missing_addresses": [],
+      "canonical_written_missing_from_seeded": 0,
+      "canonical_gone": [],
+      "seeded_extra_functions": 0,
+      "seeded_extra": [],
+      "renamed_seed_functions": 5,
+      "renamed": [
+        {
+          "module": "NETGN.R32",
+          "address": "0x1000df60",
+          "direct_name": "FUN_1000df60",
+          "rea_seeded_name": "___init_monetary",
+          "name": "___init_monetary",
+          "status": "written"
+        },
+        {
+          "module": "NETGN.R32",
+          "address": "0x1000b070",
+          "direct_name": "FUN_1000b070",
+          "rea_seeded_name": "___endstdio",
+          "name": "___endstdio",
+          "status": "written"
+        },
+        {
+          "module": "NETGN.R32",
+          "address": "0x1000d580",
+          "direct_name": "FUN_1000d580",
+          "rea_seeded_name": "___init_time",
+          "name": "___init_time",
+          "status": "written"
+        },
+        {
+          "module": "NETGN.R32",
+          "address": "0x1000d460",
+          "direct_name": "FUN_1000d460",
+          "rea_seeded_name": "__flushall",
+          "name": "__flushall",
+          "status": "written"
+        },
+        {
+          "module": "NETGN.R32",
+          "address": "0x1000afa0",
+          "direct_name": "FUN_1000afa0",
+          "rea_seeded_name": "___initstdio",
+          "name": "___initstdio",
+          "status": "written"
+        }
+      ],
+      "canonical_external_vs_seeded_external": 0
+    },
+    {
+      "module": "SMACKER.R32",
+      "seeds": 3,
+      "seed_outcome": "Ghidra (ghidra 12.2) list_procedures: Seed outcome: 3 functions created, 0 already present, 0 failed; 0 code seeds decoded, 0 failed; 0 labels applied, 0 failed; 0 seeds outside initialized memory.",
+      "canonical": {
+        "selected": 170,
+        "written": 99,
+        "failed": 0,
+        "external": 71,
+        "skipped": 0,
+        "remaining": 0
+      },
+      "seeded": {
+        "selected": 173,
+        "written": 102,
+        "failed": 0,
+        "external": 71,
+        "skipped": 0,
+        "remaining": 0
+      },
+      "seeds_written": 3,
+      "seeds_failed": 0,
+      "seeds_missing": 0,
+      "seed_failed_addresses": [],
+      "seed_missing_addresses": [],
+      "canonical_written_missing_from_seeded": 0,
+      "canonical_gone": [],
+      "seeded_extra_functions": 0,
+      "seeded_extra": [],
+      "renamed_seed_functions": 3,
+      "renamed": [
+        {
+          "module": "SMACKER.R32",
+          "address": "0x10003b10",
+          "direct_name": "FUN_10003b10",
+          "rea_seeded_name": "___initstdio",
+          "name": "___initstdio",
+          "status": "written"
+        },
+        {
+          "module": "SMACKER.R32",
+          "address": "0x10003d90",
+          "direct_name": "FUN_10003d90",
+          "rea_seeded_name": "__flushall",
+          "name": "__flushall",
+          "status": "written"
+        },
+        {
+          "module": "SMACKER.R32",
+          "address": "0x10003be0",
+          "direct_name": "FUN_10003be0",
+          "rea_seeded_name": "___endstdio",
+          "name": "___endstdio",
+          "status": "written"
+        }
+      ],
+      "canonical_external_vs_seeded_external": 0
+    }
+  ],
+  "renamed_functions": [
+    {
+      "module": "G-NOME.EXE",
+      "address": "0x402930",
+      "direct_name": "FUN_00402930",
+      "rea_seeded_name": "___endstdio",
+      "name": "___endstdio",
+      "status": "written"
+    },
+    {
+      "module": "G-NOME.EXE",
+      "address": "0x402860",
+      "direct_name": "FUN_00402860",
+      "rea_seeded_name": "___initstdio",
+      "name": "___initstdio",
+      "status": "written"
+    },
+    {
+      "module": "G-NOME.EXE",
+      "address": "0x403490",
+      "direct_name": "FUN_00403490",
+      "rea_seeded_name": "__flushall",
+      "name": "__flushall",
+      "status": "written"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "address": "0x10028800",
+      "direct_name": "FUN_10028800",
+      "rea_seeded_name": "___init_monetary",
+      "name": "___init_monetary",
+      "status": "written"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "address": "0x10029050",
+      "direct_name": "FUN_10029050",
+      "rea_seeded_name": "___endstdio",
+      "name": "___endstdio",
+      "status": "written"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "address": "0x10027e20",
+      "direct_name": "FUN_10027e20",
+      "rea_seeded_name": "___init_time",
+      "name": "___init_time",
+      "status": "written"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "address": "0x10028f80",
+      "direct_name": "FUN_10028f80",
+      "rea_seeded_name": "___initstdio",
+      "name": "___initstdio",
+      "status": "written"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "address": "0x1002a230",
+      "direct_name": "FUN_1002a230",
+      "rea_seeded_name": "__flushall",
+      "name": "__flushall",
+      "status": "written"
+    },
+    {
+      "module": "RENDER.R32",
+      "address": "0x100301d0",
+      "direct_name": "FUN_100301d0",
+      "rea_seeded_name": "___init_monetary",
+      "name": "___init_monetary",
+      "status": "written"
+    },
+    {
+      "module": "RENDER.R32",
+      "address": "0x10030a20",
+      "direct_name": "FUN_10030a20",
+      "rea_seeded_name": "___initstdio",
+      "name": "___initstdio",
+      "status": "written"
+    },
+    {
+      "module": "RENDER.R32",
+      "address": "0x1002db10",
+      "direct_name": "FUN_1002db10",
+      "rea_seeded_name": "__fptrap",
+      "name": "__fptrap",
+      "status": "written"
+    },
+    {
+      "module": "RENDER.R32",
+      "address": "0x1002f7f0",
+      "direct_name": "FUN_1002f7f0",
+      "rea_seeded_name": "___init_time",
+      "name": "___init_time",
+      "status": "written"
+    },
+    {
+      "module": "RENDER.R32",
+      "address": "0x10032af0",
+      "direct_name": "FUN_10032af0",
+      "rea_seeded_name": "__flushall",
+      "name": "__flushall",
+      "status": "written"
+    },
+    {
+      "module": "RENDER.R32",
+      "address": "0x10030af0",
+      "direct_name": "FUN_10030af0",
+      "rea_seeded_name": "___endstdio",
+      "name": "___endstdio",
+      "status": "written"
+    },
+    {
+      "module": "NETGN.R32",
+      "address": "0x1000df60",
+      "direct_name": "FUN_1000df60",
+      "rea_seeded_name": "___init_monetary",
+      "name": "___init_monetary",
+      "status": "written"
+    },
+    {
+      "module": "NETGN.R32",
+      "address": "0x1000b070",
+      "direct_name": "FUN_1000b070",
+      "rea_seeded_name": "___endstdio",
+      "name": "___endstdio",
+      "status": "written"
+    },
+    {
+      "module": "NETGN.R32",
+      "address": "0x1000d580",
+      "direct_name": "FUN_1000d580",
+      "rea_seeded_name": "___init_time",
+      "name": "___init_time",
+      "status": "written"
+    },
+    {
+      "module": "NETGN.R32",
+      "address": "0x1000d460",
+      "direct_name": "FUN_1000d460",
+      "rea_seeded_name": "__flushall",
+      "name": "__flushall",
+      "status": "written"
+    },
+    {
+      "module": "NETGN.R32",
+      "address": "0x1000afa0",
+      "direct_name": "FUN_1000afa0",
+      "rea_seeded_name": "___initstdio",
+      "name": "___initstdio",
+      "status": "written"
+    },
+    {
+      "module": "SMACKER.R32",
+      "address": "0x10003b10",
+      "direct_name": "FUN_10003b10",
+      "rea_seeded_name": "___initstdio",
+      "name": "___initstdio",
+      "status": "written"
+    },
+    {
+      "module": "SMACKER.R32",
+      "address": "0x10003d90",
+      "direct_name": "FUN_10003d90",
+      "rea_seeded_name": "__flushall",
+      "name": "__flushall",
+      "status": "written"
+    },
+    {
+      "module": "SMACKER.R32",
+      "address": "0x10003be0",
+      "direct_name": "FUN_10003be0",
+      "rea_seeded_name": "___endstdio",
+      "name": "___endstdio",
+      "status": "written"
+    }
+  ],
+  "seeded_extra_functions": [
+    {
+      "module": "RTLIB32.DLL",
+      "address": "0x10048c66",
+      "name": "FUN_10048c66",
+      "status": "written"
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "address": "0x10048d08",
+      "name": "FUN_10048d08",
+      "status": "written"
+    },
+    {
+      "module": "RENDER.R32",
+      "address": "0x1002e5a6",
+      "name": "FUN_1002e5a6",
+      "status": "written"
+    },
+    {
+      "module": "RENDER.R32",
+      "address": "0x1002e648",
+      "name": "FUN_1002e648",
+      "status": "written"
+    }
+  ],
+  "canonical_gone": []
+}

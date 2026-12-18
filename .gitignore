@@ -1,0 +1,14 @@
+# Local build/cache artifacts
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+Thumbs.db
+
+# User-supplied game data (not redistributed in this repository)
+G_NOME.BIN
+G_NOME.CUE
+extracted/
+work/
+repos/
+dist/

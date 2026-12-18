@@ -1,0 +1,20 @@
+{
+  "schema": "gnome-rea-seeded-integration/1",
+  "generated_by": "tools/build_rea_seeded_integration.py",
+  "source": "analysis/rea-seeded/comparison.json; decompiled-rea-seeded/",
+  "counts": {
+    "confirmed_seeds": 1261,
+    "seeded_confirmed_written": 1229,
+    "seeded_confirmed_failed": 32,
+    "additional_seeded_functions": 67,
+    "canonical_entries_absent_from_seeded": 24,
+    "seeded_only_written_functions": 1296,
+    "renamed_confirmed_functions": 101
+  },
+  "outputs": {
+    "tree": "decompiled-rea-seeded/",
+    "evidence": "analysis/rea-seeded/",
+    "aggregated_source": "recovered/src/<module>/<module>.rea-seeded.pseudocode.c",
+    "signatures": "recovered/include/<module>/rea-seeded-functions.txt"
+  }
+}

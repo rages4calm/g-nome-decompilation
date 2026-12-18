@@ -1,0 +1,23 @@
+final consistency validation
+modules: 13
+confirmed_missed_functions: 1261
+confirmed_missed_decompile_failed_functions: 32
+body union: 406903 overlap canonical: 6304 net new: 400599 coverage -> 93.311%
+gap partition sum: 550710 == uncovered 550710
+G-NOME.EXE: confirmed=3 c=3 asm=3 body_union=230 new=230 final=92.03%
+RTLIB32.DLL: confirmed=13 c=13 asm=13 body_union=745 new=745 final=97.226%
+RENDER.R32: confirmed=14 c=14 asm=14 body_union=756 new=756 final=95.091%
+NETGN.R32: confirmed=8 c=8 asm=8 body_union=648 new=648 final=93.895%
+SMACKER.R32: confirmed=3 c=3 asm=3 body_union=230 new=230 final=95.61%
+RWL20.DLL: confirmed=70 c=70 asm=70 body_union=20455 new=20455 final=93.319%
+RWDL8A20.DLL: confirmed=160 c=152 asm=160 body_union=94470 new=92894 final=93.015%
+RWDL8B20.DLL: confirmed=160 c=152 asm=160 body_union=94820 new=93244 final=93.001%
+RWDL8C20.DLL: confirmed=159 c=151 asm=159 body_union=91630 new=90054 final=92.989%
+RWDL8D20.DLL: confirmed=159 c=151 asm=159 body_union=91980 new=90404 final=92.974%
+MPLAYNOW.EXE: confirmed=242 c=242 asm=242 body_union=6498 new=6498 final=93.072%
+MPN.DLL: confirmed=10 c=10 asm=10 body_union=1098 new=1098 final=89.78%
+SMACKW32.DLL: confirmed=260 c=260 asm=260 body_union=3343 new=3343 final=72.897%
+stale C files not in index: []
+index C paths missing on disk: []
+confirmed_missed.jsonl rows: 1261
+ALL OK: True

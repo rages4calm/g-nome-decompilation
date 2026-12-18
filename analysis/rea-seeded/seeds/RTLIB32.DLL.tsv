@@ -1,0 +1,15 @@
+# REA_GHIDRA_SEED_FILE for RTLIB32.DLL: coverage-audit confirmed missed functions
+# Derived from the independent coverage audit; caller assertions, not Ghidra discoveries.
+0x10048b4c	function	FUN_10048b4c
+0x10048b47	function	FUN_10048b47
+0x100482e2	function	FUN_100482e2
+0x100482c5	function	FUN_100482c5
+0x10048262	function	FUN_10048262
+0x100481e0	function	FUN_100481e0
+0x1002a230	function	FUN_1002a230
+0x10029050	function	FUN_10029050
+0x10028f80	function	FUN_10028f80
+0x10028db0	function	FUN_10028db0
+0x10028800	function	FUN_10028800
+0x10027e20	function	FUN_10027e20
+0x10025750	function	FUN_10025750

@@ -1,0 +1,13 @@
+100482c5  ddd8                     FSTP FSTP ST0
+100482c7  0ac9                     OR OR CL,CL
+100482c9  740b                     JZ JZ 0x100482d6
+100482cb  ddd8                     FSTP FSTP ST0
+100482cd  d9eb                     FLDPI FLDPI
+100482cf  0aed                     OR OR CH,CH
+100482d1  7402                     JZ JZ 0x100482d5
+100482d3  d9e0                     FCHS FCHS
+100482d5  c3                       RET RET
+100482d6  e98b090000               JMP JMP 0x10048c66
+10048c66  ddd8                     FSTP FSTP ST0
+10048c68  d9ee                     FLDZ FLDZ
+10048c6a  c3                       RET RET

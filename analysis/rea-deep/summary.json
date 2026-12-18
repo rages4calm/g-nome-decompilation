@@ -1,0 +1,28 @@
+{
+  "schema": "gnome-rea-deep-summary/1",
+  "generated_by": "tools/analyze_rea_deep.py",
+  "prior_union_exec_bytes": 2143276,
+  "union_gain_bytes": 58990,
+  "final_union_exec_bytes": 2202266,
+  "contributing_functions": 1322,
+  "contributing_functions_by_pass": {
+    "ptrtargets": 877,
+    "coderuns": 270,
+    "tailcleanup": 161,
+    "fragments": 8,
+    "blocktails": 6
+  },
+  "attributed_new_bytes_by_pass": {
+    "ptrtargets": 40367,
+    "coderuns": 15511,
+    "tailcleanup": 2875,
+    "fragments": 178,
+    "blocktails": 59
+  },
+  "entity_kinds": {
+    "dispatch_or_case_block": 219,
+    "function": 656,
+    "named_function": 383,
+    "thunk_or_import": 64
+  }
+}

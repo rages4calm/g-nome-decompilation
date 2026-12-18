@@ -1,0 +1,742 @@
+{
+  "disc_image": [
+    {
+      "name": "G_NOME.BIN",
+      "size": 598581648,
+      "sha256": "998bb774ec555db17642c6f3e28e5aa8db4b609bd57cb55d9029fb4cb8be8225"
+    },
+    {
+      "name": "G_NOME.CUE",
+      "size": 1309,
+      "sha256": "e059ca219d1780eb9f898105412c57499e6522b65d3977da63b619a52939d358"
+    }
+  ],
+  "extracted_game_directory": [
+    {
+      "name": "CREDITS.SMK",
+      "path": "extracted\\G-NOME\\CREDITS.SMK",
+      "size": 42649336,
+      "sha256": "734fbfba2792646cac3f1d9a450640acc114ba8892131b988d6d8cd0467c4817"
+    },
+    {
+      "name": "DREAM.SMK",
+      "path": "extracted\\G-NOME\\DREAM.SMK",
+      "size": 14977292,
+      "sha256": "304c9b0f51af0d4dd64cbec9daf357504f3a9c0439fa74db6e0407d6f6154a05"
+    },
+    {
+      "name": "G-NOME.000",
+      "path": "extracted\\G-NOME\\G-NOME.000",
+      "size": 14153571,
+      "sha256": "831eea9e2dafb8ab034a889d4c0d46937a9b22ab1d0e542d81f3f6a9acdf51b2"
+    },
+    {
+      "name": "G-NOME.001",
+      "path": "extracted\\G-NOME\\G-NOME.001",
+      "size": 20252339,
+      "sha256": "9da453e6b92264b48d80a1bd80141248ccac6193b61aeae61dcfcdc34ce9fbc0"
+    },
+    {
+      "name": "G-NOME.002",
+      "path": "extracted\\G-NOME\\G-NOME.002",
+      "size": 879407,
+      "sha256": "991ddc4ac5a0f6142a3f0bf3facaa6bd83ad149b2b47cd8c59fb1632af5e6f63"
+    },
+    {
+      "name": "G-NOME.003",
+      "path": "extracted\\G-NOME\\G-NOME.003",
+      "size": 877848,
+      "sha256": "b8986a771438f4cc8fca3aac559ccc8e29a663f5894f5b9d1c458d401cb12287"
+    },
+    {
+      "name": "G-NOME.004",
+      "path": "extracted\\G-NOME\\G-NOME.004",
+      "size": 530232,
+      "sha256": "705a28b562fe291520a1cb84af572e990260f969bc4bc51de9e2ecf0a6eaab56"
+    },
+    {
+      "name": "G-NOME.005",
+      "path": "extracted\\G-NOME\\G-NOME.005",
+      "size": 619428,
+      "sha256": "663c48b054cffb8a751756352db1f5c1734e8a70c1bf706c8636c4c24673d681"
+    },
+    {
+      "name": "G-NOME.006",
+      "path": "extracted\\G-NOME\\G-NOME.006",
+      "size": 539772,
+      "sha256": "3a02dfe551e788c358cda063b50b468a97d60a8c0ccda13b23c6fca9b1dca5d5"
+    },
+    {
+      "name": "G-NOME.007",
+      "path": "extracted\\G-NOME\\G-NOME.007",
+      "size": 604480,
+      "sha256": "36b5be61530f74ac352926149b588f44320bb72f848a0017d3d44a426fd91784"
+    },
+    {
+      "name": "G-NOME.008",
+      "path": "extracted\\G-NOME\\G-NOME.008",
+      "size": 635092,
+      "sha256": "6f54edb357ead28ac15093360ed09d3f5a70504d599b09df55f4ffe25c974ee5"
+    },
+    {
+      "name": "G-NOME.010",
+      "path": "extracted\\G-NOME\\G-NOME.010",
+      "size": 1106273,
+      "sha256": "9d23af3620d666d33714f898adccddc62de69414e978bf3349f4cc4ca595792f"
+    },
+    {
+      "name": "G-NOME.011",
+      "path": "extracted\\G-NOME\\G-NOME.011",
+      "size": 884137,
+      "sha256": "ed16393f78fc057fb147abdcfb03ad58583973d496feefaa758d76b9df0e741e"
+    },
+    {
+      "name": "G-NOME.012",
+      "path": "extracted\\G-NOME\\G-NOME.012",
+      "size": 1097871,
+      "sha256": "4793c538d92fd2ca7cf03a354a52b90629aef1e3028126e25075b2f8daa38a38"
+    },
+    {
+      "name": "G-NOME.013",
+      "path": "extracted\\G-NOME\\G-NOME.013",
+      "size": 514133,
+      "sha256": "7381f7bafe08eea5076be787d51832592e55b9f12b5268d439e3e62fea765259"
+    },
+    {
+      "name": "G-NOME.014",
+      "path": "extracted\\G-NOME\\G-NOME.014",
+      "size": 527712,
+      "sha256": "a35edee954209c6eeceec7952969c41d7dfa4140a625f5b596faf2fffdc28ca1"
+    },
+    {
+      "name": "G-NOME.015",
+      "path": "extracted\\G-NOME\\G-NOME.015",
+      "size": 877497,
+      "sha256": "88e31b4e406af21959f49a6d2cba9482446cdf06c2242959ebadd82646ef3d9d"
+    },
+    {
+      "name": "G-NOME.016",
+      "path": "extracted\\G-NOME\\G-NOME.016",
+      "size": 1099720,
+      "sha256": "2a08d9188f36c815eda11a12cbe3e744e7ebd4c331b86a38f9a84797398a2765"
+    },
+    {
+      "name": "G-NOME.017",
+      "path": "extracted\\G-NOME\\G-NOME.017",
+      "size": 568370,
+      "sha256": "f009f3c30c82d4ec37f9dd351c6778ee2cacbd5d30534417256fd97bfb00f4b9"
+    },
+    {
+      "name": "G-NOME.018",
+      "path": "extracted\\G-NOME\\G-NOME.018",
+      "size": 505103,
+      "sha256": "2001a314e586c572fba65e8eca63088daf7074f1bd1803f0a3d5628c6111e0f4"
+    },
+    {
+      "name": "G-NOME.019",
+      "path": "extracted\\G-NOME\\G-NOME.019",
+      "size": 1147674,
+      "sha256": "9a5a81471ab0edf472454123f1249436c697bb0f32520df7cdc43e2e3107b872"
+    },
+    {
+      "name": "G-NOME.020",
+      "path": "extracted\\G-NOME\\G-NOME.020",
+      "size": 1226309,
+      "sha256": "d4907777a2ad83bf21bb953456fb20120356b52e29ba96dd86498ad6c39a7bf8"
+    },
+    {
+      "name": "G-NOME.021",
+      "path": "extracted\\G-NOME\\G-NOME.021",
+      "size": 718748,
+      "sha256": "80d5b1c8d1c9e675add53cfbfb223e36b1856b04815d83256f4b88a1ffd6050a"
+    },
+    {
+      "name": "G-NOME.022",
+      "path": "extracted\\G-NOME\\G-NOME.022",
+      "size": 1032025,
+      "sha256": "f6dcb4274ca4031e31fded6b15c06874a5b34111ed21863d3e3e296ccffe18a2"
+    },
+    {
+      "name": "G-NOME.023",
+      "path": "extracted\\G-NOME\\G-NOME.023",
+      "size": 515798,
+      "sha256": "9bd1fb9d94b9f4fe231e42c2feefb70722687b03abdd07c9c3aae8c20892edd5"
+    },
+    {
+      "name": "G-NOME.024",
+      "path": "extracted\\G-NOME\\G-NOME.024",
+      "size": 1028516,
+      "sha256": "02273c8d43e6cc3d9a9272dfb0ce5e9bb4d835950253e7bcc7d196480028526b"
+    },
+    {
+      "name": "G-NOME.025",
+      "path": "extracted\\G-NOME\\G-NOME.025",
+      "size": 852040,
+      "sha256": "b5fc6ba1e00bcda3e06ab8d611e9d913031ea8a611fb2deabf92e620fe232366"
+    },
+    {
+      "name": "G-NOME.026",
+      "path": "extracted\\G-NOME\\G-NOME.026",
+      "size": 1148976,
+      "sha256": "076f882f4ad4aa596c7ec67453d29c58f1adb384c5739522ae519f1573bad7d3"
+    },
+    {
+      "name": "G-NOME.027",
+      "path": "extracted\\G-NOME\\G-NOME.027",
+      "size": 878773,
+      "sha256": "c96c5d56d525b66ae784285a8d7d2f2126e9f441132f872988dbdbf23f0468a8"
+    },
+    {
+      "name": "G-NOME.028",
+      "path": "extracted\\G-NOME\\G-NOME.028",
+      "size": 500687,
+      "sha256": "916bd1d002bb0b049a61998b78610b1e57e0865214db9d086b8a9996d3141c76"
+    },
+    {
+      "name": "G-NOME.029",
+      "path": "extracted\\G-NOME\\G-NOME.029",
+      "size": 526976,
+      "sha256": "948cea6979f89fe96df8a061fc3cd1a26f43f730eedaa9c7d867f81363b457e9"
+    },
+    {
+      "name": "G-NOME.035",
+      "path": "extracted\\G-NOME\\G-NOME.035",
+      "size": 80868,
+      "sha256": "254c9eb24194cbcdcd66e2b3e00df533f3737e096b7628731f012847ea70ef7d"
+    },
+    {
+      "name": "G-NOME.036",
+      "path": "extracted\\G-NOME\\G-NOME.036",
+      "size": 79776,
+      "sha256": "6ee7a871f150c07347359ab6f7c9d323a0303b9fbab047bf94b5526a5f5ab3f2"
+    },
+    {
+      "name": "G-NOME.037",
+      "path": "extracted\\G-NOME\\G-NOME.037",
+      "size": 79604,
+      "sha256": "8a5c05f02c26be1b557cbb7d8053e4aead097b63fa6733b889bc8e7e56972aac"
+    },
+    {
+      "name": "G-NOME.038",
+      "path": "extracted\\G-NOME\\G-NOME.038",
+      "size": 78160,
+      "sha256": "0e94ce2218554310b20366a6a864f1a932a8f37169721ba078aa355f7a155dd2"
+    },
+    {
+      "name": "G-NOME.039",
+      "path": "extracted\\G-NOME\\G-NOME.039",
+      "size": 119293,
+      "sha256": "84962c3c8597fe8128a92d6d99a3f7de9b8e7fcf9cd4214acb9ee2090400a48d"
+    },
+    {
+      "name": "G-NOME.040",
+      "path": "extracted\\G-NOME\\G-NOME.040",
+      "size": 168551,
+      "sha256": "ec0a9cfe1cd45b49d0a29583e2650bc383b046b8df0b29debe8a096a639a9215"
+    },
+    {
+      "name": "G-NOME.041",
+      "path": "extracted\\G-NOME\\G-NOME.041",
+      "size": 510486,
+      "sha256": "a47be11a4dec4ec5994cca08d6369696be5de091b3930e9a5ed634b2a741974e"
+    },
+    {
+      "name": "G-NOME.042",
+      "path": "extracted\\G-NOME\\G-NOME.042",
+      "size": 673428,
+      "sha256": "8e20d0bfb1bd0753d2be88c30c444039e1ca828eb629e0bea2e73fbb4f2e2dcd"
+    },
+    {
+      "name": "G-NOME.043",
+      "path": "extracted\\G-NOME\\G-NOME.043",
+      "size": 469338,
+      "sha256": "73b682f2e22d89aa4474acf76798d18354c02d19830ff1048c0b0cbb47f9cdb1"
+    },
+    {
+      "name": "G-NOME.044",
+      "path": "extracted\\G-NOME\\G-NOME.044",
+      "size": 673070,
+      "sha256": "9549199010c171749d6962dbba646657587a404fc87233bead9fefa81775ba1e"
+    },
+    {
+      "name": "G-NOME.045",
+      "path": "extracted\\G-NOME\\G-NOME.045",
+      "size": 544182,
+      "sha256": "0d8f43859d5a3b09fc7a7b8c77fc841710bdbd0df47ada0d0a0297f71077a2cd"
+    },
+    {
+      "name": "G-NOME.046",
+      "path": "extracted\\G-NOME\\G-NOME.046",
+      "size": 526802,
+      "sha256": "67d7bf3b55f01dc63e9b1cfb274a9fd11b6f22a5ab00607018907d539bf40574"
+    },
+    {
+      "name": "G-NOME.047",
+      "path": "extracted\\G-NOME\\G-NOME.047",
+      "size": 555489,
+      "sha256": "89ad4dfff2e30193e49faeee40effc1ddb714572c091a37fcce4703fbda026ab"
+    },
+    {
+      "name": "G-NOME.048",
+      "path": "extracted\\G-NOME\\G-NOME.048",
+      "size": 571042,
+      "sha256": "267c6b5f85866663c5b67bf9214fadf3528e2d523b33fab80999f79d45bc98dc"
+    },
+    {
+      "name": "G-NOME.049",
+      "path": "extracted\\G-NOME\\G-NOME.049",
+      "size": 675732,
+      "sha256": "1af06c8f23e33681905e6ab102b9a439ebd275085e65b5f61690b04cd46aa23b"
+    },
+    {
+      "name": "G-NOME.050",
+      "path": "extracted\\G-NOME\\G-NOME.050",
+      "size": 203501,
+      "sha256": "4fb9d6ccf59a4d786a437f684b3e4af0ebc4a14c98d4c6389d53c33f57ca111d"
+    },
+    {
+      "name": "G-NOME.051",
+      "path": "extracted\\G-NOME\\G-NOME.051",
+      "size": 757137,
+      "sha256": "0b28bc5484990925cad702d05290e7ce96c79c4832dafeebbd359793359741b5"
+    },
+    {
+      "name": "G-NOME.052",
+      "path": "extracted\\G-NOME\\G-NOME.052",
+      "size": 2247618,
+      "sha256": "d51bb2737e2fb710f47a2b09d5820a660c8775d4f2e1b5132f387b2cc431ec99"
+    },
+    {
+      "name": "G-NOME.053",
+      "path": "extracted\\G-NOME\\G-NOME.053",
+      "size": 1559715,
+      "sha256": "76f6c8df7d7e689fbe7e4eef91344b2f61de299195ba7398792db61a44084a57"
+    },
+    {
+      "name": "G-NOME.054",
+      "path": "extracted\\G-NOME\\G-NOME.054",
+      "size": 881783,
+      "sha256": "955f8f41d96ea3198df975139f935481161d99fe7ce19cbfe07140554dcf02a1"
+    },
+    {
+      "name": "G-NOME.055",
+      "path": "extracted\\G-NOME\\G-NOME.055",
+      "size": 504856,
+      "sha256": "37d122476f438542de354b898bba72daf16520badda4004b015ec8469d11f1c9"
+    },
+    {
+      "name": "G-NOME.056",
+      "path": "extracted\\G-NOME\\G-NOME.056",
+      "size": 358496,
+      "sha256": "6f5bdc85bb3641cc4db9757f14bfe7c91bc89b63e38574ef5ff29d09c042b28c"
+    },
+    {
+      "name": "G-NOME.057",
+      "path": "extracted\\G-NOME\\G-NOME.057",
+      "size": 1350750,
+      "sha256": "0a51faf17fdef33a4a275f3e3d212135e416c5dea01297f6acb7bf7497ff38a4"
+    },
+    {
+      "name": "G-NOME.058",
+      "path": "extracted\\G-NOME\\G-NOME.058",
+      "size": 775302,
+      "sha256": "41d469f0c7177d4df2f1f717d01edc2e3183654c3adb3a94a1b3bb2bada3b577"
+    },
+    {
+      "name": "G-NOME.059",
+      "path": "extracted\\G-NOME\\G-NOME.059",
+      "size": 350591,
+      "sha256": "e158d7ae95e36283159539c227399d2ee2b3cd854ec930334a59149f3a1bab79"
+    },
+    {
+      "name": "G-NOME.060",
+      "path": "extracted\\G-NOME\\G-NOME.060",
+      "size": 521607,
+      "sha256": "a4bdcdd5db69b4981b7e6be8ea142fd2d34d27a3605d9ad0d81939a21e16b6e4"
+    },
+    {
+      "name": "G-NOME.061",
+      "path": "extracted\\G-NOME\\G-NOME.061",
+      "size": 348380,
+      "sha256": "eac6ea3b7dd51872e2644ac7a28c7abf0d6133e12e9fee91fad734d35ea8183c"
+    },
+    {
+      "name": "G-NOME.071",
+      "path": "extracted\\G-NOME\\G-NOME.071",
+      "size": 79879,
+      "sha256": "b77fc663915729553348dfd076174db754cd66e33bfc257c4606916e6c0f4d42"
+    },
+    {
+      "name": "G-NOME.072",
+      "path": "extracted\\G-NOME\\G-NOME.072",
+      "size": 84597,
+      "sha256": "206472f218e0cbdaea3315755449593f6b95d909b58153435f08ab67d10266af"
+    },
+    {
+      "name": "G-NOME.073",
+      "path": "extracted\\G-NOME\\G-NOME.073",
+      "size": 98569,
+      "sha256": "b6990e6a14ccbdd684757908600d9aafe893e22ce8c76fac1358f74956dfcb0a"
+    },
+    {
+      "name": "G-NOME.074",
+      "path": "extracted\\G-NOME\\G-NOME.074",
+      "size": 83499,
+      "sha256": "e14ad93faaff680e926eefa5313e6b2f4aa13da826318661cecd7e1b6f1700c1"
+    },
+    {
+      "name": "G-NOME.075",
+      "path": "extracted\\G-NOME\\G-NOME.075",
+      "size": 85500,
+      "sha256": "5633f4d8e65eae5ff757614bbbcbfd18485a419cb4c32b8f854f0306e6d29311"
+    },
+    {
+      "name": "G-NOME.076",
+      "path": "extracted\\G-NOME\\G-NOME.076",
+      "size": 101692,
+      "sha256": "9e36e3baa4b0b644758e9213f7770137893b1e55defef7b314497d962fe4b85d"
+    },
+    {
+      "name": "G-NOME.077",
+      "path": "extracted\\G-NOME\\G-NOME.077",
+      "size": 105219,
+      "sha256": "74876d16427f6045a69663f1e60320cefdd828f3b915c3689c8435e05c8da66e"
+    },
+    {
+      "name": "G-NOME.078",
+      "path": "extracted\\G-NOME\\G-NOME.078",
+      "size": 97977,
+      "sha256": "dbd31ad54aaf9669920bd0b9b2fabf1b7ef615cca8af68f97ca12d6df2138c35"
+    },
+    {
+      "name": "G-NOME.079",
+      "path": "extracted\\G-NOME\\G-NOME.079",
+      "size": 122560,
+      "sha256": "4354e052a0aa8c5ae7829a8476f4199eeaae38b54b5e8ea5a4d53508eed39718"
+    },
+    {
+      "name": "G-NOME.080",
+      "path": "extracted\\G-NOME\\G-NOME.080",
+      "size": 131354,
+      "sha256": "25682ef07b3350e28486eecf8a2e2ccc247d0dce7cd42a12e3bffbd7e964d060"
+    },
+    {
+      "name": "G-NOME.081",
+      "path": "extracted\\G-NOME\\G-NOME.081",
+      "size": 80716,
+      "sha256": "2381b3c532a06b42cfb5dd47ecfa8c1e2b0343f3c972e22ef1534983d72f5864"
+    },
+    {
+      "name": "G-NOME.082",
+      "path": "extracted\\G-NOME\\G-NOME.082",
+      "size": 96415,
+      "sha256": "ce25539b1871790fcbacdbb167ef8ee1b3d44c449543fe77db7a09a7ba1edc15"
+    },
+    {
+      "name": "G-NOME.088",
+      "path": "extracted\\G-NOME\\G-NOME.088",
+      "size": 531872,
+      "sha256": "48903b7fc1cddc40755666544bd1a69734fdbe3b697314d769e9b9890abe9545"
+    },
+    {
+      "name": "G-NOME.089",
+      "path": "extracted\\G-NOME\\G-NOME.089",
+      "size": 597716,
+      "sha256": "111ac1da8cec82977920db7ac656df70d255b40b6c60382d2d1445f2ea9f942e"
+    },
+    {
+      "name": "G-NOME.090",
+      "path": "extracted\\G-NOME\\G-NOME.090",
+      "size": 414740,
+      "sha256": "4e5749f2371e814b88f65c8b9cfc0831386764cd2394ac71764c0fdb4c4dfbae"
+    },
+    {
+      "name": "G-NOME.091",
+      "path": "extracted\\G-NOME\\G-NOME.091",
+      "size": 473440,
+      "sha256": "5cc849c5a8dbdc9c23c3bda784a88bcd3a57a6b76ba904c0ec6bbbde609e13e4"
+    },
+    {
+      "name": "G-NOME.092",
+      "path": "extracted\\G-NOME\\G-NOME.092",
+      "size": 470960,
+      "sha256": "5a325e7cc488afea7d343a7329ac454be2c7a41d694019a45b667a6f5523bd1a"
+    },
+    {
+      "name": "G-NOME.093",
+      "path": "extracted\\G-NOME\\G-NOME.093",
+      "size": 371956,
+      "sha256": "c7dce053ec69a956bc258f051b51ee7c20f73b0c8e3df71a943d77b8e2b3fca6"
+    },
+    {
+      "name": "G-NOME.094",
+      "path": "extracted\\G-NOME\\G-NOME.094",
+      "size": 445044,
+      "sha256": "1a148257048f83e378f653dcda4ceb42c110418112cf4e8b1c384c2839e8cea4"
+    },
+    {
+      "name": "G-NOME.095",
+      "path": "extracted\\G-NOME\\G-NOME.095",
+      "size": 533816,
+      "sha256": "7497050a0ae272e24a476e0262d7d76e1618ae63921dd701060a4a4af9e5b3e9"
+    },
+    {
+      "name": "G-NOME.096",
+      "path": "extracted\\G-NOME\\G-NOME.096",
+      "size": 261760,
+      "sha256": "3ee15944c35259d61e84209cbf75ce54f598b49c1f3e5e151164461e701a547d"
+    },
+    {
+      "name": "G-NOME.097",
+      "path": "extracted\\G-NOME\\G-NOME.097",
+      "size": 483316,
+      "sha256": "95214653836424d729cf350e8eb261b6f22f7581f4e6995b3fcc9390293d3690"
+    },
+    {
+      "name": "G-NOME.098",
+      "path": "extracted\\G-NOME\\G-NOME.098",
+      "size": 568512,
+      "sha256": "c68dacfffec6e27facb519229542ce3f79450a13fca8e66b5bab15b1c6cfbd62"
+    },
+    {
+      "name": "G-NOME.099",
+      "path": "extracted\\G-NOME\\G-NOME.099",
+      "size": 485620,
+      "sha256": "d55adfff81b38ba5e99fddec034062b020673af52fbedfbd6331add986c65649"
+    },
+    {
+      "name": "G-NOME.BIN",
+      "path": "extracted\\G-NOME\\G-NOME.BIN",
+      "size": 1131347,
+      "sha256": "85e658d37dd4177463cc3cc0fd6a48e03ba34339195896122381f02f9c4e2d3c"
+    },
+    {
+      "name": "G-NOME.EXE",
+      "path": "extracted\\G-NOME\\G-NOME.EXE",
+      "size": 27648,
+      "sha256": "c3d0d587b5a97bff20d573a8f4e5dd22d07a9b05d78f4cd93227744f16305eb1"
+    },
+    {
+      "name": "G-NOME.SMK",
+      "path": "extracted\\G-NOME\\G-NOME.SMK",
+      "size": 15797076,
+      "sha256": "7cabc641bbc80a908ff2ad1420d7e4e56e5a08f7aa49966d553ea4b1e7c5a490"
+    },
+    {
+      "name": "GKEY0.MAP",
+      "path": "extracted\\G-NOME\\GKEY0.MAP",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "GKEY1.MAP",
+      "path": "extracted\\G-NOME\\GKEY1.MAP",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "GKEY2.MAP",
+      "path": "extracted\\G-NOME\\GKEY2.MAP",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "GKEY3.MAP",
+      "path": "extracted\\G-NOME\\GKEY3.MAP",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "LABTEXT.DAT",
+      "path": "extracted\\G-NOME\\LABTEXT.DAT",
+      "size": 8818,
+      "sha256": "f9c3fe2aa310a4e01db9de61b1e05a86dd8eeb084137f688cdbe82e7aac00660"
+    },
+    {
+      "name": "NETGN.R32",
+      "path": "extracted\\G-NOME\\NETGN.R32",
+      "size": 81408,
+      "sha256": "c98bdffc28e5e34b00ef2f720651ee930d41232f1c1c98e1a2e3c090c72a04a5"
+    },
+    {
+      "name": "NEWS.SMK",
+      "path": "extracted\\G-NOME\\NEWS.SMK",
+      "size": 6450876,
+      "sha256": "8240cd416c89d5a524a1f304c8bf9bd7fca5fe2f4202fca95065ac0d41f12e35"
+    },
+    {
+      "name": "README.TXT",
+      "path": "extracted\\G-NOME\\README.TXT",
+      "size": 14680,
+      "sha256": "0e4383e7efc02fb6c19e3711607e923adbe07da7d6601468bfc71f73dcb47e00"
+    },
+    {
+      "name": "RENDER.R32",
+      "path": "extracted\\G-NOME\\RENDER.R32",
+      "size": 266240,
+      "sha256": "2fa6aeebaa0f770b5b2c809edcbcfe07192c59d54cdea11f8ec3b61fc30cfe56"
+    },
+    {
+      "name": "RTLIB32.DLL",
+      "path": "extracted\\G-NOME\\RTLIB32.DLL",
+      "size": 373248,
+      "sha256": "783a29671adb50981d9d9d2668ddb9f02b6b268834bbfb300ca6e8a83c7095c2"
+    },
+    {
+      "name": "SGNOME0.SAV",
+      "path": "extracted\\G-NOME\\SGNOME0.SAV",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "SGNOME1.SAV",
+      "path": "extracted\\G-NOME\\SGNOME1.SAV",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "SGNOME10.SAV",
+      "path": "extracted\\G-NOME\\SGNOME10.SAV",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "SGNOME11.SAV",
+      "path": "extracted\\G-NOME\\SGNOME11.SAV",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "SGNOME12.SAV",
+      "path": "extracted\\G-NOME\\SGNOME12.SAV",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "SGNOME13.SAV",
+      "path": "extracted\\G-NOME\\SGNOME13.SAV",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "SGNOME14.SAV",
+      "path": "extracted\\G-NOME\\SGNOME14.SAV",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "SGNOME15.SAV",
+      "path": "extracted\\G-NOME\\SGNOME15.SAV",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "SGNOME16.SAV",
+      "path": "extracted\\G-NOME\\SGNOME16.SAV",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "SGNOME17.SAV",
+      "path": "extracted\\G-NOME\\SGNOME17.SAV",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "SGNOME18.SAV",
+      "path": "extracted\\G-NOME\\SGNOME18.SAV",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "SGNOME19.SAV",
+      "path": "extracted\\G-NOME\\SGNOME19.SAV",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "SGNOME2.SAV",
+      "path": "extracted\\G-NOME\\SGNOME2.SAV",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "SGNOME3.SAV",
+      "path": "extracted\\G-NOME\\SGNOME3.SAV",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "SGNOME4.SAV",
+      "path": "extracted\\G-NOME\\SGNOME4.SAV",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "SGNOME5.SAV",
+      "path": "extracted\\G-NOME\\SGNOME5.SAV",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "SGNOME6.SAV",
+      "path": "extracted\\G-NOME\\SGNOME6.SAV",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "SGNOME7.SAV",
+      "path": "extracted\\G-NOME\\SGNOME7.SAV",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "SGNOME8.SAV",
+      "path": "extracted\\G-NOME\\SGNOME8.SAV",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "SGNOME9.SAV",
+      "path": "extracted\\G-NOME\\SGNOME9.SAV",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "SMACKER.R32",
+      "path": "extracted\\G-NOME\\SMACKER.R32",
+      "size": 25600,
+      "sha256": "b35e15e938d828d676bfa44cac53d1e4a4f869dc58a48af47c516e7d33bd0457"
+    },
+    {
+      "name": "SQEEL.WAV",
+      "path": "extracted\\G-NOME\\SQEEL.WAV",
+      "size": 89480,
+      "sha256": "c6aedfefa418be4f7aa5989258d457d71d272a5445d9efb6fc981f459347cccf"
+    },
+    {
+      "name": "TRIVIA.DAT",
+      "path": "extracted\\G-NOME\\TRIVIA.DAT",
+      "size": 7048,
+      "sha256": "84a0aaa17ddee5aa70e04fe8a5d8dd727669058723532944759496653ebbbc16"
+    },
+    {
+      "name": "TRIVIA.IDX",
+      "path": "extracted\\G-NOME\\TRIVIA.IDX",
+      "size": 1252,
+      "sha256": "231244171ddb19702567a1bffd587b853e929d3387633f521d592309c5bc947a"
+    },
+    {
+      "name": "TRK_01B.WAV",
+      "path": "extracted\\G-NOME\\TRK_01B.WAV",
+      "size": 917580,
+      "sha256": "ac76f5e64837a747ed924887b03a1394442eadb43df45f96a98d731acdc99076"
+    },
+    {
+      "name": "WILKINS.SMK",
+      "path": "extracted\\G-NOME\\WILKINS.SMK",
+      "size": 6590912,
+      "sha256": "f839003d4a7e850e075dc57761b171d8e1bdd09f371eb1ea5970471662820716"
+    }
+  ]
+}

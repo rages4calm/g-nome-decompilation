@@ -1,0 +1,74 @@
+[
+  {
+    "module": "RENDER.R32",
+    "address": "0x1002e76f",
+    "config": "default",
+    "ok": false,
+    "c_len": 0,
+    "error": "Low-level Error: Cannot properly adjust input varnodes",
+    "elapsed": 0.0
+  },
+  {
+    "module": "RENDER.R32",
+    "address": "0x1002e76f",
+    "config": "maxBad10000",
+    "ok": false,
+    "c_len": 0,
+    "error": "Low-level Error: Cannot properly adjust input varnodes",
+    "elapsed": 0.0
+  },
+  {
+    "module": "RENDER.R32",
+    "address": "0x1002e76f",
+    "config": "ignoreUnimpl",
+    "ok": false,
+    "c_len": 0,
+    "error": "Low-level Error: Cannot properly adjust input varnodes",
+    "elapsed": 0.0
+  },
+  {
+    "module": "RENDER.R32",
+    "address": "0x1002e76f",
+    "config": "maxBad_ignore",
+    "ok": false,
+    "c_len": 0,
+    "error": "Low-level Error: Cannot properly adjust input varnodes",
+    "elapsed": 0.0
+  },
+  {
+    "module": "RENDER.R32",
+    "address": "0x1002e76f",
+    "config": "big_all",
+    "ok": false,
+    "c_len": 0,
+    "error": "Low-level Error: Cannot properly adjust input varnodes",
+    "elapsed": 0.0
+  },
+  {
+    "module": "RENDER.R32",
+    "address": "0x1002e76f",
+    "config": "big_all_noelim",
+    "ok": false,
+    "c_len": 0,
+    "error": "Low-level Error: Cannot properly adjust input varnodes",
+    "elapsed": 0.0
+  },
+  {
+    "module": "RENDER.R32",
+    "address": "0x10031eea",
+    "config": "default",
+    "ok": false,
+    "c_len": 0,
+    "error": "Low-level Error: Bad instruction count exceeded:\n    ...\n    Instruction at (ram,0x10031f4f) overlaps instruction at (ram,0x10031f4e)\n",
+    "elapsed": 0.0
+  },
+  {
+    "module": "RENDER.R32",
+    "address": "0x10031eea",
+    "config": "maxBad10000",
+    "ok": true,
+    "c_len": 5397,
+    "error": "",
+    "elapsed": 0.0
+  }
+]

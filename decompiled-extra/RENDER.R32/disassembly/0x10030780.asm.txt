@@ -1,0 +1,2 @@
+10030780  33c0                     XOR XOR EAX,EAX
+10030782  c3                       RET RET

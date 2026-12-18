@@ -1,0 +1,473 @@
+{
+  "totals": {
+    "orphan_seeds": 685,
+    "canonical_written": 6291,
+    "seed_written": 672,
+    "seed_failed": 13,
+    "extra_functions": 458,
+    "extra_overlap_confirmed_seeded": 4,
+    "extra_truly_new": 454,
+    "canonical_written_absent": 16,
+    "named_library_orphans": 39,
+    "named_library_extra": 9,
+    "named_library_total": 48,
+    "named_library_overlap_primary": 0,
+    "named_body_bytes": 4701,
+    "pass_selected": 8826,
+    "pass_written": 7405,
+    "pass_failed": 13,
+    "pass_external": 1408
+  },
+  "orphan_seed_categories": {
+    "library_named": 39,
+    "plain_FUN": 407,
+    "internal_thunk": 196,
+    "switch_case": 25,
+    "import_thunk": 5
+  },
+  "extra_categories": {
+    "plain_FUN": 362,
+    "switch_case": 62,
+    "internal_thunk": 21,
+    "library_named": 9,
+    "import_thunk": 4
+  },
+  "new_extra_categories": {
+    "plain_FUN": 358,
+    "switch_case": 62,
+    "internal_thunk": 21,
+    "library_named": 9,
+    "import_thunk": 4
+  },
+  "modules": [
+    {
+      "module": "G-NOME.EXE",
+      "orphan_seeds": 3,
+      "seed_written": 3,
+      "seed_failed": 0,
+      "seed_categories": {
+        "library_named": 1,
+        "plain_FUN": 2
+      },
+      "extra_functions": 0,
+      "extra_overlap_confirmed_seeded": 0,
+      "extra_truly_new": 0,
+      "extra_categories": {},
+      "new_extra_categories": {},
+      "canonical_written_absent": 0,
+      "canonical_absent": [],
+      "counts": {
+        "selected": 134,
+        "excluded": 0,
+        "requested": 134,
+        "written": 84,
+        "failed": 0,
+        "external": 50,
+        "skipped": 0,
+        "remaining": 0
+      },
+      "seed_outcome": "Ghidra (ghidra 12.2) list_procedures: Seed outcome: 3 functions created, 0 already present, 0 failed; 0 code seeds decoded, 0 failed; 0 labels applied, 0 failed; 0 seeds outside initialized memory."
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "orphan_seeds": 70,
+      "seed_written": 70,
+      "seed_failed": 0,
+      "seed_categories": {
+        "internal_thunk": 27,
+        "library_named": 3,
+        "plain_FUN": 23,
+        "switch_case": 17
+      },
+      "extra_functions": 118,
+      "extra_overlap_confirmed_seeded": 1,
+      "extra_truly_new": 117,
+      "extra_categories": {
+        "plain_FUN": 75,
+        "switch_case": 38,
+        "internal_thunk": 5
+      },
+      "new_extra_categories": {
+        "plain_FUN": 74,
+        "switch_case": 38,
+        "internal_thunk": 5
+      },
+      "canonical_written_absent": 0,
+      "canonical_absent": [],
+      "counts": {
+        "selected": 1804,
+        "excluded": 0,
+        "requested": 1804,
+        "written": 1556,
+        "failed": 0,
+        "external": 248,
+        "skipped": 0,
+        "remaining": 0
+      },
+      "seed_outcome": "Ghidra (ghidra 12.2) list_procedures: Seed outcome: 70 functions created, 0 already present, 0 failed; 0 code seeds decoded, 0 failed; 0 labels applied, 0 failed; 0 seeds outside initialized memory."
+    },
+    {
+      "module": "RENDER.R32",
+      "orphan_seeds": 143,
+      "seed_written": 141,
+      "seed_failed": 2,
+      "seed_categories": {
+        "internal_thunk": 119,
+        "switch_case": 5,
+        "library_named": 5,
+        "plain_FUN": 12
+      },
+      "extra_functions": 206,
+      "extra_overlap_confirmed_seeded": 1,
+      "extra_truly_new": 205,
+      "extra_categories": {
+        "plain_FUN": 184,
+        "internal_thunk": 5,
+        "switch_case": 16,
+        "library_named": 1
+      },
+      "new_extra_categories": {
+        "plain_FUN": 183,
+        "internal_thunk": 5,
+        "switch_case": 16,
+        "library_named": 1
+      },
+      "canonical_written_absent": 0,
+      "canonical_absent": [],
+      "counts": {
+        "selected": 1171,
+        "excluded": 0,
+        "requested": 1171,
+        "written": 1039,
+        "failed": 2,
+        "external": 130,
+        "skipped": 0,
+        "remaining": 0
+      },
+      "seed_outcome": "Ghidra (ghidra 12.2) list_procedures: Seed outcome: 143 functions created, 0 already present, 0 failed; 0 code seeds decoded, 0 failed; 0 labels applied, 0 failed; 0 seeds outside initialized memory."
+    },
+    {
+      "module": "NETGN.R32",
+      "orphan_seeds": 30,
+      "seed_written": 30,
+      "seed_failed": 0,
+      "seed_categories": {
+        "internal_thunk": 20,
+        "switch_case": 2,
+        "plain_FUN": 4,
+        "library_named": 4
+      },
+      "extra_functions": 55,
+      "extra_overlap_confirmed_seeded": 0,
+      "extra_truly_new": 55,
+      "extra_categories": {
+        "internal_thunk": 6,
+        "plain_FUN": 44,
+        "switch_case": 5
+      },
+      "new_extra_categories": {
+        "internal_thunk": 6,
+        "plain_FUN": 44,
+        "switch_case": 5
+      },
+      "canonical_written_absent": 0,
+      "canonical_absent": [],
+      "counts": {
+        "selected": 441,
+        "excluded": 0,
+        "requested": 441,
+        "written": 373,
+        "failed": 0,
+        "external": 68,
+        "skipped": 0,
+        "remaining": 0
+      },
+      "seed_outcome": "Ghidra (ghidra 12.2) list_procedures: Seed outcome: 30 functions created, 0 already present, 0 failed; 0 code seeds decoded, 0 failed; 0 labels applied, 0 failed; 0 seeds outside initialized memory."
+    },
+    {
+      "module": "SMACKER.R32",
+      "orphan_seeds": 1,
+      "seed_written": 1,
+      "seed_failed": 0,
+      "seed_categories": {
+        "internal_thunk": 1
+      },
+      "extra_functions": 3,
+      "extra_overlap_confirmed_seeded": 0,
+      "extra_truly_new": 3,
+      "extra_categories": {
+        "plain_FUN": 3
+      },
+      "new_extra_categories": {
+        "plain_FUN": 3
+      },
+      "canonical_written_absent": 0,
+      "canonical_absent": [],
+      "counts": {
+        "selected": 173,
+        "excluded": 0,
+        "requested": 173,
+        "written": 103,
+        "failed": 0,
+        "external": 70,
+        "skipped": 0,
+        "remaining": 0
+      },
+      "seed_outcome": "Ghidra (ghidra 12.2) list_procedures: Seed outcome: 1 functions created, 0 already present, 0 failed; 0 code seeds decoded, 0 failed; 0 labels applied, 0 failed; 0 seeds outside initialized memory."
+    }
+  ],
+  "named_library_functions": [
+    {
+      "module": "G-NOME.EXE",
+      "address": "0x4016b2",
+      "name": "__abnormal_termination",
+      "status": "written",
+      "source": "orphan_seed",
+      "relative_path": "functions/0x4016b2.c",
+      "artifact_path": "decompiled-rea-orphans/G-NOME.EXE/functions/0x4016b2.c",
+      "body_ranges": [
+        {
+          "start": "0x4016b2",
+          "end": "0x4016d4"
+        }
+      ],
+      "overlap_confirmed_seeded": false,
+      "canonical_written": false
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "address": "0x10048680",
+      "name": "__cropzeros",
+      "status": "written",
+      "source": "orphan_seed",
+      "relative_path": "functions/0x10048680.c",
+      "artifact_path": "decompiled-rea-orphans/RTLIB32.DLL/functions/0x10048680.c",
+      "body_ranges": [
+        {
+          "start": "0x10048680",
+          "end": "0x100486d8"
+        }
+      ],
+      "overlap_confirmed_seeded": false,
+      "canonical_written": false
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "address": "0x10048700",
+      "name": "__fassign",
+      "status": "written",
+      "source": "orphan_seed",
+      "relative_path": "functions/0x10048700.c",
+      "artifact_path": "decompiled-rea-orphans/RTLIB32.DLL/functions/0x10048700.c",
+      "body_ranges": [
+        {
+          "start": "0x10048700",
+          "end": "0x1004874b"
+        }
+      ],
+      "overlap_confirmed_seeded": false,
+      "canonical_written": false
+    },
+    {
+      "module": "RTLIB32.DLL",
+      "address": "0x10048aa0",
+      "name": "__cfltcvt",
+      "status": "written",
+      "source": "orphan_seed",
+      "relative_path": "functions/0x10048aa0.c",
+      "artifact_path": "decompiled-rea-orphans/RTLIB32.DLL/functions/0x10048aa0.c",
+      "body_ranges": [
+        {
+          "start": "0x10048aa0",
+          "end": "0x10048b04"
+        }
+      ],
+      "overlap_confirmed_seeded": false,
+      "canonical_written": false
+    },
+    {
+      "module": "RENDER.R32",
+      "address": "0x1002ae80",
+      "name": "__cropzeros",
+      "status": "written",
+      "source": "orphan_seed",
+      "relative_path": "functions/0x1002ae80.c",
+      "artifact_path": "decompiled-rea-orphans/RENDER.R32/functions/0x1002ae80.c",
+      "body_ranges": [
+        {
+          "start": "0x1002ae80",
+          "end": "0x1002aed8"
+        }
+      ],
+      "overlap_confirmed_seeded": false,
+      "canonical_written": false
+    },
+    {
+      "module": "RENDER.R32",
+      "address": "0x1002af00",
+      "name": "__fassign",
+      "status": "written",
+      "source": "orphan_seed",
+      "relative_path": "functions/0x1002af00.c",
+      "artifact_path": "decompiled-rea-orphans/RENDER.R32/functions/0x1002af00.c",
+      "body_ranges": [
+        {
+          "start": "0x1002af00",
+          "end": "0x1002af4b"
+        }
+      ],
+      "overlap_confirmed_seeded": false,
+      "canonical_written": false
+    },
+    {
+      "module": "RENDER.R32",
+      "address": "0x1002b2a0",
+      "name": "__cfltcvt",
+      "status": "written",
+      "source": "orphan_seed",
+      "relative_path": "functions/0x1002b2a0.c",
+      "artifact_path": "decompiled-rea-orphans/RENDER.R32/functions/0x1002b2a0.c",
+      "body_ranges": [
+        {
+          "start": "0x1002b2a0",
+          "end": "0x1002b304"
+        }
+      ],
+      "overlap_confirmed_seeded": false,
+      "canonical_written": false
+    },
+    {
+      "module": "RENDER.R32",
+      "address": "0x1002e9e0",
+      "name": "__d_inttype",
+      "status": "written",
+      "source": "orphan_seed",
+      "relative_path": "functions/0x1002e9e0.c",
+      "artifact_path": "decompiled-rea-orphans/RENDER.R32/functions/0x1002e9e0.c",
+      "body_ranges": [
+        {
+          "start": "0x1002e9e0",
+          "end": "0x1002ea5e"
+        }
+      ],
+      "overlap_confirmed_seeded": false,
+      "canonical_written": false
+    },
+    {
+      "module": "RENDER.R32",
+      "address": "0x10032ff0",
+      "name": "__allmul",
+      "status": "written",
+      "source": "orphan_seed",
+      "relative_path": "functions/0x10032ff0.c",
+      "artifact_path": "decompiled-rea-orphans/RENDER.R32/functions/0x10032ff0.c",
+      "body_ranges": [
+        {
+          "start": "0x10032ff0",
+          "end": "0x10033023"
+        }
+      ],
+      "overlap_confirmed_seeded": false,
+      "canonical_written": false
+    },
+    {
+      "module": "RENDER.R32",
+      "address": "0x100323f0",
+      "name": "__fpclass",
+      "status": "written",
+      "source": "auto_discovered_after_orphan_seeding",
+      "relative_path": "functions/0x100323f0.c",
+      "artifact_path": "decompiled-rea-orphans/RENDER.R32/functions/0x100323f0.c",
+      "body_ranges": [
+        {
+          "start": "0x100323f0",
+          "end": "0x10032491"
+        }
+      ],
+      "overlap_confirmed_seeded": false,
+      "canonical_written": false
+    },
+    {
+      "module": "NETGN.R32",
+      "address": "0x10007fb0",
+      "name": "__cropzeros",
+      "status": "written",
+      "source": "orphan_seed",
+      "relative_path": "functions/0x10007fb0.c",
+      "artifact_path": "decompiled-rea-orphans/NETGN.R32/functions/0x10007fb0.c",
+      "body_ranges": [
+        {
+          "start": "0x10007fb0",
+          "end": "0x10008008"
+        }
+      ],
+      "overlap_confirmed_seeded": false,
+      "canonical_written": false
+    },
+    {
+      "module": "NETGN.R32",
+      "address": "0x10008030",
+      "name": "__fassign",
+      "status": "written",
+      "source": "orphan_seed",
+      "relative_path": "functions/0x10008030.c",
+      "artifact_path": "decompiled-rea-orphans/NETGN.R32/functions/0x10008030.c",
+      "body_ranges": [
+        {
+          "start": "0x10008030",
+          "end": "0x1000807b"
+        }
+      ],
+      "overlap_confirmed_seeded": false,
+      "canonical_written": false
+    },
+    {
+      "module": "NETGN.R32",
+      "address": "0x100083d0",
+      "name": "__cfltcvt",
+      "status": "written",
+      "source": "orphan_seed",
+      "relative_path": "functions/0x100083d0.c",
+      "artifact_path": "decompiled-rea-orphans/NETGN.R32/functions/0x100083d0.c",
+      "body_ranges": [
+        {
+          "start": "0x100083d0",
+          "end": "0x10008434"
+        }
+      ],
+      "overlap_confirmed_seeded": false,
+      "canonical_written": false
+    },
+    {
+      "module": "NETGN.R32",
+      "address": "0x1000f0a0",
+      "name": "__allmul",
+      "status": "written",
+      "source": "orphan_seed",
+      "relative_path": "functions/0x1000f0a0.c",
+      "artifact_path": "decompiled-rea-orphans/NETGN.R32/functions/0x1000f0a0.c",
+      "body_ranges": [
+        {
+          "start": "0x1000f0a0",
+          "end": "0x1000f0d3"
+        }
+      ],
+      "overlap_confirmed_seeded": false,
+      "canonical_written": false
+    }
+  ],
+  "failed_orphan_seeds": [
+    {
+      "module": "RENDER.R32",
+      "address": "0x1002e76f",
+      "name": "FUN_1002e76f",
+      "status": "failed"
+    },
+    {
+      "module": "RENDER.R32",
+      "address": "0x10031eea",
+      "name": "FUN_10031eea",
+      "status": "failed"
+    }
+  ]
+}

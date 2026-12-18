@@ -1,0 +1,46 @@
+// rea decompile_all
+// name: SpriteSetPalette
+// address: 0x100389c6
+// body: available
+// range: 0x100389c6-0x10038a9b inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: 84467a72d2937c4bc041971379d78f764be49c1e017cb06c1e0bcb83482bb65b
+// pseudocode_language: unavailable
+// pseudocode_representation: unavailable
+// pseudocode_source: unavailable
+// limitations: The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.; Ghidra Program checkpoint mode is disabled: closing discards metadata edits; original executable bytes are unchanged. For stock ELF/PE/Mach-O on Linux/macOS, set REA_GHIDRA_CHECKPOINT_DIR to a private absolute directory before starting REA (restart MCP after changing its startup environment).; Cancelling an active Ghidra read request stops only that request when Ghidra answers it within 2000 ms, as a decompilation does (REA_GHIDRA_CANCEL_GRACE_MS, default). Cancelling an active edit (annotate_native_function, define_native_data_types, set_address_name, set_addresses_names), or a read Ghidra does not answer in time, terminates the ephemeral database and discards session annotations; the selected target remains open and the next provider query imports the original artifact again.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Windows Ghidra P0 accepts native x86, x86-64, ARMNT (Thumb-2) and ARM64 PE applications and DLLs, DOS MZ images, and explicitly selected raw 6502 images; managed, hostile, sensitive, and mutable-path targets are unsupported.; The Windows bridge uses authenticated IPv4 loopback because Node path-based IPC does not expose Java AF_UNIX sockets; the endpoint file contains no bearer token.; Windows sessions require the matching packaged Windows x64 native addon, local NTFS/ReFS targets and runtimes, and Windows 10 or later. Native handles enforce path admission, private DACLs, and Job Object ownership automatically.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source; .c extension is resume-stable path naming only and does not establish C syntax
+
+
+bool SpriteSetPalette(int param_1,void *param_2)
+
+{
+  UINT UVar1;
+  bool bVar2;
+  
+                    /* 0x389c6  289  SpriteSetPalette */
+  DAT_10060428 = param_1;
+  FUN_10038590();
+  if (param_2 == (void *)0x0) {
+    bVar2 = false;
+  }
+  else {
+    FID_conflict__memcpy((void *)(DAT_10060428 + 0x1428),param_2,0x400);
+    if ((*(int *)(DAT_10060428 + 0x18e8) == 0) || (UVar1 = FUN_1003b623(), UVar1 != 0)) {
+      *(undefined4 *)(DAT_10060428 + 0x1424) = 0x1000300;
+      if (*(int *)(DAT_10060428 + 0x18d8) != 0) {
+        FUN_10038a9c();
+      }
+      if (*(int *)(DAT_10060428 + 0x464) == 0) {
+        FUN_1003870e(0,0x100);
+      }
+      bVar2 = *(int *)(DAT_10060428 + 0x464) != 0;
+    }
+    else {
+      bVar2 = false;
+    }
+  }
+  return bVar2;
+}
+

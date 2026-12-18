@@ -1,0 +1,4 @@
+00403490  6a01                     PUSH PUSH 0x1
+00403492  e809000000               CALL CALL 0x004034a0
+00403497  83c404                   ADD ADD ESP,0x4
+0040349a  c3                       RET RET

@@ -1,0 +1,4 @@
+10032af0  6a01                     PUSH PUSH 0x1
+10032af2  e809000000               CALL CALL 0x10032b00
+10032af7  83c404                   ADD ADD ESP,0x4
+10032afa  c3                       RET RET

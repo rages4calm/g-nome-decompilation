@@ -1,0 +1,4680 @@
+{
+  "schema": "gnome-rt-file-layout-v1",
+  "library": {
+    "path": "extracted/G-NOME/G-NOME.BIN",
+    "size": 1131347,
+    "sha256": "85e658d37dd4177463cc3cc0fd6a48e03ba34339195896122381f02f9c4e2d3c"
+  },
+  "header": {
+    "size": 424,
+    "magic": "0x4c37",
+    "version": 2,
+    "checksum_byte": 0,
+    "fields": [
+      {
+        "offset": 0,
+        "size": 2,
+        "type": "u16",
+        "name": "magic",
+        "value": "0x4c37",
+        "meaning": "File magic 0x4c37; checked by FUN_100464c2",
+        "evidence": "FUN_100464c2"
+      },
+      {
+        "offset": 2,
+        "size": 2,
+        "type": "u16",
+        "name": "header_size",
+        "value": 424,
+        "meaning": "Total header size 0x1a8. FUN_100464c2 checks a 0x58-byte first read then reads header_size-0x58 and stores 0x1a8 back at +2 (low/high bytes after its checksum).",
+        "evidence": "FUN_100464c2"
+      },
+      {
+        "offset": 4,
+        "size": 2,
+        "type": "u16/ascii",
+        "name": "product_tag_32",
+        "value": "32",
+        "meaning": "Two ASCII bytes '32'; exact semantics not referenced by inspected resource code (likely format/version tag).",
+        "evidence": "observed"
+      },
+      {
+        "offset": 6,
+        "size": 1,
+        "type": "u8",
+        "name": "product_tag_08",
+        "value": 8,
+        "meaning": "Observed 0x08; part of the product/build tag block.",
+        "evidence": "observed"
+      },
+      {
+        "offset": 7,
+        "size": 7,
+        "type": "char[7]",
+        "name": "product_name",
+        "value": "G-Nome\u0000",
+        "meaning": "'G-Nome\\0' product name. No inspected code reads it.",
+        "evidence": "observed"
+      },
+      {
+        "offset": 14,
+        "size": 72,
+        "type": "bytes",
+        "name": "reserved_0e",
+        "value": "all zero",
+        "meaning": "Zero padding to +0x56.",
+        "evidence": "observed"
+      },
+      {
+        "offset": 86,
+        "size": 2,
+        "type": "u16",
+        "name": "version",
+        "value": 2,
+        "meaning": "Format version 2; checked by FUN_100464c2 (`local_12 == 2`).",
+        "evidence": "FUN_100464c2"
+      },
+      {
+        "offset": 88,
+        "size": 4,
+        "type": "u32",
+        "name": "reserved_58",
+        "value": 0,
+        "meaning": "Zero/reserved.",
+        "evidence": "observed"
+      },
+      {
+        "offset": 92,
+        "size": 44,
+        "type": "u32[11]",
+        "name": "chunk_ends",
+        "value": [
+          "0x1869e",
+          "0x30c12",
+          "0x48f4c",
+          "0x6155a",
+          "0x79b64",
+          "0x921f0",
+          "0xaa856",
+          "0xc2e72",
+          "0xdb28e",
+          "0xf391c",
+          "0xf9282"
+        ],
+        "meaning": "Cumulative end offsets of the script-image chunks (end of chunk i relative to key-5 base). Last value 0xf9282 equals key5 size. FUN_10046112 allocates/reads chunk i using these cumulative sizes (param_1[0xef]=11 chunks).",
+        "evidence": "FUN_10046112"
+      },
+      {
+        "offset": 136,
+        "size": 148,
+        "type": "bytes",
+        "name": "reserved_88",
+        "value": "all zero",
+        "meaning": "Zero padding to +0x11c.",
+        "evidence": "observed"
+      },
+      {
+        "offset": 284,
+        "size": 4,
+        "type": "u32",
+        "name": "chunk_count",
+        "value": 11,
+        "meaning": "Number of script-image chunks = 11; loop bound in FUN_10046112 (ResFile+0x3bc).",
+        "evidence": "FUN_10046112"
+      },
+      {
+        "offset": 288,
+        "size": 4,
+        "type": "u32",
+        "name": "max_fade_colors",
+        "value": 236,
+        "meaning": "ResGetMaxFadeColors(); equals key6 size/4 = 236 RGBX fade entries.",
+        "evidence": "ResGetMaxFadeColors 0x10046aaa"
+      },
+      {
+        "offset": 292,
+        "size": 4,
+        "type": "u32",
+        "name": "max_trans_colors",
+        "value": 0,
+        "meaning": "ResGetMaxTransColors() = 0. Used in palette index math (0xf6 - value).",
+        "evidence": "ResGetMaxTransColors 0x10046ad6"
+      },
+      {
+        "offset": 296,
+        "size": 4,
+        "type": "u32",
+        "name": "dynamic_resource_slots",
+        "value": 5500,
+        "meaning": "5500 extra index slots preallocated by FUN_10045f26: total slots [ResFile+0x458] = 9440 on-disk + 5500 dynamic = 14940. ResCountResources returns 14940 and its out-param returns 14940-5500 = 9440. Slots >=9440 are filled by ResDynamicResource.",
+        "evidence": "FUN_10045f26, ResCountResources, ResDynamicResource"
+      },
+      {
+        "offset": 300,
+        "size": 4,
+        "type": "u32",
+        "name": "res_count_strings",
+        "value": 39,
+        "meaning": "ResCountStrings() default = 39. Mutable via ResSetStringCount. NOT the key-4 byte length (key4+0x15c holds 0x219d, the actual bound used by ResGetConstStr). Likely an app-level count of script string slots; see README unresolved notes.",
+        "evidence": "ResCountStrings 0x1004670c, ResSetStringCount 0x10046ed0"
+      },
+      {
+        "offset": 304,
+        "size": 4,
+        "type": "u32",
+        "name": "res_count_variables",
+        "value": 667,
+        "meaning": "ResCountVariables() default = 667. Mutable via ResSetVariableCount. The key-3 preset table has 86 pairs (IDs 977..2515), so this 667 is NOT the key-3 pair count.",
+        "evidence": "ResCountVariables 0x10046727, ResSetVariableCount 0x10046fb6"
+      },
+      {
+        "offset": 308,
+        "size": 1,
+        "type": "u8",
+        "name": "build_type",
+        "value": 1,
+        "meaning": "ResGetBuildType() = 1.",
+        "evidence": "ResGetBuildType 0x10046903"
+      },
+      {
+        "offset": 309,
+        "size": 3,
+        "type": "bytes",
+        "name": "build_tail",
+        "value": "0000d5",
+        "meaning": "Observed 00 00 d5 immediately after build_type; likely high bytes of a 0xd5000001 build/build-id dword, semantics unresolved (only the low byte is read by ResGetBuildType).",
+        "evidence": "observed"
+      },
+      {
+        "offset": 312,
+        "size": 112,
+        "type": "(u32 offset,u32 size)[14]",
+        "name": "key_pairs",
+        "value": "see key_resources",
+        "meaning": "14 key-resource pairs, key 0..13 at +0x138+8*n. Fills the remainder of the header to 0x1a8. Absent keys are (0,0). FUN_100464c2 copies the whole header to ResFile+0x2a0; ResLoadKeyResource reads ResFile+0x3d8+8*n = header+0x138+8*n. The supplied 'header+0xf6' base was wrong (0x138 is the verified base).",
+        "evidence": "header scan, ResLoadKeyResource 0x10045701, FUN_100464c2"
+      }
+    ],
+    "key_table_base": 312,
+    "key_count": 14
+  },
+  "key_resources": [
+    {
+      "key": 0,
+      "name": "index",
+      "role": "resource catalog",
+      "offset": 424,
+      "size": 94400,
+      "end": 94824,
+      "slot_offset": 312,
+      "present": true,
+      "loader": "FUN_10045f26 (index loader)",
+      "consumer": "ResLoadResource / FUN_10044d1b",
+      "entry_size": 0,
+      "entry_count": null
+    },
+    {
+      "key": 1,
+      "name": "entries",
+      "role": "0x52-byte entry records (ResEnumEntries)",
+      "offset": 0,
+      "size": 0,
+      "end": 0,
+      "slot_offset": 320,
+      "present": false,
+      "loader": "FUN_10045eae (key loader)",
+      "consumer": "ResEnumEntries",
+      "entry_size": 82,
+      "entry_count": null
+    },
+    {
+      "key": 2,
+      "name": "name_table",
+      "role": "0x1e-byte name->id records (ResGetIndex)",
+      "offset": 0,
+      "size": 0,
+      "end": 0,
+      "slot_offset": 328,
+      "present": false,
+      "loader": "FUN_10046267",
+      "consumer": "ResGetIndex",
+      "entry_size": 30,
+      "entry_count": null
+    },
+    {
+      "key": 3,
+      "name": "variable_defaults",
+      "role": "86 preset (variable id, value) pairs",
+      "offset": 94824,
+      "size": 688,
+      "end": 95512,
+      "slot_offset": 336,
+      "present": true,
+      "loader": "FUN_100460a0",
+      "consumer": "ResEnumVariables",
+      "entry_size": null,
+      "entry_count": null
+    },
+    {
+      "key": 4,
+      "name": "constant_strings",
+      "role": "byte-addressed NUL-terminated constant strings",
+      "offset": 95512,
+      "size": 8605,
+      "end": 104117,
+      "slot_offset": 344,
+      "present": true,
+      "loader": "FUN_10046209",
+      "consumer": "ResGetConstStr / RtGetString",
+      "entry_size": null,
+      "entry_count": null
+    },
+    {
+      "key": 5,
+      "name": "script_image",
+      "role": "11-chunk script-image blob",
+      "offset": 104117,
+      "size": 1020546,
+      "end": 1124663,
+      "slot_offset": 352,
+      "present": true,
+      "loader": "FUN_10046112",
+      "consumer": "ResLoadResource (types 0x0d..0x16)",
+      "entry_size": null,
+      "entry_count": null
+    },
+    {
+      "key": 6,
+      "name": "fade_palette",
+      "role": "236 RGBX fade-palette dwords",
+      "offset": 1124663,
+      "size": 944,
+      "end": 1125607,
+      "slot_offset": 360,
+      "present": true,
+      "loader": "ResLoadPalette (ResFile+0x408/+0x40c)",
+      "consumer": "SpriteFadePalette",
+      "entry_size": null,
+      "entry_count": null
+    },
+    {
+      "key": 7,
+      "name": "name_table_alt",
+      "role": "ResLoadNameTable key",
+      "offset": 0,
+      "size": 0,
+      "end": 0,
+      "slot_offset": 368,
+      "present": false,
+      "loader": "ResLoadNameTable",
+      "consumer": "ResLoadNameTable",
+      "entry_size": null,
+      "entry_count": null
+    },
+    {
+      "key": 8,
+      "name": "unused_8",
+      "role": "absent",
+      "offset": 0,
+      "size": 0,
+      "end": 0,
+      "slot_offset": 376,
+      "present": false,
+      "loader": "",
+      "consumer": "",
+      "entry_size": null,
+      "entry_count": null
+    },
+    {
+      "key": 9,
+      "name": "unused_9",
+      "role": "absent",
+      "offset": 0,
+      "size": 0,
+      "end": 0,
+      "slot_offset": 384,
+      "present": false,
+      "loader": "",
+      "consumer": "",
+      "entry_size": null,
+      "entry_count": null
+    },
+    {
+      "key": 10,
+      "name": "plugin_names",
+      "role": "NUL-separated plugin DLL base names",
+      "offset": 1125607,
+      "size": 21,
+      "end": 1125628,
+      "slot_offset": 392,
+      "present": true,
+      "loader": "FUN_100101c6",
+      "consumer": "LoadLibrary('%s.r32')",
+      "entry_size": null,
+      "entry_count": null
+    },
+    {
+      "key": 11,
+      "name": "extern_names",
+      "role": "NUL-separated script extern names",
+      "offset": 1125628,
+      "size": 4495,
+      "end": 1130123,
+      "slot_offset": 400,
+      "present": true,
+      "loader": "FUN_100104aa",
+      "consumer": "GetProcAddress",
+      "entry_size": null,
+      "entry_count": null
+    },
+    {
+      "key": 12,
+      "name": "extern_plugin_ids",
+      "role": "one u32 plugin index per extern name",
+      "offset": 1130123,
+      "size": 1224,
+      "end": 1131347,
+      "slot_offset": 408,
+      "present": true,
+      "loader": "FUN_100104aa",
+      "consumer": "module handle selection",
+      "entry_size": null,
+      "entry_count": null
+    },
+    {
+      "key": 13,
+      "name": "unused_13",
+      "role": "absent",
+      "offset": 0,
+      "size": 0,
+      "end": 0,
+      "slot_offset": 416,
+      "present": false,
+      "loader": "",
+      "consumer": "",
+      "entry_size": null,
+      "entry_count": null
+    }
+  ],
+  "index": {
+    "key": 0,
+    "offset": 424,
+    "size": 94400,
+    "record_size": 10,
+    "record_count": 9440,
+    "record_layout": [
+      {
+        "offset": 0,
+        "size": 1,
+        "type": "u8",
+        "name": "type"
+      },
+      {
+        "offset": 1,
+        "size": 1,
+        "type": "u8",
+        "name": "file_index",
+        "note": "subfile extension number; 0 => G-NOME.000 (NOT G-NOME.BIN)"
+      },
+      {
+        "offset": 2,
+        "size": 4,
+        "type": "u32",
+        "name": "offset"
+      },
+      {
+        "offset": 6,
+        "size": 4,
+        "type": "u32",
+        "name": "size"
+      }
+    ],
+    "index_chunking": {
+      "record_capacity_per_block": 6500,
+      "blocks": 3,
+      "on_disk_records": 9440,
+      "dynamic_slots": 5500,
+      "total_slots": 14940
+    }
+  },
+  "script_image": {
+    "key": 5,
+    "offset": 104117,
+    "size": 1020546,
+    "chunk_count": 11,
+    "chunks": [
+      {
+        "index": 0,
+        "start": 0,
+        "end": 99998,
+        "size": 99998,
+        "file_offset": 104117,
+        "record_count": 758,
+        "type_counts": {
+          "0x0f": 284,
+          "0x12": 19,
+          "0x13": 285,
+          "0x14": 74,
+          "0x15": 96
+        },
+        "first_index": 0,
+        "last_index": 1669,
+        "records_cover_whole_chunk": true
+      },
+      {
+        "index": 1,
+        "start": 99998,
+        "end": 199698,
+        "size": 99700,
+        "file_offset": 204115,
+        "record_count": 356,
+        "type_counts": {
+          "0x10": 1,
+          "0x13": 345,
+          "0x14": 10
+        },
+        "first_index": 1670,
+        "last_index": 2134,
+        "records_cover_whole_chunk": true
+      },
+      {
+        "index": 2,
+        "start": 199698,
+        "end": 298828,
+        "size": 99130,
+        "file_offset": 303815,
+        "record_count": 256,
+        "type_counts": {
+          "0x10": 1,
+          "0x11": 14,
+          "0x12": 3,
+          "0x13": 223,
+          "0x14": 15
+        },
+        "first_index": 2135,
+        "last_index": 2519,
+        "records_cover_whole_chunk": true
+      },
+      {
+        "index": 3,
+        "start": 298828,
+        "end": 398682,
+        "size": 99854,
+        "file_offset": 402945,
+        "record_count": 292,
+        "type_counts": {
+          "0x13": 227,
+          "0x14": 65
+        },
+        "first_index": 2520,
+        "last_index": 4167,
+        "records_cover_whole_chunk": true
+      },
+      {
+        "index": 4,
+        "start": 398682,
+        "end": 498532,
+        "size": 99850,
+        "file_offset": 502799,
+        "record_count": 279,
+        "type_counts": {
+          "0x13": 272,
+          "0x14": 6,
+          "0x15": 1
+        },
+        "first_index": 4171,
+        "last_index": 5948,
+        "records_cover_whole_chunk": true
+      },
+      {
+        "index": 5,
+        "start": 498532,
+        "end": 598512,
+        "size": 99980,
+        "file_offset": 602649,
+        "record_count": 721,
+        "type_counts": {
+          "0x0d": 4,
+          "0x0e": 12,
+          "0x0f": 6,
+          "0x10": 3,
+          "0x12": 25,
+          "0x13": 149,
+          "0x14": 278,
+          "0x15": 244
+        },
+        "first_index": 5949,
+        "last_index": 6861,
+        "records_cover_whole_chunk": true
+      },
+      {
+        "index": 6,
+        "start": 598512,
+        "end": 698454,
+        "size": 99942,
+        "file_offset": 702629,
+        "record_count": 540,
+        "type_counts": {
+          "0x0d": 13,
+          "0x0e": 25,
+          "0x10": 31,
+          "0x12": 15,
+          "0x13": 140,
+          "0x14": 204,
+          "0x15": 112
+        },
+        "first_index": 6862,
+        "last_index": 7715,
+        "records_cover_whole_chunk": true
+      },
+      {
+        "index": 7,
+        "start": 698454,
+        "end": 798322,
+        "size": 99868,
+        "file_offset": 802571,
+        "record_count": 602,
+        "type_counts": {
+          "0x0e": 39,
+          "0x10": 7,
+          "0x12": 2,
+          "0x13": 185,
+          "0x14": 196,
+          "0x15": 173
+        },
+        "first_index": 7716,
+        "last_index": 8373,
+        "records_cover_whole_chunk": true
+      },
+      {
+        "index": 8,
+        "start": 798322,
+        "end": 897678,
+        "size": 99356,
+        "file_offset": 902439,
+        "record_count": 363,
+        "type_counts": {
+          "0x0e": 6,
+          "0x10": 14,
+          "0x12": 31,
+          "0x13": 245,
+          "0x14": 65,
+          "0x15": 2
+        },
+        "first_index": 8374,
+        "last_index": 9054,
+        "records_cover_whole_chunk": true
+      },
+      {
+        "index": 9,
+        "start": 897678,
+        "end": 997660,
+        "size": 99982,
+        "file_offset": 1001795,
+        "record_count": 227,
+        "type_counts": {
+          "0x10": 9,
+          "0x13": 218
+        },
+        "first_index": 9055,
+        "last_index": 9381,
+        "records_cover_whole_chunk": true
+      },
+      {
+        "index": 10,
+        "start": 997660,
+        "end": 1020546,
+        "size": 22886,
+        "file_offset": 1101777,
+        "record_count": 53,
+        "type_counts": {
+          "0x13": 53
+        },
+        "first_index": 9382,
+        "last_index": 9439,
+        "records_cover_whole_chunk": true
+      }
+    ]
+  },
+  "fade_palette": {
+    "key": 6,
+    "offset": 1124663,
+    "size": 944,
+    "entries": [
+      {
+        "index": 0,
+        "r": 0,
+        "g": 33,
+        "b": 65,
+        "reserved_or_flags": 0,
+        "raw": "0x412100"
+      },
+      {
+        "index": 1,
+        "r": 141,
+        "g": 139,
+        "b": 137,
+        "reserved_or_flags": 0,
+        "raw": "0x898b8d"
+      },
+      {
+        "index": 2,
+        "r": 0,
+        "g": 74,
+        "b": 71,
+        "reserved_or_flags": 0,
+        "raw": "0x474a00"
+      },
+      {
+        "index": 3,
+        "r": 22,
+        "g": 33,
+        "b": 74,
+        "reserved_or_flags": 0,
+        "raw": "0x4a2116"
+      },
+      {
+        "index": 4,
+        "r": 159,
+        "g": 154,
+        "b": 147,
+        "reserved_or_flags": 0,
+        "raw": "0x939a9f"
+      },
+      {
+        "index": 5,
+        "r": 9,
+        "g": 13,
+        "b": 56,
+        "reserved_or_flags": 0,
+        "raw": "0x380d09"
+      },
+      {
+        "index": 6,
+        "r": 152,
+        "g": 253,
+        "b": 153,
+        "reserved_or_flags": 0,
+        "raw": "0x99fd98"
+      },
+      {
+        "index": 7,
+        "r": 209,
+        "g": 94,
+        "b": 81,
+        "reserved_or_flags": 0,
+        "raw": "0x515ed1"
+      },
+      {
+        "index": 8,
+        "r": 78,
+        "g": 140,
+        "b": 101,
+        "reserved_or_flags": 0,
+        "raw": "0x658c4e"
+      },
+      {
+        "index": 9,
+        "r": 70,
+        "g": 88,
+        "b": 85,
+        "reserved_or_flags": 0,
+        "raw": "0x555846"
+      },
+      {
+        "index": 10,
+        "r": 196,
+        "g": 144,
+        "b": 54,
+        "reserved_or_flags": 0,
+        "raw": "0x3690c4"
+      },
+      {
+        "index": 11,
+        "r": 248,
+        "g": 54,
+        "b": 51,
+        "reserved_or_flags": 0,
+        "raw": "0x3336f8"
+      },
+      {
+        "index": 12,
+        "r": 212,
+        "g": 149,
+        "b": 95,
+        "reserved_or_flags": 0,
+        "raw": "0x5f95d4"
+      },
+      {
+        "index": 13,
+        "r": 56,
+        "g": 252,
+        "b": 58,
+        "reserved_or_flags": 0,
+        "raw": "0x3afc38"
+      },
+      {
+        "index": 14,
+        "r": 49,
+        "g": 60,
+        "b": 0,
+        "reserved_or_flags": 0,
+        "raw": "0x3c31"
+      },
+      {
+        "index": 15,
+        "r": 25,
+        "g": 105,
+        "b": 85,
+        "reserved_or_flags": 0,
+        "raw": "0x556919"
+      },
+      {
+        "index": 16,
+        "r": 251,
+        "g": 111,
+        "b": 109,
+        "reserved_or_flags": 0,
+        "raw": "0x6d6ffb"
+      },
+      {
+        "index": 17,
+        "r": 182,
+        "g": 177,
+        "b": 169,
+        "reserved_or_flags": 0,
+        "raw": "0xa9b1b6"
+      },
+      {
+        "index": 18,
+        "r": 237,
+        "g": 148,
+        "b": 0,
+        "reserved_or_flags": 0,
+        "raw": "0x94ed"
+      },
+      {
+        "index": 19,
+        "r": 91,
+        "g": 27,
+        "b": 17,
+        "reserved_or_flags": 0,
+        "raw": "0x111b5b"
+      },
+      {
+        "index": 20,
+        "r": 175,
+        "g": 115,
+        "b": 17,
+        "reserved_or_flags": 0,
+        "raw": "0x1173af"
+      },
+      {
+        "index": 21,
+        "r": 101,
+        "g": 78,
+        "b": 24,
+        "reserved_or_flags": 0,
+        "raw": "0x184e65"
+      },
+      {
+        "index": 22,
+        "r": 194,
+        "g": 203,
+        "b": 191,
+        "reserved_or_flags": 0,
+        "raw": "0xbfcbc2"
+      },
+      {
+        "index": 23,
+        "r": 60,
+        "g": 66,
+        "b": 56,
+        "reserved_or_flags": 0,
+        "raw": "0x38423c"
+      },
+      {
+        "index": 24,
+        "r": 237,
+        "g": 186,
+        "b": 45,
+        "reserved_or_flags": 0,
+        "raw": "0x2dbaed"
+      },
+      {
+        "index": 25,
+        "r": 110,
+        "g": 186,
+        "b": 170,
+        "reserved_or_flags": 0,
+        "raw": "0xaaba6e"
+      },
+      {
+        "index": 26,
+        "r": 118,
+        "g": 162,
+        "b": 153,
+        "reserved_or_flags": 0,
+        "raw": "0x99a276"
+      },
+      {
+        "index": 27,
+        "r": 156,
+        "g": 64,
+        "b": 17,
+        "reserved_or_flags": 0,
+        "raw": "0x11409c"
+      },
+      {
+        "index": 28,
+        "r": 214,
+        "g": 213,
+        "b": 247,
+        "reserved_or_flags": 0,
+        "raw": "0xf7d5d6"
+      },
+      {
+        "index": 29,
+        "r": 193,
+        "g": 109,
+        "b": 0,
+        "reserved_or_flags": 0,
+        "raw": "0x6dc1"
+      },
+      {
+        "index": 30,
+        "r": 54,
+        "g": 52,
+        "b": 51,
+        "reserved_or_flags": 0,
+        "raw": "0x333436"
+      },
+      {
+        "index": 31,
+        "r": 53,
+        "g": 15,
+        "b": 17,
+        "reserved_or_flags": 0,
+        "raw": "0x110f35"
+      },
+      {
+        "index": 32,
+        "r": 201,
+        "g": 0,
+        "b": 0,
+        "reserved_or_flags": 0,
+        "raw": "0xc9"
+      },
+      {
+        "index": 33,
+        "r": 40,
+        "g": 11,
+        "b": 0,
+        "reserved_or_flags": 0,
+        "raw": "0xb28"
+      },
+      {
+        "index": 34,
+        "r": 36,
+        "g": 255,
+        "b": 255,
+        "reserved_or_flags": 0,
+        "raw": "0xffff24"
+      },
+      {
+        "index": 35,
+        "r": 59,
+        "g": 67,
+        "b": 156,
+        "reserved_or_flags": 0,
+        "raw": "0x9c433b"
+      },
+      {
+        "index": 36,
+        "r": 158,
+        "g": 158,
+        "b": 254,
+        "reserved_or_flags": 0,
+        "raw": "0xfe9e9e"
+      },
+      {
+        "index": 37,
+        "r": 81,
+        "g": 37,
+        "b": 0,
+        "reserved_or_flags": 0,
+        "raw": "0x2551"
+      },
+      {
+        "index": 38,
+        "r": 78,
+        "g": 51,
+        "b": 27,
+        "reserved_or_flags": 0,
+        "raw": "0x1b334e"
+      },
+      {
+        "index": 39,
+        "r": 255,
+        "g": 44,
+        "b": 0,
+        "reserved_or_flags": 0,
+        "raw": "0x2cff"
+      },
+      {
+        "index": 40,
+        "r": 187,
+        "g": 61,
+        "b": 17,
+        "reserved_or_flags": 0,
+        "raw": "0x113dbb"
+      },
+      {
+        "index": 41,
+        "r": 255,
+        "g": 216,
+        "b": 27,
+        "reserved_or_flags": 0,
+        "raw": "0x1bd8ff"
+      },
+      {
+        "index": 42,
+        "r": 139,
+        "g": 62,
+        "b": 17,
+        "reserved_or_flags": 0,
+        "raw": "0x113e8b"
+      },
+      {
+        "index": 43,
+        "r": 0,
+        "g": 233,
+        "b": 237,
+        "reserved_or_flags": 0,
+        "raw": "0xede900"
+      },
+      {
+        "index": 44,
+        "r": 120,
+        "g": 139,
+        "b": 136,
+        "reserved_or_flags": 0,
+        "raw": "0x888b78"
+      },
+      {
+        "index": 45,
+        "r": 244,
+        "g": 234,
+        "b": 171,
+        "reserved_or_flags": 0,
+        "raw": "0xabeaf4"
+      },
+      {
+        "index": 46,
+        "r": 161,
+        "g": 133,
+        "b": 65,
+        "reserved_or_flags": 0,
+        "raw": "0x4185a1"
+      },
+      {
+        "index": 47,
+        "r": 228,
+        "g": 189,
+        "b": 164,
+        "reserved_or_flags": 0,
+        "raw": "0xa4bde4"
+      },
+      {
+        "index": 48,
+        "r": 101,
+        "g": 104,
+        "b": 191,
+        "reserved_or_flags": 0,
+        "raw": "0xbf6865"
+      },
+      {
+        "index": 49,
+        "r": 144,
+        "g": 99,
+        "b": 65,
+        "reserved_or_flags": 0,
+        "raw": "0x416390"
+      },
+      {
+        "index": 50,
+        "r": 109,
+        "g": 138,
+        "b": 114,
+        "reserved_or_flags": 0,
+        "raw": "0x728a6d"
+      },
+      {
+        "index": 51,
+        "r": 101,
+        "g": 255,
+        "b": 101,
+        "reserved_or_flags": 0,
+        "raw": "0x65ff65"
+      },
+      {
+        "index": 52,
+        "r": 173,
+        "g": 164,
+        "b": 158,
+        "reserved_or_flags": 0,
+        "raw": "0x9ea4ad"
+      },
+      {
+        "index": 53,
+        "r": 202,
+        "g": 174,
+        "b": 27,
+        "reserved_or_flags": 0,
+        "raw": "0x1baeca"
+      },
+      {
+        "index": 54,
+        "r": 0,
+        "g": 0,
+        "b": 93,
+        "reserved_or_flags": 0,
+        "raw": "0x5d0000"
+      },
+      {
+        "index": 55,
+        "r": 0,
+        "g": 0,
+        "b": 212,
+        "reserved_or_flags": 0,
+        "raw": "0xd40000"
+      },
+      {
+        "index": 56,
+        "r": 255,
+        "g": 255,
+        "b": 94,
+        "reserved_or_flags": 0,
+        "raw": "0x5effff"
+      },
+      {
+        "index": 57,
+        "r": 95,
+        "g": 84,
+        "b": 64,
+        "reserved_or_flags": 0,
+        "raw": "0x40545f"
+      },
+      {
+        "index": 58,
+        "r": 221,
+        "g": 219,
+        "b": 204,
+        "reserved_or_flags": 0,
+        "raw": "0xccdbdd"
+      },
+      {
+        "index": 59,
+        "r": 49,
+        "g": 49,
+        "b": 32,
+        "reserved_or_flags": 0,
+        "raw": "0x203131"
+      },
+      {
+        "index": 60,
+        "r": 162,
+        "g": 141,
+        "b": 0,
+        "reserved_or_flags": 0,
+        "raw": "0x8da2"
+      },
+      {
+        "index": 61,
+        "r": 165,
+        "g": 136,
+        "b": 26,
+        "reserved_or_flags": 0,
+        "raw": "0x1a88a5"
+      },
+      {
+        "index": 62,
+        "r": 94,
+        "g": 63,
+        "b": 57,
+        "reserved_or_flags": 0,
+        "raw": "0x393f5e"
+      },
+      {
+        "index": 63,
+        "r": 225,
+        "g": 181,
+        "b": 0,
+        "reserved_or_flags": 0,
+        "raw": "0xb5e1"
+      },
+      {
+        "index": 64,
+        "r": 137,
+        "g": 132,
+        "b": 119,
+        "reserved_or_flags": 0,
+        "raw": "0x778489"
+      },
+      {
+        "index": 65,
+        "r": 214,
+        "g": 201,
+        "b": 204,
+        "reserved_or_flags": 0,
+        "raw": "0xccc9d6"
+      },
+      {
+        "index": 66,
+        "r": 165,
+        "g": 49,
+        "b": 17,
+        "reserved_or_flags": 0,
+        "raw": "0x1131a5"
+      },
+      {
+        "index": 67,
+        "r": 156,
+        "g": 255,
+        "b": 255,
+        "reserved_or_flags": 0,
+        "raw": "0xffff9c"
+      },
+      {
+        "index": 68,
+        "r": 98,
+        "g": 255,
+        "b": 255,
+        "reserved_or_flags": 0,
+        "raw": "0xffff62"
+      },
+      {
+        "index": 69,
+        "r": 174,
+        "g": 94,
+        "b": 58,
+        "reserved_or_flags": 0,
+        "raw": "0x3a5eae"
+      },
+      {
+        "index": 70,
+        "r": 112,
+        "g": 89,
+        "b": 0,
+        "reserved_or_flags": 0,
+        "raw": "0x5970"
+      },
+      {
+        "index": 71,
+        "r": 12,
+        "g": 159,
+        "b": 8,
+        "reserved_or_flags": 0,
+        "raw": "0x89f0c"
+      },
+      {
+        "index": 72,
+        "r": 255,
+        "g": 100,
+        "b": 0,
+        "reserved_or_flags": 0,
+        "raw": "0x64ff"
+      },
+      {
+        "index": 73,
+        "r": 0,
+        "g": 19,
+        "b": 17,
+        "reserved_or_flags": 0,
+        "raw": "0x111300"
+      },
+      {
+        "index": 74,
+        "r": 0,
+        "g": 22,
+        "b": 0,
+        "reserved_or_flags": 0,
+        "raw": "0x1600"
+      },
+      {
+        "index": 75,
+        "r": 145,
+        "g": 47,
+        "b": 43,
+        "reserved_or_flags": 0,
+        "raw": "0x2b2f91"
+      },
+      {
+        "index": 76,
+        "r": 85,
+        "g": 62,
+        "b": 0,
+        "reserved_or_flags": 0,
+        "raw": "0x3e55"
+      },
+      {
+        "index": 77,
+        "r": 109,
+        "g": 104,
+        "b": 97,
+        "reserved_or_flags": 0,
+        "raw": "0x61686d"
+      },
+      {
+        "index": 78,
+        "r": 147,
+        "g": 46,
+        "b": 0,
+        "reserved_or_flags": 0,
+        "raw": "0x2e93"
+      },
+      {
+        "index": 79,
+        "r": 226,
+        "g": 225,
+        "b": 0,
+        "reserved_or_flags": 0,
+        "raw": "0xe1e2"
+      },
+      {
+        "index": 80,
+        "r": 173,
+        "g": 95,
+        "b": 91,
+        "reserved_or_flags": 0,
+        "raw": "0x5b5fad"
+      },
+      {
+        "index": 81,
+        "r": 0,
+        "g": 32,
+        "b": 34,
+        "reserved_or_flags": 0,
+        "raw": "0x222000"
+      },
+      {
+        "index": 82,
+        "r": 0,
+        "g": 152,
+        "b": 0,
+        "reserved_or_flags": 0,
+        "raw": "0x9800"
+      },
+      {
+        "index": 83,
+        "r": 181,
+        "g": 166,
+        "b": 155,
+        "reserved_or_flags": 0,
+        "raw": "0x9ba6b5"
+      },
+      {
+        "index": 84,
+        "r": 58,
+        "g": 40,
+        "b": 34,
+        "reserved_or_flags": 0,
+        "raw": "0x22283a"
+      },
+      {
+        "index": 85,
+        "r": 156,
+        "g": 103,
+        "b": 0,
+        "reserved_or_flags": 0,
+        "raw": "0x679c"
+      },
+      {
+        "index": 86,
+        "r": 173,
+        "g": 61,
+        "b": 58,
+        "reserved_or_flags": 0,
+        "raw": "0x3a3dad"
+      },
+      {
+        "index": 87,
+        "r": 165,
+        "g": 46,
+        "b": 43,
+        "reserved_or_flags": 0,
+        "raw": "0x2b2ea5"
+      },
+      {
+        "index": 88,
+        "r": 145,
+        "g": 77,
+        "b": 0,
+        "reserved_or_flags": 0,
+        "raw": "0x4d91"
+      },
+      {
+        "index": 89,
+        "r": 16,
+        "g": 184,
+        "b": 63,
+        "reserved_or_flags": 0,
+        "raw": "0x3fb810"
+      },
+      {
+        "index": 90,
+        "r": 99,
+        "g": 0,
+        "b": 0,
+        "reserved_or_flags": 0,
+        "raw": "0x63"
+      },
+      {
+        "index": 91,
+        "r": 0,
+        "g": 197,
+        "b": 0,
+        "reserved_or_flags": 0,
+        "raw": "0xc500"
+      },
+      {
+        "index": 92,
+        "r": 250,
+        "g": 237,
+        "b": 240,
+        "reserved_or_flags": 0,
+        "raw": "0xf0edfa"
+      },
+      {
+        "index": 93,
+        "r": 255,
+        "g": 150,
+        "b": 151,
+        "reserved_or_flags": 0,
+        "raw": "0x9796ff"
+      },
+      {
+        "index": 94,
+        "r": 255,
+        "g": 231,
+        "b": 0,
+        "reserved_or_flags": 0,
+        "raw": "0xe7ff"
+      },
+      {
+        "index": 95,
+        "r": 65,
+        "g": 66,
+        "b": 255,
+        "reserved_or_flags": 0,
+        "raw": "0xff4241"
+      },
+      {
+        "index": 96,
+        "r": 255,
+        "g": 188,
+        "b": 0,
+        "reserved_or_flags": 0,
+        "raw": "0xbcff"
+      },
+      {
+        "index": 97,
+        "r": 106,
+        "g": 107,
+        "b": 255,
+        "reserved_or_flags": 0,
+        "raw": "0xff6b6a"
+      },
+      {
+        "index": 98,
+        "r": 138,
+        "g": 109,
+        "b": 17,
+        "reserved_or_flags": 0,
+        "raw": "0x116d8a"
+      },
+      {
+        "index": 99,
+        "r": 18,
+        "g": 36,
+        "b": 143,
+        "reserved_or_flags": 0,
+        "raw": "0x8f2412"
+      },
+      {
+        "index": 100,
+        "r": 0,
+        "g": 182,
+        "b": 184,
+        "reserved_or_flags": 0,
+        "raw": "0xb8b600"
+      },
+      {
+        "index": 101,
+        "r": 181,
+        "g": 68,
+        "b": 65,
+        "reserved_or_flags": 0,
+        "raw": "0x4144b5"
+      },
+      {
+        "index": 102,
+        "r": 209,
+        "g": 255,
+        "b": 245,
+        "reserved_or_flags": 0,
+        "raw": "0xf5ffd1"
+      },
+      {
+        "index": 103,
+        "r": 24,
+        "g": 255,
+        "b": 20,
+        "reserved_or_flags": 0,
+        "raw": "0x14ff18"
+      },
+      {
+        "index": 104,
+        "r": 0,
+        "g": 146,
+        "b": 147,
+        "reserved_or_flags": 0,
+        "raw": "0x939200"
+      },
+      {
+        "index": 105,
+        "r": 248,
+        "g": 255,
+        "b": 249,
+        "reserved_or_flags": 0,
+        "raw": "0xf9fff8"
+      },
+      {
+        "index": 106,
+        "r": 120,
+        "g": 130,
+        "b": 243,
+        "reserved_or_flags": 0,
+        "raw": "0xf38278"
+      },
+      {
+        "index": 107,
+        "r": 255,
+        "g": 255,
+        "b": 34,
+        "reserved_or_flags": 0,
+        "raw": "0x22ffff"
+      },
+      {
+        "index": 108,
+        "r": 0,
+        "g": 0,
+        "b": 33,
+        "reserved_or_flags": 0,
+        "raw": "0x210000"
+      },
+      {
+        "index": 109,
+        "r": 0,
+        "g": 0,
+        "b": 152,
+        "reserved_or_flags": 0,
+        "raw": "0x980000"
+      },
+      {
+        "index": 110,
+        "r": 229,
+        "g": 182,
+        "b": 17,
+        "reserved_or_flags": 0,
+        "raw": "0x11b6e5"
+      },
+      {
+        "index": 111,
+        "r": 234,
+        "g": 179,
+        "b": 92,
+        "reserved_or_flags": 0,
+        "raw": "0x5cb3ea"
+      },
+      {
+        "index": 112,
+        "r": 38,
+        "g": 37,
+        "b": 34,
+        "reserved_or_flags": 0,
+        "raw": "0x222526"
+      },
+      {
+        "index": 113,
+        "r": 30,
+        "g": 25,
+        "b": 0,
+        "reserved_or_flags": 0,
+        "raw": "0x191e"
+      },
+      {
+        "index": 114,
+        "r": 187,
+        "g": 184,
+        "b": 187,
+        "reserved_or_flags": 0,
+        "raw": "0xbbb8bb"
+      },
+      {
+        "index": 115,
+        "r": 181,
+        "g": 94,
+        "b": 17,
+        "reserved_or_flags": 0,
+        "raw": "0x115eb5"
+      },
+      {
+        "index": 116,
+        "r": 111,
+        "g": 9,
+        "b": 0,
+        "reserved_or_flags": 0,
+        "raw": "0x96f"
+      },
+      {
+        "index": 117,
+        "r": 57,
+        "g": 1,
+        "b": 0,
+        "reserved_or_flags": 0,
+        "raw": "0x139"
+      },
+      {
+        "index": 118,
+        "r": 0,
+        "g": 74,
+        "b": 0,
+        "reserved_or_flags": 0,
+        "raw": "0x4a00"
+      },
+      {
+        "index": 119,
+        "r": 110,
+        "g": 16,
+        "b": 17,
+        "reserved_or_flags": 0,
+        "raw": "0x11106e"
+      },
+      {
+        "index": 120,
+        "r": 16,
+        "g": 146,
+        "b": 77,
+        "reserved_or_flags": 0,
+        "raw": "0x4d9210"
+      },
+      {
+        "index": 121,
+        "r": 0,
+        "g": 110,
+        "b": 110,
+        "reserved_or_flags": 0,
+        "raw": "0x6e6e00"
+      },
+      {
+        "index": 122,
+        "r": 0,
+        "g": 255,
+        "b": 0,
+        "reserved_or_flags": 0,
+        "raw": "0xff00"
+      },
+      {
+        "index": 123,
+        "r": 0,
+        "g": 109,
+        "b": 0,
+        "reserved_or_flags": 0,
+        "raw": "0x6d00"
+      },
+      {
+        "index": 124,
+        "r": 136,
+        "g": 118,
+        "b": 112,
+        "reserved_or_flags": 0,
+        "raw": "0x707688"
+      },
+      {
+        "index": 125,
+        "r": 156,
+        "g": 114,
+        "b": 17,
+        "reserved_or_flags": 0,
+        "raw": "0x11729c"
+      },
+      {
+        "index": 126,
+        "r": 109,
+        "g": 63,
+        "b": 0,
+        "reserved_or_flags": 0,
+        "raw": "0x3f6d"
+      },
+      {
+        "index": 127,
+        "r": 30,
+        "g": 32,
+        "b": 255,
+        "reserved_or_flags": 0,
+        "raw": "0xff201e"
+      },
+      {
+        "index": 128,
+        "r": 20,
+        "g": 1,
+        "b": 0,
+        "reserved_or_flags": 0,
+        "raw": "0x114"
+      },
+      {
+        "index": 129,
+        "r": 110,
+        "g": 116,
+        "b": 140,
+        "reserved_or_flags": 0,
+        "raw": "0x8c746e"
+      },
+      {
+        "index": 130,
+        "r": 35,
+        "g": 29,
+        "b": 17,
+        "reserved_or_flags": 0,
+        "raw": "0x111d23"
+      },
+      {
+        "index": 131,
+        "r": 21,
+        "g": 23,
+        "b": 17,
+        "reserved_or_flags": 0,
+        "raw": "0x111715"
+      },
+      {
+        "index": 132,
+        "r": 110,
+        "g": 38,
+        "b": 34,
+        "reserved_or_flags": 0,
+        "raw": "0x22266e"
+      },
+      {
+        "index": 133,
+        "r": 53,
+        "g": 32,
+        "b": 0,
+        "reserved_or_flags": 0,
+        "raw": "0x2035"
+      },
+      {
+        "index": 134,
+        "r": 179,
+        "g": 178,
+        "b": 0,
+        "reserved_or_flags": 0,
+        "raw": "0xb2b3"
+      },
+      {
+        "index": 135,
+        "r": 165,
+        "g": 93,
+        "b": 17,
+        "reserved_or_flags": 0,
+        "raw": "0x115da5"
+      },
+      {
+        "index": 136,
+        "r": 255,
+        "g": 178,
+        "b": 19,
+        "reserved_or_flags": 0,
+        "raw": "0x13b2ff"
+      },
+      {
+        "index": 137,
+        "r": 214,
+        "g": 176,
+        "b": 119,
+        "reserved_or_flags": 0,
+        "raw": "0x77b0d6"
+      },
+      {
+        "index": 138,
+        "r": 8,
+        "g": 239,
+        "b": 30,
+        "reserved_or_flags": 0,
+        "raw": "0x1eef08"
+      },
+      {
+        "index": 139,
+        "r": 152,
+        "g": 6,
+        "b": 0,
+        "reserved_or_flags": 0,
+        "raw": "0x698"
+      },
+      {
+        "index": 140,
+        "r": 205,
+        "g": 170,
+        "b": 102,
+        "reserved_or_flags": 0,
+        "raw": "0x66aacd"
+      },
+      {
+        "index": 141,
+        "r": 181,
+        "g": 64,
+        "b": 0,
+        "reserved_or_flags": 0,
+        "raw": "0x40b5"
+      },
+      {
+        "index": 142,
+        "r": 0,
+        "g": 24,
+        "b": 149,
+        "reserved_or_flags": 0,
+        "raw": "0x951800"
+      },
+      {
+        "index": 143,
+        "r": 0,
+        "g": 20,
+        "b": 137,
+        "reserved_or_flags": 0,
+        "raw": "0x891400"
+      },
+      {
+        "index": 144,
+        "r": 255,
+        "g": 0,
+        "b": 0,
+        "reserved_or_flags": 0,
+        "raw": "0xff"
+      },
+      {
+        "index": 145,
+        "r": 141,
+        "g": 17,
+        "b": 17,
+        "reserved_or_flags": 0,
+        "raw": "0x11118d"
+      },
+      {
+        "index": 146,
+        "r": 141,
+        "g": 28,
+        "b": 17,
+        "reserved_or_flags": 0,
+        "raw": "0x111c8d"
+      },
+      {
+        "index": 147,
+        "r": 141,
+        "g": 24,
+        "b": 17,
+        "reserved_or_flags": 0,
+        "raw": "0x11188d"
+      },
+      {
+        "index": 148,
+        "r": 8,
+        "g": 213,
+        "b": 51,
+        "reserved_or_flags": 0,
+        "raw": "0x33d508"
+      },
+      {
+        "index": 149,
+        "r": 135,
+        "g": 9,
+        "b": 0,
+        "reserved_or_flags": 0,
+        "raw": "0x987"
+      },
+      {
+        "index": 150,
+        "r": 15,
+        "g": 15,
+        "b": 17,
+        "reserved_or_flags": 0,
+        "raw": "0x110f0f"
+      },
+      {
+        "index": 151,
+        "r": 120,
+        "g": 132,
+        "b": 170,
+        "reserved_or_flags": 0,
+        "raw": "0xaa8478"
+      },
+      {
+        "index": 152,
+        "r": 166,
+        "g": 19,
+        "b": 17,
+        "reserved_or_flags": 0,
+        "raw": "0x1113a6"
+      },
+      {
+        "index": 153,
+        "r": 10,
+        "g": 10,
+        "b": 0,
+        "reserved_or_flags": 0,
+        "raw": "0xa0a"
+      },
+      {
+        "index": 154,
+        "r": 10,
+        "g": 12,
+        "b": 255,
+        "reserved_or_flags": 0,
+        "raw": "0xff0c0a"
+      },
+      {
+        "index": 155,
+        "r": 255,
+        "g": 19,
+        "b": 17,
+        "reserved_or_flags": 0,
+        "raw": "0x1113ff"
+      },
+      {
+        "index": 156,
+        "r": 156,
+        "g": 20,
+        "b": 17,
+        "reserved_or_flags": 0,
+        "raw": "0x11149c"
+      },
+      {
+        "index": 157,
+        "r": 255,
+        "g": 28,
+        "b": 17,
+        "reserved_or_flags": 0,
+        "raw": "0x111cff"
+      },
+      {
+        "index": 158,
+        "r": 132,
+        "g": 124,
+        "b": 136,
+        "reserved_or_flags": 0,
+        "raw": "0x887c84"
+      },
+      {
+        "index": 159,
+        "r": 165,
+        "g": 28,
+        "b": 17,
+        "reserved_or_flags": 0,
+        "raw": "0x111ca5"
+      },
+      {
+        "index": 160,
+        "r": 206,
+        "g": 174,
+        "b": 119,
+        "reserved_or_flags": 0,
+        "raw": "0x77aece"
+      },
+      {
+        "index": 161,
+        "r": 132,
+        "g": 255,
+        "b": 119,
+        "reserved_or_flags": 0,
+        "raw": "0x77ff84"
+      },
+      {
+        "index": 162,
+        "r": 255,
+        "g": 255,
+        "b": 0,
+        "reserved_or_flags": 0,
+        "raw": "0xffff"
+      },
+      {
+        "index": 163,
+        "r": 8,
+        "g": 223,
+        "b": 34,
+        "reserved_or_flags": 0,
+        "raw": "0x22df08"
+      },
+      {
+        "index": 164,
+        "r": 206,
+        "g": 170,
+        "b": 119,
+        "reserved_or_flags": 0,
+        "raw": "0x77aace"
+      },
+      {
+        "index": 165,
+        "r": 8,
+        "g": 227,
+        "b": 34,
+        "reserved_or_flags": 0,
+        "raw": "0x22e308"
+      },
+      {
+        "index": 166,
+        "r": 8,
+        "g": 231,
+        "b": 34,
+        "reserved_or_flags": 0,
+        "raw": "0x22e708"
+      },
+      {
+        "index": 167,
+        "r": 156,
+        "g": 28,
+        "b": 17,
+        "reserved_or_flags": 0,
+        "raw": "0x111c9c"
+      },
+      {
+        "index": 168,
+        "r": 0,
+        "g": 28,
+        "b": 153,
+        "reserved_or_flags": 0,
+        "raw": "0x991c00"
+      },
+      {
+        "index": 169,
+        "r": 0,
+        "g": 125,
+        "b": 136,
+        "reserved_or_flags": 0,
+        "raw": "0x887d00"
+      },
+      {
+        "index": 170,
+        "r": 0,
+        "g": 0,
+        "b": 255,
+        "reserved_or_flags": 0,
+        "raw": "0xff0000"
+      },
+      {
+        "index": 171,
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "reserved_or_flags": 0,
+        "raw": "0x0"
+      },
+      {
+        "index": 172,
+        "r": 132,
+        "g": 125,
+        "b": 255,
+        "reserved_or_flags": 0,
+        "raw": "0xff7d84"
+      },
+      {
+        "index": 173,
+        "r": 123,
+        "g": 255,
+        "b": 136,
+        "reserved_or_flags": 0,
+        "raw": "0x88ff7b"
+      },
+      {
+        "index": 174,
+        "r": 0,
+        "g": 4,
+        "b": 255,
+        "reserved_or_flags": 0,
+        "raw": "0xff0400"
+      },
+      {
+        "index": 175,
+        "r": 255,
+        "g": 125,
+        "b": 136,
+        "reserved_or_flags": 0,
+        "raw": "0x887dff"
+      },
+      {
+        "index": 176,
+        "r": 184,
+        "g": 160,
+        "b": 170,
+        "reserved_or_flags": 0,
+        "raw": "0xaaa0b8"
+      },
+      {
+        "index": 177,
+        "r": 105,
+        "g": 77,
+        "b": 0,
+        "reserved_or_flags": 0,
+        "raw": "0x4d69"
+      },
+      {
+        "index": 178,
+        "r": 83,
+        "g": 79,
+        "b": 152,
+        "reserved_or_flags": 0,
+        "raw": "0x984f53"
+      },
+      {
+        "index": 179,
+        "r": 74,
+        "g": 75,
+        "b": 149,
+        "reserved_or_flags": 0,
+        "raw": "0x954b4a"
+      },
+      {
+        "index": 180,
+        "r": 148,
+        "g": 97,
+        "b": 93,
+        "reserved_or_flags": 0,
+        "raw": "0x5d6194"
+      },
+      {
+        "index": 181,
+        "r": 39,
+        "g": 45,
+        "b": 144,
+        "reserved_or_flags": 0,
+        "raw": "0x902d27"
+      },
+      {
+        "index": 182,
+        "r": 110,
+        "g": 95,
+        "b": 91,
+        "reserved_or_flags": 0,
+        "raw": "0x5b5f6e"
+      },
+      {
+        "index": 183,
+        "r": 151,
+        "g": 149,
+        "b": 181,
+        "reserved_or_flags": 0,
+        "raw": "0xb59597"
+      },
+      {
+        "index": 184,
+        "r": 186,
+        "g": 165,
+        "b": 194,
+        "reserved_or_flags": 0,
+        "raw": "0xc2a5ba"
+      },
+      {
+        "index": 185,
+        "r": 223,
+        "g": 136,
+        "b": 102,
+        "reserved_or_flags": 0,
+        "raw": "0x6688df"
+      },
+      {
+        "index": 186,
+        "r": 144,
+        "g": 112,
+        "b": 139,
+        "reserved_or_flags": 0,
+        "raw": "0x8b7090"
+      },
+      {
+        "index": 187,
+        "r": 132,
+        "g": 139,
+        "b": 184,
+        "reserved_or_flags": 0,
+        "raw": "0xb88b84"
+      },
+      {
+        "index": 188,
+        "r": 161,
+        "g": 115,
+        "b": 147,
+        "reserved_or_flags": 0,
+        "raw": "0x9373a1"
+      },
+      {
+        "index": 189,
+        "r": 109,
+        "g": 86,
+        "b": 65,
+        "reserved_or_flags": 0,
+        "raw": "0x41566d"
+      },
+      {
+        "index": 190,
+        "r": 35,
+        "g": 39,
+        "b": 108,
+        "reserved_or_flags": 0,
+        "raw": "0x6c2723"
+      },
+      {
+        "index": 191,
+        "r": 88,
+        "g": 83,
+        "b": 89,
+        "reserved_or_flags": 0,
+        "raw": "0x595358"
+      },
+      {
+        "index": 192,
+        "r": 97,
+        "g": 57,
+        "b": 97,
+        "reserved_or_flags": 0,
+        "raw": "0x613961"
+      },
+      {
+        "index": 193,
+        "r": 207,
+        "g": 176,
+        "b": 200,
+        "reserved_or_flags": 0,
+        "raw": "0xc8b0cf"
+      },
+      {
+        "index": 194,
+        "r": 88,
+        "g": 91,
+        "b": 156,
+        "reserved_or_flags": 0,
+        "raw": "0x9c5b58"
+      },
+      {
+        "index": 195,
+        "r": 209,
+        "g": 182,
+        "b": 205,
+        "reserved_or_flags": 0,
+        "raw": "0xcdb6d1"
+      },
+      {
+        "index": 196,
+        "r": 96,
+        "g": 107,
+        "b": 155,
+        "reserved_or_flags": 0,
+        "raw": "0x9b6b60"
+      },
+      {
+        "index": 197,
+        "r": 17,
+        "g": 24,
+        "b": 110,
+        "reserved_or_flags": 0,
+        "raw": "0x6e1811"
+      },
+      {
+        "index": 198,
+        "r": 109,
+        "g": 71,
+        "b": 57,
+        "reserved_or_flags": 0,
+        "raw": "0x39476d"
+      },
+      {
+        "index": 199,
+        "r": 184,
+        "g": 134,
+        "b": 110,
+        "reserved_or_flags": 0,
+        "raw": "0x6e86b8"
+      },
+      {
+        "index": 200,
+        "r": 119,
+        "g": 114,
+        "b": 106,
+        "reserved_or_flags": 0,
+        "raw": "0x6a7277"
+      },
+      {
+        "index": 201,
+        "r": 59,
+        "g": 55,
+        "b": 105,
+        "reserved_or_flags": 0,
+        "raw": "0x69373b"
+      },
+      {
+        "index": 202,
+        "r": 181,
+        "g": 103,
+        "b": 66,
+        "reserved_or_flags": 0,
+        "raw": "0x4267b5"
+      },
+      {
+        "index": 203,
+        "r": 80,
+        "g": 85,
+        "b": 159,
+        "reserved_or_flags": 0,
+        "raw": "0x9f5550"
+      },
+      {
+        "index": 204,
+        "r": 79,
+        "g": 58,
+        "b": 86,
+        "reserved_or_flags": 0,
+        "raw": "0x563a4f"
+      },
+      {
+        "index": 205,
+        "r": 186,
+        "g": 182,
+        "b": 189,
+        "reserved_or_flags": 0,
+        "raw": "0xbdb6ba"
+      },
+      {
+        "index": 206,
+        "r": 74,
+        "g": 81,
+        "b": 168,
+        "reserved_or_flags": 0,
+        "raw": "0xa8514a"
+      },
+      {
+        "index": 207,
+        "r": 85,
+        "g": 40,
+        "b": 34,
+        "reserved_or_flags": 0,
+        "raw": "0x222855"
+      },
+      {
+        "index": 208,
+        "r": 205,
+        "g": 186,
+        "b": 218,
+        "reserved_or_flags": 0,
+        "raw": "0xdabacd"
+      },
+      {
+        "index": 209,
+        "r": 91,
+        "g": 53,
+        "b": 68,
+        "reserved_or_flags": 0,
+        "raw": "0x44355b"
+      },
+      {
+        "index": 210,
+        "r": 205,
+        "g": 160,
+        "b": 190,
+        "reserved_or_flags": 0,
+        "raw": "0xbea0cd"
+      },
+      {
+        "index": 211,
+        "r": 190,
+        "g": 105,
+        "b": 65,
+        "reserved_or_flags": 0,
+        "raw": "0x4169be"
+      },
+      {
+        "index": 212,
+        "r": 166,
+        "g": 178,
+        "b": 221,
+        "reserved_or_flags": 0,
+        "raw": "0xddb2a6"
+      },
+      {
+        "index": 213,
+        "r": 151,
+        "g": 159,
+        "b": 208,
+        "reserved_or_flags": 0,
+        "raw": "0xd09f97"
+      },
+      {
+        "index": 214,
+        "r": 212,
+        "g": 195,
+        "b": 201,
+        "reserved_or_flags": 0,
+        "raw": "0xc9c3d4"
+      },
+      {
+        "index": 215,
+        "r": 184,
+        "g": 86,
+        "b": 85,
+        "reserved_or_flags": 0,
+        "raw": "0x5556b8"
+      },
+      {
+        "index": 216,
+        "r": 243,
+        "g": 145,
+        "b": 109,
+        "reserved_or_flags": 0,
+        "raw": "0x6d91f3"
+      },
+      {
+        "index": 217,
+        "r": 137,
+        "g": 148,
+        "b": 210,
+        "reserved_or_flags": 0,
+        "raw": "0xd29489"
+      },
+      {
+        "index": 218,
+        "r": 44,
+        "g": 65,
+        "b": 64,
+        "reserved_or_flags": 0,
+        "raw": "0x40412c"
+      },
+      {
+        "index": 219,
+        "r": 111,
+        "g": 120,
+        "b": 191,
+        "reserved_or_flags": 0,
+        "raw": "0xbf786f"
+      },
+      {
+        "index": 220,
+        "r": 63,
+        "g": 51,
+        "b": 68,
+        "reserved_or_flags": 0,
+        "raw": "0x44333f"
+      },
+      {
+        "index": 221,
+        "r": 123,
+        "g": 103,
+        "b": 0,
+        "reserved_or_flags": 0,
+        "raw": "0x677b"
+      },
+      {
+        "index": 222,
+        "r": 74,
+        "g": 47,
+        "b": 68,
+        "reserved_or_flags": 0,
+        "raw": "0x442f4a"
+      },
+      {
+        "index": 223,
+        "r": 197,
+        "g": 191,
+        "b": 192,
+        "reserved_or_flags": 0,
+        "raw": "0xc0bfc5"
+      },
+      {
+        "index": 224,
+        "r": 157,
+        "g": 134,
+        "b": 116,
+        "reserved_or_flags": 0,
+        "raw": "0x74869d"
+      },
+      {
+        "index": 225,
+        "r": 148,
+        "g": 135,
+        "b": 116,
+        "reserved_or_flags": 0,
+        "raw": "0x748794"
+      },
+      {
+        "index": 226,
+        "r": 123,
+        "g": 137,
+        "b": 204,
+        "reserved_or_flags": 0,
+        "raw": "0xcc897b"
+      },
+      {
+        "index": 227,
+        "r": 181,
+        "g": 195,
+        "b": 223,
+        "reserved_or_flags": 0,
+        "raw": "0xdfc3b5"
+      },
+      {
+        "index": 228,
+        "r": 188,
+        "g": 182,
+        "b": 170,
+        "reserved_or_flags": 0,
+        "raw": "0xaab6bc"
+      },
+      {
+        "index": 229,
+        "r": 83,
+        "g": 71,
+        "b": 0,
+        "reserved_or_flags": 0,
+        "raw": "0x4753"
+      },
+      {
+        "index": 230,
+        "r": 82,
+        "g": 52,
+        "b": 68,
+        "reserved_or_flags": 0,
+        "raw": "0x443452"
+      },
+      {
+        "index": 231,
+        "r": 4,
+        "g": 8,
+        "b": 119,
+        "reserved_or_flags": 0,
+        "raw": "0x770804"
+      },
+      {
+        "index": 232,
+        "r": 184,
+        "g": 175,
+        "b": 170,
+        "reserved_or_flags": 0,
+        "raw": "0xaaafb8"
+      },
+      {
+        "index": 233,
+        "r": 156,
+        "g": 142,
+        "b": 119,
+        "reserved_or_flags": 0,
+        "raw": "0x778e9c"
+      },
+      {
+        "index": 234,
+        "r": 115,
+        "g": 131,
+        "b": 204,
+        "reserved_or_flags": 0,
+        "raw": "0xcc8373"
+      },
+      {
+        "index": 235,
+        "r": 115,
+        "g": 93,
+        "b": 0,
+        "reserved_or_flags": 0,
+        "raw": "0x5d73"
+      }
+    ],
+    "stats": {
+      "count": 236,
+      "bytes": 944,
+      "reserved_bytes_all_zero": true,
+      "matches_header_max_fade_colors": true
+    }
+  },
+  "subfiles": [
+    {
+      "file_index": 0,
+      "file": "G-NOME.000",
+      "path": "extracted/G-NOME/G-NOME.000",
+      "size": 14153571,
+      "record_count": 2123,
+      "nonzero_record_count": 2091,
+      "zero_length_records": [
+        1271,
+        2168,
+        5435,
+        5439,
+        5443,
+        5447,
+        5451,
+        5455,
+        5459,
+        5463,
+        5467,
+        5471,
+        5475,
+        5479,
+        5483,
+        5485,
+        5487,
+        5489,
+        5496,
+        5500,
+        5504,
+        5508,
+        5516,
+        5520,
+        5524,
+        5528,
+        5532,
+        5536,
+        5540,
+        5544,
+        5548,
+        5552
+      ],
+      "covered_bytes": 14153571,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 25,
+      "record_index_last": 9436,
+      "type_counts": {
+        "0x01": 1113,
+        "0x02": 162,
+        "0x04": 64,
+        "0x07": 75,
+        "0x08": 73,
+        "0x09": 72,
+        "0x0a": 57,
+        "0x0b": 199,
+        "0x0c": 308
+      }
+    },
+    {
+      "file_index": 1,
+      "file": "G-NOME.001",
+      "path": "extracted/G-NOME/G-NOME.001",
+      "size": 20252339,
+      "record_count": 699,
+      "nonzero_record_count": 667,
+      "zero_length_records": [
+        4401,
+        4403,
+        4405,
+        4407,
+        4409,
+        4411,
+        4413,
+        4415,
+        4417,
+        4419,
+        4421,
+        4423,
+        4458,
+        4482,
+        4523,
+        4572,
+        4624,
+        4720,
+        4734,
+        4783,
+        4807,
+        4885,
+        4967,
+        4991,
+        5015,
+        5134,
+        5183,
+        5258,
+        5282,
+        5306,
+        5330,
+        5406
+      ],
+      "covered_bytes": 20252339,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 4348,
+      "record_index_last": 7049,
+      "type_counts": {
+        "0x01": 28,
+        "0x02": 221,
+        "0x04": 9,
+        "0x07": 149,
+        "0x08": 58,
+        "0x09": 63,
+        "0x0b": 161,
+        "0x0c": 10
+      }
+    },
+    {
+      "file_index": 2,
+      "file": "G-NOME.002",
+      "path": "extracted/G-NOME/G-NOME.002",
+      "size": 879407,
+      "record_count": 17,
+      "nonzero_record_count": 17,
+      "zero_length_records": [],
+      "covered_bytes": 879407,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 9267,
+      "record_index_last": 9283,
+      "type_counts": {
+        "0x0b": 2,
+        "0x0c": 15
+      }
+    },
+    {
+      "file_index": 3,
+      "file": "G-NOME.003",
+      "path": "extracted/G-NOME/G-NOME.003",
+      "size": 877848,
+      "record_count": 16,
+      "nonzero_record_count": 16,
+      "zero_length_records": [],
+      "covered_bytes": 877848,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 9299,
+      "record_index_last": 9314,
+      "type_counts": {
+        "0x0b": 2,
+        "0x0c": 14
+      }
+    },
+    {
+      "file_index": 4,
+      "file": "G-NOME.004",
+      "path": "extracted/G-NOME/G-NOME.004",
+      "size": 530232,
+      "record_count": 14,
+      "nonzero_record_count": 14,
+      "zero_length_records": [],
+      "covered_bytes": 530232,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 9329,
+      "record_index_last": 9342,
+      "type_counts": {
+        "0x0b": 2,
+        "0x0c": 12
+      }
+    },
+    {
+      "file_index": 5,
+      "file": "G-NOME.005",
+      "path": "extracted/G-NOME/G-NOME.005",
+      "size": 619428,
+      "record_count": 171,
+      "nonzero_record_count": 143,
+      "zero_length_records": [
+        3857,
+        3859,
+        3861,
+        3867,
+        3869,
+        3871,
+        3873,
+        3880,
+        3882,
+        3884,
+        3890,
+        3892,
+        3897,
+        3899,
+        3901,
+        3907,
+        3909,
+        3911,
+        3913,
+        3920,
+        3922,
+        3927,
+        3929,
+        3931,
+        4157,
+        4161,
+        4165,
+        4169
+      ],
+      "covered_bytes": 619428,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 3856,
+      "record_index_last": 4314,
+      "type_counts": {
+        "0x02": 57,
+        "0x07": 57,
+        "0x09": 57
+      }
+    },
+    {
+      "file_index": 6,
+      "file": "G-NOME.006",
+      "path": "extracted/G-NOME/G-NOME.006",
+      "size": 539772,
+      "record_count": 162,
+      "nonzero_record_count": 134,
+      "zero_length_records": [
+        3973,
+        3975,
+        3977,
+        3983,
+        3985,
+        3987,
+        3993,
+        3995,
+        3997,
+        4003,
+        4005,
+        4007,
+        4009,
+        4016,
+        4018,
+        4023,
+        4025,
+        4027,
+        4029,
+        4036,
+        4038,
+        4043,
+        4045,
+        4047,
+        4221,
+        4225,
+        4229,
+        4233
+      ],
+      "covered_bytes": 539772,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 3972,
+      "record_index_last": 4346,
+      "type_counts": {
+        "0x02": 54,
+        "0x07": 54,
+        "0x09": 54
+      }
+    },
+    {
+      "file_index": 7,
+      "file": "G-NOME.007",
+      "path": "extracted/G-NOME/G-NOME.007",
+      "size": 604480,
+      "record_count": 159,
+      "nonzero_record_count": 131,
+      "zero_length_records": [
+        4189,
+        4193,
+        4197,
+        4201,
+        5556,
+        5558,
+        5560,
+        5562,
+        5569,
+        5571,
+        5576,
+        5578,
+        5580,
+        5586,
+        5588,
+        5590,
+        5592,
+        5599,
+        5601,
+        5606,
+        5608,
+        5610,
+        5616,
+        5618,
+        5620,
+        5626,
+        5628,
+        5630
+      ],
+      "covered_bytes": 604480,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 4140,
+      "record_index_last": 5817,
+      "type_counts": {
+        "0x02": 53,
+        "0x07": 53,
+        "0x09": 53
+      }
+    },
+    {
+      "file_index": 8,
+      "file": "G-NOME.008",
+      "path": "extracted/G-NOME/G-NOME.008",
+      "size": 635092,
+      "record_count": 141,
+      "nonzero_record_count": 113,
+      "zero_length_records": [
+        4253,
+        4257,
+        4261,
+        4265,
+        5672,
+        5674,
+        5676,
+        5682,
+        5684,
+        5686,
+        5692,
+        5694,
+        5696,
+        5702,
+        5704,
+        5709,
+        5711,
+        5716,
+        5718,
+        5720,
+        5726,
+        5728,
+        5730,
+        5732,
+        5739,
+        5741,
+        5743,
+        5745
+      ],
+      "covered_bytes": 635092,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 4252,
+      "record_index_last": 5841,
+      "type_counts": {
+        "0x02": 47,
+        "0x07": 47,
+        "0x09": 47
+      }
+    },
+    {
+      "file_index": 10,
+      "file": "G-NOME.010",
+      "path": "extracted/G-NOME/G-NOME.010",
+      "size": 1106273,
+      "record_count": 51,
+      "nonzero_record_count": 51,
+      "zero_length_records": [],
+      "covered_bytes": 1106273,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 2574,
+      "record_index_last": 2628,
+      "type_counts": {
+        "0x01": 3,
+        "0x02": 7,
+        "0x04": 21,
+        "0x07": 7,
+        "0x09": 1,
+        "0x0b": 11,
+        "0x0c": 1
+      }
+    },
+    {
+      "file_index": 11,
+      "file": "G-NOME.011",
+      "path": "extracted/G-NOME/G-NOME.011",
+      "size": 884137,
+      "record_count": 51,
+      "nonzero_record_count": 51,
+      "zero_length_records": [],
+      "covered_bytes": 884137,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 2632,
+      "record_index_last": 2687,
+      "type_counts": {
+        "0x01": 3,
+        "0x02": 7,
+        "0x04": 21,
+        "0x07": 7,
+        "0x09": 1,
+        "0x0b": 11,
+        "0x0c": 1
+      }
+    },
+    {
+      "file_index": 12,
+      "file": "G-NOME.012",
+      "path": "extracted/G-NOME/G-NOME.012",
+      "size": 1097871,
+      "record_count": 42,
+      "nonzero_record_count": 42,
+      "zero_length_records": [],
+      "covered_bytes": 1097871,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 2689,
+      "record_index_last": 2734,
+      "type_counts": {
+        "0x01": 3,
+        "0x02": 7,
+        "0x04": 12,
+        "0x07": 7,
+        "0x09": 1,
+        "0x0b": 11,
+        "0x0c": 1
+      }
+    },
+    {
+      "file_index": 13,
+      "file": "G-NOME.013",
+      "path": "extracted/G-NOME/G-NOME.013",
+      "size": 514133,
+      "record_count": 31,
+      "nonzero_record_count": 31,
+      "zero_length_records": [],
+      "covered_bytes": 514133,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 2738,
+      "record_index_last": 2773,
+      "type_counts": {
+        "0x01": 3,
+        "0x02": 4,
+        "0x04": 8,
+        "0x07": 4,
+        "0x09": 1,
+        "0x0b": 9,
+        "0x0c": 2
+      }
+    },
+    {
+      "file_index": 14,
+      "file": "G-NOME.014",
+      "path": "extracted/G-NOME/G-NOME.014",
+      "size": 527712,
+      "record_count": 23,
+      "nonzero_record_count": 23,
+      "zero_length_records": [],
+      "covered_bytes": 527712,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 2776,
+      "record_index_last": 2803,
+      "type_counts": {
+        "0x01": 3,
+        "0x02": 4,
+        "0x07": 4,
+        "0x09": 1,
+        "0x0b": 9,
+        "0x0c": 2
+      }
+    },
+    {
+      "file_index": 15,
+      "file": "G-NOME.015",
+      "path": "extracted/G-NOME/G-NOME.015",
+      "size": 877497,
+      "record_count": 51,
+      "nonzero_record_count": 51,
+      "zero_length_records": [],
+      "covered_bytes": 877497,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 2843,
+      "record_index_last": 2898,
+      "type_counts": {
+        "0x01": 3,
+        "0x02": 7,
+        "0x04": 21,
+        "0x07": 7,
+        "0x09": 1,
+        "0x0b": 11,
+        "0x0c": 1
+      }
+    },
+    {
+      "file_index": 16,
+      "file": "G-NOME.016",
+      "path": "extracted/G-NOME/G-NOME.016",
+      "size": 1099720,
+      "record_count": 51,
+      "nonzero_record_count": 51,
+      "zero_length_records": [],
+      "covered_bytes": 1099720,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 2900,
+      "record_index_last": 2955,
+      "type_counts": {
+        "0x01": 3,
+        "0x02": 7,
+        "0x04": 21,
+        "0x07": 7,
+        "0x09": 1,
+        "0x0b": 11,
+        "0x0c": 1
+      }
+    },
+    {
+      "file_index": 17,
+      "file": "G-NOME.017",
+      "path": "extracted/G-NOME/G-NOME.017",
+      "size": 568370,
+      "record_count": 31,
+      "nonzero_record_count": 31,
+      "zero_length_records": [],
+      "covered_bytes": 568370,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 2958,
+      "record_index_last": 2993,
+      "type_counts": {
+        "0x01": 3,
+        "0x02": 4,
+        "0x04": 8,
+        "0x07": 4,
+        "0x09": 1,
+        "0x0b": 9,
+        "0x0c": 2
+      }
+    },
+    {
+      "file_index": 18,
+      "file": "G-NOME.018",
+      "path": "extracted/G-NOME/G-NOME.018",
+      "size": 505103,
+      "record_count": 23,
+      "nonzero_record_count": 23,
+      "zero_length_records": [],
+      "covered_bytes": 505103,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 2996,
+      "record_index_last": 3023,
+      "type_counts": {
+        "0x01": 3,
+        "0x02": 4,
+        "0x07": 4,
+        "0x09": 1,
+        "0x0b": 9,
+        "0x0c": 2
+      }
+    },
+    {
+      "file_index": 19,
+      "file": "G-NOME.019",
+      "path": "extracted/G-NOME/G-NOME.019",
+      "size": 1147674,
+      "record_count": 51,
+      "nonzero_record_count": 51,
+      "zero_length_records": [],
+      "covered_bytes": 1147674,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 3063,
+      "record_index_last": 3118,
+      "type_counts": {
+        "0x01": 3,
+        "0x02": 7,
+        "0x04": 21,
+        "0x07": 7,
+        "0x09": 1,
+        "0x0b": 11,
+        "0x0c": 1
+      }
+    },
+    {
+      "file_index": 20,
+      "file": "G-NOME.020",
+      "path": "extracted/G-NOME/G-NOME.020",
+      "size": 1226309,
+      "record_count": 51,
+      "nonzero_record_count": 51,
+      "zero_length_records": [],
+      "covered_bytes": 1226309,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 3120,
+      "record_index_last": 3175,
+      "type_counts": {
+        "0x01": 3,
+        "0x02": 7,
+        "0x04": 21,
+        "0x07": 7,
+        "0x09": 1,
+        "0x0b": 11,
+        "0x0c": 1
+      }
+    },
+    {
+      "file_index": 21,
+      "file": "G-NOME.021",
+      "path": "extracted/G-NOME/G-NOME.021",
+      "size": 718748,
+      "record_count": 34,
+      "nonzero_record_count": 34,
+      "zero_length_records": [],
+      "covered_bytes": 718748,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 3178,
+      "record_index_last": 3216,
+      "type_counts": {
+        "0x01": 3,
+        "0x02": 6,
+        "0x04": 8,
+        "0x07": 6,
+        "0x09": 1,
+        "0x0b": 9,
+        "0x0c": 1
+      }
+    },
+    {
+      "file_index": 22,
+      "file": "G-NOME.022",
+      "path": "extracted/G-NOME/G-NOME.022",
+      "size": 1032025,
+      "record_count": 42,
+      "nonzero_record_count": 42,
+      "zero_length_records": [],
+      "covered_bytes": 1032025,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 3218,
+      "record_index_last": 3264,
+      "type_counts": {
+        "0x01": 3,
+        "0x02": 7,
+        "0x04": 12,
+        "0x07": 7,
+        "0x09": 1,
+        "0x0b": 11,
+        "0x0c": 1
+      }
+    },
+    {
+      "file_index": 23,
+      "file": "G-NOME.023",
+      "path": "extracted/G-NOME/G-NOME.023",
+      "size": 515798,
+      "record_count": 31,
+      "nonzero_record_count": 31,
+      "zero_length_records": [],
+      "covered_bytes": 515798,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 3267,
+      "record_index_last": 3302,
+      "type_counts": {
+        "0x01": 3,
+        "0x02": 4,
+        "0x04": 8,
+        "0x07": 4,
+        "0x09": 1,
+        "0x0b": 9,
+        "0x0c": 2
+      }
+    },
+    {
+      "file_index": 24,
+      "file": "G-NOME.024",
+      "path": "extracted/G-NOME/G-NOME.024",
+      "size": 1028516,
+      "record_count": 31,
+      "nonzero_record_count": 31,
+      "zero_length_records": [],
+      "covered_bytes": 1028516,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 3305,
+      "record_index_last": 3340,
+      "type_counts": {
+        "0x01": 3,
+        "0x02": 7,
+        "0x07": 7,
+        "0x09": 1,
+        "0x0b": 11,
+        "0x0c": 2
+      }
+    },
+    {
+      "file_index": 25,
+      "file": "G-NOME.025",
+      "path": "extracted/G-NOME/G-NOME.025",
+      "size": 852040,
+      "record_count": 51,
+      "nonzero_record_count": 51,
+      "zero_length_records": [],
+      "covered_bytes": 852040,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 3380,
+      "record_index_last": 3435,
+      "type_counts": {
+        "0x01": 3,
+        "0x02": 7,
+        "0x04": 21,
+        "0x07": 7,
+        "0x09": 1,
+        "0x0b": 11,
+        "0x0c": 1
+      }
+    },
+    {
+      "file_index": 26,
+      "file": "G-NOME.026",
+      "path": "extracted/G-NOME/G-NOME.026",
+      "size": 1148976,
+      "record_count": 51,
+      "nonzero_record_count": 51,
+      "zero_length_records": [],
+      "covered_bytes": 1148976,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 3437,
+      "record_index_last": 3492,
+      "type_counts": {
+        "0x01": 3,
+        "0x02": 7,
+        "0x04": 21,
+        "0x07": 7,
+        "0x09": 1,
+        "0x0b": 11,
+        "0x0c": 1
+      }
+    },
+    {
+      "file_index": 27,
+      "file": "G-NOME.027",
+      "path": "extracted/G-NOME/G-NOME.027",
+      "size": 878773,
+      "record_count": 42,
+      "nonzero_record_count": 42,
+      "zero_length_records": [],
+      "covered_bytes": 878773,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 3495,
+      "record_index_last": 3541,
+      "type_counts": {
+        "0x01": 3,
+        "0x02": 7,
+        "0x04": 12,
+        "0x07": 7,
+        "0x09": 1,
+        "0x0b": 11,
+        "0x0c": 1
+      }
+    },
+    {
+      "file_index": 28,
+      "file": "G-NOME.028",
+      "path": "extracted/G-NOME/G-NOME.028",
+      "size": 500687,
+      "record_count": 31,
+      "nonzero_record_count": 31,
+      "zero_length_records": [],
+      "covered_bytes": 500687,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 3544,
+      "record_index_last": 3579,
+      "type_counts": {
+        "0x01": 3,
+        "0x02": 4,
+        "0x04": 8,
+        "0x07": 4,
+        "0x09": 1,
+        "0x0b": 9,
+        "0x0c": 2
+      }
+    },
+    {
+      "file_index": 29,
+      "file": "G-NOME.029",
+      "path": "extracted/G-NOME/G-NOME.029",
+      "size": 526976,
+      "record_count": 23,
+      "nonzero_record_count": 23,
+      "zero_length_records": [],
+      "covered_bytes": 526976,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 3582,
+      "record_index_last": 3609,
+      "type_counts": {
+        "0x01": 3,
+        "0x02": 4,
+        "0x07": 4,
+        "0x09": 1,
+        "0x0b": 9,
+        "0x0c": 2
+      }
+    },
+    {
+      "file_index": 35,
+      "file": "G-NOME.035",
+      "path": "extracted/G-NOME/G-NOME.035",
+      "size": 80868,
+      "record_count": 36,
+      "nonzero_record_count": 27,
+      "zero_length_records": [
+        3650,
+        3654,
+        3656,
+        3658,
+        3660,
+        3667,
+        3669,
+        3671,
+        3673
+      ],
+      "covered_bytes": 80868,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 3649,
+      "record_index_last": 3689,
+      "type_counts": {
+        "0x02": 12,
+        "0x07": 12,
+        "0x09": 12
+      }
+    },
+    {
+      "file_index": 36,
+      "file": "G-NOME.036",
+      "path": "extracted/G-NOME/G-NOME.036",
+      "size": 79776,
+      "record_count": 36,
+      "nonzero_record_count": 27,
+      "zero_length_records": [
+        3692,
+        3694,
+        3696,
+        3698,
+        3705,
+        3707,
+        3709,
+        3711,
+        3718
+      ],
+      "covered_bytes": 79776,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 3691,
+      "record_index_last": 3731,
+      "type_counts": {
+        "0x02": 12,
+        "0x07": 12,
+        "0x09": 12
+      }
+    },
+    {
+      "file_index": 37,
+      "file": "G-NOME.037",
+      "path": "extracted/G-NOME/G-NOME.037",
+      "size": 79604,
+      "record_count": 36,
+      "nonzero_record_count": 27,
+      "zero_length_records": [
+        3734,
+        3736,
+        3738,
+        3740,
+        3747,
+        3749,
+        3751,
+        3753,
+        3760
+      ],
+      "covered_bytes": 79604,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 3733,
+      "record_index_last": 3773,
+      "type_counts": {
+        "0x02": 12,
+        "0x07": 12,
+        "0x09": 12
+      }
+    },
+    {
+      "file_index": 38,
+      "file": "G-NOME.038",
+      "path": "extracted/G-NOME/G-NOME.038",
+      "size": 78160,
+      "record_count": 36,
+      "nonzero_record_count": 27,
+      "zero_length_records": [
+        3776,
+        3778,
+        3780,
+        3782,
+        3789,
+        3791,
+        3793,
+        3795,
+        3802
+      ],
+      "covered_bytes": 78160,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 3775,
+      "record_index_last": 3815,
+      "type_counts": {
+        "0x02": 12,
+        "0x07": 12,
+        "0x09": 12
+      }
+    },
+    {
+      "file_index": 39,
+      "file": "G-NOME.039",
+      "path": "extracted/G-NOME/G-NOME.039",
+      "size": 119293,
+      "record_count": 5,
+      "nonzero_record_count": 5,
+      "zero_length_records": [],
+      "covered_bytes": 119293,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 8716,
+      "record_index_last": 8720,
+      "type_counts": {
+        "0x0b": 1,
+        "0x0c": 4
+      }
+    },
+    {
+      "file_index": 40,
+      "file": "G-NOME.040",
+      "path": "extracted/G-NOME/G-NOME.040",
+      "size": 168551,
+      "record_count": 4,
+      "nonzero_record_count": 4,
+      "zero_length_records": [],
+      "covered_bytes": 168551,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 7052,
+      "record_index_last": 8735,
+      "type_counts": {
+        "0x01": 1,
+        "0x0b": 1,
+        "0x0c": 2
+      }
+    },
+    {
+      "file_index": 41,
+      "file": "G-NOME.041",
+      "path": "extracted/G-NOME/G-NOME.041",
+      "size": 510486,
+      "record_count": 10,
+      "nonzero_record_count": 10,
+      "zero_length_records": [],
+      "covered_bytes": 510486,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 7056,
+      "record_index_last": 8752,
+      "type_counts": {
+        "0x01": 1,
+        "0x0b": 2,
+        "0x0c": 7
+      }
+    },
+    {
+      "file_index": 42,
+      "file": "G-NOME.042",
+      "path": "extracted/G-NOME/G-NOME.042",
+      "size": 673428,
+      "record_count": 10,
+      "nonzero_record_count": 10,
+      "zero_length_records": [],
+      "covered_bytes": 673428,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 7062,
+      "record_index_last": 8776,
+      "type_counts": {
+        "0x01": 1,
+        "0x0b": 2,
+        "0x0c": 7
+      }
+    },
+    {
+      "file_index": 43,
+      "file": "G-NOME.043",
+      "path": "extracted/G-NOME/G-NOME.043",
+      "size": 469338,
+      "record_count": 8,
+      "nonzero_record_count": 8,
+      "zero_length_records": [],
+      "covered_bytes": 469338,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 7068,
+      "record_index_last": 8801,
+      "type_counts": {
+        "0x01": 1,
+        "0x0b": 2,
+        "0x0c": 5
+      }
+    },
+    {
+      "file_index": 44,
+      "file": "G-NOME.044",
+      "path": "extracted/G-NOME/G-NOME.044",
+      "size": 673070,
+      "record_count": 12,
+      "nonzero_record_count": 12,
+      "zero_length_records": [],
+      "covered_bytes": 673070,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 7075,
+      "record_index_last": 8821,
+      "type_counts": {
+        "0x01": 2,
+        "0x0b": 2,
+        "0x0c": 8
+      }
+    },
+    {
+      "file_index": 45,
+      "file": "G-NOME.045",
+      "path": "extracted/G-NOME/G-NOME.045",
+      "size": 544182,
+      "record_count": 15,
+      "nonzero_record_count": 15,
+      "zero_length_records": [],
+      "covered_bytes": 544182,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 7085,
+      "record_index_last": 8848,
+      "type_counts": {
+        "0x01": 1,
+        "0x0b": 2,
+        "0x0c": 12
+      }
+    },
+    {
+      "file_index": 46,
+      "file": "G-NOME.046",
+      "path": "extracted/G-NOME/G-NOME.046",
+      "size": 526802,
+      "record_count": 10,
+      "nonzero_record_count": 10,
+      "zero_length_records": [],
+      "covered_bytes": 526802,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 7091,
+      "record_index_last": 8878,
+      "type_counts": {
+        "0x01": 1,
+        "0x0b": 2,
+        "0x0c": 7
+      }
+    },
+    {
+      "file_index": 47,
+      "file": "G-NOME.047",
+      "path": "extracted/G-NOME/G-NOME.047",
+      "size": 555489,
+      "record_count": 14,
+      "nonzero_record_count": 14,
+      "zero_length_records": [],
+      "covered_bytes": 555489,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 7097,
+      "record_index_last": 8907,
+      "type_counts": {
+        "0x01": 1,
+        "0x0b": 2,
+        "0x0c": 11
+      }
+    },
+    {
+      "file_index": 48,
+      "file": "G-NOME.048",
+      "path": "extracted/G-NOME/G-NOME.048",
+      "size": 571042,
+      "record_count": 17,
+      "nonzero_record_count": 17,
+      "zero_length_records": [],
+      "covered_bytes": 571042,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 7103,
+      "record_index_last": 8933,
+      "type_counts": {
+        "0x01": 2,
+        "0x0b": 2,
+        "0x0c": 13
+      }
+    },
+    {
+      "file_index": 49,
+      "file": "G-NOME.049",
+      "path": "extracted/G-NOME/G-NOME.049",
+      "size": 675732,
+      "record_count": 19,
+      "nonzero_record_count": 19,
+      "zero_length_records": [],
+      "covered_bytes": 675732,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 7115,
+      "record_index_last": 8960,
+      "type_counts": {
+        "0x01": 1,
+        "0x0b": 2,
+        "0x0c": 16
+      }
+    },
+    {
+      "file_index": 50,
+      "file": "G-NOME.050",
+      "path": "extracted/G-NOME/G-NOME.050",
+      "size": 203501,
+      "record_count": 10,
+      "nonzero_record_count": 10,
+      "zero_length_records": [],
+      "covered_bytes": 203501,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 7126,
+      "record_index_last": 8987,
+      "type_counts": {
+        "0x01": 1,
+        "0x0b": 2,
+        "0x0c": 7
+      }
+    },
+    {
+      "file_index": 51,
+      "file": "G-NOME.051",
+      "path": "extracted/G-NOME/G-NOME.051",
+      "size": 757137,
+      "record_count": 20,
+      "nonzero_record_count": 20,
+      "zero_length_records": [],
+      "covered_bytes": 757137,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 7130,
+      "record_index_last": 9016,
+      "type_counts": {
+        "0x01": 1,
+        "0x0b": 2,
+        "0x0c": 17
+      }
+    },
+    {
+      "file_index": 52,
+      "file": "G-NOME.052",
+      "path": "extracted/G-NOME/G-NOME.052",
+      "size": 2247618,
+      "record_count": 25,
+      "nonzero_record_count": 25,
+      "zero_length_records": [],
+      "covered_bytes": 2247618,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 7136,
+      "record_index_last": 9053,
+      "type_counts": {
+        "0x01": 1,
+        "0x02": 2,
+        "0x0b": 2,
+        "0x0c": 20
+      }
+    },
+    {
+      "file_index": 53,
+      "file": "G-NOME.053",
+      "path": "extracted/G-NOME/G-NOME.053",
+      "size": 1559715,
+      "record_count": 16,
+      "nonzero_record_count": 16,
+      "zero_length_records": [],
+      "covered_bytes": 1559715,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 7146,
+      "record_index_last": 9074,
+      "type_counts": {
+        "0x01": 2,
+        "0x02": 2,
+        "0x0b": 2,
+        "0x0c": 10
+      }
+    },
+    {
+      "file_index": 54,
+      "file": "G-NOME.054",
+      "path": "extracted/G-NOME/G-NOME.054",
+      "size": 881783,
+      "record_count": 18,
+      "nonzero_record_count": 18,
+      "zero_length_records": [],
+      "covered_bytes": 881783,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 7154,
+      "record_index_last": 9105,
+      "type_counts": {
+        "0x01": 1,
+        "0x0b": 2,
+        "0x0c": 15
+      }
+    },
+    {
+      "file_index": 55,
+      "file": "G-NOME.055",
+      "path": "extracted/G-NOME/G-NOME.055",
+      "size": 504856,
+      "record_count": 10,
+      "nonzero_record_count": 10,
+      "zero_length_records": [],
+      "covered_bytes": 504856,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 7162,
+      "record_index_last": 9129,
+      "type_counts": {
+        "0x01": 1,
+        "0x0b": 2,
+        "0x0c": 7
+      }
+    },
+    {
+      "file_index": 56,
+      "file": "G-NOME.056",
+      "path": "extracted/G-NOME/G-NOME.056",
+      "size": 358496,
+      "record_count": 8,
+      "nonzero_record_count": 8,
+      "zero_length_records": [],
+      "covered_bytes": 358496,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 7167,
+      "record_index_last": 9149,
+      "type_counts": {
+        "0x01": 1,
+        "0x0b": 2,
+        "0x0c": 5
+      }
+    },
+    {
+      "file_index": 57,
+      "file": "G-NOME.057",
+      "path": "extracted/G-NOME/G-NOME.057",
+      "size": 1350750,
+      "record_count": 18,
+      "nonzero_record_count": 18,
+      "zero_length_records": [],
+      "covered_bytes": 1350750,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 7171,
+      "record_index_last": 9163,
+      "type_counts": {
+        "0x01": 2,
+        "0x02": 2,
+        "0x0b": 1,
+        "0x0c": 13
+      }
+    },
+    {
+      "file_index": 58,
+      "file": "G-NOME.058",
+      "path": "extracted/G-NOME/G-NOME.058",
+      "size": 775302,
+      "record_count": 8,
+      "nonzero_record_count": 8,
+      "zero_length_records": [],
+      "covered_bytes": 775302,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 7193,
+      "record_index_last": 9175,
+      "type_counts": {
+        "0x01": 1,
+        "0x0b": 1,
+        "0x0c": 6
+      }
+    },
+    {
+      "file_index": 59,
+      "file": "G-NOME.059",
+      "path": "extracted/G-NOME/G-NOME.059",
+      "size": 350591,
+      "record_count": 7,
+      "nonzero_record_count": 7,
+      "zero_length_records": [],
+      "covered_bytes": 350591,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 7201,
+      "record_index_last": 9210,
+      "type_counts": {
+        "0x01": 1,
+        "0x0b": 2,
+        "0x0c": 4
+      }
+    },
+    {
+      "file_index": 60,
+      "file": "G-NOME.060",
+      "path": "extracted/G-NOME/G-NOME.060",
+      "size": 521607,
+      "record_count": 9,
+      "nonzero_record_count": 9,
+      "zero_length_records": [],
+      "covered_bytes": 521607,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 7205,
+      "record_index_last": 9226,
+      "type_counts": {
+        "0x01": 1,
+        "0x0b": 2,
+        "0x0c": 6
+      }
+    },
+    {
+      "file_index": 61,
+      "file": "G-NOME.061",
+      "path": "extracted/G-NOME/G-NOME.061",
+      "size": 348380,
+      "record_count": 6,
+      "nonzero_record_count": 6,
+      "zero_length_records": [],
+      "covered_bytes": 348380,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 7212,
+      "record_index_last": 9239,
+      "type_counts": {
+        "0x01": 2,
+        "0x0b": 1,
+        "0x0c": 3
+      }
+    },
+    {
+      "file_index": 71,
+      "file": "G-NOME.071",
+      "path": "extracted/G-NOME/G-NOME.071",
+      "size": 79879,
+      "record_count": 1,
+      "nonzero_record_count": 1,
+      "zero_length_records": [],
+      "covered_bytes": 79879,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 2486,
+      "record_index_last": 2486,
+      "type_counts": {
+        "0x01": 1
+      }
+    },
+    {
+      "file_index": 72,
+      "file": "G-NOME.072",
+      "path": "extracted/G-NOME/G-NOME.072",
+      "size": 84597,
+      "record_count": 1,
+      "nonzero_record_count": 1,
+      "zero_length_records": [],
+      "covered_bytes": 84597,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 2488,
+      "record_index_last": 2488,
+      "type_counts": {
+        "0x01": 1
+      }
+    },
+    {
+      "file_index": 73,
+      "file": "G-NOME.073",
+      "path": "extracted/G-NOME/G-NOME.073",
+      "size": 98569,
+      "record_count": 1,
+      "nonzero_record_count": 1,
+      "zero_length_records": [],
+      "covered_bytes": 98569,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 2490,
+      "record_index_last": 2490,
+      "type_counts": {
+        "0x01": 1
+      }
+    },
+    {
+      "file_index": 74,
+      "file": "G-NOME.074",
+      "path": "extracted/G-NOME/G-NOME.074",
+      "size": 83499,
+      "record_count": 1,
+      "nonzero_record_count": 1,
+      "zero_length_records": [],
+      "covered_bytes": 83499,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 2492,
+      "record_index_last": 2492,
+      "type_counts": {
+        "0x01": 1
+      }
+    },
+    {
+      "file_index": 75,
+      "file": "G-NOME.075",
+      "path": "extracted/G-NOME/G-NOME.075",
+      "size": 85500,
+      "record_count": 1,
+      "nonzero_record_count": 1,
+      "zero_length_records": [],
+      "covered_bytes": 85500,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 2494,
+      "record_index_last": 2494,
+      "type_counts": {
+        "0x01": 1
+      }
+    },
+    {
+      "file_index": 76,
+      "file": "G-NOME.076",
+      "path": "extracted/G-NOME/G-NOME.076",
+      "size": 101692,
+      "record_count": 1,
+      "nonzero_record_count": 1,
+      "zero_length_records": [],
+      "covered_bytes": 101692,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 2496,
+      "record_index_last": 2496,
+      "type_counts": {
+        "0x01": 1
+      }
+    },
+    {
+      "file_index": 77,
+      "file": "G-NOME.077",
+      "path": "extracted/G-NOME/G-NOME.077",
+      "size": 105219,
+      "record_count": 1,
+      "nonzero_record_count": 1,
+      "zero_length_records": [],
+      "covered_bytes": 105219,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 2498,
+      "record_index_last": 2498,
+      "type_counts": {
+        "0x01": 1
+      }
+    },
+    {
+      "file_index": 78,
+      "file": "G-NOME.078",
+      "path": "extracted/G-NOME/G-NOME.078",
+      "size": 97977,
+      "record_count": 1,
+      "nonzero_record_count": 1,
+      "zero_length_records": [],
+      "covered_bytes": 97977,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 2500,
+      "record_index_last": 2500,
+      "type_counts": {
+        "0x01": 1
+      }
+    },
+    {
+      "file_index": 79,
+      "file": "G-NOME.079",
+      "path": "extracted/G-NOME/G-NOME.079",
+      "size": 122560,
+      "record_count": 1,
+      "nonzero_record_count": 1,
+      "zero_length_records": [],
+      "covered_bytes": 122560,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 2502,
+      "record_index_last": 2502,
+      "type_counts": {
+        "0x01": 1
+      }
+    },
+    {
+      "file_index": 80,
+      "file": "G-NOME.080",
+      "path": "extracted/G-NOME/G-NOME.080",
+      "size": 131354,
+      "record_count": 1,
+      "nonzero_record_count": 1,
+      "zero_length_records": [],
+      "covered_bytes": 131354,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 2504,
+      "record_index_last": 2504,
+      "type_counts": {
+        "0x01": 1
+      }
+    },
+    {
+      "file_index": 81,
+      "file": "G-NOME.081",
+      "path": "extracted/G-NOME/G-NOME.081",
+      "size": 80716,
+      "record_count": 1,
+      "nonzero_record_count": 1,
+      "zero_length_records": [],
+      "covered_bytes": 80716,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 2506,
+      "record_index_last": 2506,
+      "type_counts": {
+        "0x01": 1
+      }
+    },
+    {
+      "file_index": 82,
+      "file": "G-NOME.082",
+      "path": "extracted/G-NOME/G-NOME.082",
+      "size": 96415,
+      "record_count": 1,
+      "nonzero_record_count": 1,
+      "zero_length_records": [],
+      "covered_bytes": 96415,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 2508,
+      "record_index_last": 2508,
+      "type_counts": {
+        "0x01": 1
+      }
+    },
+    {
+      "file_index": 88,
+      "file": "G-NOME.088",
+      "path": "extracted/G-NOME/G-NOME.088",
+      "size": 531872,
+      "record_count": 22,
+      "nonzero_record_count": 22,
+      "zero_length_records": [],
+      "covered_bytes": 531872,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 4526,
+      "record_index_last": 4548,
+      "type_counts": {
+        "0x02": 6,
+        "0x07": 4,
+        "0x08": 2,
+        "0x09": 1,
+        "0x0b": 9
+      }
+    },
+    {
+      "file_index": 89,
+      "file": "G-NOME.089",
+      "path": "extracted/G-NOME/G-NOME.089",
+      "size": 597716,
+      "record_count": 22,
+      "nonzero_record_count": 22,
+      "zero_length_records": [],
+      "covered_bytes": 597716,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 4627,
+      "record_index_last": 4649,
+      "type_counts": {
+        "0x02": 6,
+        "0x07": 4,
+        "0x08": 2,
+        "0x09": 1,
+        "0x0b": 9
+      }
+    },
+    {
+      "file_index": 90,
+      "file": "G-NOME.090",
+      "path": "extracted/G-NOME/G-NOME.090",
+      "size": 414740,
+      "record_count": 24,
+      "nonzero_record_count": 24,
+      "zero_length_records": [],
+      "covered_bytes": 414740,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 4575,
+      "record_index_last": 4598,
+      "type_counts": {
+        "0x02": 6,
+        "0x04": 4,
+        "0x07": 4,
+        "0x08": 2,
+        "0x09": 1,
+        "0x0b": 7
+      }
+    },
+    {
+      "file_index": 91,
+      "file": "G-NOME.091",
+      "path": "extracted/G-NOME/G-NOME.091",
+      "size": 473440,
+      "record_count": 22,
+      "nonzero_record_count": 22,
+      "zero_length_records": [],
+      "covered_bytes": 473440,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 4810,
+      "record_index_last": 4832,
+      "type_counts": {
+        "0x02": 6,
+        "0x07": 4,
+        "0x08": 2,
+        "0x09": 1,
+        "0x0b": 9
+      }
+    },
+    {
+      "file_index": 92,
+      "file": "G-NOME.092",
+      "path": "extracted/G-NOME/G-NOME.092",
+      "size": 470960,
+      "record_count": 22,
+      "nonzero_record_count": 22,
+      "zero_length_records": [],
+      "covered_bytes": 470960,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 4888,
+      "record_index_last": 4910,
+      "type_counts": {
+        "0x02": 6,
+        "0x07": 4,
+        "0x08": 2,
+        "0x09": 1,
+        "0x0b": 9
+      }
+    },
+    {
+      "file_index": 93,
+      "file": "G-NOME.093",
+      "path": "extracted/G-NOME/G-NOME.093",
+      "size": 371956,
+      "record_count": 26,
+      "nonzero_record_count": 26,
+      "zero_length_records": [],
+      "covered_bytes": 371956,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 4835,
+      "record_index_last": 4860,
+      "type_counts": {
+        "0x02": 6,
+        "0x04": 6,
+        "0x07": 4,
+        "0x08": 2,
+        "0x09": 1,
+        "0x0b": 7
+      }
+    },
+    {
+      "file_index": 94,
+      "file": "G-NOME.094",
+      "path": "extracted/G-NOME/G-NOME.094",
+      "size": 445044,
+      "record_count": 22,
+      "nonzero_record_count": 22,
+      "zero_length_records": [],
+      "covered_bytes": 445044,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 5071,
+      "record_index_last": 5093,
+      "type_counts": {
+        "0x02": 6,
+        "0x07": 4,
+        "0x08": 2,
+        "0x09": 1,
+        "0x0b": 9
+      }
+    },
+    {
+      "file_index": 95,
+      "file": "G-NOME.095",
+      "path": "extracted/G-NOME/G-NOME.095",
+      "size": 533816,
+      "record_count": 22,
+      "nonzero_record_count": 22,
+      "zero_length_records": [],
+      "covered_bytes": 533816,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 5137,
+      "record_index_last": 5159,
+      "type_counts": {
+        "0x02": 6,
+        "0x07": 4,
+        "0x08": 2,
+        "0x09": 1,
+        "0x0b": 9
+      }
+    },
+    {
+      "file_index": 96,
+      "file": "G-NOME.096",
+      "path": "extracted/G-NOME/G-NOME.096",
+      "size": 261760,
+      "record_count": 14,
+      "nonzero_record_count": 14,
+      "zero_length_records": [],
+      "covered_bytes": 261760,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 5096,
+      "record_index_last": 5109,
+      "type_counts": {
+        "0x02": 3,
+        "0x04": 2,
+        "0x07": 2,
+        "0x08": 1,
+        "0x09": 1,
+        "0x0b": 5
+      }
+    },
+    {
+      "file_index": 97,
+      "file": "G-NOME.097",
+      "path": "extracted/G-NOME/G-NOME.097",
+      "size": 483316,
+      "record_count": 22,
+      "nonzero_record_count": 22,
+      "zero_length_records": [],
+      "covered_bytes": 483316,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 5333,
+      "record_index_last": 5355,
+      "type_counts": {
+        "0x02": 6,
+        "0x07": 4,
+        "0x08": 2,
+        "0x09": 1,
+        "0x0b": 9
+      }
+    },
+    {
+      "file_index": 98,
+      "file": "G-NOME.098",
+      "path": "extracted/G-NOME/G-NOME.098",
+      "size": 568512,
+      "record_count": 22,
+      "nonzero_record_count": 22,
+      "zero_length_records": [],
+      "covered_bytes": 568512,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 5409,
+      "record_index_last": 5431,
+      "type_counts": {
+        "0x02": 6,
+        "0x07": 4,
+        "0x08": 2,
+        "0x09": 1,
+        "0x0b": 9
+      }
+    },
+    {
+      "file_index": 99,
+      "file": "G-NOME.099",
+      "path": "extracted/G-NOME/G-NOME.099",
+      "size": 485620,
+      "record_count": 24,
+      "nonzero_record_count": 24,
+      "zero_length_records": [],
+      "covered_bytes": 485620,
+      "gaps": [],
+      "overlaps": [],
+      "covers_exactly_to_eof": true,
+      "record_index_first": 5358,
+      "record_index_last": 5381,
+      "type_counts": {
+        "0x02": 6,
+        "0x04": 4,
+        "0x07": 4,
+        "0x08": 2,
+        "0x09": 1,
+        "0x0b": 7
+      }
+    }
+  ],
+  "reserved_or_unreferenced": {
+    "header_gaps_zero": [
+      [
+        14,
+        86
+      ],
+      [
+        88,
+        92
+      ],
+      [
+        136,
+        284
+      ],
+      [
+        309,
+        312
+      ]
+    ],
+    "key_slots_absent": [
+      1,
+      2,
+      7,
+      8,
+      9,
+      13
+    ],
+    "file_bytes_outside_header_index_keys": 0
+  },
+  "verification": [
+    {
+      "id": "header.magic",
+      "ok": true,
+      "detail": "u16@0 = 0x4c37 (expected 0x4c37)"
+    },
+    {
+      "id": "header.size_field",
+      "ok": true,
+      "detail": "u16@2 = 0x1a8 (expected 0x1a8)"
+    },
+    {
+      "id": "header.version",
+      "ok": true,
+      "detail": "u16@0x56 = 2 (expected 2)"
+    },
+    {
+      "id": "header.checksum",
+      "ok": true,
+      "detail": "sum(header[0:0x1a8]) & 0xff = 0 (expected 0)"
+    },
+    {
+      "id": "header.chunk_count_field",
+      "ok": true,
+      "detail": "u32@0x11c = 11, header has 11 ends / 11 chunks"
+    },
+    {
+      "id": "key_table.contiguous_file_coverage",
+      "ok": true,
+      "detail": "header+index+present keys cover 0..0x114353; gaps=[], overlaps=[]"
+    },
+    {
+      "id": "key_table.key0_expected_range",
+      "ok": true,
+      "detail": "key0 = 0x1a8/0x170c0 = 9440 * 10"
+    },
+    {
+      "id": "key_table.absent_keys",
+      "ok": true,
+      "detail": "key1/key2 (0x52-byte entries / 0x1e-byte name table) are absent (size 0); so are keys 7,8,9,13"
+    },
+    {
+      "id": "index.record_count",
+      "ok": true,
+      "detail": "parsed 9440 records (expected 9440)"
+    },
+    {
+      "id": "index.record_bounds",
+      "ok": true,
+      "detail": "all records within storage bounds; offenders=[]"
+    },
+    {
+      "id": "index.known_types",
+      "ok": true,
+      "detail": "types present: 0x01, 0x02, 0x04, 0x07, 0x08, 0x09, 0x0a, 0x0b, 0x0c, 0x0d, 0x0e, 0x0f, 0x10, 0x11, 0x12, 0x13, 0x14, 0x15"
+    },
+    {
+      "id": "index.type_counts_sum",
+      "ok": true,
+      "detail": "sum type counts = 9440"
+    },
+    {
+      "id": "script_image.partition",
+      "ok": true,
+      "detail": "4447 script-image records cover 0..0xf9282 of 0xf9282 bytes with no gaps/overlaps; gaps=[], overlaps=[]"
+    },
+    {
+      "id": "script_image.chunk_ends_monotonic",
+      "ok": true,
+      "detail": "ends=['0x1869e', '0x30c12', '0x48f4c', '0x6155a', '0x79b64', '0x921f0', '0xaa856', '0xc2e72', '0xdb28e', '0xf391c', '0xf9282']; last equals key5 size 0xf9282"
+    },
+    {
+      "id": "script_image.chunks_cover_image",
+      "ok": true,
+      "detail": "every chunk's records exactly cover its [start,end): 0:758rec/0x1869eB, 1:356rec/0x18574B, 2:256rec/0x1833aB, 3:292rec/0x1860eB, 4:279rec/0x1860aB, 5:721rec/0x1868cB, 6:540rec/0x18666B, 7:602rec/0x1861cB, 8:363rec/0x1841cB, 9:227rec/0x1868eB, 10:53rec/0x5966B"
+    },
+    {
+      "id": "script_image.types_within_hint_range",
+      "ok": true,
+      "detail": "all script-image record types are in 0x0d..0x15 (0x16 has no records)"
+    },
+    {
+      "id": "raw_subfiles.partition",
+      "ok": true,
+      "detail": "80/80 raw subfiles covered exactly to EOF by 4781 non-zero records"
+    },
+    {
+      "id": "raw_subfiles.all_existing_used",
+      "ok": true,
+      "detail": "used file indexes=80, existing G-NOME.NNN=80, missing_from_use=[], missing_files=[]"
+    },
+    {
+      "id": "index.subfile_range",
+      "ok": true,
+      "detail": "fileIndex min=0, max=99"
+    },
+    {
+      "id": "key3.variables",
+      "ok": true,
+      "detail": "86 pairs / 688 bytes (0x2b0); unique ids=86, id range 977..2515"
+    },
+    {
+      "id": "key4.strings",
+      "ok": true,
+      "detail": "blob 8605 bytes = 0x219d; 541 non-empty NUL-terminated strings; non-ASCII offsets=0"
+    },
+    {
+      "id": "key5.script_image_size",
+      "ok": true,
+      "detail": "key5 size = 0xf9282"
+    },
+    {
+      "id": "key6.fade_palette",
+      "ok": true,
+      "detail": "236 RGBX dwords, 944 bytes; header max_fade_colors=236; 4th byte zero in all entries"
+    },
+    {
+      "id": "key10.plugins",
+      "ok": true,
+      "detail": "plugin names=['render', 'netgn', 'smacker'], blob 21 bytes"
+    },
+    {
+      "id": "key11.extern_names",
+      "ok": true,
+      "detail": "306 names in 0x118f = 4495 bytes; underscore-prefixed names=0"
+    },
+    {
+      "id": "key12.extern_plugin_ids",
+      "ok": true,
+      "detail": "306 dwords = 0x4c8; counts={'0': 245, '1': 55, '2': 6}; ids in range 0..2"
+    },
+    {
+      "id": "key12.grouped_order",
+      "ok": true,
+      "detail": "plugin ids occur as contiguous groups 0x245, 1x55, 2x6"
+    },
+    {
+      "id": "type1.record_index",
+      "ok": true,
+      "detail": "1240/1240 type-1 headers carry their own record index at +0x14"
+    },
+    {
+      "id": "type2.subtypes",
+      "ok": true,
+      "detail": "590 bitmap descriptors, 17 controller data blobs, 17 controller chunk tables, 211 zero-length type-2 placeholders"
+    },
+    {
+      "id": "type2.bitmap_headers",
+      "ok": true,
+      "detail": "590 descriptors parsed with BMP paths, widths=[128], heights=[128, 256, 384, 512, 896, 1024, 1152, 1280, 1408, 1536]"
+    },
+    {
+      "id": "type0b.arrays",
+      "ok": true,
+      "detail": "709/709 arrays have 60-byte header + 4*prod(dims) bytes; ranks={2: 527, 1: 142, 3: 40}"
+    },
+    {
+      "id": "type0c.waves",
+      "ok": true,
+      "detail": "592/592 wave headers have payload_size=size-32 and record id at +0xc"
+    },
+    {
+      "id": "type0d.controller_pairs",
+      "ok": true,
+      "detail": "17 controllers pair with next two type-2 records; payload u16@+2 equals chunk-table count for 17/17"
+    },
+    {
+      "id": "type0f.bitmap_refs",
+      "ok": true,
+      "detail": "290/290 bitmap descriptors reference type-1 bitmaps"
+    },
+    {
+      "id": "type10.list_refs",
+      "ok": true,
+      "detail": "66 lists, 808 u32 ids, all in range; referenced types={'0x14': 45, '0x0c': 21}"
+    },
+    {
+      "id": "type11.palettes",
+      "ok": true,
+      "detail": "14 palettes x 236 RGBX entries (944 B); 4th byte zero in all; equal to key6: 2"
+    },
+    {
+      "id": "type14.sprite_descriptors",
+      "ok": true,
+      "detail": "913/913 sprites have size = 0x26 + 4*(count+8); refs=2145, all valid"
+    },
+    {
+      "id": "type15.text_items",
+      "ok": true,
+      "detail": "628 text items (40 B); 628/628 font-face and text string ids resolve through key4 using the 0x8000|offset convention"
+    },
+    {
+      "id": "types.absent_16",
+      "ok": true,
+      "detail": "types 0x03, 0x05, 0x06, 0x16 have zero records"
+    }
+  ]
+}

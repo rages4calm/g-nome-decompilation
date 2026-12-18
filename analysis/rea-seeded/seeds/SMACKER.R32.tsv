@@ -1,0 +1,5 @@
+# REA_GHIDRA_SEED_FILE for SMACKER.R32: coverage-audit confirmed missed functions
+# Derived from the independent coverage audit; caller assertions, not Ghidra discoveries.
+0x10003d90	function	FUN_10003d90
+0x10003be0	function	FUN_10003be0
+0x10003b10	function	FUN_10003b10

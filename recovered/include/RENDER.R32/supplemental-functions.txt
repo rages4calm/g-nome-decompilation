@@ -1,0 +1,18 @@
+# RENDER.R32 - supplemental functions found by the coverage audit
+# 14 with Ghidra pseudocode; 0 disassembly-only (Ghidra decompile failed).
+# Format: <address>  <signature>  [supplemental; confidence; origin]
+
+0x1002a590  void FUN_1002a590(void)  [supplemental; strong; pointer]
+0x1002b522  float10 __fastcall FUN_1002b522(char param_1)  [supplemental; strong; pointer]
+0x1002b585  float10 __fastcall FUN_1002b585(undefined4 param_1)  [supplemental; strong; pointer]
+0x1002b5a2  void FUN_1002b5a2(void)  [supplemental; strong; pointer]
+0x1002b837  unkbyte10 __fastcall FUN_1002b837(char param_1)  [supplemental; strong; pointer]
+0x1002b83c  float10 __fastcall FUN_1002b83c(char param_1)  [supplemental; strong; pointer]
+0x1002ba60  undefined4 FUN_1002ba60(void)  [supplemental; strong; pointer]
+0x1002db10  void FUN_1002db10(void)  [supplemental; strong; pointer]
+0x1002f7f0  undefined4 FUN_1002f7f0(void)  [supplemental; strong; pointer]
+0x100301d0  undefined4 FUN_100301d0(void)  [supplemental; strong; pointer]
+0x10030780  undefined4 FUN_10030780(void)  [supplemental; strong; pointer]
+0x10030a20  void FUN_10030a20(void)  [supplemental; strong; pointer]
+0x10030af0  int FUN_10030af0(void)  [supplemental; strong; pointer]
+0x10032af0  void FUN_10032af0(void)  [supplemental; strong; direct_call]

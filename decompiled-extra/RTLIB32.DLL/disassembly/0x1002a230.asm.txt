@@ -1,0 +1,4 @@
+1002a230  6a01                     PUSH PUSH 0x1
+1002a232  e809000000               CALL CALL 0x1002a240
+1002a237  83c404                   ADD ADD ESP,0x4
+1002a23a  c3                       RET RET

@@ -1,0 +1,13 @@
+1002b585  ddd8                     FSTP FSTP ST0
+1002b587  0ac9                     OR OR CL,CL
+1002b589  740b                     JZ JZ 0x1002b596
+1002b58b  ddd8                     FSTP FSTP ST0
+1002b58d  d9eb                     FLDPI FLDPI
+1002b58f  0aed                     OR OR CH,CH
+1002b591  7402                     JZ JZ 0x1002b595
+1002b593  d9e0                     FCHS FCHS
+1002b595  c3                       RET RET
+1002b596  e90b300000               JMP JMP 0x1002e5a6
+1002e5a6  ddd8                     FSTP FSTP ST0
+1002e5a8  d9ee                     FLDZ FLDZ
+1002e5aa  c3                       RET RET

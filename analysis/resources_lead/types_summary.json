@@ -1,0 +1,149 @@
+{
+  "types": [
+    {
+      "type": 1,
+      "type_hex": "0x01",
+      "count": 1240,
+      "bytes": 6579249,
+      "storage": "subfile",
+      "role": "raw subfile resource; bitmap-like (ResLoadResource special case, FUN_10045ade)"
+    },
+    {
+      "type": 2,
+      "type_hex": "0x02",
+      "count": 835,
+      "bytes": 38978570,
+      "storage": "subfile",
+      "role": "raw subfile resource"
+    },
+    {
+      "type": 4,
+      "type_hex": "0x04",
+      "count": 333,
+      "bytes": 3634352,
+      "storage": "subfile",
+      "role": "raw subfile resource (FUN_1001186a 4/5/7/8/9/0xa loader path)"
+    },
+    {
+      "type": 7,
+      "type_hex": "0x07",
+      "count": 647,
+      "bytes": 4041312,
+      "storage": "subfile",
+      "role": "raw subfile resource (FUN_1001186a 4/5/7/8/9/0xa loader path)"
+    },
+    {
+      "type": 8,
+      "type_hex": "0x08",
+      "count": 154,
+      "bytes": 400784,
+      "storage": "subfile",
+      "role": "raw subfile resource (FUN_1001186a 4/5/7/8/9/0xa loader path)"
+    },
+    {
+      "type": 9,
+      "type_hex": "0x09",
+      "count": 426,
+      "bytes": 39636,
+      "storage": "subfile",
+      "role": "raw subfile resource (FUN_1001186a 4/5/7/8/9/0xa loader path)"
+    },
+    {
+      "type": 10,
+      "type_hex": "0x0a",
+      "count": 57,
+      "bytes": 5272,
+      "storage": "subfile",
+      "role": "raw subfile resource (FUN_1001186a 4/5/7/8/9/0xa loader path)"
+    },
+    {
+      "type": 11,
+      "type_hex": "0x0b",
+      "count": 709,
+      "bytes": 301652,
+      "storage": "subfile",
+      "role": "raw subfile resource; ResLoadResource patches a pointer at data+0 (FUN_1001186a case 0xb)"
+    },
+    {
+      "type": 12,
+      "type_hex": "0x0c",
+      "count": 592,
+      "bytes": 24340966,
+      "storage": "subfile",
+      "role": "raw subfile resource; wave event (FUN_1001186a case 0xc -> ResCreateWaveEvent)"
+    },
+    {
+      "type": 13,
+      "type_hex": "0x0d",
+      "count": 17,
+      "bytes": 238,
+      "storage": "script_image",
+      "role": "script-image resource; FUN_1001186a case 0xd -> FUN_10012051/FUN_10013b21"
+    },
+    {
+      "type": 14,
+      "type_hex": "0x0e",
+      "count": 82,
+      "bytes": 63730,
+      "storage": "script_image",
+      "role": "script-image resource; generic script-image loader FUN_100114e5"
+    },
+    {
+      "type": 15,
+      "type_hex": "0x0f",
+      "count": 290,
+      "bytes": 4640,
+      "storage": "script_image",
+      "role": "script-image resource; FUN_1001186a case 0xf -> FUN_10011e08"
+    },
+    {
+      "type": 16,
+      "type_hex": "0x10",
+      "count": 66,
+      "bytes": 3232,
+      "storage": "script_image",
+      "role": "script-image resource; FUN_1001186a case 0x10 -> FUN_10011a06"
+    },
+    {
+      "type": 17,
+      "type_hex": "0x11",
+      "count": 14,
+      "bytes": 13216,
+      "storage": "script_image",
+      "role": "script-image resource; generic script-image loader FUN_100114e5"
+    },
+    {
+      "type": 18,
+      "type_hex": "0x12",
+      "count": 95,
+      "bytes": 4514,
+      "storage": "script_image",
+      "role": "script-image resource; generic script-image loader FUN_100114e5"
+    },
+    {
+      "type": 19,
+      "type_hex": "0x13",
+      "count": 2342,
+      "bytes": 833366,
+      "storage": "script_image",
+      "role": "Rt script bytecode (2,342 scripts; decoded by tools/rt_vm)"
+    },
+    {
+      "type": 20,
+      "type_hex": "0x14",
+      "count": 913,
+      "bytes": 72490,
+      "storage": "script_image",
+      "role": "script-image resource; FUN_1001186a case 0x14 -> FUN_10011cf8"
+    },
+    {
+      "type": 21,
+      "type_hex": "0x15",
+      "count": 628,
+      "bytes": 25120,
+      "storage": "script_image",
+      "role": "script-image resource; FUN_1001186a case 0x15 -> FUN_10012800/FUN_1002065b"
+    }
+  ],
+  "count": 18
+}

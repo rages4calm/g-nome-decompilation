@@ -1,0 +1,340 @@
+{
+  "G-NOME.EXE": [
+    {
+      "address": "0x402860",
+      "confidence": "strong",
+      "pointer_count": 1,
+      "origin": "pointer",
+      "code_bytes": 199,
+      "first_insn": "cmp dword ptr [0x4074b0], 0"
+    },
+    {
+      "address": "0x402930",
+      "confidence": "strong",
+      "pointer_count": 1,
+      "origin": "pointer",
+      "code_bytes": 20,
+      "first_insn": "call 0x403490"
+    },
+    {
+      "address": "0x403490",
+      "confidence": "strong",
+      "pointer_count": 0,
+      "origin": "direct_call",
+      "code_bytes": 11,
+      "first_insn": "push 1"
+    }
+  ],
+  "RTLIB32.DLL": [
+    {
+      "address": "0x10025750",
+      "confidence": "strong",
+      "pointer_count": 1,
+      "origin": "pointer",
+      "code_bytes": 3,
+      "first_insn": "xor eax, eax"
+    },
+    {
+      "address": "0x10027e20",
+      "confidence": "strong",
+      "pointer_count": 1,
+      "origin": "pointer",
+      "code_bytes": 172,
+      "first_insn": "cmp dword ptr [0x1004e94c], 0"
+    },
+    {
+      "address": "0x10028800",
+      "confidence": "strong",
+      "pointer_count": 1,
+      "origin": "pointer",
+      "code_bytes": 239,
+      "first_insn": "cmp dword ptr [0x1004e944], 0"
+    },
+    {
+      "address": "0x10028db0",
+      "confidence": "strong",
+      "pointer_count": 1,
+      "origin": "pointer",
+      "code_bytes": 3,
+      "first_insn": "xor eax, eax"
+    },
+    {
+      "address": "0x10028f80",
+      "confidence": "strong",
+      "pointer_count": 1,
+      "origin": "pointer",
+      "code_bytes": 199,
+      "first_insn": "cmp dword ptr [0x10061ac0], 0"
+    },
+    {
+      "address": "0x10029050",
+      "confidence": "strong",
+      "pointer_count": 1,
+      "origin": "pointer",
+      "code_bytes": 20,
+      "first_insn": "call 0x1002a230"
+    },
+    {
+      "address": "0x1002a230",
+      "confidence": "strong",
+      "pointer_count": 0,
+      "origin": "direct_call",
+      "code_bytes": 11,
+      "first_insn": "push 1"
+    },
+    {
+      "address": "0x100481e0",
+      "confidence": "strong",
+      "pointer_count": 2,
+      "origin": "pointer",
+      "code_bytes": 1,
+      "first_insn": "ret"
+    },
+    {
+      "address": "0x10048262",
+      "confidence": "strong",
+      "pointer_count": 1,
+      "origin": "pointer",
+      "code_bytes": 27,
+      "first_insn": "fabs"
+    },
+    {
+      "address": "0x100482c5",
+      "confidence": "strong",
+      "pointer_count": 4,
+      "origin": "pointer",
+      "code_bytes": 27,
+      "first_insn": "fstp st(0)"
+    },
+    {
+      "address": "0x100482e2",
+      "confidence": "strong",
+      "pointer_count": 3,
+      "origin": "pointer",
+      "code_bytes": 16,
+      "first_insn": "fstp st(0)"
+    },
+    {
+      "address": "0x10048b47",
+      "confidence": "strong",
+      "pointer_count": 1,
+      "origin": "pointer",
+      "code_bytes": 10,
+      "first_insn": "or cl, cl"
+    },
+    {
+      "address": "0x10048b4c",
+      "confidence": "strong",
+      "pointer_count": 1,
+      "origin": "pointer",
+      "code_bytes": 22,
+      "first_insn": "ftst"
+    }
+  ],
+  "RENDER.R32": [
+    {
+      "address": "0x1002a590",
+      "confidence": "strong",
+      "pointer_count": 2,
+      "origin": "pointer",
+      "code_bytes": 1,
+      "first_insn": "ret"
+    },
+    {
+      "address": "0x1002b522",
+      "confidence": "strong",
+      "pointer_count": 1,
+      "origin": "pointer",
+      "code_bytes": 27,
+      "first_insn": "fabs"
+    },
+    {
+      "address": "0x1002b585",
+      "confidence": "strong",
+      "pointer_count": 4,
+      "origin": "pointer",
+      "code_bytes": 27,
+      "first_insn": "fstp st(0)"
+    },
+    {
+      "address": "0x1002b5a2",
+      "confidence": "strong",
+      "pointer_count": 3,
+      "origin": "pointer",
+      "code_bytes": 16,
+      "first_insn": "fstp st(0)"
+    },
+    {
+      "address": "0x1002b837",
+      "confidence": "strong",
+      "pointer_count": 1,
+      "origin": "pointer",
+      "code_bytes": 10,
+      "first_insn": "or cl, cl"
+    },
+    {
+      "address": "0x1002b83c",
+      "confidence": "strong",
+      "pointer_count": 1,
+      "origin": "pointer",
+      "code_bytes": 22,
+      "first_insn": "ftst"
+    },
+    {
+      "address": "0x1002ba60",
+      "confidence": "strong",
+      "pointer_count": 1,
+      "origin": "pointer",
+      "code_bytes": 3,
+      "first_insn": "xor eax, eax"
+    },
+    {
+      "address": "0x1002db10",
+      "confidence": "strong",
+      "pointer_count": 6,
+      "origin": "pointer",
+      "code_bytes": 11,
+      "first_insn": "push 2"
+    },
+    {
+      "address": "0x1002f7f0",
+      "confidence": "strong",
+      "pointer_count": 1,
+      "origin": "pointer",
+      "code_bytes": 172,
+      "first_insn": "cmp dword ptr [0x1003ac64], 0"
+    },
+    {
+      "address": "0x100301d0",
+      "confidence": "strong",
+      "pointer_count": 1,
+      "origin": "pointer",
+      "code_bytes": 239,
+      "first_insn": "cmp dword ptr [0x1003ac5c], 0"
+    },
+    {
+      "address": "0x10030780",
+      "confidence": "strong",
+      "pointer_count": 1,
+      "origin": "pointer",
+      "code_bytes": 3,
+      "first_insn": "xor eax, eax"
+    },
+    {
+      "address": "0x10030a20",
+      "confidence": "strong",
+      "pointer_count": 1,
+      "origin": "pointer",
+      "code_bytes": 199,
+      "first_insn": "cmp dword ptr [0x10042c80], 0"
+    },
+    {
+      "address": "0x10030af0",
+      "confidence": "strong",
+      "pointer_count": 1,
+      "origin": "pointer",
+      "code_bytes": 20,
+      "first_insn": "call 0x10032af0"
+    },
+    {
+      "address": "0x10032af0",
+      "confidence": "strong",
+      "pointer_count": 0,
+      "origin": "direct_call",
+      "code_bytes": 11,
+      "first_insn": "push 1"
+    }
+  ],
+  "NETGN.R32": [
+    {
+      "address": "0x10007b80",
+      "confidence": "strong",
+      "pointer_count": 2,
+      "origin": "pointer",
+      "code_bytes": 1,
+      "first_insn": "ret"
+    },
+    {
+      "address": "0x1000afa0",
+      "confidence": "strong",
+      "pointer_count": 1,
+      "origin": "pointer",
+      "code_bytes": 199,
+      "first_insn": "cmp dword ptr [0x1001f2e0], 0"
+    },
+    {
+      "address": "0x1000b070",
+      "confidence": "strong",
+      "pointer_count": 1,
+      "origin": "pointer",
+      "code_bytes": 20,
+      "first_insn": "call 0x1000d460"
+    },
+    {
+      "address": "0x1000c170",
+      "confidence": "strong",
+      "pointer_count": 1,
+      "origin": "pointer",
+      "code_bytes": 3,
+      "first_insn": "xor eax, eax"
+    },
+    {
+      "address": "0x1000d460",
+      "confidence": "strong",
+      "pointer_count": 0,
+      "origin": "direct_call",
+      "code_bytes": 11,
+      "first_insn": "push 1"
+    },
+    {
+      "address": "0x1000d580",
+      "confidence": "strong",
+      "pointer_count": 1,
+      "origin": "pointer",
+      "code_bytes": 172,
+      "first_insn": "cmp dword ptr [0x100132bc], 0"
+    },
+    {
+      "address": "0x1000df60",
+      "confidence": "strong",
+      "pointer_count": 1,
+      "origin": "pointer",
+      "code_bytes": 239,
+      "first_insn": "cmp dword ptr [0x100132b4], 0"
+    },
+    {
+      "address": "0x1000e510",
+      "confidence": "strong",
+      "pointer_count": 1,
+      "origin": "pointer",
+      "code_bytes": 3,
+      "first_insn": "xor eax, eax"
+    }
+  ],
+  "SMACKER.R32": [
+    {
+      "address": "0x10003b10",
+      "confidence": "strong",
+      "pointer_count": 1,
+      "origin": "pointer",
+      "code_bytes": 199,
+      "first_insn": "cmp dword ptr [0x100082f0], 0"
+    },
+    {
+      "address": "0x10003be0",
+      "confidence": "strong",
+      "pointer_count": 1,
+      "origin": "pointer",
+      "code_bytes": 20,
+      "first_insn": "call 0x10003d90"
+    },
+    {
+      "address": "0x10003d90",
+      "confidence": "strong",
+      "pointer_count": 0,
+      "origin": "direct_call",
+      "code_bytes": 11,
+      "first_insn": "push 1"
+    }
+  ]
+}
